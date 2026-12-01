@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+outputs/
+.cache/
+.ruff_cache/
+.pytest_cache/
+/tmp_paired_action_*/
+/.paired_action_hypotheses_v1_errors/
+*.pyc
+*.pt
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.safetensors

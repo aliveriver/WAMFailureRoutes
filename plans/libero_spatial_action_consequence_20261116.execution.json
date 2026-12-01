@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "execution_id": "libero_spatial_action_consequence_20261116_revision_02",
+  "protocol_path": "F:\\实验\\WAMFailureRoutes\\plans\\libero_spatial_action_consequence_20261116.json",
+  "plan_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+  "data_root": "/home/Data3/duankaidi/WAMFailureRoutes/libero_spatial_action_consequence_20261116",
+  "source_manifest_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+  "source_structure_manifest_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+  "execution_authorized": true,
+  "authorized_scope": [
+    "inventory",
+    "code",
+    "frozen_inference",
+    "collection",
+    "data_audit",
+    "sync"
+  ],
+  "training": false,
+  "optimizer_updates": false,
+  "final_test": false,
+  "gpu_hour_caps": {
+    "restore_and_pilot": null,
+    "full_collection": null,
+    "encoding": null
+  },
+  "storage_cap_gib": 128,
+  "free_space_reserve_gib": 30,
+  "settling_steps": 10,
+  "settling_action": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+  ],
+  "restoration_method": "fresh_environment_xml_and_initial_state_then_exact_prefix_replay",
+  "reason": "CPU contracts and the two-state eight-branch engineering gate passed. Pilot restoration and collection are authorized. Full collection remains locked until complete pilot gate passes.",
+  "parent_execution": "plans/libero_spatial_action_consequence_20261116.execution.json",
+  "issued_at": "2026-11-16",
+  "authorized_stages": [
+    "restore-check",
+    "collect-pilot"
+  ]
+}

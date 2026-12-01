@@ -1,0 +1,44 @@
+{
+ "sample_candidates": 80,
+ "engineered_actions": 1,
+ "configured": {
+  "controller": "OSC_POSE",
+  "input_max": 1.0,
+  "output_max_m": 0.05,
+  "control_dim": 6,
+  "source": "robosuite OperationalSpaceController defaults, confirmed by the recorded controller_json (kp=150, kd=24.49)"
+ },
+ "empirical_per_step": {
+  "x": {
+   "metres_per_action_unit": 0.010269712016075292,
+   "steps": 8364,
+   "residual_sd": 0.0014031537828335476,
+   "correlation": 0.9273437364143289
+  },
+  "y": {
+   "metres_per_action_unit": 0.012173519433719446,
+   "steps": 7006,
+   "residual_sd": 0.0009467522255953137,
+   "correlation": 0.9706986750740286
+  },
+  "z": {
+   "metres_per_action_unit": 0.011494086087548205,
+   "steps": 10633,
+   "residual_sd": 0.0015102150641614497,
+   "correlation": 0.9659381726759295
+  }
+ },
+ "projection_16_steps": {
+  "x": {
+   "per_16_steps_at_unit_command": 0.16431539225720468
+  },
+  "y": {
+   "per_16_steps_at_unit_command": 0.19477631093951114
+  },
+  "z": {
+   "per_16_steps_at_unit_command": 0.18390537740077129
+  }
+ },
+ "interpretation": "the configured output_max is 0.05 m, but the recorded goal_pos increments show the OSC set-point is interpolated inside each control step, so the realised end-effector motion is about 1.0-1.2 cm per unit command per step (16-19 cm over 16 steps).  The EMPIRICAL slope is the conversion stage 2 uses; the configured value alone would understate it by roughly 3x.",
+ "note": "empirical slopes come from r=0 trajectories only; no outcome was read"
+}

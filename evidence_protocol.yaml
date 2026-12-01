@@ -1,0 +1,66 @@
+round: task_local_evidence_20261109
+output_root: /home/Data3/duankaidi/WAMFailureRoutes/task_local_evidence_20261109
+previous_root: /home/Data3/duankaidi/WAMFailureRoutes/frozen_consequence_20261109
+test: sealed
+pool: primary
+models: [vae_dual, dino_dual, dino_task_local, dino_current_local, dino_real_dual]
+encoder:
+  name: dinov2_vits14
+  repository: https://github.com/facebookresearch/dinov2
+  revision: 7764ea0f912e53c92e82eb78a2a1631e92725fc8
+  weights_url: https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth
+  weights_sha256: b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9
+  frozen: true
+  input: uint8_RGB_224x224
+  preprocessing: official_eval_transform_resize224_crop224_bicubic_imagenet_normalize
+  preprocessing_reason: preserve_entire_existing_224_image_no_enlargement_or_crop
+  camera_order: [primary, wrist]
+  output: normalized_CLS_then_256_normalized_spatial_patch_tokens_384_channels
+  cache_dtype: float32
+structure:
+  width: 128
+  heads: 4
+  transformer_blocks: 6
+  independent_blocks: 3
+  joint_blocks: 3
+  ordinary_feedforward: 608
+  local_feedforward: 512
+  queries_per_camera: 8
+  query_condition: current_CLS_and_current_spatial_tokens_plus_task_only_for_task_local
+  local_retrieval: separate_camera_shared_parameters_full_future_patch_cross_attention
+  global_path: current_and_own_future_CLS
+  preference: half_ordered_score_difference
+  vae_global_path: none_no_CLS_in_existing_cache
+  parameter_matching: actual_feedforward_capacity_fixed_without_eval
+training:
+  seeds: [195, 196, 197]
+  steps: 8000
+  effective_batch: 16
+  microbatch: 16
+  optimizer: {lr: 0.0001, weight_decay: 0.01, betas: [0.9, 0.999], eps: 0.00000001}
+  gradient_clip: 1.0
+  sampling: existing_association_group_then_state_then_pair
+  swap_probability: 0.5
+  schedule: identical_for_all_models_within_seed
+  loss: mean_two_value_BCE_plus_mixed_pair_preference_BCE
+  loss_weights: [1, 1]
+  validation_every: 500
+  validation: entire_original_7_train_groups
+  checkpoint: minimum_full_validation_total_loss_earlier_on_tie
+  endpoint: also_report_step8000
+  precision: bfloat16_autocast_float32_parameters
+smoke: {seed: 195, steps: 40, pairs: 16, source: real_fit_cache}
+real_future:
+  time: t_plus_16
+  terminal: exact_terminal_image_when_t_plus_16_equals_action_length
+  source: original_candidate_path
+  duplicates: verify_all_occurrence_endpoints_match_existing_candidate_contract
+evaluation:
+  bootstrap: {replicates: 2000, seed: 195, unit: association_group, paired_draws: true}
+  strata: [full, fixed_near, unclipped, clipped, task]
+  comparisons:
+    - [dino_dual, vae_dual]
+    - [dino_task_local, dino_dual]
+    - [dino_task_local, dino_current_local]
+    - [dino_real_dual, dino_dual]
+storage: {target_new_GiB: 12, minimum_free_GiB: 30}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 4,
+  "execution_id": "libero_spatial_action_consequence_20261118_layered_gate_01",
+  "protocol_path": "/home/duankaidi/expierence/WAMFailureRoutes/plans/libero_spatial_action_consequence_20261118_layered.json",
+  "plan_sha256": "fe9c3ef9b3dd60cf45aed4285a55d5299211adce4e9ff6eecc7c5509874a5e18",
+  "data_root": "/home/Data3/duankaidi/WAMFailureRoutes/libero_spatial_action_consequence_20261116",
+  "source_manifest_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+  "source_structure_manifest_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+  "execution_authorized": true,
+  "authorized_scope": [
+    "inventory",
+    "code",
+    "frozen_inference",
+    "collection",
+    "data_audit",
+    "sync"
+  ],
+  "training": false,
+  "optimizer_updates": false,
+  "final_test": false,
+  "gpu_hour_caps": {
+    "restore_and_pilot": null,
+    "full_collection": null,
+    "encoding": null
+  },
+  "storage_cap_gib": 128,
+  "free_space_reserve_gib": 30,
+  "settling_steps": 10,
+  "settling_action": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+  ],
+  "restoration_method": "fresh_environment_xml_and_initial_state_then_layered_replay_comparison",
+  "reason": "New layered restoration gate revision after preserved exact-image failure; no collection authorization until engineering and full restoration pass.",
+  "parent_execution": "plans/libero_spatial_action_consequence_20261116.execution.extension.json",
+  "parent_execution_sha256": "e58d12d284c6dbeb4f8787aced100f97957b203e9d64cdf4a3d6f1866be51534",
+  "parent_collection_sha256": "c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf",
+  "extension_scope": "layered_gate_only",
+  "pilot_groups_not_recollected": true,
+  "issued_at": "2026-11-18",
+  "authorized_stages": [
+    "restore-check"
+  ]
+}

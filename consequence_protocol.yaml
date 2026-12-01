@@ -1,0 +1,157 @@
+round: frozen_consequence_20261109
+status: frozen_before_readout_implementation
+historical_commit: f7086b04155565285785ed65db7b3227339dbb11
+output_root: /home/Data3/duankaidi/WAMFailureRoutes/frozen_consequence_20261109
+order: [storage, pairs, specified_action_interface, protocol, readouts, smoke, train, evaluate]
+test: sealed_no_sample_or_label_access
+data_pool: historical_multitask_full_with_existing_source_split_map
+data_pool_reason: Reuse the established six-task executed-counterfactual collection; acceptance and revision pilots are not independent additions.
+qualification:
+  rationale: Engineering feasibility thresholds, not statistical power guarantees.
+  train_min_sources: 12
+  train_min_association_groups: 12
+  train_min_independent_states: 100
+  train_min_mixed_outcome_pairs: 100
+  train_min_tasks: 4
+  eval_min_sources: 8
+  eval_min_association_groups: 8
+  eval_min_independent_states: 50
+  eval_min_mixed_outcome_pairs: 50
+  eval_min_tasks: 4
+  immutable: true
+state_comparison:
+  sim_states: {atol: 0, rtol: 0, unit: native_mujoco_flattened_state}
+  proprio: {atol: 0, rtol: 0, unit: mixed_native_metres_quaternion_gripper}
+  executed_prefix: {atol: 0, rtol: 0, unit: native_7d_control}
+  task_and_configuration: exact
+  missing_controller_state: require_identical_reset_seed_initial_state_and_entire_executed_prefix
+  require_full_horizon: 16
+  require_distinct_actions: true
+action_distance:
+  continuous: rms_difference_divided_by_train_candidate_std
+  gripper: separate_disagreement_fraction
+  near_subset: within_train_continuous_distance_median_and_equal_gripper_sequence
+  selection: without_outcome_labels
+split:
+  grouping: union_of_source_demo_and_exact_task_state_associations
+  conflict: preserve_test_then_eval_priority_no_move_to_train
+  internal_validation: train_group_hash_modulo_5_equal_zero
+generation:
+  backbone: installed_released_Cosmos_Policy_LIBERO_Predict2_2B
+  frozen: true
+  seed: 195
+  action_steps: 5
+  future_steps: 1
+  value_steps: 1
+  action_injection_dtype: float32
+  actual_DiT_condition_dtype: bfloat16
+  sigma_data: 1.0
+  clipping: record_all_magnitudes_exclude_pairs_with_identical_model_action_inputs
+  precision_eligibility: model_input_precision.json_excluded_pair_ids
+  base_reuse: per_state_only_after_train_only_exact_comparison_to_fresh_initialization
+  mutation: deep_copy_batch_and_clone_latents_per_candidate
+  per_condition_audit: actual_DiT_action_slot_exact_and_future_masks_zero
+readouts:
+  names: [current_single_future_transformer, current_dual_future_transformer, current_matched_dual_future_difference]
+  encoder: verified_installed_Wan2pt1_tokenizer_T_equals_1_pure_RGB_encode
+  encoder_preprocessing: uint8_RGB_to_float32_minus1_plus1_no_new_JPEG_no_augmentation
+  encoder_camera_batch: 1
+  encoder_spatial_pool: average_2x2_stride2_from_28x28_to_14x14
+  shared_features: float32_2_cameras_16_channels_14x14_per_image
+  task: learned_six_task_embedding_shared_initialization
+  width: 128
+  attention_heads: 4
+  feedforward_width: 512
+  transformer_blocks: 6
+  dropout: 0
+  activation: gelu
+  normalization: pre_layernorm
+  single_value_blocks: [0, 1, 2, 3, 4, 5]
+  dual_value_blocks: [0, 1, 2]
+  dual_preference_blocks: [3, 4, 5]
+  dual_preference_input: both_independent_endpoint_sequences_with_candidate_roles_and_joint_query
+  positions: fixed_2D_sincos_plus_trainable_camera_and_role_embeddings
+  matching:
+    cameras: independent_with_shared_parameters
+    query_key_width: 64
+    similarity: scaled_dot_product_plus_negative_softplus_scalar_times_squared_relative_position
+    hard_window: none
+    null: one_learned_null_key_zero_feature
+    relation: [current_16, matched_future_16, difference_16, expected_offset_2, max_real_match_weight_1, null_weight_1]
+    projection: common_current_RGB_projection_plus_trainable_remaining_relation_projection
+    explicit_difference: relation1_minus_relation2_per_current_spatial_token
+    unmatched_exit: future_tokens_pooled_to_7x7_with_unmatched_mass_projection
+    preference: both_endpoint_sequences_plus_projected_spatial_relation_difference
+  parameter_ratio_target: 1.05
+  preference: antisymmetric
+  independent_value: current_task_own_future_only
+  initialization: instantiate_all_common_modules_in_same_order_with_same_seed_before_method_specific_modules
+  action_comparator: current_task_own_16x7_action_value_and_joint_two_action_preference_same_six_block_budget
+  action_comparator_normalization: original_executed_actions_zscore_from_fitting_train_candidates_only_no_clipping
+supervision:
+  target: execution_success_binary
+  reason: Native_discounted_return_reuse_requires_separate_reproduction_evidence
+  loss: mean_two_candidate_BCE_plus_mixed_outcome_pair_BCE
+  ranking_weight: 1
+training:
+  seeds: [195, 196, 197]
+  smoke_seed: 195
+  formal_initialization: fresh_after_smoke
+  early_stopping: false
+  steps: 2000
+  batch_pairs: 16
+  optimizer: {name: AdamW, lr: 0.0001, weight_decay: 0.01, betas: [0.9, 0.999], eps: 0.00000001}
+  scheduler: none
+  gradient_clip_norm: 1.0
+  dtype: float32_parameters_bfloat16_autocast
+  sampling: uniform_group_then_uniform_state_then_uniform_pair_with_replacement
+  candidate_swap_probability: 0.5
+  common_schedule: same_seed_pair_stream_and_swap_stream_for_all_models
+  internal_validation: sha256_full_group_string_integer_modulo5_equals0
+  internal_validation_use: monitoring_only_never_checkpoint_or_structure_selection
+  checkpoint: latest_full_resume_and_final_weights_only
+  resume_state: [model, optimizer, step, python_rng, numpy_rng, torch_rng, cuda_rng]
+  smoke:
+    split: fitting_train_only
+    steps: 40
+    pairs: 16
+    checks: [cache_integrity, actual_interface, horizon_labels, both_frozen_roots, independent_value_isolation, preference_antisymmetry, identical_input_zero_preference, effective_finite_gradients, finite_learning, exact_next_step_resume]
+    restart_formal: true
+shortcut_checks:
+  same_family_same_severity: singleton_family_and_singleton_equal_severity_only_report_insufficient_if_empty
+  cross_family:
+    family: wrist_tilt
+    reason: predeclared_rotation_perturbation_holdout_before_any_readout_results
+    fitting_train: exclude_candidates_with_any_occurrence_in_heldout_family
+    eval: at_least_one_exclusively_heldout_family_candidate_and_no_ambiguous_multifamily_candidate
+    models: all_three_main_readouts_and_action_comparator
+    seeds: [195, 196, 197]
+    budget: same_as_primary
+    minimum: {train_groups: 12, eval_groups: 8, train_states: 100, eval_states: 50, train_mixed_pairs: 100, eval_mixed_pairs: 50, train_tasks: 4, eval_tasks: 4}
+    insufficient: report_not_executed_do_not_choose_another_family
+ablations:
+  trigger: matched_difference_mean_mixed_accuracy_exceeds_strong_dual_in_full_and_near_and_all_three_seeds_full
+  allowed: [same_location_dual_future_difference, matched_dual_future_relation_concatenation_without_explicit_difference]
+  budget: same_three_seeds_same_training_steps_and_data
+  negative_result: finish_without_additional_routes
+  true_future_reference: only_if_needed_for_interpretation_not_a_training_precondition
+evaluation:
+  score: success_probability
+  threshold: 0.5
+  ties: 0.5
+  bootstrap: {clusters: union_source_state_groups, replicates: 2000, seed: 195}
+  test: sealed
+  candidate_metrics: unique_executed_candidates_not_pair_repetitions
+  preference_metrics: [mixed_accuracy_ties_half, selected_success_all_pairs, selected_success_mixed, success_success_coverage, failure_failure_coverage, swap_residual, identical_input_residual]
+  value_metrics: [AUROC, success_mean, failure_mean, success_minus_failure_gap, failure_mean_as_optimism, failure_probability_above_half, success_probability_below_half]
+  native_value: same_candidate_condition_and_future_with_one_official_value_step_discounted_scale_not_calibrated_probability
+  strata: [full, fixed_near, task, singleton_family, singleton_severity, clipping, same_family_same_severity, preregistered_family_holdout]
+  uncertainty: group_cluster_bootstrap_with_pair_and_candidate_reuse_within_group_preserved
+  seeds: report_each_and_mean_std
+  latency: both_candidate_values_and_preference_with_cached_features_separate_from_RGB_generation_encoding_native_value
+storage:
+  data1: never_scan_move_or_clean
+  data3_old_40GiB_cap: not_applicable_this_round
+  minimum_free_GiB: 30
+  conservative_new_cache_checkpoint_budget_GiB: 8
+  migration: copy_hash_verify_switch_reproduce_then_clean

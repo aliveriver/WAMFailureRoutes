@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "authorization_source": "prompts/goal_inventory_and_collect_20261115.md and user request 2026-11-15",
+  "plan_sha256": "a7d56268684dfc0e414d9f6cb8fdc964671fc3ef8496f634bb19cddb7e5b5ea8",
+  "authorized_scope": ["inventory", "code", "frozen_inference", "collection", "data_audit", "sync"],
+  "training": false,
+  "optimizer_updates": false,
+  "final_test": false,
+  "download": false,
+  "offline": true,
+  "data_root": "/home/Data3/duankaidi/WAMFailureRoutes/controlled_action_consequence_20261115",
+  "gpu_hour_caps": {"restore_and_pilot": 8, "full_collection": 32},
+  "storage_cap_gib": 128,
+  "free_space_reserve_gib": 30,
+  "settling_steps": 10,
+  "settling_action": [0, 0, 0, 0, 0, 0, -1],
+  "decision_step_origin": "after 10 official settling steps, within 300 policy control steps",
+  "restoration_method": "fresh_environment_xml_and_initial_state_then_exact_prefix_replay",
+  "preview_seed": 20261115,
+  "changes": [{"date": "2026-11-15", "change": "Collection-only authorization overlay. Original plan retained."}]
+}

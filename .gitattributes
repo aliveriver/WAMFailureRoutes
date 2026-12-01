@@ -1,0 +1,16 @@
+# Preserve the exact bytes bound by collection protocols and execution hashes.
+controlled_*.py -text
+spatial_revision.py -text
+spatial_finalize.py -text
+spatial_directory.py -text
+spatial_delivery.py -text
+libero_spatial_stage.py -text
+experiments/paired_action_hypotheses_v1/** -text
+plans/* -text
+prompts/goal_inventory_and_collect_20261115.md -text
+prompts/goal_libero_spatial_install_adapt_collect_20261116.md -text
+prompts/goal_libero_spatial_resume_collect_20261116.md -text
+prompts/goal_libero_spatial_revise_restore_collect_20261118.md -text
+prompts/session_migration_research_history_20261118.md -text
+prompts/goal_headroom_stage2_offsets_20261126.md -text
+prompts/goal_headroom_stage2_offsets_20261126_v2.md -text

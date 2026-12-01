@@ -1,0 +1,85 @@
+{
+  "protocol_id": "paired_action_hypotheses_v1",
+  "protocol_version": 3,
+  "status": "audited_candidate_waiting_human_approval",
+  "scope": "four_parallel_questions_on_new_continuations_of_previously_seen_development_sources_only",
+  "server_study": {
+    "starts": "70 frozen Spatial non-test states, 41 sources; original test partition is never opened",
+    "pool": "two native slots 0/1 plus one seed-195 state-hashed physical offset of slot 0",
+    "history": "3 selected of 10 unique available action blocks, 4 of 8 historical continuations; not a replication using all 5600",
+    "heads": "matched ridge alpha=10, success, four events and variance; compare action/proprio against same features plus frozen Cosmos imagined-minus-current dual RGB 4x4",
+    "targets": "full remaining horizon through step 220; imagined image at +16 is a feature, not a label",
+    "fresh_repetitions": [9,10,11,12],
+    "new_grid": "14 held-out states from 8 historical non-test sources, 32 actual trials each = 448; source split train/test = 33/8",
+    "limits": "aggregate new GPU cap at most 8 hours; no synthetic substitution, no independent confirmation"
+  },
+  "data": {
+    "format": "jsonl",
+    "unit_key": ["source_group", "state_id", "candidate_id", "candidate_slot", "repeat_id"],
+    "candidate_key": ["source_group", "state_id", "candidate_id"],
+    "action_shape": [16, 7],
+    "action_range": [-1.0, 1.0],
+    "required_events": ["E_contact", "E_lift", "E_hold", "E_drop"],
+    "event_direction": {"E_contact": 1, "E_lift": 1, "E_hold": 1, "E_drop": -1},
+    "candidate_count": 3,
+    "initial_conditions": ["start_contact", "start_lifted", "remaining_horizon"],
+    "selection_repeats": [0, 1],
+    "evaluation_repeats": [2, 3],
+    "future_fields_forbidden_in_model_input": [
+      "success", "events", "event_truth", "future", "truth", "outcome",
+      "label", "test_label", "evaluation_label"
+    ]
+  },
+  "split": {
+    "group_field": "source_group",
+    "seed": 195,
+    "fractions": {"train": 0.8, "test": 0.2},
+    "minimum_development_sources": 20,
+    "independent_confirmation": false
+  },
+  "prediction": {
+    "schema_version": "preexecution_prediction_v1",
+    "seed": 195,
+    "primary_metrics": ["brier", "log_loss", "event_auroc", "event_difference_direction"],
+    "ledger_append_only": true,
+    "outcome_visibility": "forbidden_until_prediction_freeze"
+  },
+  "hypotheses": {
+    "event_prediction": {"primary_metrics": ["brier", "log_loss", "event_difference_direction", "no_clear_difference_identification"]},
+    "event_selection": {"methods": ["event_selector", "success_prediction", "reliability_prediction", "random", "native", "oracle_upper_bound"],
+                        "tie_policy": "uniform_expected_outcome_over_candidates_with_equal_best_score"},
+    "reliability_prediction": {"target": "Bernoulli_success_variance_estimated_by_unbiased_sample_variance_ddof_1", "selection_repeats_disjoint": true,
+                                "comparator": "Bernoulli variance p_success*(1-p_success)"},
+    "active_generation": {"methods": ["event_repair", "blind_offset", "random_edit", "native", "unchanged"],
+                           "native_reference": "seeded uniform draw from frozen A/B native candidate slots 0/1",
+                           "unchanged_reference": "candidate_slot_0 action preserved"}
+  },
+  "generation": {
+    "normalized_delta_bound": 0.35,
+    "max_changed_elements": 32,
+    "blind_offset_cm": 5.0,
+    "seed": 195,
+    "seed_required": true,
+    "methods": ["event_repair", "blind_offset", "random_edit", "native", "unchanged"],
+    "blind_offset_action_delta": null
+  },
+  "statistics": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 195,
+    "min_effective_states": 10,
+    "event_base_rate_bounds": [0.02, 0.98],
+    "holm_family": "eligible_events_only",
+    "cluster_unit": "source_group",
+    "event_difference_threshold_probability": 0.10,
+    "event_difference_threshold_E_hold_frames": 3,
+    "holm_alpha": 0.05,
+    "bootstrap_ci": [0.025, 0.975],
+    "randomization_seed": 195,
+    "continuous_events_not_binarized": ["E_hold"]
+  },
+  "historical_compatibility": {
+    "event_definitions_source": "outputs/headroom_event_chain_20261123/stage0/estimands.md",
+    "strict_zero_rule": "integer_sum_of_squares_for_integer_labels",
+    "old_stage1_stage2_are_development_only": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "stage": "stage1",
+  "status": "FROZEN",
+  "frozen_at": "2026-11-24",
+  "derived_from": {
+    "protocol": "stage1/protocol.json (sha256 b156778dbff8cc7cc7747ddf4cda26eeda546774d620661ae7027026ab038ce6)",
+    "pilot": "stage1/pilot.json",
+    "sizing": "stage1/sizing.json",
+    "power": "stage1/pilot_power.json"
+  },
+  "configuration": {
+    "n_M": 30,
+    "n_F": 8,
+    "n_S": 32,
+    "K": 8,
+    "repetitions": [1, 2, 3, 4, 5, 6, 7, 8],
+    "states_total": 70,
+    "continuations_total": 2240
+  },
+  "measured_per_run": {
+    "median_seconds": 23.83,
+    "p90_seconds": 33.67,
+    "median_bytes": 5659473,
+    "seconds_per_step": 0.15845,
+    "bytes_per_step": 37629.5
+  },
+  "resource_projection": {
+    "gpu_hours": 17.1,
+    "storage_gib": 13.6,
+    "gpu_hour_cap": 60,
+    "storage_cap_gib": 256
+  },
+  "ladder_applied": false,
+  "ladder_note": "the default configuration is already inside both caps (17.1 h <= 60 h, 13.6 GiB <= 256 GiB), so no rung of the section 5.6 ladder was used and no layer was shrunk",
+  "power_statement": {
+    "text": "G2 功效不足：即使真实差异为 0.10 也大概率测不出",
+    "delta_rho_half_width_at_K8": {"E_lift": 0.270, "E_drop": 0.347},
+    "reason": "the half-width is dominated by the 30 M-layer states / 20 source clusters, not by K; raising K from 8 to 16 only narrows it from 0.27 to 0.17 at twice the compute and still cannot separate 0.10"
+  },
+  "pilot_signals_not_conclusions": {
+    "note": "K=3, 8 states; reported so the main measurement can be checked against them, never as a result",
+    "rho_success_M": 0.560,
+    "rho_E_lift_M": 0.800,
+    "rho_E_hold_M": 0.735,
+    "delta_rho_E_lift": -0.240,
+    "delta_rho_E_hold": -0.175
+  },
+  "unchanged": [
+    "event definitions and thresholds (stage0/estimands.md, sha256 b104f840...)",
+    "estimators and the paired exclusion rule (section 5.3)",
+    "G1 threshold 0.05 and G2 threshold 0.10",
+    "the stratified sampling order and weights"
+  ]
+}

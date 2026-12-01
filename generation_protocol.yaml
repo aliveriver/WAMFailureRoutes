@@ -1,0 +1,110 @@
+round: action_consequence_generation_20261110
+status: frozen_before_formal_training
+output_root: /home/Data3/duankaidi/WAMFailureRoutes/action_consequence_generation_20261110
+data:
+  previous_root: /home/Data3/duankaidi/WAMFailureRoutes/frozen_consequence_20261109
+  evidence_root: /home/Data3/duankaidi/WAMFailureRoutes/task_local_evidence_20261109
+  pool: primary
+  partitions: unchanged_ConsequenceData_primary
+  test: sealed
+  horizon: 16
+  target: exact_t_plus_16_terminal_when_equal_episode_length
+  camera_order: [primary, wrist]
+  clipping: retain_existing_rules_and_report_conflicts_and_strata
+model:
+  cosmos_revision: 18a2accadf4e7a3531e56754102af5a24d2316da
+  weights: /home/duankaidi/expierence/CureWM/models/libero/policy.pt
+  frozen: [Cosmos, VAE, text_encoder, DINOv2, original_action_path]
+  positions: after_last_two_DiT_blocks
+  write_slots: future_image_and_future_wrist_image_only
+  width: 256
+  heads: 4
+  feedforward: 1024
+  initialization: normal_internal_zero_output_projection_no_zero_gate
+  parameter_tolerance: 0.05
+  spatial: actual_DiT_patch_grid_plus_camera_and_xy_sinusoidal_positions
+  reference_representation: frozen_generated_full_video_latent_future_slots_and_current_latent_slots
+  reference_features_reason: compact_frozen_generation_representation_without_multilayer_DiT_cache
+conditions:
+  - {name: ordinary_action_base, structure: ordinary, effect: false}
+  - {name: ordinary_action_base_effect, structure: ordinary, effect: true}
+  - {name: reference_consequence_base, structure: difference, effect: false}
+  - {name: reference_consequence_base_effect, structure: difference, effect: true}
+reference:
+  policy_seed: 195
+  policy_steps: 5
+  future_seed: 195
+  future_steps: 1
+  dependency: current_observation_proprio_task_only
+  sharing: one_per_state_all_conditions_candidates_and_training_seeds
+  action_coordinates: official_minmax_clipped_coordinates
+training:
+  seeds: [195, 196, 197]
+  updates: 2000
+  effective_pairs: 4
+  micro_pairs: 1
+  optimizer: {lr: 0.0001, weight_decay: 0.01, betas: [0.9, 0.999], eps: 0.00000001}
+  gradient_clip: 1.0
+  precision: bfloat16_autocast_float32_adapter_parameters
+  backend_after_model_load: {cudnn_deterministic: true, cudnn_benchmark: false, cudnn_allow_tf32: true, matmul_allow_tf32: true}
+  sampling: association_group_then_state_then_pair_shared_seed_schedule_swap_half
+  base: official_denoise_x0_future_slots_MSE_times_per_sigma_weight
+  scaling: actual_rectified_flow_preconditioning_with_official_x0_reconstruction
+  sigma: official_draw_training_sigma_and_epsilon_hybrid_distribution_and_video_noise_multiplier
+  training_sde: {p_mean: 1.3862943611198906, p_std: 1.2, hybrid_sigma_distribution: true, uniform_lower: 1.0, uniform_upper: 85.0, sigma_max: 200, sigma_min: 0.01}
+  target_encoding: entire_official_33_frame_sequence_with_real_future_replacing_four_duplicates_per_camera
+  effect: mean_squared_error_of_pred2_minus_pred1_minus_true2_plus_true1_future_slots
+  effect_weight: 0.1
+  effect_start: common_arch_invariant_rand_times_inference_sigma_max_no_true_future_in_input
+  effect_sigma: inference_sigma_max
+  validation_updates: [100, 250, 500, 1000, 1500, 2000]
+  validation: all_616_internal_validation_candidates_fixed_noise_free_generation
+  best: minimum_future_video_VAE_latent_MSE_earlier_on_tie
+  final: also_report_fixed_2000
+  checkpoint: adapter_only_best_final_and_rotating_optimizer_resume
+inference:
+  seed: 195
+  steps: 1
+  guidance: official_default_1.5
+  variance_scale: false
+  input_resolution: 224
+readout:
+  fixed: previous_dino_real_dual_best_seeds_195_196_197
+  matched: previous_EvidenceReadout_dino_dual_same_config_each_best_generator_and_frozen_Cosmos
+  matched_seeds: [195, 196, 197]
+  matched_runs: 39
+  updates: 2000
+  validation_updates: [100, 250, 500, 1000, 1500, 2000]
+  selection: complete_internal_validation_value_BCE_plus_mixed_pair_preference_BCE
+  loss: existing_value_BCE_plus_mixed_pair_ranking_no_same_outcome_ranking
+evaluation:
+  main_comparison: [reference_consequence_base_effect, ordinary_action_base_effect]
+  main_metric: full_eval_mixed_pair_joint_selection_accuracy_ties_half
+  mechanism_main: frozen_DINOv2_spatial_pair_difference_MSE
+  secondary: [candidate_AUROC, fixed_near_accuracy, unclipped, clipped, tasks, RGB_L1, latent_pair_difference_MSE, DINO_direction, success_error, failure_error]
+  direction_validity: true_difference_norm_greater_than_1e-8_cosine_denominator_clamp_1e-8_report_count
+  aggregation: arithmetic_mean_of_full_generator_seed_by_readout_seed_grid_no_ensemble
+  bootstrap: {unit: association_group, replicates: 2000, seed: 195, paired_draws: true}
+  interval_scope: conditional_on_trained_seeds_show_seed_variation_separately
+  eval_scope: reused_development_pool
+closed_loop:
+  trigger: full_mean_gain_ge_0.02_and_CI_lower_gt_0_and_two_generator_seeds_positive_and_near_gain_ge_0_and_mechanism_improves_and_no_reliable_matched_readout_reversal
+  generator_seed: 195
+  fixed_readout_deployment: arithmetic_mean_of_three_preexisting_frozen_readout_preferences
+  tasks: existing_six
+  episodes_per_task: 10
+  candidates: 4
+  execute_steps: 16
+  initialization_seed_start: 2026111000
+  initialization_rule: deterministic_new_reset_seed_manifest_must_verify_no_training_or_sealed_initial_state_overlap_before_execution
+  controllers: [direct_policy, frozen_Cosmos_RGB, ordinary_action_base_effect_RGB, reference_consequence_base_effect_RGB, existing_action_readout_when_interface_compatible]
+storage:
+  estimated_new_GiB: 20
+  minimum_free_GiB: 30
+  cache: shared_state_reference_and_real_video_VAE_targets_no_multilayer_DiT_features
+  raw_RGB: compressed_by_condition_process_one_condition_at_a_time
+literature:
+  Cosmos_Policy: {paper: "2601.16163v1", implementation: "18a2accadf4e7a3531e56754102af5a24d2316da"}
+  WorldSync: {paper: "2608.24885v2", scope: intervention_effect_supervision_idea_only_not_full_reproduction}
+  Delta_JEPA: {paper: "2606.31232v1", scope: difference_supervision_inspiration_no_action_reconstruction_loss}
+  CureWM: {repository: "https://github.com/jiuyixu25/CureWM", scope: context_not_paper_scale_baseline}

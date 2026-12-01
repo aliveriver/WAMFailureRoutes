@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "status": "PLANNED_NOT_RUN",
+  "purpose": "Estimate same-state EGL image variation before freezing a layered restoration gate",
+  "benchmark": "LIBERO-Spatial",
+  "parent_identity": {
+    "collection_sha256": "c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf",
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "restore_code_sha256": "d8b56b8cc28400d9906bfb7f8e1ca0556271427efe55a0b023438e040defe510"
+  },
+  "selection_rule": "Use the pre-existing known first-failure reference and eight pre-existing independent-process passes from two fixed restoration source groups; do not select by new outcomes.",
+  "known_failure": {
+    "source_group": "group_600d4dd1c1c49e7fb6e23426",
+    "candidate_slot": 3,
+    "reference": "/home/Data3/duankaidi/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/restoration/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_600d4dd1c1c49e7fb6e23426_reference_3.json",
+    "first_failure": "/home/Data3/duankaidi/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/restoration/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_600d4dd1c1c49e7fb6e23426_independent_3.json",
+    "repetitions": 6
+  },
+  "normal_references": [
+    {"source_group": "group_492725ef069e730bcd2ef357", "candidate_slot": 0, "repetitions": 3},
+    {"source_group": "group_492725ef069e730bcd2ef357", "candidate_slot": 1, "repetitions": 3},
+    {"source_group": "group_492725ef069e730bcd2ef357", "candidate_slot": 2, "repetitions": 3},
+    {"source_group": "group_492725ef069e730bcd2ef357", "candidate_slot": 3, "repetitions": 3},
+    {"source_group": "group_9eedea6d36a75269c0d4523a", "candidate_slot": 0, "repetitions": 3},
+    {"source_group": "group_9eedea6d36a75269c0d4523a", "candidate_slot": 1, "repetitions": 3},
+    {"source_group": "group_9eedea6d36a75269c0d4523a", "candidate_slot": 2, "repetitions": 3},
+    {"source_group": "group_9eedea6d36a75269c0d4523a", "candidate_slot": 3, "repetitions": 3}
+  ],
+  "fixed_repetitions": {
+    "normal_total": 24,
+    "known_failure_total": 6,
+    "total": 30,
+    "fresh_process_per_repetition": true,
+    "same_reference_and_same_actions": true
+  },
+  "metrics": [
+    "shape",
+    "dtype",
+    "channel_order",
+    "max_abs_diff",
+    "mean_abs_diff",
+    "unequal_pixel_fraction",
+    "unequal_channel_count",
+    "primary_image",
+    "wrist_image",
+    "sim_state",
+    "object_pose",
+    "finger_contacts",
+    "proprio",
+    "controller_random_clock",
+    "success",
+    "done",
+    "returned_done"
+  ],
+  "threshold_rule": "Freeze image thresholds only after all 30 predeclared repetitions. Report normal and known-failure distributions separately. A candidate threshold may accept only the observed same-state renderer envelope; it must reject any physical-state, controller, action, success, done, shape, dtype, or channel-order mismatch. If the two distributions cannot be separated or the physical checks are not exact/within the predeclared numeric tolerance, retain FULL_COLLECTION_BLOCKED.",
+  "outputs": "/home/Data3/duankaidi/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/image_tolerance_diagnostic_20261117",
+  "gpu_policy": {
+    "device": "0",
+    "nvidia_smi_before_each_child": true,
+    "training": false,
+    "collection": false,
+    "formal_test": false
+  }
+}
