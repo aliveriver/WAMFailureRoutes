@@ -1,0 +1,20 @@
+{
+  "denominator_candidates": 564,
+  "final_success_count": 520,
+  "interpretation": "最终成功标签覆盖整条分支；它不能单独证明 t+16 已发生不可逆失败。",
+  "mismatch_by_decision_step": {
+    "0": 75,
+    "16": 80,
+    "32": 79,
+    "48": 79,
+    "64": 65,
+    "80": 38,
+    "96": 28,
+    "112": 8,
+    "128": 4
+  },
+  "short_long_mismatch_count": 456,
+  "short_long_mismatch_rate": 0.8085106382978723,
+  "t_plus_16_is_relative_branch_index": true,
+  "t_plus_16_success_count": 64
+}

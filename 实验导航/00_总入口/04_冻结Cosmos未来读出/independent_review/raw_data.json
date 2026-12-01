@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "project_code_imported": false,
+  "test_trajectory_opened": false,
+  "counts": {
+    "occurrences": 3510,
+    "candidates": 3366,
+    "states": 388,
+    "pairs": 17506
+  },
+  "original_hdf5_hashes_verified": 1239,
+  "hash_manifest": "migration_verified.jsonl",
+  "checks": [
+    "full_sim_state_prefix_exact",
+    "executed_action_prefix_exact",
+    "query_proprio_exact",
+    "query_RGB_pixels_exact_for_every_occurrence",
+    "task_reset_and_asset_metadata_exact",
+    "16_action_chunk_and_cache_exact",
+    "executed_success_steps_labels_exact",
+    "same_candidate_endpoint_exact",
+    "pair_labels_and_conditions",
+    "train_eval_association_disjoint"
+  ],
+  "train_eval_overlap": {
+    "association_groups": 0,
+    "states": 0,
+    "sources": 0,
+    "initial_states": 0
+  },
+  "seconds": 70.57474857999478
+}

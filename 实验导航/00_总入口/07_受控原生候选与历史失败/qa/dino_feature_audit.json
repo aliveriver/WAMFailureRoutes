@@ -1,0 +1,714 @@
+{
+  "time": "2026-11-15T13:44:51.084735+00:00",
+  "identity": {
+    "protocol_sha256": "a7d56268684dfc0e414d9f6cb8fdc964671fc3ef8496f634bb19cddb7e5b5ea8",
+    "execution_sha256": "37c4c78e76c9375e96ae101e96a55b7ad8ceba0044eb9ebcfd180ca3b1cbd051",
+    "collection_sha256": "5ae9fffbb098c305644a64c228bea07269cd98405cf70833322b1cc07d228675",
+    "sources_sha256": "46aceff12ab0688cfc0a6bb7db95491b2c8662881a78bf911d253a0ae5f3bfe9",
+    "assets_sha256": "352d32e350c451bb361ec1d3d637e584650ad1bd14092e1c42929f8c6eea1ce7"
+  },
+  "phase": "pilot",
+  "audit_code": {
+    "path": "/srv/wam/code/WAMFailureRoutes/controlled_features.py",
+    "sha256": "bcde606491a15ec2fa77727dafa52ffb9b75caccd12d99d97fe21804e21034fc"
+  },
+  "encoder": {
+    "source": "/srv/wam/data/WAMFailureRoutes/task_local_evidence_20261109/assets/dinov2",
+    "source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "weights": {
+      "bytes": 88283115,
+      "path": "/srv/wam/data/WAMFailureRoutes/task_local_evidence_20261109/assets/dinov2_vits14_pretrain.pth",
+      "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+    }
+  },
+  "candidate_count": 168,
+  "complete_states": 42,
+  "aggregation": "DINOv2 ViT-S/14 normalized patch tokens excluding CLS; mean patches per camera; concatenate primary,wrist; pair MSE",
+  "repeat_noise": {
+    "state_selection": "all complete states sorted by state_id, candidate_slot 0, selected before outcomes",
+    "repeats_per_state": 2,
+    "states": 42,
+    "distances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "q99": 0.0
+  },
+  "consequence_difference": {
+    "mixed_states": 2,
+    "above_q99": 2,
+    "fraction": 1.0,
+    "states": [
+      {
+        "state_id": "state_0181d9eede36774eb4f7ab47b6f0af3a",
+        "source_group": "group_8fcbccce9b78725c9c3237bf",
+        "mixed": false,
+        "max_pair_distance": 0.18271122872829437,
+        "pair_distances": [
+          0.15441499650478363,
+          0.008402368985116482,
+          0.00997669342905283,
+          0.18271122872829437,
+          0.1823975294828415,
+          0.0113002834841609
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_0df12c1f1d3be9a19e1f3c24397082a7",
+        "source_group": "group_fd277e70c6907924aaf6e942",
+        "mixed": false,
+        "max_pair_distance": 0.016622865572571754,
+        "pair_distances": [
+          0.011223710142076015,
+          0.014764410443603992,
+          0.007578742224723101,
+          0.016622865572571754,
+          0.00767517602071166,
+          0.013629409484565258
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_13db4aa5eb3a2909942b27d087ab012b",
+        "source_group": "group_7890038059850cc256e85d96",
+        "mixed": false,
+        "max_pair_distance": 0.01831653341650963,
+        "pair_distances": [
+          0.01264966744929552,
+          0.014582008123397827,
+          0.00940320547670126,
+          0.012593027204275131,
+          0.01699681393802166,
+          0.01831653341650963
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_19c3b62f87e38df7fc422dc2e307a209",
+        "source_group": "group_996a6c5ea7b71777e0c2d498",
+        "mixed": false,
+        "max_pair_distance": 0.02071281149983406,
+        "pair_distances": [
+          0.01980144903063774,
+          0.02071281149983406,
+          0.02006499283015728,
+          0.009686562232673168,
+          0.004122080281376839,
+          0.007041440811008215
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_1c5b5cb3ea3ad36563d90113b7389ea2",
+        "source_group": "group_7890038059850cc256e85d96",
+        "mixed": false,
+        "max_pair_distance": 0.030753174796700478,
+        "pair_distances": [
+          0.030753174796700478,
+          0.010005277581512928,
+          0.015400134027004242,
+          0.017842253670096397,
+          0.01310900691896677,
+          0.01098733302205801
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_1f0be408ad6cf5321292f60042740057",
+        "source_group": "group_fd277e70c6907924aaf6e942",
+        "mixed": false,
+        "max_pair_distance": 0.021687917411327362,
+        "pair_distances": [
+          0.01898946985602379,
+          0.020717382431030273,
+          0.021687917411327362,
+          0.00822285283356905,
+          0.0058199018239974976,
+          0.0065325722098350525
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_2e22b73b3b3df075f01d0a67f79a8aee",
+        "source_group": "group_4afb09085b5b2796cf1bf392",
+        "mixed": false,
+        "max_pair_distance": 0.02199453115463257,
+        "pair_distances": [
+          0.015148445963859558,
+          0.02199453115463257,
+          0.018601203337311745,
+          0.009980488568544388,
+          0.011213642545044422,
+          0.01447326224297285
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_2f4f6fa7f11d184cd320c412de4f08eb",
+        "source_group": "group_99c04eaf5922fc611928a8de",
+        "mixed": false,
+        "max_pair_distance": 0.024381540715694427,
+        "pair_distances": [
+          0.015103928744792938,
+          0.007591931615024805,
+          0.008784993551671505,
+          0.024381540715694427,
+          0.008194690570235252,
+          0.015819134190678596
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_3879c0117084c19ae2714f177bcf1f7d",
+        "source_group": "group_99c04eaf5922fc611928a8de",
+        "mixed": false,
+        "max_pair_distance": 0.022885901853442192,
+        "pair_distances": [
+          0.01978490687906742,
+          0.012243539094924927,
+          0.022885901853442192,
+          0.015322419814765453,
+          0.017003998160362244,
+          0.0163261741399765
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_3d1da74782611b2a14ac462c7e705938",
+        "source_group": "group_996a6c5ea7b71777e0c2d498",
+        "mixed": false,
+        "max_pair_distance": 0.048153623938560486,
+        "pair_distances": [
+          0.020058728754520416,
+          0.022149207070469856,
+          0.04287445545196533,
+          0.023939674720168114,
+          0.048153623938560486,
+          0.03581548109650612
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_43154abad55c2c9d5c54e3d95c7255b1",
+        "source_group": "group_5555995fdaaa5ed9b52b3b04",
+        "mixed": false,
+        "max_pair_distance": 0.057219285517930984,
+        "pair_distances": [
+          0.04958430305123329,
+          0.04803299531340599,
+          0.057219285517930984,
+          0.021180929616093636,
+          0.017687367275357246,
+          0.010035804472863674
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_503d1050a122b204aa4dafb15d64b5d9",
+        "source_group": "group_996a6c5ea7b71777e0c2d498",
+        "mixed": false,
+        "max_pair_distance": 0.016069820150732994,
+        "pair_distances": [
+          0.016069820150732994,
+          0.009563206695020199,
+          0.013125073164701462,
+          0.010546681471168995,
+          0.01270454004406929,
+          0.005321352276951075
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_51cfbe6f9b52507aa573d8ca188c8cb8",
+        "source_group": "group_4afb09085b5b2796cf1bf392",
+        "mixed": false,
+        "max_pair_distance": 0.014927919954061508,
+        "pair_distances": [
+          0.005530205089598894,
+          0.014927919954061508,
+          0.010239203460514545,
+          0.009671748615801334,
+          0.009156611748039722,
+          0.011621072888374329
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_56e73019c993c4ce09ef90dcff9a86f9",
+        "source_group": "group_3bc71489c9f41e56be161e0d",
+        "mixed": true,
+        "max_pair_distance": 0.270080029964447,
+        "pair_distances": [
+          0.006274836137890816,
+          0.009682751260697842,
+          0.270080029964447,
+          0.009073315188288689,
+          0.2582220733165741,
+          0.24579887092113495
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_5869d565ceed6a1a1d2ca3d0af628a98",
+        "source_group": "group_5555995fdaaa5ed9b52b3b04",
+        "mixed": false,
+        "max_pair_distance": 0.014676486141979694,
+        "pair_distances": [
+          0.007305579259991646,
+          0.007892685942351818,
+          0.008870906196534634,
+          0.008873925544321537,
+          0.011582165956497192,
+          0.014676486141979694
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_61ba583ceaca6518b3812b0aad94fd77",
+        "source_group": "group_e623440a5c3e73df297fe5b9",
+        "mixed": false,
+        "max_pair_distance": 0.032480526715517044,
+        "pair_distances": [
+          0.01964426599442959,
+          0.02511678636074066,
+          0.015989242121577263,
+          0.01178356260061264,
+          0.029883429408073425,
+          0.032480526715517044
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_78cba85876d87dc91e44207e23b97a9e",
+        "source_group": "group_9ced5933dd40b7204cca45c7",
+        "mixed": false,
+        "max_pair_distance": 0.012603663839399815,
+        "pair_distances": [
+          0.010551881045103073,
+          0.005120092537254095,
+          0.006283901631832123,
+          0.01022439543157816,
+          0.012603663839399815,
+          0.011181667447090149
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_79cd3503928aa0169e0dafc213eb8f7d",
+        "source_group": "group_db391c1ac1a3c625756195b3",
+        "mixed": false,
+        "max_pair_distance": 0.048738736659288406,
+        "pair_distances": [
+          0.014787035994231701,
+          0.01621084101498127,
+          0.0311315655708313,
+          0.023921901360154152,
+          0.048738736659288406,
+          0.026819363236427307
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_7c62621de4853ac4d64f52ba16a3b4c6",
+        "source_group": "group_ccc022d1b55d4830a70221ee",
+        "mixed": false,
+        "max_pair_distance": 0.05810901150107384,
+        "pair_distances": [
+          0.05810901150107384,
+          0.02353624254465103,
+          0.0415804386138916,
+          0.03511573746800423,
+          0.01974485255777836,
+          0.029384566470980644
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_846935717b3e78ea074043fb5847c7a5",
+        "source_group": "group_bdbb6c8513ee80757453759f",
+        "mixed": false,
+        "max_pair_distance": 0.015482752583920956,
+        "pair_distances": [
+          0.013049725443124771,
+          0.015482752583920956,
+          0.01169086154550314,
+          0.011792340315878391,
+          0.011570249684154987,
+          0.010650408454239368
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_87be715e1229b57b003d0f070b6060ca",
+        "source_group": "group_3bc71489c9f41e56be161e0d",
+        "mixed": false,
+        "max_pair_distance": 0.015439017675817013,
+        "pair_distances": [
+          0.00804250780493021,
+          0.015439017675817013,
+          0.009374461136758327,
+          0.01264179777354002,
+          0.01037490926682949,
+          0.007958883419632912
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_89c6e6e5498a4bdc7a6267ebb52c4f08",
+        "source_group": "group_e623440a5c3e73df297fe5b9",
+        "mixed": false,
+        "max_pair_distance": 0.011805583722889423,
+        "pair_distances": [
+          0.008896051906049252,
+          0.009647543542087078,
+          0.009608473628759384,
+          0.006659504026174545,
+          0.006876690778881311,
+          0.011805583722889423
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_8af7a9c4ed547daab227f09114181db2",
+        "source_group": "group_3bc71489c9f41e56be161e0d",
+        "mixed": false,
+        "max_pair_distance": 0.03262926638126373,
+        "pair_distances": [
+          0.011725510470569134,
+          0.03262926638126373,
+          0.02284279465675354,
+          0.023226460441946983,
+          0.013844013214111328,
+          0.01932588592171669
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_8dbb33cd19e0dda321c2505eb9ffd9b0",
+        "source_group": "group_ac45c1353f6adf43403cd83a",
+        "mixed": false,
+        "max_pair_distance": 0.014655105769634247,
+        "pair_distances": [
+          0.014655105769634247,
+          0.013671201653778553,
+          0.012705744244158268,
+          0.012243623845279217,
+          0.012681089341640472,
+          0.01077056210488081
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_9a5ee2c65a490afc81df16bbbe8123b9",
+        "source_group": "group_ac45c1353f6adf43403cd83a",
+        "mixed": false,
+        "max_pair_distance": 0.010624018497765064,
+        "pair_distances": [
+          0.010624018497765064,
+          0.007948249578475952,
+          0.00488006416708231,
+          0.0050431955605745316,
+          0.010022211819887161,
+          0.005628387909382582
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_9d79a87790be85e6bfb3efa9cd8bd62a",
+        "source_group": "group_a49c84bbf1b546b18daca8df",
+        "mixed": false,
+        "max_pair_distance": 0.01500400248914957,
+        "pair_distances": [
+          0.009485820308327675,
+          0.009687614627182484,
+          0.010886927135288715,
+          0.008913394063711166,
+          0.01500400248914957,
+          0.011435444466769695
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_a2792ac9c0f7ef625aefcec89fcc745f",
+        "source_group": "group_fe43f6728ce2276fcc73d241",
+        "mixed": false,
+        "max_pair_distance": 0.012779938988387585,
+        "pair_distances": [
+          0.012779938988387585,
+          0.011060138233006,
+          0.009727650322020054,
+          0.0038590356707572937,
+          0.006598218809813261,
+          0.0074690100736916065
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_a27d162881e43ab911b63e5fff670525",
+        "source_group": "group_3bc71489c9f41e56be161e0d",
+        "mixed": true,
+        "max_pair_distance": 0.116749107837677,
+        "pair_distances": [
+          0.11494811624288559,
+          0.04393475130200386,
+          0.06381162256002426,
+          0.116749107837677,
+          0.10531017184257507,
+          0.04583223536610603
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_b180ad4e8a397e6a9cc2e3f816591059",
+        "source_group": "group_db391c1ac1a3c625756195b3",
+        "mixed": false,
+        "max_pair_distance": 0.02167758345603943,
+        "pair_distances": [
+          0.02167758345603943,
+          0.01601271890103817,
+          0.01532165240496397,
+          0.01484990119934082,
+          0.010841204784810543,
+          0.011793933808803558
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_b2b88a6a850923a1428bdc6998b9f1c2",
+        "source_group": "group_ccc022d1b55d4830a70221ee",
+        "mixed": false,
+        "max_pair_distance": 0.014367734082043171,
+        "pair_distances": [
+          0.009214316494762897,
+          0.006475349422544241,
+          0.012647174298763275,
+          0.00585585692897439,
+          0.014367734082043171,
+          0.010136179625988007
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_b6c43c315d0bccb95ce3e8c7714ae1de",
+        "source_group": "group_8fcbccce9b78725c9c3237bf",
+        "mixed": false,
+        "max_pair_distance": 0.026562020182609558,
+        "pair_distances": [
+          0.02579081617295742,
+          0.01652796007692814,
+          0.018004121258854866,
+          0.020886367186903954,
+          0.026562020182609558,
+          0.012868490070104599
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_c420051a570fe212d878a016cb4e98f7",
+        "source_group": "group_8fcbccce9b78725c9c3237bf",
+        "mixed": false,
+        "max_pair_distance": 0.014226560480892658,
+        "pair_distances": [
+          0.006937113124877214,
+          0.004898798651993275,
+          0.014046240597963333,
+          0.0055421278811991215,
+          0.009954136796295643,
+          0.014226560480892658
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_c88815c0c4942b865dfe830f31180eca",
+        "source_group": "group_5555995fdaaa5ed9b52b3b04",
+        "mixed": false,
+        "max_pair_distance": 0.03262745589017868,
+        "pair_distances": [
+          0.028467461466789246,
+          0.007352842483669519,
+          0.01040507759898901,
+          0.03262745589017868,
+          0.016756722703576088,
+          0.013678566552698612
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_ce3b9630d19d2c2849932e26488dc5d7",
+        "source_group": "group_db391c1ac1a3c625756195b3",
+        "mixed": false,
+        "max_pair_distance": 0.04873015359044075,
+        "pair_distances": [
+          0.04194195941090584,
+          0.04873015359044075,
+          0.028684629127383232,
+          0.018881306052207947,
+          0.00675476947799325,
+          0.015847522765398026
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_d88bce70c8806210204da6147f45325e",
+        "source_group": "group_e623440a5c3e73df297fe5b9",
+        "mixed": false,
+        "max_pair_distance": 0.026715777814388275,
+        "pair_distances": [
+          0.008347469381988049,
+          0.015353704802691936,
+          0.026715777814388275,
+          0.010629390366375446,
+          0.020959550514817238,
+          0.017787368968129158
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_dd97e63b67efe8cf5ea5a3de6dddf4a5",
+        "source_group": "group_a49c84bbf1b546b18daca8df",
+        "mixed": false,
+        "max_pair_distance": 0.015267059206962585,
+        "pair_distances": [
+          0.008845481090247631,
+          0.013554908335208893,
+          0.010976332239806652,
+          0.014516864903271198,
+          0.015267059206962585,
+          0.014527897350490093
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_e85e7ad50109404f24f6fe57d5d2bfa5",
+        "source_group": "group_7890038059850cc256e85d96",
+        "mixed": false,
+        "max_pair_distance": 0.022203370928764343,
+        "pair_distances": [
+          0.020272962749004364,
+          0.012191000394523144,
+          0.014118603430688381,
+          0.022203370928764343,
+          0.01757371425628662,
+          0.019448284059762955
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_ec872ed0c448ea47b449f33fe3e25f74",
+        "source_group": "group_ccc022d1b55d4830a70221ee",
+        "mixed": false,
+        "max_pair_distance": 0.045536208897829056,
+        "pair_distances": [
+          0.045536208897829056,
+          0.024987252429127693,
+          0.026826603338122368,
+          0.035557184368371964,
+          0.028998395428061485,
+          0.02610245905816555
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_ee66cdfc4204a511b3ae321e949f19ec",
+        "source_group": "group_9ced5933dd40b7204cca45c7",
+        "mixed": false,
+        "max_pair_distance": 0.022118667140603065,
+        "pair_distances": [
+          0.011147938668727875,
+          0.011990577913820744,
+          0.014910993166267872,
+          0.012242794036865234,
+          0.022118667140603065,
+          0.008763502351939678
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_ef3149fe8dff1e7195202b49a2129970",
+        "source_group": "group_bdbb6c8513ee80757453759f",
+        "mixed": false,
+        "max_pair_distance": 0.012320510111749172,
+        "pair_distances": [
+          0.007068981882184744,
+          0.00869125034660101,
+          0.009844796732068062,
+          0.007124109193682671,
+          0.008724730461835861,
+          0.012320510111749172
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_f2d9fcbe70bb16047c9511167e610e6f",
+        "source_group": "group_fe43f6728ce2276fcc73d241",
+        "mixed": false,
+        "max_pair_distance": 0.015160036273300648,
+        "pair_distances": [
+          0.007672832813113928,
+          0.007601834833621979,
+          0.01241376344114542,
+          0.014200888574123383,
+          0.012370839715003967,
+          0.015160036273300648
+        ],
+        "above_q99": true
+      },
+      {
+        "state_id": "state_fa9d318607b95cf9d578da8506194f64",
+        "source_group": "group_9ced5933dd40b7204cca45c7",
+        "mixed": false,
+        "max_pair_distance": 0.03637412562966347,
+        "pair_distances": [
+          0.027269331738352776,
+          0.013110581785440445,
+          0.016461659222841263,
+          0.024669306352734566,
+          0.03637412562966347,
+          0.023840980604290962
+        ],
+        "above_q99": true
+      }
+    ]
+  }
+}

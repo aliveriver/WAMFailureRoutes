@@ -1,0 +1,17 @@
+all_failure_states,all_success_states,candidates,complete_states,demos,failures,groups,mixed_pairs,mixed_states,source_group,successes
+1,1,16,4,1,10,1,6,2,group_3bc71489c9f41e56be161e0d,6
+0,2,8,2,1,0,1,0,0,group_4afb09085b5b2796cf1bf392,8
+0,3,12,3,1,0,1,0,0,group_5555995fdaaa5ed9b52b3b04,12
+0,3,12,3,1,0,1,0,0,group_7890038059850cc256e85d96,12
+0,3,12,3,1,0,1,0,0,group_8fcbccce9b78725c9c3237bf,12
+0,3,12,3,1,0,1,0,0,group_996a6c5ea7b71777e0c2d498,12
+0,2,8,2,1,0,1,0,0,group_99c04eaf5922fc611928a8de,8
+0,3,12,3,1,0,1,0,0,group_9ced5933dd40b7204cca45c7,12
+0,2,8,2,1,0,1,0,0,group_a49c84bbf1b546b18daca8df,8
+0,2,8,2,1,0,1,0,0,group_ac45c1353f6adf43403cd83a,8
+0,2,8,2,1,0,1,0,0,group_bdbb6c8513ee80757453759f,8
+0,3,12,3,1,0,1,0,0,group_ccc022d1b55d4830a70221ee,12
+0,3,12,3,1,0,1,0,0,group_db391c1ac1a3c625756195b3,12
+0,3,12,3,1,0,1,0,0,group_e623440a5c3e73df297fe5b9,12
+0,2,8,2,1,0,1,0,0,group_fd277e70c6907924aaf6e942,8
+0,2,8,2,1,0,1,0,0,group_fe43f6728ce2276fcc73d241,8

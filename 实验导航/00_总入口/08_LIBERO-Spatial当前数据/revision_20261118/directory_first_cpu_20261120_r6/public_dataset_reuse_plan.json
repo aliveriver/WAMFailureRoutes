@@ -1,0 +1,11 @@
+{
+  "author_supplement_or_resampling": "主评测需要",
+  "auxiliary_exploration": "可以",
+  "cost": "读取元数据和代码为 CPU/小型文件成本；直接复用需要重新生成或补齐字段，可能重新采集，不能按 9000 条 rollout 直接估算。",
+  "direct_replacement": "否",
+  "safe_use": [
+    "分析动作候选与短期图像关系",
+    "复用任务/bddl/候选生成代码作为协议参考",
+    "不把公开标签混入当前 80 组主门控"
+  ]
+}

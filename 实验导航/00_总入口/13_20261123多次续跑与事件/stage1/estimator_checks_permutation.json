@@ -1,0 +1,81 @@
+{
+ "n_permutations": 2000,
+ "states": [
+  "state_66975859a1227f97838d796aab84d541",
+  "state_34315f3ed4f40291fcfecfd8a699d041",
+  "state_0453b6347c59bb94eb3e69b60132f848",
+  "state_a7809109b42375c9e62757d179e513b1",
+  "state_8425f1b552c02d7b74f26f8b3df41c08",
+  "state_5f853f68c3f972623c5359157e22b18a",
+  "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+  "state_1d145190d9bc05d922eb3cabf742fca2",
+  "state_0574e83678f65144002ba242798287c9",
+  "state_658d110db7d46447d1b7d7f8e794a285"
+ ],
+ "synthetic": {
+  "label": "synthetic_10_states",
+  "sigma2_c": {
+   "mean": 9.583333333333307e-05,
+   "sd": 0.006355322258552395,
+   "lo": -0.010714285714285716,
+   "hi": 0.014285714285714285,
+   "n": 2000
+  },
+  "sigma2_r": {
+   "mean": 0.17802916666666674,
+   "sd": 0.006355322258552394,
+   "lo": 0.16383928571428574,
+   "hi": 0.18883928571428574,
+   "n": 2000
+  },
+  "rho": {
+   "mean": 0.9994619883040937,
+   "sd": 0.0356790021532766,
+   "lo": 0.9197994987468672,
+   "hi": 1.0601503759398496,
+   "n": 2000
+  },
+  "observed": {
+   "sigma2_c": 0.059523809523809534,
+   "sigma2_r": 0.11860119047619049,
+   "rho": 0.6658312447786131
+  },
+  "z_vs_zero": 0.6743634362690519,
+  "pass": 1.0
+ },
+ "seed_scan": [
+  {
+   "seed": 4242,
+   "z_vs_zero": -2.9058187022757047,
+   "mean_sigma2_c": -0.0003964285714285717,
+   "pass": 1.0
+  },
+  {
+   "seed": 991,
+   "z_vs_zero": -1.0669626679905706,
+   "mean_sigma2_c": -0.0001476190476190479,
+   "pass": 1.0
+  },
+  {
+   "seed": 20261123,
+   "z_vs_zero": -0.0510922820458026,
+   "mean_sigma2_c": -7.1428571428574155e-06,
+   "pass": 1.0
+  },
+  {
+   "seed": 7,
+   "z_vs_zero": -1.9127965874383583,
+   "mean_sigma2_c": -0.0002619047619047622,
+   "pass": 1.0
+  },
+  {
+   "seed": 195,
+   "z_vs_zero": 0.6743634362690519,
+   "mean_sigma2_c": 9.583333333333307e-05,
+   "pass": 1.0
+  }
+ ],
+ "pass": 1.0,
+ "seed_scan_pass_rate": 1.0,
+ "note": "the synthetic design has a real candidate effect, so the permuted sigma2_c is the null scale; the real-data permutation is added after stage 1 lands"
+}

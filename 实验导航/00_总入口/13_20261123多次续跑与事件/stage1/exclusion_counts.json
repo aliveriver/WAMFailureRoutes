@@ -1,0 +1,31 @@
+{
+ "M_states": 30,
+ "start_contact": [],
+ "start_lifted": [],
+ "rows": [
+  {
+   "label": "E_contact",
+   "rule": "start_contact",
+   "dropped": 0,
+   "survivors": 30
+  },
+  {
+   "label": "E_lift",
+   "rule": "start_lifted",
+   "dropped": 0,
+   "survivors": 30
+  },
+  {
+   "label": "E_hold",
+   "rule": "none",
+   "dropped": 0,
+   "survivors": 30
+  },
+  {
+   "label": "E_drop",
+   "rule": "none",
+   "dropped": 0,
+   "survivors": 30
+  }
+ ]
+}

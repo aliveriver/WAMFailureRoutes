@@ -1,0 +1,122 @@
+{
+  "RGB_L1": 0.05722528748737093,
+  "success_RGB_L1": 0.05218549167391531,
+  "failure_RGB_L1": 0.061040866561923014,
+  "DINO_spatial_pair_MSE": 2.651966571944642,
+  "DINO_direction_mean": 0.05890935663014295,
+  "direction_valid": 6984,
+  "RGB_pair_MSE": 0.015494164885468805,
+  "latent_pair_MSE": 0.13312461389621644,
+  "strata": {
+    "full": {
+      "candidates": 1425,
+      "pairs": 7108,
+      "RGB_L1": 0.05722528748737093,
+      "success_RGB_L1": 0.05218549167391531,
+      "failure_RGB_L1": 0.061040866561923014,
+      "DINO_spatial_pair_MSE": 2.651966571944642,
+      "RGB_pair_MSE": 0.015494164885468805,
+      "direction_valid": 6984,
+      "DINO_direction_mean": 0.05890935663014295
+    },
+    "fixed_near": {
+      "candidates": 354,
+      "pairs": 634,
+      "RGB_L1": 0.053478068230136976,
+      "success_RGB_L1": 0.0528652210085958,
+      "failure_RGB_L1": 0.05473546166743698,
+      "DINO_spatial_pair_MSE": 1.2558074481969586,
+      "RGB_pair_MSE": 0.008910702349357704,
+      "direction_valid": 634,
+      "DINO_direction_mean": 0.023302488998697333
+    },
+    "task/put_the_bowl_on_the_plate": {
+      "candidates": 186,
+      "pairs": 968,
+      "RGB_L1": 0.05222299482713463,
+      "success_RGB_L1": 0.048612914260542185,
+      "failure_RGB_L1": 0.05381814670539642,
+      "DINO_spatial_pair_MSE": 2.66060403768868,
+      "RGB_pair_MSE": 0.013906270677520191,
+      "direction_valid": 952,
+      "DINO_direction_mean": 0.061922214823535916
+    },
+    "task/put_the_bowl_on_the_stove": {
+      "candidates": 256,
+      "pairs": 1368,
+      "RGB_L1": 0.059632536707795225,
+      "success_RGB_L1": 0.056023483750996764,
+      "failure_RGB_L1": 0.06365916603976045,
+      "DINO_spatial_pair_MSE": 2.7360947554475095,
+      "RGB_pair_MSE": 0.016759240188463476,
+      "direction_valid": 1344,
+      "DINO_direction_mean": 0.05480467834733532
+    },
+    "task/put_the_bowl_on_top_of_the_cabinet": {
+      "candidates": 225,
+      "pairs": 975,
+      "RGB_L1": 0.06273558158013556,
+      "success_RGB_L1": 0.06023087038086095,
+      "failure_RGB_L1": 0.06508914641393669,
+      "DINO_spatial_pair_MSE": 2.635676839666685,
+      "RGB_pair_MSE": 0.018058026261562003,
+      "direction_valid": 951,
+      "DINO_direction_mean": 0.05846752663825732
+    },
+    "task/put_the_cream_cheese_in_the_bowl": {
+      "candidates": 284,
+      "pairs": 1610,
+      "RGB_L1": 0.0426583138530628,
+      "success_RGB_L1": 0.03799002398630135,
+      "failure_RGB_L1": 0.04665534635336181,
+      "DINO_spatial_pair_MSE": 2.4302542953322392,
+      "RGB_pair_MSE": 0.010532200263576963,
+      "direction_valid": 1586,
+      "DINO_direction_mean": 0.06556193271048384
+    },
+    "task/put_the_wine_bottle_on_the_rack": {
+      "candidates": 219,
+      "pairs": 903,
+      "RGB_L1": 0.06484322471025328,
+      "success_RGB_L1": 0.05581758328480646,
+      "failure_RGB_L1": 0.0685699411697926,
+      "DINO_spatial_pair_MSE": 3.085198154641469,
+      "RGB_pair_MSE": 0.01705708983879622,
+      "direction_valid": 891,
+      "DINO_direction_mean": 0.058088018369072576
+    },
+    "task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "candidates": 255,
+      "pairs": 1284,
+      "RGB_L1": 0.06327645111025548,
+      "success_RGB_L1": 0.05587798410679324,
+      "failure_RGB_L1": 0.0696488533468142,
+      "DINO_spatial_pair_MSE": 2.5415169716873174,
+      "RGB_pair_MSE": 0.018519192568878382,
+      "direction_valid": 1260,
+      "DINO_direction_mean": 0.0535517801709839
+    },
+    "unclipped": {
+      "candidates": 1060,
+      "pairs": 4039,
+      "RGB_L1": 0.05335854338657744,
+      "success_RGB_L1": 0.04873526536745808,
+      "failure_RGB_L1": 0.05722863573187145,
+      "DINO_spatial_pair_MSE": 2.048615496967138,
+      "RGB_pair_MSE": 0.012461163841247106,
+      "direction_valid": 3915,
+      "DINO_direction_mean": 0.04234668161860098
+    },
+    "clipped": {
+      "candidates": 365,
+      "pairs": 3069,
+      "RGB_L1": 0.06845473610885339,
+      "success_RGB_L1": 0.06490655507863934,
+      "failure_RGB_L1": 0.07044111095910144,
+      "DINO_spatial_pair_MSE": 3.4460151193001787,
+      "RGB_pair_MSE": 0.01948578796061102,
+      "direction_valid": 3069,
+      "DINO_direction_mean": 0.0800376957211129
+    }
+  }
+}

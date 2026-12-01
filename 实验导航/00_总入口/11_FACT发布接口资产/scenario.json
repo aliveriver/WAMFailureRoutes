@@ -1,0 +1,24 @@
+{
+  "slug": "beat_block_hammer",
+  "label": "Beat the block with the hammer",
+  "task": "beat_block_hammer",
+  "frame": 36,
+  "episode_length": 122,
+  "instruction": "Grab the medium-sized metal hammer with the right arm and beat the block.",
+  "state": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.777324,
+    2.13756,
+    1.944956,
+    -1.227912,
+    0.146832,
+    0.776574,
+    1.0
+  ]
+}

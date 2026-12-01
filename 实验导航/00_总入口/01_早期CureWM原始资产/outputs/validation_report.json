@@ -1,0 +1,453 @@
+{
+  "scope": "single-task pipeline validation, two updates, no paper-scale efficacy claim",
+  "replays": {
+    "total": 62,
+    "success": 37,
+    "failure": 25
+  },
+  "data_validation": {
+    "passed": true,
+    "episodes": 62,
+    "successes": 37,
+    "failures": 25,
+    "sources_by_split": {
+      "train": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1"
+      ],
+      "evaluation": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_3"
+      ]
+    },
+    "maximum_prefix_state_difference": 0.0,
+    "training_family_gates": {
+      "approach_overshoot": {
+        "strict_monotonic": true,
+        "severities": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "failure_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "carry_slip": {
+        "strict_monotonic": true,
+        "severities": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "failure_rates": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "contact_oscillation": {
+        "strict_monotonic": false,
+        "severities": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "failure_rates": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "insufficient_grip": {
+        "strict_monotonic": true,
+        "severities": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "failure_rates": [
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "premature_release": {
+        "strict_monotonic": true,
+        "severities": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "failure_rates": [
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "wrist_tilt": {
+        "strict_monotonic": true,
+        "severities": [
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "failure_rates": [
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "accepted_training_cases": [
+      "demo_1_nominal_s0.0",
+      "demo_1_insufficient_grip_s0.2",
+      "demo_1_insufficient_grip_s0.4",
+      "demo_1_insufficient_grip_s0.6",
+      "demo_1_insufficient_grip_s0.8",
+      "demo_1_insufficient_grip_s1.0",
+      "demo_1_premature_release_s0.2",
+      "demo_1_premature_release_s0.4",
+      "demo_1_premature_release_s0.6",
+      "demo_1_premature_release_s0.8",
+      "demo_1_premature_release_s1.0",
+      "demo_1_carry_slip_s0.2",
+      "demo_1_carry_slip_s0.4",
+      "demo_1_carry_slip_s0.6",
+      "demo_1_carry_slip_s0.8",
+      "demo_1_carry_slip_s1.0",
+      "demo_1_wrist_tilt_s0.2",
+      "demo_1_wrist_tilt_s0.4",
+      "demo_1_wrist_tilt_s0.6",
+      "demo_1_wrist_tilt_s0.8",
+      "demo_1_wrist_tilt_s1.0",
+      "demo_1_approach_overshoot_s0.2",
+      "demo_1_approach_overshoot_s0.4",
+      "demo_1_approach_overshoot_s0.6",
+      "demo_1_approach_overshoot_s0.8",
+      "demo_1_approach_overshoot_s1.0"
+    ],
+    "training_record_count": 26,
+    "notes": [
+      "Only source-disjoint evaluation is admitted.",
+      "Gate estimates use one training source and do not establish generality.",
+      "Success demonstrations remain demonstration replays, not policy success claims."
+    ]
+  },
+  "model_smoke": {
+    "output": "/srv/wam/code/CureWM/outputs/model_smoke/prediction.npz",
+    "seconds": 1.3866879160050303,
+    "peak_allocated_bytes": 5091539968,
+    "peak_reserved_bytes": 5544869888,
+    "action_shape": [
+      16,
+      7
+    ],
+    "value": 0.46755409240722656,
+    "keys": [
+      "actions",
+      "all_camera_images",
+      "data_batch",
+      "future_image_predictions",
+      "generated_latent",
+      "latent_indices",
+      "orig_clean_latent_frames",
+      "proprio",
+      "text_embedding",
+      "value_prediction"
+    ]
+  },
+  "training": {
+    "control": {
+      "arm": "control",
+      "steps_requested": 2,
+      "micro_batch": 1,
+      "gradient_accumulation": 2,
+      "world_size": 2,
+      "fsdp_shards": 2,
+      "effective_batch": 4,
+      "full_parameter_training": true,
+      "scope": "single-task pipeline validation; not a paper-scale comparison",
+      "overrides": [
+        "--",
+        "experiment=cosmos_predict2_2b_480p_libero",
+        "checkpoint.load_path=/srv/wam/code/CureWM/models/libero/initial_dcp",
+        "checkpoint.load_training_state=False",
+        "checkpoint.load_ema_to_reg=False",
+        "checkpoint.strict_resume=False",
+        "checkpoint.save_iter=2",
+        "optimizer.lr=1e-5",
+        "scheduler.cycle_lengths=[20000,100000000000000]",
+        "scheduler.warm_up_steps=[200,0]",
+        "scheduler.f_start=[1e-6,0.06]",
+        "scheduler.f_max=[1.0,0.06]",
+        "scheduler.f_min=[0.3,0.06]",
+        "trainer.max_iter=2",
+        "trainer.grad_accum_iter=2",
+        "trainer.seed=0",
+        "trainer.logging_iter=1",
+        "model.config.fsdp_shard_size=2",
+        "dataloader_train.batch_size=1",
+        "dataloader_train.num_workers=1",
+        "dataloader_train.dataset.data_dir=/srv/wam/code/CureWM/data/demonstrations",
+        "dataloader_train.dataset.rollout_data_dir=/srv/wam/code/CureWM/data/control_rollouts",
+        "dataloader_train.dataset.t5_text_embeddings_path=/srv/wam/code/CureWM/models/libero/t5_embeddings.pkl",
+        "dataloader_train.dataset.demonstration_sampling_prob=1.0",
+        "dataloader_train.dataset.success_rollout_sampling_prob=0.5",
+        "job.name=pilot_control",
+        "job.group=curewm_pilot",
+        "upload_reproducible_setup=False"
+      ],
+      "started_at": "2026-10-29T22:12:51+0800",
+      "active_callbacks": [
+        "grad_clip",
+        "low_prec",
+        "iter_speed",
+        "heart_beat",
+        "device_monitor",
+        "manual_gc",
+        "compile_tokenizer",
+        "dataloader_speed",
+        "reg_model_image2video_sora_val_sampling",
+        "ema_model_image2video_sora_val_sampling",
+        "reg_model_image2video_vbench_val_sampling",
+        "ema_model_image2video_vbench_val_sampling"
+      ],
+      "initialization_audit": {
+        "missing_tensor_keys": [],
+        "maximum_absolute_differences": {
+          "net.x_embedder.proj.1.weight": 0.0,
+          "net.blocks.14.self_attn.q_proj.weight": 0.0,
+          "net.t_embedding_norm.weight": 0.0
+        },
+        "tensor_keys_verified_in_metadata": 568
+      },
+      "completed": true,
+      "peak_allocated_bytes": 14123122176,
+      "peak_reserved_bytes": 21095251968,
+      "finished_at": "2026-10-29T22:13:59+0800",
+      "export": {
+        "source": "outputs/train_smoke_control_pretrained/cosmos_policy/curewm_pilot/pilot_control/checkpoints/iter_000000002/model",
+        "target": "models/pilot/control_step2.pt",
+        "sha256": "06bb2a713215afb4daa15a2941a66c32b6a73dc1866346e48f968a672c68b11a",
+        "changed_parameter_elements": 2333344,
+        "maximum_absolute_parameter_change": 5.960464477539063e-08
+      }
+    },
+    "cure": {
+      "arm": "cure",
+      "steps_requested": 2,
+      "micro_batch": 1,
+      "gradient_accumulation": 2,
+      "world_size": 2,
+      "fsdp_shards": 2,
+      "effective_batch": 4,
+      "full_parameter_training": true,
+      "scope": "single-task pipeline validation; not a paper-scale comparison",
+      "overrides": [
+        "--",
+        "experiment=cosmos_predict2_2b_480p_libero",
+        "checkpoint.load_path=/srv/wam/code/CureWM/models/libero/initial_dcp",
+        "checkpoint.load_training_state=False",
+        "checkpoint.load_ema_to_reg=False",
+        "checkpoint.strict_resume=False",
+        "checkpoint.save_iter=2",
+        "optimizer.lr=1e-5",
+        "scheduler.cycle_lengths=[20000,100000000000000]",
+        "scheduler.warm_up_steps=[200,0]",
+        "scheduler.f_start=[1e-6,0.06]",
+        "scheduler.f_max=[1.0,0.06]",
+        "scheduler.f_min=[0.3,0.06]",
+        "trainer.max_iter=2",
+        "trainer.grad_accum_iter=2",
+        "trainer.seed=0",
+        "trainer.logging_iter=1",
+        "model.config.fsdp_shard_size=2",
+        "dataloader_train.batch_size=1",
+        "dataloader_train.num_workers=1",
+        "dataloader_train.dataset.data_dir=/srv/wam/code/CureWM/data/demonstrations",
+        "dataloader_train.dataset.rollout_data_dir=/srv/wam/code/CureWM/data/training_rollouts",
+        "dataloader_train.dataset.t5_text_embeddings_path=/srv/wam/code/CureWM/models/libero/t5_embeddings.pkl",
+        "dataloader_train.dataset.demonstration_sampling_prob=0.5",
+        "dataloader_train.dataset.success_rollout_sampling_prob=0.5",
+        "job.name=pilot_cure",
+        "job.group=curewm_pilot",
+        "upload_reproducible_setup=False"
+      ],
+      "started_at": "2026-10-29T22:11:06+0800",
+      "active_callbacks": [
+        "grad_clip",
+        "low_prec",
+        "iter_speed",
+        "heart_beat",
+        "device_monitor",
+        "manual_gc",
+        "compile_tokenizer",
+        "dataloader_speed",
+        "reg_model_image2video_sora_val_sampling",
+        "ema_model_image2video_sora_val_sampling",
+        "reg_model_image2video_vbench_val_sampling",
+        "ema_model_image2video_vbench_val_sampling"
+      ],
+      "initialization_audit": {
+        "missing_tensor_keys": [],
+        "maximum_absolute_differences": {
+          "net.x_embedder.proj.1.weight": 0.0,
+          "net.blocks.14.self_attn.q_proj.weight": 0.0,
+          "net.t_embedding_norm.weight": 0.0
+        },
+        "tensor_keys_verified_in_metadata": 568
+      },
+      "completed": true,
+      "peak_allocated_bytes": 14123122176,
+      "peak_reserved_bytes": 21095251968,
+      "finished_at": "2026-10-29T22:12:01+0800",
+      "export": {
+        "source": "outputs/train_smoke_cure_pretrained/cosmos_policy/curewm_pilot/pilot_cure/checkpoints/iter_000000002/model",
+        "target": "models/pilot/cure_step2.pt",
+        "sha256": "f69652c579119a5b4cea4f321ae70f812ef867f9c5333cd2fc1a5acb998d7879",
+        "changed_parameter_elements": 2376708,
+        "maximum_absolute_parameter_change": 5.960464477539063e-08
+      }
+    }
+  },
+  "fixed_action_comparison": [
+    {
+      "case_id": "demo_3_insufficient_grip_s1.0",
+      "category": "03_before_after",
+      "kind": "fixed_action_prediction",
+      "physical_outcome": "failure",
+      "family": "insufficient_grip",
+      "values": {
+        "released": 0.6329448819160461,
+        "control_smoke": 0.6330177783966064,
+        "cure_smoke": 0.6330593824386597
+      },
+      "optimistic_failure": {
+        "released": true,
+        "control_smoke": true,
+        "cure_smoke": true
+      },
+      "same_actions_verified": true,
+      "prediction_repaired_after_cure": false
+    },
+    {
+      "case_id": "demo_3_premature_release_s1.0",
+      "category": "03_before_after",
+      "kind": "fixed_action_prediction",
+      "physical_outcome": "failure",
+      "family": "premature_release",
+      "values": {
+        "released": 0.6499558091163635,
+        "control_smoke": 0.6499900817871094,
+        "cure_smoke": 0.6499261260032654
+      },
+      "optimistic_failure": {
+        "released": true,
+        "control_smoke": true,
+        "cure_smoke": true
+      },
+      "same_actions_verified": true,
+      "prediction_repaired_after_cure": false
+    },
+    {
+      "case_id": "demo_3_contact_oscillation_s1.0",
+      "category": "03_before_after",
+      "kind": "fixed_action_prediction",
+      "physical_outcome": "failure",
+      "family": "contact_oscillation",
+      "values": {
+        "released": 0.6508534550666809,
+        "control_smoke": 0.6508163213729858,
+        "cure_smoke": 0.6508454084396362
+      },
+      "optimistic_failure": {
+        "released": true,
+        "control_smoke": true,
+        "cure_smoke": true
+      },
+      "same_actions_verified": true,
+      "prediction_repaired_after_cure": false
+    },
+    {
+      "case_id": "demo_3_wrist_tilt_s1.0",
+      "category": "03_before_after",
+      "kind": "fixed_action_prediction",
+      "physical_outcome": "failure",
+      "family": "wrist_tilt",
+      "values": {
+        "released": 0.7654085755348206,
+        "control_smoke": 0.7652827501296997,
+        "cure_smoke": 0.7653993964195251
+      },
+      "optimistic_failure": {
+        "released": true,
+        "control_smoke": true,
+        "cure_smoke": true
+      },
+      "same_actions_verified": true,
+      "prediction_repaired_after_cure": false
+    }
+  ],
+  "closed_loop_comparison": [
+    {
+      "demo": "demo_0",
+      "success": {
+        "released": true,
+        "control_smoke": true,
+        "cure_smoke": true
+      },
+      "steps": {
+        "released": 78,
+        "control_smoke": 77,
+        "cure_smoke": 77
+      },
+      "identical_initial_state": true
+    },
+    {
+      "demo": "demo_3",
+      "success": {
+        "released": true,
+        "control_smoke": true,
+        "cure_smoke": true
+      },
+      "steps": {
+        "released": 81,
+        "control_smoke": 82,
+        "cure_smoke": 81
+      },
+      "identical_initial_state": true
+    }
+  ],
+  "execution_recovery": {
+    "baseline_failure_count": 0,
+    "recovered_count": 0,
+    "recovery_rate": null,
+    "limitation": "No baseline closed-loop failure observed; recovery cannot be assessed"
+  },
+  "fixed_action_prediction_repairs": 0
+}

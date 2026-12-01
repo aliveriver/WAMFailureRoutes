@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "comparisons": {
+    "fixed": {
+      "mean": 0.016621198342932186,
+      "CI95": [
+        -0.05468514916395179,
+        0.08688862986009338
+      ]
+    },
+    "matched": {
+      "mean": 0.25221447576706735,
+      "CI95": [
+        0.20749857399768862,
+        0.302524513239362
+      ]
+    }
+  },
+  "increments": {
+    "ordinary_action_base": {
+      "accuracy_difference": -0.0006062443164595033,
+      "AUROC_difference": -0.00043277089851678774
+    },
+    "ordinary_action_base_effect": {
+      "accuracy_difference": -0.0018187329493786208,
+      "AUROC_difference": -0.0009026938231243564
+    },
+    "reference_consequence_base": {
+      "accuracy_difference": -0.0027280994240679313,
+      "AUROC_difference": -0.0011296224149219825
+    },
+    "reference_consequence_base_effect": {
+      "accuracy_difference": -0.0009093664746893104,
+      "AUROC_difference": -0.0009508910461609732
+    },
+    "frozen_Cosmos": {
+      "accuracy_difference": -0.0006062443164595033,
+      "AUROC_difference": 0.00010944786064592815
+    },
+    "real_future": {
+      "accuracy_difference": -0.0036374658987571307,
+      "AUROC_difference": 0.011383581615972527
+    }
+  },
+  "maximum_absolute_error": 2.1337098754514727e-16,
+  "checked_estimates": 14,
+  "test_lock_sha256": "95da0013e3342a6523eb4a08de81a8261ffb875ffce0cefea2e44386bbc2fbe0",
+  "source_files_unchanged": true,
+  "scope": "two_full_main_comparison_CIs_and_all_crossfit_increment_point_and_CIs",
+  "training_performed": false,
+  "model_inference_performed": false,
+  "ridge_refit_performed": false,
+  "bootstrap_refits_performed": false
+}

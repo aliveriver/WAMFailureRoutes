@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "status": "INSTALL_BLOCKED",
+  "tasks": 10,
+  "declared_groups": 80,
+  "pilot_groups": 20,
+  "source_groups_collected": 0,
+  "valid_states": 0,
+  "candidate_branches": 0,
+  "mixed_states": 0,
+  "mixed_pairs": 0,
+  "mixed_source_groups": 0
+}

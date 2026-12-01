@@ -1,0 +1,50 @@
+{
+ "rows": {
+  "E_contact": {
+   "kept": 30,
+   "base": 1.0,
+   "count_ok": true,
+   "base_ok": false,
+   "in_now": true,
+   "in_should": false
+  },
+  "E_lift": {
+   "kept": 30,
+   "base": 0.8898809523809523,
+   "count_ok": true,
+   "base_ok": true,
+   "in_now": true,
+   "in_should": true
+  },
+  "E_hold": {
+   "kept": 30,
+   "base": 41.76190476190476,
+   "count_ok": true,
+   "base_ok": true,
+   "in_now": true,
+   "in_should": true
+  },
+  "E_drop": {
+   "kept": 30,
+   "base": 0.020833333333333332,
+   "count_ok": true,
+   "base_ok": true,
+   "in_now": true,
+   "in_should": true
+  }
+ },
+ "family_now": [
+  "E_contact",
+  "E_lift",
+  "E_hold",
+  "E_drop"
+ ],
+ "family_should": [
+  "E_lift",
+  "E_hold",
+  "E_drop"
+ ],
+ "m_now": 4,
+ "m_should": 3,
+ "pass": false
+}

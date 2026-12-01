@@ -1,0 +1,23 @@
+[
+ {
+  "r": 1,
+  "returncode": 0,
+  "seconds": 1267.1028685569763,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 2,
+  "returncode": 0,
+  "seconds": 1325.7666442394257,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 3,
+  "returncode": 0,
+  "seconds": 1138.803782939911,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ }
+]

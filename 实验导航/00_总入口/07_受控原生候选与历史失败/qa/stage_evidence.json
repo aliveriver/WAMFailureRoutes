@@ -1,0 +1,68 @@
+{
+  "stage": "pilot",
+  "time": "2026-11-15T13:55:24.885560+00:00",
+  "identity": {
+    "protocol_sha256": "a7d56268684dfc0e414d9f6cb8fdc964671fc3ef8496f634bb19cddb7e5b5ea8",
+    "execution_sha256": "37c4c78e76c9375e96ae101e96a55b7ad8ceba0044eb9ebcfd180ca3b1cbd051",
+    "collection_sha256": "5ae9fffbb098c305644a64c228bea07269cd98405cf70833322b1cc07d228675",
+    "sources_sha256": "46aceff12ab0688cfc0a6bb7db95491b2c8662881a78bf911d253a0ae5f3bfe9",
+    "assets_sha256": "352d32e350c451bb361ec1d3d637e584650ad1bd14092e1c42929f8c6eea1ce7"
+  },
+  "inputs": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/sources.json",
+      "sha256": "46aceff12ab0688cfc0a6bb7db95491b2c8662881a78bf911d253a0ae5f3bfe9",
+      "bytes": 68666
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+      "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+      "bytes": 164895
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/acceptance_results.json",
+      "sha256": "38f2fea5e10bbb9c283ef8eb403dc64bb29aa04ea391809e7474a72f907f2d67",
+      "bytes": 8757
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/states.jsonl",
+      "sha256": "0aa34305199c54d6c824388022d193259c59813a8beb9b6e0afb7ffcaa19b7a0",
+      "bytes": 20816
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/candidates.jsonl",
+      "sha256": "afd4a3d32acc807fc680b5fecbea3260b2fc37a70ef60036f991fa41e195cc74",
+      "bytes": 12562470
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/pairs.jsonl",
+      "sha256": "74c4fd31040b5956d7600f2a27457af9ffaa4b8e0eedbc7d5b11a3b8db5973b3",
+      "bytes": 81642
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/pilot_gate.json",
+      "sha256": "581080efb8955100f7afa24a72ac251cc21d06b431e3246708494e6da9ab9ccc",
+      "bytes": 7566
+    }
+  ],
+  "independent_checks": {
+    "raw_recount": "pass",
+    "counts_equal": true,
+    "recovery_audit": "pass"
+  },
+  "expected": {
+    "candidates": "actual committed files",
+    "complete_states": "actual four-slot states"
+  },
+  "measured": {
+    "candidates": 168,
+    "complete_states": 42,
+    "pairs": 252,
+    "mixed_pairs": 6,
+    "mixed_groups": 1
+  },
+  "judgement": "fail",
+  "exclusions": []
+}

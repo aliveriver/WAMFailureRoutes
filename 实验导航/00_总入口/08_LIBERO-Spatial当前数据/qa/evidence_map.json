@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "status": "PILOT_BLOCKED",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "49fcd7a3fba6d939f994ff00b64089b3c878bb74d90770e403dd16318157a530",
+    "collection_sha256": "cb8c5a400aa1270f3db72001851a71bd6ab304b2cda36a5457047947d32e6339",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "protocol": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/protocol",
+  "source_manifest": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/sources.json",
+  "pilot_gate": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/pilot_gate.json",
+  "acceptance_results": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/acceptance_results.json",
+  "independent_recount": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+  "metadata_audit": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/metadata_audit.json",
+  "pilot_failure_report": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/pilot_failure_report.json",
+  "full_collection_lock": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/full_collection_lock.json",
+  "delivery_verification": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/delivery_verification.json",
+  "raw_root": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/raw",
+  "local_delivery": "LOCAL_WORKSPACE/outputs/libero_spatial_action_consequence_20261116",
+  "schema_frozen": {
+    "path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_action_consequence_20261116.schema.json",
+    "sha256": "b9c715e482152507aec294621eb206812c7fd08ecac2b5a0b5ca803a24d5f8c9",
+    "note": "frozen schema bound to collection execution"
+  },
+  "schema_actual_audit": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/schema_actual_audit.json",
+  "schema_corrected_for_committed_data": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/protocol/schema_corrected_for_committed_data.json",
+  "schema_audit_code": {
+    "path": "/srv/wam/code/WAMFailureRoutes/controlled_schema_audit.py",
+    "sha256": "0349571e7abbd582befdff60f93a783b2ceae587935b3ef4f45d72ad6decba5b"
+  },
+  "schema_actual_audit_sha256": "9da7dcbde65491ff0692d3570da00c7969a80d5e639ffa155ba9bffa6744e30e",
+  "schema_corrected_sha256": "e69fea0e8cf45e87990cfc8613a826181b873427ad540787659f79c0df52aaec",
+  "final_delivery": {
+    "stage_report": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/stage_report.md",
+    "status_report": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/STATUS.md",
+    "independent_recount_verified": true,
+    "independent_recount_counts": {
+      "candidates": 536,
+      "complete_states": 134,
+      "pairs": 804,
+      "mixed_pairs": 13,
+      "mixed_groups": 3
+    },
+    "schema_actual_audit": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/schema_actual_audit.json",
+    "delivery_verification": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/delivery_verification.json",
+    "bundle_path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/delivery/libero_spatial_action_consequence_20261116_delivery.tar.gz",
+    "bundle_excludes": [
+      "raw",
+      "cache",
+      "features",
+      "tmp"
+    ],
+    "raw_data_retained_on_server": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/raw",
+    "full_stage_fail_closed_runtime": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/full_stage_fail_closed_runtime.json",
+    "tmp_inventory": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/tmp_inventory.json"
+  },
+  "verification_time": "2026-11-16T12:55:16.037083+00:00",
+  "full_stage_fail_closed_runtime": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/full_stage_fail_closed_runtime.json",
+  "tmp_inventory": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/tmp_inventory.json"
+}

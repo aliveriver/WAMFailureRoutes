@@ -1,0 +1,282 @@
+{
+  "time": "2026-11-17T16:38:13.240585+00:00",
+  "status": "pass",
+  "checks": [
+    {
+      "name": "imports_are_lazy",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "help_is_cpu_only",
+      "pass": true,
+      "detail": "entrypoint help exposes collection stages"
+    },
+    {
+      "name": "four_fixed_seeds",
+      "pass": true,
+      "detail": [
+        2251135680,
+        2738641183,
+        2770169676,
+        1214291876
+      ]
+    },
+    {
+      "name": "continuation_seed_candidate_independent",
+      "pass": true,
+      "detail": "continuation seed signature has no candidate slot"
+    },
+    {
+      "name": "normalization",
+      "pass": true,
+      "detail": "known zero midpoint"
+    },
+    {
+      "name": "clipping_collision_detectable",
+      "pass": true,
+      "detail": "distinct commands collapse under clipping and must fail collection qualification"
+    },
+    {
+      "name": "candidate_id_swap_rejected",
+      "pass": true,
+      "detail": "slot mutation without ID mutation"
+    },
+    {
+      "name": "source_groups_disjoint",
+      "pass": true,
+      "detail": {
+        "groups": 500,
+        "rows": 500
+      }
+    },
+    {
+      "name": "full_source_selection_scope",
+      "pass": true,
+      "detail": {
+        "formal_groups": 80,
+        "pilot_groups": 20,
+        "selected_groups": 60,
+        "duplicate_groups": 0,
+        "unassigned_groups": 0,
+        "pilot_groups_recollected": 0
+      }
+    },
+    {
+      "name": "decision_steps_and_pilot_caps",
+      "pass": true,
+      "detail": {
+        "decision_steps": [
+          0,
+          16,
+          32,
+          48,
+          64,
+          80,
+          96,
+          112,
+          128,
+          144,
+          160,
+          176,
+          192
+        ],
+        "expected": [
+          0,
+          16,
+          32,
+          48,
+          64,
+          80,
+          96,
+          112,
+          128,
+          144,
+          160,
+          176,
+          192
+        ]
+      }
+    },
+    {
+      "name": "official_horizon",
+      "pass": true,
+      "detail": 220
+    },
+    {
+      "name": "layered_restoration_gate_frozen",
+      "pass": true,
+      "detail": {
+        "comparison_mode": "layered_physical_strict_image_envelope",
+        "diagnostic_plan": "plans/libero_spatial_image_tolerance_diagnostic_20261117.json",
+        "diagnostic_summary_sha256": "e22a26dbe96588a0884cedeebea399f47d4d8bb33de612a30f3939ad7c0676b3",
+        "threshold_source": "30 predeclared fresh EGL repetitions: 6 known-failure reference repetitions and 24 normal reference repetitions",
+        "strict_discrete_fields": [
+          "finger_contacts",
+          "controller_random_clock",
+          "success",
+          "done",
+          "returned_done"
+        ],
+        "continuous_fields": {
+          "sim_state": {
+            "mode": "exact",
+            "atol": 0.0,
+            "rtol": 0.0
+          },
+          "proprio": {
+            "mode": "exact",
+            "atol": 0.0,
+            "rtol": 0.0
+          },
+          "object_pose": {
+            "mode": "exact",
+            "atol": 0.0,
+            "rtol": 0.0
+          }
+        },
+        "images": {
+          "shape_required": true,
+          "dtype_required": true,
+          "channel_order": "RGB",
+          "primary_image": {
+            "max_abs_diff": 0,
+            "mean_abs_diff": 0.0,
+            "unequal_pixel_fraction": 0.0,
+            "unequal_channel_count": 0
+          },
+          "wrist_image": {
+            "max_abs_diff": 1,
+            "mean_abs_diff": 2e-05,
+            "unequal_pixel_fraction": 2e-05,
+            "unequal_channel_count": 3
+          }
+        },
+        "retry_policy": "diagnostic_only_never_replaces_first_attempt",
+        "old_gate_retained": "qa/final_gate_blocked.json and old identities remain immutable historical evidence",
+        "formal_collection_allowed": false
+      }
+    },
+    {
+      "name": "no_training_authorized",
+      "pass": true,
+      "detail": "collection overlay prohibits all optimizer updates"
+    },
+    {
+      "name": "full_stage_fail_closed",
+      "pass": true,
+      "detail": "full collection requires execution authorization and a matching passed pilot gate"
+    },
+    {
+      "name": "continuation_full_horizon",
+      "pass": true,
+      "detail": "collector requires complete remaining horizon, with true done as the sole early stop"
+    },
+    {
+      "name": "legacy_assets_path_rejected",
+      "pass": true,
+      "detail": "runtime and restoration read BDDL/source manifests directly"
+    },
+    {
+      "name": "legacy_source_fields_rejected",
+      "pass": true,
+      "detail": "runtime and restoration use the new collection seed"
+    },
+    {
+      "name": "none_gpu_caps_are_unbounded",
+      "pass": true,
+      "detail": "null GPU caps remain unbounded and storage guards still apply"
+    },
+    {
+      "name": "interpreter_model_python",
+      "pass": true,
+      "detail": "{\"python\": \"/srv/wam/code/CureWM/.venv-model/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": false}}\n"
+    },
+    {
+      "name": "interpreter_simulation_python",
+      "pass": true,
+      "detail": "{\"python\": \"/srv/wam/user/LIBERO-plus/.venv/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": true}}\n"
+    },
+    {
+      "name": "interpreter_existing_cpu_python",
+      "pass": true,
+      "detail": "{\"python\": \"/srv/wam/code/WAMFailureRoutes/.venv/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": false}}\n"
+    }
+  ],
+  "dependencies": {
+    "model_python": {
+      "command": [
+        "/srv/wam/user/.local/bin/uv",
+        "run",
+        "--offline",
+        "--no-project",
+        "--python",
+        "/srv/wam/code/CureWM/.venv-model/bin/python",
+        "python",
+        "-B",
+        "-c",
+        "import importlib.util,json,sys; print(json.dumps({'python':sys.executable,'packages':{x:bool(importlib.util.find_spec(x)) for x in ['numpy','h5py','torch','PIL','imageio','liberoplus']}}))"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"python\": \"/srv/wam/code/CureWM/.venv-model/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": false}}\n",
+      "stderr": ""
+    },
+    "simulation_python": {
+      "command": [
+        "/srv/wam/user/.local/bin/uv",
+        "run",
+        "--offline",
+        "--no-project",
+        "--python",
+        "/srv/wam/user/LIBERO-plus/.venv/bin/python",
+        "python",
+        "-B",
+        "-c",
+        "import importlib.util,json,sys; print(json.dumps({'python':sys.executable,'packages':{x:bool(importlib.util.find_spec(x)) for x in ['numpy','h5py','torch','PIL','imageio','liberoplus']}}))"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"python\": \"/srv/wam/user/LIBERO-plus/.venv/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": true}}\n",
+      "stderr": ""
+    },
+    "existing_cpu_python": {
+      "command": [
+        "/srv/wam/user/.local/bin/uv",
+        "run",
+        "--offline",
+        "--no-project",
+        "--python",
+        "/srv/wam/code/WAMFailureRoutes/.venv/bin/python",
+        "python",
+        "-B",
+        "-c",
+        "import importlib.util,json,sys; print(json.dumps({'python':sys.executable,'packages':{x:bool(importlib.util.find_spec(x)) for x in ['numpy','h5py','torch','PIL','imageio','liberoplus']}}))"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"python\": \"/srv/wam/code/WAMFailureRoutes/.venv/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": false}}\n",
+      "stderr": ""
+    }
+  },
+  "code": {
+    "commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+    "tracked_patch_sha256": "24064d6928f5ec217c2799bb7d999fa95014932cea4ac75cf13b361cc55697a3",
+    "files": {
+      "controlled_audit.py": "8fe022e467c3bf9b1867f6486d4a9aa29429012a139e2d885d4c257624d32d6f",
+      "controlled_common.py": "0081ea294b92385337dec4514600a7bd7ab07f8ab9b6af1523c65d2628a1c359",
+      "controlled_consequence.py": "d2b6d26b2e7e92f40df9b552ed14cb271536038cd57255160a6985f5883e2eb4",
+      "controlled_contracts.py": "8dd2bbaca3ac4570ed649f3d441177fef39d4eb7e4c2867aa1a374ba06073afe",
+      "controlled_cpu_audit.py": "da56436eed4c05ea19ac3f5348b3b5f67c5acd52433531b6a0636cdf0cf8f5cc",
+      "controlled_features.py": "bcde606491a15ec2fa77727dafa52ffb9b75caccd12d99d97fe21804e21034fc",
+      "controlled_image_diagnostic.py": "d0603e4c9f2be07be5920789f01a1911393559817bfe4c120ac6ac98fefcf4ed",
+      "controlled_independent.py": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+      "controlled_inventory.py": "db3bb49adcc595eace8d1de72d461354828f956be126a6fb9bc36f5c58ad563b",
+      "controlled_metadata_audit.py": "140c59b09ffffbd716c9554364b41a3449b68f35dc844e30bf84995dffc6b083",
+      "controlled_model.py": "c137dd68baead99af8623737c5c34dcd569f535ff117ed29472fd5fa0dddc8d1",
+      "controlled_preview.py": "39d16a1022d19c6163c30886066c74e84de2d2ff6b201590c60a44a737f80453",
+      "controlled_restore.py": "0e5ec77e2f035f0a0956e737a070219ed4458719a0fc37d3537aaca80dc7d3c6",
+      "controlled_runtime.py": "e9a3647da17e76f46c39777202eb78dac7ce6a395f053817f2f2ea7b53ea7807",
+      "controlled_schema_audit.py": "0349571e7abbd582befdff60f93a783b2ceae587935b3ef4f45d72ad6decba5b"
+    },
+    "collection_sha256": "6b9b15f4b084bc867955fb04850d93883cfb28e679e8aaeedacd8c9283079d13"
+  },
+  "scope": "CPU contracts only. Runtime restoration, images and policy interfaces require measured GPU evidence."
+}

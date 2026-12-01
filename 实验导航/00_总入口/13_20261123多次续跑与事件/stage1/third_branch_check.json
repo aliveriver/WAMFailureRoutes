@@ -1,0 +1,17 @@
+{
+ "applies": false,
+ "rho_success": 0.39999999999999997,
+ "values": [
+  0.39999999999999997,
+  0.5,
+  0.5572563456694439,
+  1.0
+ ],
+ "m_layer_only": true,
+ "statement_carries_limitation": null,
+ "blocking_values": [
+  0.5,
+  0.5572563456694439,
+  1.0
+ ]
+}

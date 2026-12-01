@@ -7,6 +7,9 @@ spatial_delivery.py -text
 libero_spatial_stage.py -text
 experiments/paired_action_hypotheses_v1/** -text
 plans/* -text
+实验导航/** -text
+scripts/** -text
+prompts/** -text
 prompts/goal_inventory_and_collect_20261115.md -text
 prompts/goal_libero_spatial_install_adapt_collect_20261116.md -text
 prompts/goal_libero_spatial_resume_collect_20261116.md -text

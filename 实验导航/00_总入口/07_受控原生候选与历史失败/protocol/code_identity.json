@@ -1,0 +1,12 @@
+{
+  "commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+  "tracked_patch_sha256": "24064d6928f5ec217c2799bb7d999fa95014932cea4ac75cf13b361cc55697a3",
+  "files": {
+    "controlled_common.py": "e10c06d64adc7304e223037944b90de422de39d8cef50b338d37a6e82f1ecb2d",
+    "controlled_consequence.py": "0731dd861caae139e3baec55ff43fc60a95896c067e9266b4b7d2482a261af32",
+    "controlled_contracts.py": "5e6bbac8f129c7178702e86609e9e77c91ac201f39c6ca16380d201ab3a28040",
+    "controlled_inventory.py": "6e5a3ca7c0dc3630b5597b71102e8c6a1c318569e653ab0f1635f1042001bbbc",
+    "controlled_model.py": "c137dd68baead99af8623737c5c34dcd569f535ff117ed29472fd5fa0dddc8d1"
+  },
+  "collection_sha256": "69afc9025cda956ab8e8b27e7352ceed51fda73a1b5e0c89fb1dc0dfb7c2a53c"
+}

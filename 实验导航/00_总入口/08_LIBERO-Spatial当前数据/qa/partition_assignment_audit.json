@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "time": "2026-11-16T13:03:27.830493+00:00",
+  "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+  "source_manifest": {
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/sources.json",
+    "sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "rows": 500,
+    "source_groups": 500
+  },
+  "predeclared_denominator": {
+    "per_task": 8,
+    "total": 80,
+    "fit": 40,
+    "validation": 10,
+    "calibration": 10,
+    "development": 20
+  },
+  "observed_assignments": {
+    "selected_formal_groups": 80,
+    "pilot_groups": 20,
+    "pilot_all_fit": true,
+    "unassigned_groups": 420
+  },
+  "per_task": [
+    {
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    },
+    {
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "partition_counts": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2,
+        "unassigned": 42
+      },
+      "declared": {
+        "fit": 4,
+        "validation": 1,
+        "calibration": 1,
+        "development": 2
+      },
+      "pilot_groups": 2,
+      "pass": true
+    }
+  ],
+  "conflicts": [],
+  "source_rows_unchanged": true,
+  "old_manifest": {
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/partition_manifest_pre_repair.json",
+    "sha256": "42454cfd2e74fc8026e7b9a82738b4733c7dc373e2c6f572b7aa1ca27a3c16fd",
+    "status": "DECLARED_NOT_ASSIGNED",
+    "protocol_sha256": "708ad40fc35e7af88b296bb99cbae9ed96e43b3388794db742d41f65d0c9183f",
+    "rows": 0
+  }
+}

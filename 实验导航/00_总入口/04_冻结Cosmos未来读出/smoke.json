@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "seed": 195,
+  "train_only": true,
+  "models": {
+    "current_single_future_transformer": {
+      "initial_fixed_train_loss": 1.3895068168640137,
+      "final_fixed_train_loss": 1.3864673376083374,
+      "steps": 40,
+      "all_parameter_tensors_effective": true,
+      "exact_model_optimizer_step_and_all_four_RNG_restore": true,
+      "residuals": {
+        "v1_other_change": 0.0,
+        "v2_other_change": 0.0,
+        "swap": 0.0,
+        "equal": 0.0
+      },
+      "seconds": 2.978221575001953,
+      "checkpoint_sha256": "60ba693adbc431b178aeccfa86d7a84c82622e3fcb9418d9b635fc5a60e62371"
+    },
+    "current_dual_future_transformer": {
+      "initial_fixed_train_loss": 1.4326170682907104,
+      "final_fixed_train_loss": 1.3860723972320557,
+      "steps": 40,
+      "all_parameter_tensors_effective": true,
+      "exact_model_optimizer_step_and_all_four_RNG_restore": true,
+      "residuals": {
+        "v1_other_change": 0.0,
+        "v2_other_change": 0.0,
+        "swap": 0.0,
+        "equal": 0.0
+      },
+      "seconds": 2.973535979006556,
+      "checkpoint_sha256": "8f46098534185204364ce5a61c1f6ec69d6ea9a424acdc4d9526424aa5bb7540"
+    },
+    "current_matched_dual_future_difference": {
+      "initial_fixed_train_loss": 1.4109210968017578,
+      "final_fixed_train_loss": 1.3846948146820068,
+      "steps": 40,
+      "all_parameter_tensors_effective": true,
+      "exact_model_optimizer_step_and_all_four_RNG_restore": true,
+      "residuals": {
+        "v1_other_change": 0.0,
+        "v2_other_change": 0.0,
+        "swap": 0.0,
+        "equal": 0.0
+      },
+      "seconds": 3.307465874007903,
+      "checkpoint_sha256": "f6d59d0d91362b6192670e036f508340c16d156ba784cecc22a2363b375162e2"
+    },
+    "current_dual_action_transformer": {
+      "initial_fixed_train_loss": 1.3986172676086426,
+      "final_fixed_train_loss": 0.8694392442703247,
+      "steps": 40,
+      "all_parameter_tensors_effective": true,
+      "exact_model_optimizer_step_and_all_four_RNG_restore": true,
+      "residuals": {
+        "v1_other_change": 0.0,
+        "v2_other_change": 0.0,
+        "swap": 0.0,
+        "equal": 0.0
+      },
+      "seconds": 2.6562176139996154,
+      "checkpoint_sha256": "c191c04feb9d4ced366e02a2f9fbc0678029204a9b6824928088eafa409a5f0d"
+    }
+  },
+  "data_cache_sha256": "92fbdd82b60f2a81b9025c4fa69826717d20fac1646ab854a0d5de6485d395ff",
+  "implementation_sha256": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+  "training_code_sha256": "f1d9d38fe26d32346a2a06e8c0d39b9e43e3efbfba5836f0f31d75a5790ca24f",
+  "protocol_sha256": "1b669c3c5f67ac87f732bfe612fa8b578a70402a577ec693921543a67791c722",
+  "double_freeze": "both_roots_versions_modes_buffers_gradients_unchanged",
+  "cache_checks": "full_content_hash_current_features_equal_independent_probe_four_future_RGB_equal_interface",
+  "formal_initialization": "fresh_not_smoke_checkpoint",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "peak_allocated_bytes": 1360854528
+}

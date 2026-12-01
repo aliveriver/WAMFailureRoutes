@@ -1,0 +1,15 @@
+{
+  "reference": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/tmp/attempts/d72d5cdf3ffe4a5aa8a2eb9ce2650e02/branch.hdf5",
+  "reference_sha256": "c6c2701fabcdd4165005c70150f7f1033437b4b57f829434e7dc1af246a85ddf",
+  "checked_frames": 32,
+  "per_frame_32_seconds": 0.3801509740296751,
+  "whole_trajectory_read_seconds": 0.25542943400796503,
+  "same_pixels": true,
+  "chunks": [
+    36,
+    28,
+    56,
+    1
+  ],
+  "scope": "CPU timing only, no collection thresholds changed"
+}

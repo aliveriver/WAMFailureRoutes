@@ -1,0 +1,105 @@
+{
+  "status": "native_interface_verified",
+  "scenario": {
+    "slug": "beat_block_hammer",
+    "label": "Beat the block with the hammer",
+    "task": "beat_block_hammer",
+    "frame": 36,
+    "episode_length": 122,
+    "instruction": "Grab the medium-sized metal hammer with the right arm and beat the block.",
+    "state": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.777324,
+      2.13756,
+      1.944956,
+      -1.227912,
+      0.146832,
+      0.776574,
+      1.0
+    ]
+  },
+  "code": {
+    "commit": "54a6854f9e33adfa96a4aa1d90bd8fe6f18e8d84",
+    "files": {
+      "action_baselines.py": "7bce022ca40a8ed0ef73bd0493708941073a7185246b137655f3d69bd1f5f749",
+      "audit.py": "cb43a46b0b4eaff97c0e208f5e4f7dcd019a61b4a2201adb461a6675351f8dfc",
+      "audit_results.py": "b6890ce016c23ac6821ce069ea94d45f9119e9683f3aee979c1807bef626fe4e",
+      "cache_rgb.py": "e86bee745982d7eb92f4bc7451b6bfbaab0de0c474f0fee5cc3deb8bd62ad42b",
+      "check_contracts.py": "39387c122090aaf8f8fd5cdbc3956623c31a06f977c118d3c303328dc84f386b",
+      "common.py": "36518d1af274c44e0441b974973abdf2a60cdf79dcc357307ff04f6566a69882",
+      "compare_extended.py": "bd1845d5354809a2b2d62ca7b568d10534e8265598adcc49a98c50bca18e5903",
+      "continue_pipeline.py": "5af531f556f672dc36096a931ca92648d14f56a349f8e9940335653847408a0b",
+      "data.py": "ee2276df31888aeb1375a828e03dc0cf87182867d11a7f33757664a9899ce72b",
+      "e1.py": "b69340902347bdb2cb324418f7e28f673dc45215f3a8a5cc34cd765808a1c0c4",
+      "extend_generator.py": "58dbde2a1dd529602c5c03572e59a79ff7a8b04586b73934713884b4c16a675b",
+      "fact_assets.py": "781f543cee33552478bd4158a84600e09160b2585eb7b2c703dc5a54ff7b1eac",
+      "fact_audit.py": "4b09c6402d74a8b6d330925b9277bb813eef6e8358824f451bf51b15cc6099b3",
+      "fact_infer.py": "e22fcfba23d7977615e887f80b3d18bcc5d27f14c118735546258cd00cd90fbf",
+      "fact_network_probe.py": "2ae72b32e7d9e1a8a10755d3bfe65a7731120932748f648a1696e3e18b6616a8",
+      "fact_python.py": "190cda57ed894c68f9924eac748254d08f7a3e418d71096b7f37106e3e842de8",
+      "fact_run_when_ready.py": "d63987c0661fb5007e60eb9ae45d9068757fb8de3a20b884bf92e89a2367e405",
+      "launch.py": "7b4d10ce6eb39f8b400ef200e9e464f62115d99bd328ba2cea3d2f60ebef29db",
+      "metrics.py": "f55e1141de4faec8fd051fcc238677537a02db7f639d4209f9760e5d6f0a94e3",
+      "model.py": "e236fead4d78257ff2ccb844097e78fbe789da13521cf9aa0467b49277c4f5d2",
+      "plot_results.py": "fc85c901e734be71f74ca2499f25f97e8c00d056850c6c24b758bf24991838a8",
+      "record_environment.py": "37a2156281f19f41c19c8c37be359796397a98090eadc564d76b6f7f9817d08a",
+      "rgb_pairs.py": "2fe6d3aeea1c4614a76f32e4ba0dc6f4fe09bc9f6f8a7a7bbcaca0a672f34979",
+      "score.py": "5a4564a9bd51dbdda7beba79a456b9aaee25c8466a0c3a63b07f4f96f1e5efa4",
+      "train.py": "d3876bd69914ee2876834290ba1cb10e0e431dfc9d030c027082f52ca873c090"
+    }
+  },
+  "assets_sha256": "77b780ba1a85db521312c427542313520ff4957a13a7327d9d84f6ca097697b7",
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "offload": false,
+  "load_seconds": 2.93246275599995,
+  "proposal_seconds": 1.4443431750000855,
+  "fixed_future_seconds": [
+    2.2007515800000874,
+    2.1480286949999936
+  ],
+  "repeat_rgb_max_abs": 0.0,
+  "repeat_proposed_action_max_abs": [
+    0.0,
+    0.0
+  ],
+  "native_value": [
+    [
+      [
+        [
+          0.3125
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0.3125
+        ]
+      ]
+    ]
+  ],
+  "specified_action_hook_calls": 40,
+  "specified_action_max_error": 0.0,
+  "frames_shape": [
+    5,
+    192,
+    384,
+    3
+  ],
+  "peak_allocated": 12671692288,
+  "peak_reserved": 13023313920,
+  "peak_process_rss_bytes": 12835643392,
+  "failure_AUROC": null,
+  "reason": "official example has no matching executed outcome labels"
+}

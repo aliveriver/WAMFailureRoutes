@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "project_functions_imported": false,
+  "test_opened": false,
+  "candidate_frames": 3366,
+  "occurrences": 3510,
+  "terminal_frames": 4,
+  "source_HDF5_hashes": 1239,
+  "raw_real_RGB_hashes_match": true,
+  "same_candidate_other_occurrence_endpoints_and_RGB_match": true,
+  "executed_success_labels_match": true,
+  "old_manifests_unchanged": true,
+  "fit_groups": 16,
+  "fit_pairs": 6846,
+  "schedules": {
+    "195": {
+      "matches_independent_sampler": true,
+      "swap_fraction": 0.5001015625,
+      "sha256": "f5320cea4bafc2666cd611ef5f43ed9abe5b8dfe41b74d458b3433bab0d95a10"
+    },
+    "196": {
+      "matches_independent_sampler": true,
+      "swap_fraction": 0.500203125,
+      "sha256": "fe1ad82a01d2bc38509429b8ed083d84e12479383c4dab24cf980e9edd4d16b4"
+    },
+    "197": {
+      "matches_independent_sampler": true,
+      "swap_fraction": 0.5035625,
+      "sha256": "4a2fbd36f1b41883c46fdc242fd7605f2d27c1c6799360d2c191f5f756c05091"
+    }
+  },
+  "seconds": 76.12340480400599
+}

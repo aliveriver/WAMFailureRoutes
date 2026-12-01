@@ -1,0 +1,8 @@
+{
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "test_crossed_axes_remain_separate (test_structure_analysis.SeedVariationTests) ... ok\ntest_incomplete_crossed_grid_is_rejected (test_structure_analysis.SeedVariationTests) ... ok\ntest_one_generator_is_not_a_seed_variance_estimate (test_structure_analysis.SeedVariationTests) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nOK\n",
+  "code_commit": "f31882a3167e43bad3864245b7147a3c967db28b",
+  "analysis_sha256": "9ebe60e6bba30a5e0689969a1144f5a2d738e7cb5969f923954f4bc04d3bc8f7",
+  "scope": "Synthetic crossed-grid aggregation only; no new eval examined or trained model conclusion"
+}

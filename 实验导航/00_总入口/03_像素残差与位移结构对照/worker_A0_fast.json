@@ -1,0 +1,12 @@
+{
+  "status": "training_complete",
+  "variants": [
+    "A0_fast",
+    "A1_raw"
+  ],
+  "seeds": [
+    196,
+    197
+  ],
+  "protocol_sha256": "e35c336bd960819c4e6bb824c07b7e96a747b82a4a7479a36a81d0fc86eef350"
+}

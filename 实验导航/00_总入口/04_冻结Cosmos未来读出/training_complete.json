@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "runs": 24,
+  "training_sha256": "cc049e5f71f3f3bd9d108a360ac3352a2fbc8130c0540a2031d2f9ee21ee643f",
+  "protocol_sha256": "1b669c3c5f67ac87f732bfe612fa8b578a70402a577ec693921543a67791c722",
+  "test_opened": false
+}

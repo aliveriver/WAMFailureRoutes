@@ -1,0 +1,11 @@
+{
+  "eval_unique_queries": 406,
+  "residual_scale": 0.5,
+  "unreachable_channel_fraction": 0.038636372710260214,
+  "unavoidable_global_l1_floor": 0.0034424795480685654,
+  "actual_query_prediction_l1": 0.06370563245179973,
+  "unavoidable_change_region_l1_floor": 0.011144317650364794,
+  "generator_checkpoint_sha256": "9415917dcdd9c131ebc4c07174fe891abc40756955814339085c8f9be3a6e8ba",
+  "manifest_sha256": "3710046fff99c3b0dc09ef256119c562b3844d3ba7453f7eea328efd576c4c35",
+  "note": "decoder reachable-range floor; not a causal attribution of total training error"
+}

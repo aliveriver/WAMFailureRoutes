@@ -1,0 +1,22 @@
+{
+  "status": "scheduled_training_and_scoring_complete",
+  "runs": [
+    "A0_195",
+    "A1_195",
+    "B1_195",
+    "A0_196",
+    "A1_196",
+    "B1_196",
+    "A0_197",
+    "A1_197",
+    "B1_197",
+    "A0_fast_195",
+    "A1_raw_195",
+    "A0_fast_196",
+    "A1_raw_196",
+    "A0_fast_197",
+    "A1_raw_197"
+  ],
+  "gpu_limit": 1,
+  "remaining": "CPU analysis and conditional auxiliary expansion audit"
+}

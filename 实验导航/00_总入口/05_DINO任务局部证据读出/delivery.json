@@ -1,0 +1,4618 @@
+{
+  "status": "completed",
+  "formal_runs": 15,
+  "completed_steps": 120000,
+  "runs": {
+    "vae_dual/195": {
+      "status": "passed",
+      "name": "vae_dual",
+      "seed": 195,
+      "step": 8000,
+      "best_step": 1000,
+      "best_loss": 1.3765710636655184,
+      "identity": {
+        "name": "vae_dual",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "f5320cea4bafc2666cd611ef5f43ed9abe5b8dfe41b74d458b3433bab0d95a10"
+      },
+      "parameters": 1342145,
+      "code_commit": "914154943a48726ff5cecd36737b6a1e3786f80c",
+      "seconds": 549.6848472279962,
+      "CUDA_VISIBLE_DEVICES": "0",
+      "peak_allocated_bytes": 1348113408,
+      "best_sha256": "c1fb32e46895002a6a751cbb9445b7dbc0fca7ee28c965ebeb64107fe3186ec4",
+      "latest_sha256": "4659212658d362a631ec27e5e099a0f76ca4a11e8cbe612b03345bcccd77d676",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "vae_dual/196": {
+      "status": "passed",
+      "name": "vae_dual",
+      "seed": 196,
+      "step": 8000,
+      "best_step": 1000,
+      "best_loss": 1.3473337722152785,
+      "identity": {
+        "name": "vae_dual",
+        "seed": 196,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "fe1ad82a01d2bc38509429b8ed083d84e12479383c4dab24cf980e9edd4d16b4"
+      },
+      "parameters": 1342145,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 506.26127107601496,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 1348113408,
+      "best_sha256": "238bc65538441f5317a146347942837f17462717641ea9871583ea773109e3db",
+      "latest_sha256": "5d01e468baabb0ec3102927f3f1ed8deeede3e882b2219c5f4b036fd984cf134",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "vae_dual/197": {
+      "status": "passed",
+      "name": "vae_dual",
+      "seed": 197,
+      "step": 8000,
+      "best_step": 1000,
+      "best_loss": 1.3087531612008783,
+      "identity": {
+        "name": "vae_dual",
+        "seed": 197,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "4a2fbd36f1b41883c46fdc242fd7605f2d27c1c6799360d2c191f5f756c05091"
+      },
+      "parameters": 1342145,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 504.84327036398463,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 1348113408,
+      "best_sha256": "49ccb7bbc8cebe5a813a89327977529ea28fadd04e5a8110414713aa7d0b0456",
+      "latest_sha256": "03bb752af355629fe72998ba3de546afc151a53dd50ee6816ebd8a9175fb9b60",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_dual/195": {
+      "status": "passed",
+      "name": "dino_dual",
+      "seed": 195,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 2.6009813264983834,
+      "identity": {
+        "name": "dino_dual",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "f5320cea4bafc2666cd611ef5f43ed9abe5b8dfe41b74d458b3433bab0d95a10"
+      },
+      "parameters": 1389249,
+      "code_commit": "4544923cd1dab088a7467d7ac6ea5091826b918b",
+      "seconds": 962.0549075210001,
+      "CUDA_VISIBLE_DEVICES": "0",
+      "peak_allocated_bytes": 1785197056,
+      "best_sha256": "6b51bc4c8aee0d6a484eb66c3e22da03e95d698e62339c79754b81cfe0715a8f",
+      "latest_sha256": "3bba1755c2c2d9f9a28c7bfff7c0ab8a29454d3354d6543082660fab8132dcf6",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_dual/196": {
+      "status": "passed",
+      "name": "dino_dual",
+      "seed": 196,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 1.7476237979361335,
+      "identity": {
+        "name": "dino_dual",
+        "seed": 196,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "fe1ad82a01d2bc38509429b8ed083d84e12479383c4dab24cf980e9edd4d16b4"
+      },
+      "parameters": 1389249,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 561.2746731240186,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 1785197056,
+      "best_sha256": "d4906e5fc45fa99bcb5e73109d0526cdc66e9b56cb6555915aaf7c580477f04a",
+      "latest_sha256": "787f9588942a6fedcb85def4b7e3e457db1193535bd09c2baaab033da1ecf11d",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_dual/197": {
+      "status": "passed",
+      "name": "dino_dual",
+      "seed": 197,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 1.782988679326147,
+      "identity": {
+        "name": "dino_dual",
+        "seed": 197,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "4a2fbd36f1b41883c46fdc242fd7605f2d27c1c6799360d2c191f5f756c05091"
+      },
+      "parameters": 1389249,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 649.4373238319822,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 1785197056,
+      "best_sha256": "733402440b1a4682c8e04eae92feb1c5a1f6eac1dd0f91c31624056979d30712",
+      "latest_sha256": "c88a57117aa9300645aa35828188251f05811584f52940bc1e397680bc80357d",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_task_local/195": {
+      "status": "passed",
+      "name": "dino_task_local",
+      "seed": 195,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 2.5483566137047164,
+      "identity": {
+        "name": "dino_task_local",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "f5320cea4bafc2666cd611ef5f43ed9abe5b8dfe41b74d458b3433bab0d95a10"
+      },
+      "parameters": 1374849,
+      "code_commit": "4544923cd1dab088a7467d7ac6ea5091826b918b",
+      "seconds": 967.0222821439966,
+      "CUDA_VISIBLE_DEVICES": "0",
+      "peak_allocated_bytes": 208936448,
+      "best_sha256": "1843db54f664ecc16412e8e010f67ce1a1f7214da3c4e8d10990da30c84fb5d8",
+      "latest_sha256": "6df24f4799f4934297fbc3d7c33ef50b98b2c3c6633e80b22f1a496543b693bf",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_task_local/196": {
+      "status": "passed",
+      "name": "dino_task_local",
+      "seed": 196,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 2.483361884251203,
+      "identity": {
+        "name": "dino_task_local",
+        "seed": 196,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "fe1ad82a01d2bc38509429b8ed083d84e12479383c4dab24cf980e9edd4d16b4"
+      },
+      "parameters": 1374849,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 622.1942073109967,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 208936448,
+      "best_sha256": "9a0de27783e383741435f3e53e384decb04b12351aa0a3162a7b154df3a94b8c",
+      "latest_sha256": "f0d42123df8c4b3953e832419241f9d2725dc80f558ecb2655fd003a89defd3d",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_task_local/197": {
+      "status": "passed",
+      "name": "dino_task_local",
+      "seed": 197,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 2.3682823114238802,
+      "identity": {
+        "name": "dino_task_local",
+        "seed": 197,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "4a2fbd36f1b41883c46fdc242fd7605f2d27c1c6799360d2c191f5f756c05091"
+      },
+      "parameters": 1374849,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 652.6901142349816,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 208936448,
+      "best_sha256": "78f86e439c50856291b0ffd439a9f4b232e36e9da11af3bfeb297bac50020a91",
+      "latest_sha256": "395dc46740e45fc061488e37247a7802dda6af94c76fbcd5d634ae3e35eaa70c",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_current_local/195": {
+      "status": "passed",
+      "name": "dino_current_local",
+      "seed": 195,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 2.615900635188238,
+      "identity": {
+        "name": "dino_current_local",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "f5320cea4bafc2666cd611ef5f43ed9abe5b8dfe41b74d458b3433bab0d95a10"
+      },
+      "parameters": 1374849,
+      "code_commit": "4544923cd1dab088a7467d7ac6ea5091826b918b",
+      "seconds": 869.2344075480069,
+      "CUDA_VISIBLE_DEVICES": "0",
+      "peak_allocated_bytes": 208936448,
+      "best_sha256": "987dda2fbefd11289b146c6ef376b3226b8046de7ec39717b47cce4281ffdf26",
+      "latest_sha256": "d203995c1fe082692ca6433a79a7a7ffa1751ec5294566dce1aed278517fbd91",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_current_local/196": {
+      "status": "passed",
+      "name": "dino_current_local",
+      "seed": 196,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 2.1925109135725047,
+      "identity": {
+        "name": "dino_current_local",
+        "seed": 196,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "fe1ad82a01d2bc38509429b8ed083d84e12479383c4dab24cf980e9edd4d16b4"
+      },
+      "parameters": 1374849,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 640.2796838539944,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 208936448,
+      "best_sha256": "fea214376906a25e990ac589ee1fe0e680205d3419e6d1021364a2424fd9831a",
+      "latest_sha256": "e8a0f7bd8b3aa735886f615a4f1322d20634555c0490ce4ebd10d6992bb7b813",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_current_local/197": {
+      "status": "passed",
+      "name": "dino_current_local",
+      "seed": 197,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 2.308032098495394,
+      "identity": {
+        "name": "dino_current_local",
+        "seed": 197,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "4a2fbd36f1b41883c46fdc242fd7605f2d27c1c6799360d2c191f5f756c05091"
+      },
+      "parameters": 1374849,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 622.3578860580164,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 208936448,
+      "best_sha256": "8dd0058cd01423a2e242c9f2e1dcf51766f69ec41057b78ca0b5b14e8c993787",
+      "latest_sha256": "91843c4a3f04845e6dea300c6f962edb410973ab125410b4be5cb7df32ab724b",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_real_dual/195": {
+      "status": "passed",
+      "name": "dino_real_dual",
+      "seed": 195,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 1.455990397233155,
+      "identity": {
+        "name": "dino_real_dual",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "f5320cea4bafc2666cd611ef5f43ed9abe5b8dfe41b74d458b3433bab0d95a10"
+      },
+      "parameters": 1389249,
+      "code_commit": "4544923cd1dab088a7467d7ac6ea5091826b918b",
+      "seconds": 635.6853678880143,
+      "CUDA_VISIBLE_DEVICES": "0",
+      "peak_allocated_bytes": 1785197056,
+      "best_sha256": "4f22f68e0b579bb2a4decc5f364eb1b76b95979b2058d98be8ef411da172ec2e",
+      "latest_sha256": "39014765d2422c584742714cda93f6e7b7b4186f4c389912a4a54e41902833dd",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_real_dual/196": {
+      "status": "passed",
+      "name": "dino_real_dual",
+      "seed": 196,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 1.412605053815545,
+      "identity": {
+        "name": "dino_real_dual",
+        "seed": 196,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "fe1ad82a01d2bc38509429b8ed083d84e12479383c4dab24cf980e9edd4d16b4"
+      },
+      "parameters": 1389249,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 645.9476989919785,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 1785197056,
+      "best_sha256": "f885b7b512a8b10d27079973f0dbdef891d6ccb8e219fa631fa4c42fc78a9642",
+      "latest_sha256": "978644a58aab7bb86873d45ee5b8efb5a9ab0d64c4643c50cd64e51b3ca86b66",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    },
+    "dino_real_dual/197": {
+      "status": "passed",
+      "name": "dino_real_dual",
+      "seed": 197,
+      "step": 8000,
+      "best_step": 500,
+      "best_loss": 1.3566465016377762,
+      "identity": {
+        "name": "dino_real_dual",
+        "seed": 197,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128",
+        "schedule_sha256": "4a2fbd36f1b41883c46fdc242fd7605f2d27c1c6799360d2c191f5f756c05091"
+      },
+      "parameters": 1389249,
+      "code_commit": "4ef31438adebac7adff4ec183dd05cd9483d2eac",
+      "seconds": 577.7531913850107,
+      "CUDA_VISIBLE_DEVICES": "2",
+      "peak_allocated_bytes": 1785197056,
+      "best_sha256": "23741a70665b1c42a3d8e6482265f20387235706b76b2c9d04a5ff8e470df59f",
+      "latest_sha256": "9a940ede316a501fa10ea865773b8ebe375e60e416bfcbb559381aee3aea5aeb",
+      "full_validation_pairs": 3552,
+      "fit_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "validation_groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "eval_used_for_selection": false
+    }
+  },
+  "checkpoint_audit": {
+    "vae_dual/195": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "vae_dual/196": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "vae_dual/197": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_dual/195": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_dual/196": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_dual/197": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_task_local/195": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 98,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_task_local/196": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 98,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_task_local/197": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 98,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_current_local/195": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 98,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_current_local/196": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 98,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_current_local/197": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 98,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_real_dual/195": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_real_dual/196": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    },
+    "dino_real_dual/197": {
+      "step": 8000,
+      "optimizer_parameter_tensors": 85,
+      "all_optimizer_steps": 8000,
+      "all_weights_finite": true
+    }
+  },
+  "encoder": {
+    "status": "passed",
+    "seconds": 179.4424348760076,
+    "device": "2",
+    "encoder": {
+      "name": "dinov2_vits14",
+      "repository": "https://github.com/facebookresearch/dinov2",
+      "revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+      "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "frozen": true,
+      "input": "uint8_RGB_224x224",
+      "preprocessing": "official_eval_transform_resize224_crop224_bicubic_imagenet_normalize",
+      "preprocessing_reason": "preserve_entire_existing_224_image_no_enlargement_or_crop",
+      "camera_order": [
+        "primary",
+        "wrist"
+      ],
+      "output": "normalized_CLS_then_256_normalized_spatial_patch_tokens_384_channels",
+      "cache_dtype": "float32"
+    },
+    "parameters": 22056576,
+    "features": {
+      "current": {
+        "rows": 388,
+        "sha256": "ea5ae0b5cae43e77dceb77b9a9491045c6d0c94b324f82668c561e97f5256049",
+        "bytes": 306327680
+      },
+      "predicted": {
+        "rows": 3075,
+        "sha256": "22180e5a2d7c9b92838f25b7c7d9a7ffd630af87e74b602cdb7ecf35dad6c431",
+        "bytes": 2427724928
+      },
+      "real": {
+        "rows": 3366,
+        "sha256": "0ffdafe149c9cece4709d35a4e97215715cb4665a5f89a51bbe32ab6aea4d5bf",
+        "bytes": 2657470592
+      }
+    },
+    "previous_cache_sha256": "d74e7a008ea1c297fbcb3fc384adb567b0b30f865adf707d04d7f0e55d36b31c",
+    "frozen_DINO_unchanged": true,
+    "Cosmos_and_Wan_not_loaded": true,
+    "torch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "peak_allocated_bytes": 127909376,
+    "CUDA_VISIBLE_DEVICES": "2"
+  },
+  "inputs": {
+    "status": "passed",
+    "partitions": {
+      "fit": {
+        "groups": [
+          "libero_goal/put_the_bowl_on_the_plate/demo_1",
+          "libero_goal/put_the_bowl_on_the_plate/demo_2",
+          "libero_goal/put_the_bowl_on_the_plate/demo_5",
+          "libero_goal/put_the_bowl_on_the_stove/demo_1",
+          "libero_goal/put_the_bowl_on_the_stove/demo_2",
+          "libero_goal/put_the_bowl_on_the_stove/demo_5",
+          "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+          "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+          "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+          "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+          "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+          "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+          "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+          "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+          "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+          "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+        ],
+        "pairs": 6846,
+        "states": 152,
+        "candidates": 1325
+      },
+      "validation": {
+        "groups": [
+          "libero_goal/put_the_bowl_on_the_plate/demo_8",
+          "libero_goal/put_the_bowl_on_the_stove/demo_8",
+          "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+          "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+          "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+          "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+          "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+        ],
+        "pairs": 3552,
+        "states": 68,
+        "candidates": 616
+      },
+      "eval": {
+        "groups": [
+          "libero_goal/put_the_bowl_on_the_plate/demo_3",
+          "libero_goal/put_the_bowl_on_the_plate/demo_6",
+          "libero_goal/put_the_bowl_on_the_stove/demo_0",
+          "libero_goal/put_the_bowl_on_the_stove/demo_3",
+          "libero_goal/put_the_bowl_on_the_stove/demo_6",
+          "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_0",
+          "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_3",
+          "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_6",
+          "libero_goal/put_the_cream_cheese_in_the_bowl/demo_0",
+          "libero_goal/put_the_cream_cheese_in_the_bowl/demo_3",
+          "libero_goal/put_the_cream_cheese_in_the_bowl/demo_6",
+          "libero_goal/put_the_wine_bottle_on_the_rack/demo_0",
+          "libero_goal/put_the_wine_bottle_on_the_rack/demo_3",
+          "libero_goal/put_the_wine_bottle_on_the_rack/demo_6",
+          "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_0",
+          "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_3",
+          "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_6"
+        ],
+        "pairs": 7108,
+        "states": 168,
+        "candidates": 1425
+      }
+    },
+    "old_cache_shapes": {
+      "condition_seconds": [
+        3075,
+        3
+      ],
+      "current_done": [
+        388
+      ],
+      "current_features": [
+        388,
+        2,
+        196,
+        16
+      ],
+      "current_rgb": [
+        388,
+        2,
+        224,
+        224,
+        3
+      ],
+      "future_done": [
+        3075
+      ],
+      "future_features": [
+        3075,
+        2,
+        196,
+        16
+      ],
+      "future_rgb": [
+        3075,
+        2,
+        224,
+        224,
+        3
+      ],
+      "native_value": [
+        3075
+      ],
+      "raw_actions": [
+        3366,
+        16,
+        7
+      ],
+      "state_initialization_seconds": [
+        388
+      ]
+    },
+    "previous_cache_sha256": "d74e7a008ea1c297fbcb3fc384adb567b0b30f865adf707d04d7f0e55d36b31c",
+    "manifests": {
+      "candidates.jsonl": "1ed0372df2f93f115330e12b814198cd134476d576d37aa165f1a8ca86363a38",
+      "pairs.jsonl": "0f0723915de8bfe7228f8ce64a435f48cf0046e1e401f4e64e3ca604a62cbe73",
+      "cache_index.json": "92fbdd82b60f2a81b9025c4fa69826717d20fac1646ab854a0d5de6485d395ff",
+      "model_input_precision.json": "bcc9f0cb287400efe0371fbb17caccfb235ae3e7b688e54094817b3ac3e6cb5e"
+    },
+    "formal_test_opened": false
+  },
+  "smoke_status": "passed",
+  "score_reload": {
+    "status": "passed",
+    "entries": {
+      "vae_dual/195/best": {
+        "step": 1000,
+        "parameters": 1342145,
+        "train_seconds": 549.6848472279962,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.647128033638,
+            "median_ms": 4.623248100280762,
+            "p95_ms": 4.732323217391968,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.727972793579102,
+            "median_ms": 8.684192180633545,
+            "p95_ms": 8.909609603881837,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "8ec060f485c23af9b9c25e93f402156dcacd53ad990cd24b5b94b197e78579c5",
+        "inference_seconds": 6.23841378299403
+      },
+      "vae_dual/195/endpoint": {
+        "step": 8000,
+        "parameters": 1342145,
+        "train_seconds": 549.6848472279962,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.709171199798584,
+            "median_ms": 4.701200008392334,
+            "p95_ms": 4.794135880470276,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.833803176879883,
+            "median_ms": 8.75007963180542,
+            "p95_ms": 9.125734233856202,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "a769145f306fb0a0f5fcabf7e1ab20d642616928cb774ec13aa9020713b56f43",
+        "inference_seconds": 5.056479549006326
+      },
+      "vae_dual/196/best": {
+        "step": 1000,
+        "parameters": 1342145,
+        "train_seconds": 506.26127107601496,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.6579711675643924,
+            "median_ms": 4.65116810798645,
+            "p95_ms": 4.695368027687072,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.78840479850769,
+            "median_ms": 8.74396800994873,
+            "p95_ms": 9.01498761177063,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "ad613a058ad06ef29836042e63dc5ae06448b3043e5e4db3f5794a8d70dacd3a",
+        "inference_seconds": 5.029823379998561
+      },
+      "vae_dual/196/endpoint": {
+        "step": 8000,
+        "parameters": 1342145,
+        "train_seconds": 506.26127107601496,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.691895985603333,
+            "median_ms": 4.656495809555054,
+            "p95_ms": 4.876894283294678,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.88893437385559,
+            "median_ms": 8.751055717468262,
+            "p95_ms": 9.397041559219362,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "cb206979080b65b645b492d457c14d7863bd55dea637785eae27bc555a8f17ae",
+        "inference_seconds": 5.026763008994749
+      },
+      "vae_dual/197/best": {
+        "step": 1000,
+        "parameters": 1342145,
+        "train_seconds": 504.84327036398463,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.696211194992065,
+            "median_ms": 4.666368007659912,
+            "p95_ms": 4.805796909332275,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.931843090057374,
+            "median_ms": 8.709104061126709,
+            "p95_ms": 10.348471736907959,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "9075ade82b6c395086821f8808d503873e698fd879959b894bd42ec878173311",
+        "inference_seconds": 5.0512400190054905
+      },
+      "vae_dual/197/endpoint": {
+        "step": 8000,
+        "parameters": 1342145,
+        "train_seconds": 504.84327036398463,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.6924703359603885,
+            "median_ms": 4.66977596282959,
+            "p95_ms": 4.780163025856018,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.749073600769043,
+            "median_ms": 8.722911834716797,
+            "p95_ms": 8.907426977157593,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "c9635a88df1cdd3960dcba52191fc576ecbf761c6969e2b5763a59fe59288190",
+        "inference_seconds": 5.027113023999846
+      },
+      "dino_dual/195/best": {
+        "step": 500,
+        "parameters": 1389249,
+        "train_seconds": 962.0549075210001,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 6.945510387420654,
+            "median_ms": 6.9391679763793945,
+            "p95_ms": 6.991462469100952,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 12.834929609298706,
+            "median_ms": 12.832000255584717,
+            "p95_ms": 12.91852035522461,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "692dd5dd017df7d9fe6cd5f294f77d621bb67df9732849972c122c85cfbfb4e2",
+        "inference_seconds": 22.21623668097891
+      },
+      "dino_dual/195/endpoint": {
+        "step": 8000,
+        "parameters": 1389249,
+        "train_seconds": 962.0549075210001,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.833523178100586,
+            "median_ms": 4.832335948944092,
+            "p95_ms": 4.865023851394653,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.986566352844239,
+            "median_ms": 8.911215782165527,
+            "p95_ms": 9.20028977394104,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "810f245c156beb9e6de9890f5259c49829f0bae9a0db8f191595122b9b1891db",
+        "inference_seconds": 9.892880961007904
+      },
+      "dino_dual/196/best": {
+        "step": 500,
+        "parameters": 1389249,
+        "train_seconds": 561.2746731240186,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.8535072088241575,
+            "median_ms": 4.829600095748901,
+            "p95_ms": 4.979294419288635,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.933486413955688,
+            "median_ms": 8.900224208831787,
+            "p95_ms": 9.224857234954834,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "e4955f6e5ee937e3cbcccf323457111dc5699e98b356e9cc6a03508402a321ab",
+        "inference_seconds": 9.117209869989892
+      },
+      "dino_dual/196/endpoint": {
+        "step": 8000,
+        "parameters": 1389249,
+        "train_seconds": 561.2746731240186,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 5.056801605224609,
+            "median_ms": 4.842144012451172,
+            "p95_ms": 5.953465461730958,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.861449575424194,
+            "median_ms": 8.856064319610596,
+            "p95_ms": 8.900921821594238,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "1c43c1dcdbf69334455c62835d49bfdc7e0f5a60918924b628b00cd5dba51d10",
+        "inference_seconds": 9.367802825989202
+      },
+      "dino_dual/197/best": {
+        "step": 500,
+        "parameters": 1389249,
+        "train_seconds": 649.4373238319822,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.840791964530945,
+            "median_ms": 4.8048319816589355,
+            "p95_ms": 5.048515319824219,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 9.617718601226807,
+            "median_ms": 8.900224208831787,
+            "p95_ms": 11.997248363494872,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "35615bcc900bfc6f6ff10636c9a3a5dcbf33b78bd3f474335ff74340d31d3b5f",
+        "inference_seconds": 9.323730959004024
+      },
+      "dino_dual/197/endpoint": {
+        "step": 8000,
+        "parameters": 1389249,
+        "train_seconds": 649.4373238319822,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.716475200653076,
+            "median_ms": 4.712080001831055,
+            "p95_ms": 4.74588143825531,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.724328088760377,
+            "median_ms": 8.721920013427734,
+            "p95_ms": 8.77433762550354,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "da2edaf1e6ea5ac6aca09528ee3ef9709b1c3e43a449fc7ac4a0b985bc56d92e",
+        "inference_seconds": 10.574221077986294
+      },
+      "dino_task_local/195/best": {
+        "step": 500,
+        "parameters": 1374849,
+        "train_seconds": 967.0222821439966,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.345887994766235,
+            "median_ms": 7.337983846664429,
+            "p95_ms": 7.376524782180787,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.585299253463745,
+            "median_ms": 10.541039943695068,
+            "p95_ms": 10.763038635253906,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "4d4f37cf72d73e4d723c16fe08cb5fd107d7cc4ca21f52f588cc52fb5eaece32",
+        "inference_seconds": 9.925996595004108
+      },
+      "dino_task_local/195/endpoint": {
+        "step": 8000,
+        "parameters": 1374849,
+        "train_seconds": 967.0222821439966,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.286585640907288,
+            "median_ms": 7.281664133071899,
+            "p95_ms": 7.3196944236755375,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.68748950958252,
+            "median_ms": 10.50222396850586,
+            "p95_ms": 11.129101991653444,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "cde84fd0bd61455c17e231755db5415307783c0b64602ef53d0d2abad85b840d",
+        "inference_seconds": 9.773015684011625
+      },
+      "dino_task_local/196/best": {
+        "step": 500,
+        "parameters": 1374849,
+        "train_seconds": 622.1942073109967,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 10.661476707458496,
+            "median_ms": 10.571775913238525,
+            "p95_ms": 10.750386953353884,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 15.141731309890748,
+            "median_ms": 15.140864372253418,
+            "p95_ms": 15.19851508140564,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "01d761772e8c494553fcf08962a41b2a515bdfb3d510255ba3af96f81105bb11",
+        "inference_seconds": 10.44702280900674
+      },
+      "dino_task_local/196/endpoint": {
+        "step": 8000,
+        "parameters": 1374849,
+        "train_seconds": 622.1942073109967,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.368017625808716,
+            "median_ms": 7.369152069091797,
+            "p95_ms": 7.3954304456710815,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.56469292640686,
+            "median_ms": 10.561376094818115,
+            "p95_ms": 10.614066934585571,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "f2e4ae3d0ee9a3b3525712e4d88d9d3d120339c81cc23cb2a47c5753d72c3006",
+        "inference_seconds": 10.561851938982727
+      },
+      "dino_task_local/197/best": {
+        "step": 500,
+        "parameters": 1374849,
+        "train_seconds": 652.6901142349816,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.363193655014038,
+            "median_ms": 7.362015962600708,
+            "p95_ms": 7.4055681228637695,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.55868639945984,
+            "median_ms": 10.55734395980835,
+            "p95_ms": 10.592500400543212,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "40cf687282c8168e0ff0940d0be9cbbdfbf159309d1c03280d55f6fad1af16ac",
+        "inference_seconds": 9.9523917940096
+      },
+      "dino_task_local/197/endpoint": {
+        "step": 8000,
+        "parameters": 1374849,
+        "train_seconds": 652.6901142349816,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 11.036273670196532,
+            "median_ms": 11.017199993133545,
+            "p95_ms": 11.179322052001954,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 18.094139194488527,
+            "median_ms": 15.781791687011719,
+            "p95_ms": 27.560802173614505,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "710185904e4e54451a527536217e939ec94b30273f4537f2cf34fd2f957f8abe",
+        "inference_seconds": 10.781153685995378
+      },
+      "dino_current_local/195/best": {
+        "step": 500,
+        "parameters": 1374849,
+        "train_seconds": 869.2344075480069,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.357932758331299,
+            "median_ms": 7.33132791519165,
+            "p95_ms": 7.480777764320374,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.768224000930786,
+            "median_ms": 10.570240020751953,
+            "p95_ms": 12.14631986618042,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "7ed346dbd7db54e5c0a791e77a3d0822d455af9d4699e2e05f634730c7e71791",
+        "inference_seconds": 10.830408974987222
+      },
+      "dino_current_local/195/endpoint": {
+        "step": 8000,
+        "parameters": 1374849,
+        "train_seconds": 869.2344075480069,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.3458256483078,
+            "median_ms": 7.317456007003784,
+            "p95_ms": 7.448065686225891,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.863204717636108,
+            "median_ms": 10.647471904754639,
+            "p95_ms": 12.281568050384521,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "f4de6eac75eddb64486199f90c80bf387398894329fc1af6f10d78c2ab42bc6e",
+        "inference_seconds": 10.136817605001852
+      },
+      "dino_current_local/196/best": {
+        "step": 500,
+        "parameters": 1374849,
+        "train_seconds": 640.2796838539944,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.334971189498901,
+            "median_ms": 7.336960077285767,
+            "p95_ms": 7.381286334991455,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.768988704681396,
+            "median_ms": 10.646128177642822,
+            "p95_ms": 11.392257404327392,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "35c4a51a03b9496a82daeecabe602af24bf4369c3b1f81e38a248450ff5d1112",
+        "inference_seconds": 10.04213473800337
+      },
+      "dino_current_local/196/endpoint": {
+        "step": 8000,
+        "parameters": 1374849,
+        "train_seconds": 640.2796838539944,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.523094367980957,
+            "median_ms": 7.35644793510437,
+            "p95_ms": 7.839332699775698,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 11.207900762557983,
+            "median_ms": 10.612319946289062,
+            "p95_ms": 14.577830696105957,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "cf6570b735de776673bc5936ec21d48e638f075a518df70299554c1752faa530",
+        "inference_seconds": 11.033619505004026
+      },
+      "dino_current_local/197/best": {
+        "step": 500,
+        "parameters": 1374849,
+        "train_seconds": 622.3578860580164,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.81601927280426,
+            "median_ms": 7.472896099090576,
+            "p95_ms": 9.016473865509035,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.912023973464965,
+            "median_ms": 10.603919982910156,
+            "p95_ms": 11.593766260147097,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "1fd58efaf4a0c68c0d26663d110800a9e029b00fd1982a1f595d542364189385",
+        "inference_seconds": 10.117803936009295
+      },
+      "dino_current_local/197/endpoint": {
+        "step": 8000,
+        "parameters": 1374849,
+        "train_seconds": 622.3578860580164,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 7.362283205986023,
+            "median_ms": 7.346239805221558,
+            "p95_ms": 7.468307304382324,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 10.618695974349976,
+            "median_ms": 10.613152027130127,
+            "p95_ms": 10.677662420272828,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "ce05f7948fed0cf1766741d454d18a929d009f2e3d8de927019a4a11336e0e60",
+        "inference_seconds": 10.087064861989347
+      },
+      "dino_real_dual/195/best": {
+        "step": 500,
+        "parameters": 1389249,
+        "train_seconds": 635.6853678880143,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.766958332061767,
+            "median_ms": 4.76041579246521,
+            "p95_ms": 4.829734516143799,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.817598342895508,
+            "median_ms": 8.767375946044922,
+            "p95_ms": 9.047934484481813,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "c869e49b5c91f60c14ec6434f2b41a0e3272e1ce8754dba5ca4c01023d9f07ed",
+        "inference_seconds": 19.640577963000396
+      },
+      "dino_real_dual/195/endpoint": {
+        "step": 8000,
+        "parameters": 1389249,
+        "train_seconds": 635.6853678880143,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.756113600730896,
+            "median_ms": 4.7432639598846436,
+            "p95_ms": 4.8348510503768924,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.79714879989624,
+            "median_ms": 8.766319751739502,
+            "p95_ms": 8.888016271591187,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "3ddf01a18988c0dc92a17027a00355666cebb9020c6f41222349c721323fcacd",
+        "inference_seconds": 9.451375517004635
+      },
+      "dino_real_dual/196/best": {
+        "step": 500,
+        "parameters": 1389249,
+        "train_seconds": 645.9476989919785,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.761019206047058,
+            "median_ms": 4.754432201385498,
+            "p95_ms": 4.818889474868774,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.720559978485108,
+            "median_ms": 8.715775966644287,
+            "p95_ms": 8.82761082649231,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "fcd409f8de98a9fdce4900651f31027bc8dcef9a4123c22fcf7f05335b1f30a2",
+        "inference_seconds": 9.491569372010417
+      },
+      "dino_real_dual/196/endpoint": {
+        "step": 8000,
+        "parameters": 1389249,
+        "train_seconds": 645.9476989919785,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.7540992259979244,
+            "median_ms": 4.739984035491943,
+            "p95_ms": 4.79607048034668,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.848663902282714,
+            "median_ms": 8.814575672149658,
+            "p95_ms": 8.999374151229858,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "d966ca63753a2df79c72369f738d915625a31d4f0fb0dcc06c5a9665321a0c55",
+        "inference_seconds": 9.859187327994732
+      },
+      "dino_real_dual/197/best": {
+        "step": 500,
+        "parameters": 1389249,
+        "train_seconds": 577.7531913850107,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.780492830276489,
+            "median_ms": 4.770367860794067,
+            "p95_ms": 4.845209765434265,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.815385580062866,
+            "median_ms": 8.805967807769775,
+            "p95_ms": 8.8651291847229,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "3b72c2fb4a8f557bb2fbac1965fa103c397d6ef3912381fc06eefdb65decb760",
+        "inference_seconds": 9.454161216010107
+      },
+      "dino_real_dual/197/endpoint": {
+        "step": 8000,
+        "parameters": 1389249,
+        "train_seconds": 577.7531913850107,
+        "latency": {
+          "both_independent_values": {
+            "mean_ms": 4.7575040578842165,
+            "median_ms": 4.752384185791016,
+            "p95_ms": 4.797798442840576,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "both_values_and_preference": {
+            "mean_ms": 8.835043144226074,
+            "median_ms": 8.778751850128174,
+            "p95_ms": 9.014958143234253,
+            "iterations": 20,
+            "warmup": 5
+          },
+          "batch_pairs": 1,
+          "resident_cached_features": true
+        },
+        "consistency": {
+          "swap_max_abs": 0.0,
+          "identical_max_abs": 0.0,
+          "checked_pairs": 64,
+          "selection": "first_64_pair_IDs"
+        },
+        "reload": {
+          "candidates": 32,
+          "pairs": 48,
+          "max_abs_error": 0.0,
+          "equality": "bitwise"
+        },
+        "scores_sha256": "2bb7df2717279e69dfe4e7356162d01a05c96499ebf14d67b226b8953ad7a020",
+        "inference_seconds": 10.148529881000286
+      }
+    },
+    "formal_runs": 15,
+    "checkpoint_outputs": 30,
+    "evaluation_code_sha256": "62bde45433be3c9268b0e49550bcfeb93f03d77a5ca394049b9598387c43cfa6"
+  },
+  "saved_metric_recompute": {
+    "checked": 900,
+    "max_abs_error": 2.220446049250313e-16
+  },
+  "comparisons": {
+    "best/dino_dual_minus_vae_dual/full": {
+      "AUROC": {
+        "mean": 0.05485111743922799,
+        "cluster_CI95": {
+          "low": 0.010517900276118741,
+          "high": 0.10021638496837004,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.006062443164595255,
+        "cluster_CI95": {
+          "low": -0.0709373457282071,
+          "high": 0.054221609968919865,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.04354855006567648,
+        "cluster_CI95": {
+          "low": -0.014871022271453052,
+          "high": 0.10419853574504735,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/fixed_near": {
+      "AUROC": {
+        "mean": 0.00039843523616345244,
+        "cluster_CI95": {
+          "low": -0.07801262938094985,
+          "high": 0.08438529279405817,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.09751037344398339,
+        "cluster_CI95": {
+          "low": -0.04824388318863455,
+          "high": 0.23090540213178293,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.0055325034578147525,
+        "cluster_CI95": {
+          "low": -0.11553354199056266,
+          "high": 0.10756322715612193,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.009383924928600518,
+        "cluster_CI95": {
+          "low": 0.0038657058264901143,
+          "high": 0.047886270108492356,
+          "valid_replicates": 1751
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.04982363315696636,
+        "cluster_CI95": {
+          "low": 0.049019607843137226,
+          "high": 0.05076628352490422,
+          "valid_replicates": 1751
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.13139329805996475,
+        "cluster_CI95": {
+          "low": 0.0977011494252874,
+          "high": 0.16013071895424835,
+          "valid_replicates": 1751
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.04782165085195389,
+        "cluster_CI95": {
+          "low": -0.04086435601198113,
+          "high": 0.07414765444757754,
+          "valid_replicates": 1927
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.04896285576459236,
+        "cluster_CI95": {
+          "low": -0.2456140350877193,
+          "high": 0.22769028871391075,
+          "valid_replicates": 1927
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.00578871201157749,
+        "cluster_CI95": {
+          "low": -0.1602870813397129,
+          "high": 0.11089238845144356,
+          "valid_replicates": 1927
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.060476642412738535,
+        "cluster_CI95": {
+          "low": 0.04580498866213153,
+          "high": 0.1507246376811594,
+          "valid_replicates": 1923
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.0675477239353891,
+        "cluster_CI95": {
+          "low": -0.14404761904761904,
+          "high": 0.022494887525562352,
+          "valid_replicates": 1923
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.09948604992657856,
+        "cluster_CI95": {
+          "low": 0.04880952380952382,
+          "high": 0.1881390593047035,
+          "valid_replicates": 1923
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.12272780189259763,
+        "cluster_CI95": {
+          "low": 0.07745793352802112,
+          "high": 0.28502031443207915,
+          "valid_replicates": 1941
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.011494252873563204,
+        "cluster_CI95": {
+          "low": -0.11254295532646046,
+          "high": 0.08079526226734346,
+          "valid_replicates": 1941
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.019582801191996513,
+        "cluster_CI95": {
+          "low": -0.11254295532646047,
+          "high": 0.2094017094017094,
+          "valid_replicates": 1941
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.12148857526881712,
+        "cluster_CI95": {
+          "low": 0.021726190476190493,
+          "high": 0.23330026455026456,
+          "valid_replicates": 1924
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.05540166204986152,
+        "cluster_CI95": {
+          "low": -0.20155038759689922,
+          "high": 0.052706552706552744,
+          "valid_replicates": 1924
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.016158818097876226,
+        "cluster_CI95": {
+          "low": -0.12273901808785531,
+          "high": 0.08974358974358972,
+          "valid_replicates": 1924
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.03690873850468068,
+        "cluster_CI95": {
+          "low": -0.09803921568627454,
+          "high": 0.19153069153069155,
+          "valid_replicates": 1914
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.04905063291139222,
+        "cluster_CI95": {
+          "low": -0.14900153609831027,
+          "high": 0.10158730158730157,
+          "valid_replicates": 1914
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.05590717299578063,
+        "cluster_CI95": {
+          "low": -0.07450076804915513,
+          "high": 0.27539682539682536,
+          "valid_replicates": 1914
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.03907732937195685,
+        "cluster_CI95": {
+          "low": -0.00413712876205634,
+          "high": 0.08991649156861303,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.007650843331594603,
+        "cluster_CI95": {
+          "low": -0.08398766045870748,
+          "high": 0.06395647662091901,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.07911667536080685,
+        "cluster_CI95": {
+          "low": 0.0051400308485542705,
+          "high": 0.17189532593842935,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_dual_minus_vae_dual/clipped": {
+      "AUROC": {
+        "mean": 0.07780387551379914,
+        "cluster_CI95": {
+          "low": -0.02180016784140036,
+          "high": 0.1771534261435676,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.0038591413410516973,
+        "cluster_CI95": {
+          "low": -0.10327747001475446,
+          "high": 0.07775678822092649,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.005788712011577268,
+        "cluster_CI95": {
+          "low": -0.08492758838920535,
+          "high": 0.07356702176816578,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/full": {
+      "AUROC": {
+        "mean": 0.012155071887496982,
+        "cluster_CI95": {
+          "low": -0.01012826110795366,
+          "high": 0.03472889058006755,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.0187935738102456,
+        "cluster_CI95": {
+          "low": -0.055219267603993816,
+          "high": 0.0188550810868812,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.010255633020106902,
+        "cluster_CI95": {
+          "low": -0.023228235297239476,
+          "high": 0.04078166556115586,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/fixed_near": {
+      "AUROC": {
+        "mean": 0.040495508548246906,
+        "cluster_CI95": {
+          "low": -0.028350207666729403,
+          "high": 0.11642181135464845,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.0013831258644536604,
+        "cluster_CI95": {
+          "low": -0.08101444627695316,
+          "high": 0.07644908060650855,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.013831258644536604,
+        "cluster_CI95": {
+          "low": -0.025529617963828487,
+          "high": 0.05689732614669205,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.0005213291627000904,
+        "cluster_CI95": {
+          "low": -0.06798941798941797,
+          "high": 0.041152263374485555,
+          "valid_replicates": 1751
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.060846560846560815,
+        "cluster_CI95": {
+          "low": -0.19281045751633985,
+          "high": 0.09386973180076628,
+          "valid_replicates": 1751
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.040564373897707284,
+        "cluster_CI95": {
+          "low": -0.0980392156862745,
+          "high": 0.026819923371647514,
+          "valid_replicates": 1751
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.007927762473217026,
+        "cluster_CI95": {
+          "low": -0.013381410256410228,
+          "high": 0.0297327264239029,
+          "valid_replicates": 1927
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.015436565364206456,
+        "cluster_CI95": {
+          "low": -0.07742782152230972,
+          "high": 0.12440191387559807,
+          "valid_replicates": 1927
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.0383502170767005,
+        "cluster_CI95": {
+          "low": -0.0045931758530183275,
+          "high": 0.1111111111111111,
+          "valid_replicates": 1927
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.01220605293683441,
+        "cluster_CI95": {
+          "low": 0.0054421768707483276,
+          "high": 0.035392535392535396,
+          "valid_replicates": 1923
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.044419970631424444,
+        "cluster_CI95": {
+          "low": -0.0607142857142857,
+          "high": -0.026490066225165587,
+          "valid_replicates": 1923
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.0469897209985316,
+        "cluster_CI95": {
+          "low": -0.065121412803532,
+          "high": -0.022494887525562352,
+          "valid_replicates": 1923
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.016697433850554666,
+        "cluster_CI95": {
+          "low": 0.004476703039878867,
+          "high": 0.038601899092970515,
+          "valid_replicates": 1941
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.023627075351213223,
+        "cluster_CI95": {
+          "low": -0.04991539763113365,
+          "high": 0.03675213675213677,
+          "valid_replicates": 1941
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.03150276713495115,
+        "cluster_CI95": {
+          "low": 0.006837606837606851,
+          "high": 0.05118443316412861,
+          "valid_replicates": 1941
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.05290658602150533,
+        "cluster_CI95": {
+          "low": -0.0639386189258312,
+          "high": 0.11601000625390867,
+          "valid_replicates": 1924
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.03462603878116344,
+        "cluster_CI95": {
+          "low": -0.034782608695652174,
+          "high": 0.1201550387596899,
+          "valid_replicates": 1924
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.022160664819944498,
+        "cluster_CI95": {
+          "low": -0.009971509971509973,
+          "high": 0.049095607235142114,
+          "valid_replicates": 1924
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": -0.01816569755453834,
+        "cluster_CI95": {
+          "low": -0.10450660450660448,
+          "high": 0.04852446028916616,
+          "valid_replicates": 1914
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.003428270042194148,
+        "cluster_CI95": {
+          "low": -0.08174603174603175,
+          "high": 0.03658536585365857,
+          "valid_replicates": 1914
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.01793248945147674,
+        "cluster_CI95": {
+          "low": -0.1166666666666667,
+          "high": 0.12764227642276424,
+          "valid_replicates": 1914
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.026019259083835844,
+        "cluster_CI95": {
+          "low": 0.00013607915265776926,
+          "high": 0.05257509434901709,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.023474178403755763,
+        "cluster_CI95": {
+          "low": -0.060293728231254395,
+          "high": 0.014976187614222312,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.005738132498695814,
+        "cluster_CI95": {
+          "low": -0.04316797754712289,
+          "high": 0.05362594758762919,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/clipped": {
+      "AUROC": {
+        "mean": -0.03489484787194719,
+        "cluster_CI95": {
+          "low": -0.09820765983390779,
+          "high": 0.024080354234062153,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.012301013024601959,
+        "cluster_CI95": {
+          "low": -0.0615011296585582,
+          "high": 0.03869962821713985,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.016521948866377145,
+        "cluster_CI95": {
+          "low": -0.028244992660235564,
+          "high": 0.0524901125905691,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/full": {
+      "AUROC": {
+        "mean": -0.003838707993107704,
+        "cluster_CI95": {
+          "low": -0.01860384610267654,
+          "high": 0.011150099481174664,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.021218551076083614,
+        "cluster_CI95": {
+          "low": -0.03629066622651984,
+          "high": -0.00632696693616144,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.018844094169950587,
+        "cluster_CI95": {
+          "low": -0.03375266354447975,
+          "high": -0.0053616612294885855,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/fixed_near": {
+      "AUROC": {
+        "mean": -0.014959432048681498,
+        "cluster_CI95": {
+          "low": -0.04734811459567379,
+          "high": 0.012169782520420601,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.017289073305670755,
+        "cluster_CI95": {
+          "low": -0.07232137986525924,
+          "high": 0.03174802584350318,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.02835408022130015,
+        "cluster_CI95": {
+          "low": -0.0676100896606515,
+          "high": 0.007247820312951081,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": -0.005009293258987246,
+        "cluster_CI95": {
+          "low": -0.013668430335096978,
+          "high": 0.010662177328843966,
+          "valid_replicates": 1751
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.03395061728395066,
+        "cluster_CI95": {
+          "low": -0.07434640522875818,
+          "high": 0.013409961685823738,
+          "valid_replicates": 1751
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.031305114638447984,
+        "cluster_CI95": {
+          "low": -0.05964052287581704,
+          "high": 0.0019157088122605526,
+          "valid_replicates": 1751
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.009754106723803835,
+        "cluster_CI95": {
+          "low": -0.008473118279569869,
+          "high": 0.013971092811803051,
+          "valid_replicates": 1927
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.01157742402315487,
+        "cluster_CI95": {
+          "low": -0.0533625730994152,
+          "high": 0.047049441786283876,
+          "valid_replicates": 1927
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.0033767486734200824,
+        "cluster_CI95": {
+          "low": -0.027046783625731024,
+          "high": 0.03508771929824563,
+          "valid_replicates": 1927
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.0023463039122640916,
+        "cluster_CI95": {
+          "low": -0.012811791383219973,
+          "high": 0.030888030888030864,
+          "valid_replicates": 1923
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.005873715124816492,
+        "cluster_CI95": {
+          "low": -0.013245033112582813,
+          "high": 0.00204498977505115,
+          "valid_replicates": 1923
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.009544787077826689,
+        "cluster_CI95": {
+          "low": -0.03809523809523807,
+          "high": 0.034764826175869144,
+          "valid_replicates": 1923
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": -0.006502685891998761,
+        "cluster_CI95": {
+          "low": -0.011305423070128976,
+          "high": 0.040692640692640704,
+          "valid_replicates": 1941
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.012345679012345623,
+        "cluster_CI95": {
+          "low": -0.024914089347079043,
+          "high": 0.020512820512820513,
+          "valid_replicates": 1941
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.0148999574286931,
+        "cluster_CI95": {
+          "low": -0.026495726495726474,
+          "high": -0.010152284263959385,
+          "valid_replicates": 1941
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.02582325268817187,
+        "cluster_CI95": {
+          "low": -0.0197499289570901,
+          "high": 0.0494449656035022,
+          "valid_replicates": 1924
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.04755309325946455,
+        "cluster_CI95": {
+          "low": -0.06956521739130438,
+          "high": -0.02991452991452992,
+          "valid_replicates": 1924
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.014312096029547638,
+        "cluster_CI95": {
+          "low": -0.042028985507246354,
+          "high": 0.019943019943019946,
+          "valid_replicates": 1924
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": -0.01816569755453834,
+        "cluster_CI95": {
+          "low": -0.04176379176379177,
+          "high": 0.01940978411566648,
+          "valid_replicates": 1914
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.031118143459915593,
+        "cluster_CI95": {
+          "low": -0.07142857142857147,
+          "high": 0.009984639016897057,
+          "valid_replicates": 1914
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.042457805907173074,
+        "cluster_CI95": {
+          "low": -0.08492063492063491,
+          "high": 0.004878048780487809,
+          "valid_replicates": 1914
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/unclipped": {
+      "AUROC": {
+        "mean": -0.009600836290611037,
+        "cluster_CI95": {
+          "low": -0.025561724482030992,
+          "high": 0.005270801583931318,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.022865588593288133,
+        "cluster_CI95": {
+          "low": -0.04021771771771773,
+          "high": -0.006019402785499658,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.025821596244131495,
+        "cluster_CI95": {
+          "low": -0.04097474601978657,
+          "high": -0.01019216527048951,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/clipped": {
+      "AUROC": {
+        "mean": 0.010085687566603552,
+        "cluster_CI95": {
+          "low": -0.019473073579824203,
+          "high": 0.04478164740074432,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.018933912204534442,
+        "cluster_CI95": {
+          "low": -0.04598924080662252,
+          "high": 0.006294267521270677,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.009165460684997573,
+        "cluster_CI95": {
+          "low": -0.034639664996065904,
+          "high": 0.011558699411305395,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/full": {
+      "AUROC": {
+        "mean": 0.22360264870516822,
+        "cluster_CI95": {
+          "low": 0.18936645621809603,
+          "high": 0.2528882692475039,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.2550772961503486,
+        "cluster_CI95": {
+          "low": 0.18494592288004516,
+          "high": 0.33422171761838193,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2662422956451449,
+        "cluster_CI95": {
+          "low": 0.21719795234464062,
+          "high": 0.3210970646032156,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/fixed_near": {
+      "AUROC": {
+        "mean": 0.13271515502752823,
+        "cluster_CI95": {
+          "low": 0.017997844207878123,
+          "high": 0.22622261503026386,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.15421853388658358,
+        "cluster_CI95": {
+          "low": 0.01727137081247595,
+          "high": 0.29487327188940093,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.12448132780082988,
+        "cluster_CI95": {
+          "low": -0.009809181183202897,
+          "high": 0.24573827465246195,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.19187179835894652,
+        "cluster_CI95": {
+          "low": 0.1500187055742611,
+          "high": 0.2123456790123457,
+          "valid_replicates": 1751
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.30820105820105814,
+        "cluster_CI95": {
+          "low": 0.2647058823529412,
+          "high": 0.3591954022988506,
+          "valid_replicates": 1751
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.27116402116402116,
+        "cluster_CI95": {
+          "low": 0.2679738562091503,
+          "high": 0.2749042145593869,
+          "valid_replicates": 1751
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.27033976124885206,
+        "cluster_CI95": {
+          "low": 0.14703525641025642,
+          "high": 0.39933675652545997,
+          "valid_replicates": 1927
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.22262421611191519,
+        "cluster_CI95": {
+          "low": -0.01706036745406821,
+          "high": 0.5725677830940988,
+          "valid_replicates": 1927
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.30680173661360344,
+        "cluster_CI95": {
+          "low": 0.1496062992125984,
+          "high": 0.456140350877193,
+          "valid_replicates": 1927
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.2331540651692503,
+        "cluster_CI95": {
+          "low": 0.17301587301587304,
+          "high": 0.25920205920205924,
+          "valid_replicates": 1923
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.25477239353891334,
+        "cluster_CI95": {
+          "low": 0.1175869120654397,
+          "high": 0.47976190476190483,
+          "valid_replicates": 1923
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.27386196769456683,
+        "cluster_CI95": {
+          "low": 0.18813905930470345,
+          "high": 0.39285714285714285,
+          "valid_replicates": 1923
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.20865971494619906,
+        "cluster_CI95": {
+          "low": 0.15699002283928362,
+          "high": 0.2193066559014987,
+          "valid_replicates": 1941
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.2141336739037888,
+        "cluster_CI95": {
+          "low": 0.12013536379018615,
+          "high": 0.422680412371134,
+          "valid_replicates": 1941
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.24286930608769697,
+        "cluster_CI95": {
+          "low": 0.1393162393162393,
+          "high": 0.4518900343642611,
+          "valid_replicates": 1941
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.19163306451612894,
+        "cluster_CI95": {
+          "low": 0.066468253968254,
+          "high": 0.35461309523809526,
+          "valid_replicates": 1924
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.35780240073868885,
+        "cluster_CI95": {
+          "low": 0.2592592592592593,
+          "high": 0.5,
+          "valid_replicates": 1924
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.21698984302862412,
+        "cluster_CI95": {
+          "low": -0.015669515669515688,
+          "high": 0.36434108527131787,
+          "valid_replicates": 1924
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.14649057693100742,
+        "cluster_CI95": {
+          "low": 0.08488733488733491,
+          "high": 0.24093879976232915,
+          "valid_replicates": 1914
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.2510548523206749,
+        "cluster_CI95": {
+          "low": 0.19841269841269846,
+          "high": 0.33333333333333326,
+          "valid_replicates": 1914
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.27056962025316456,
+        "cluster_CI95": {
+          "low": 0.1849206349206349,
+          "high": 0.3560975609756097,
+          "valid_replicates": 1914
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.28221279720789927,
+        "cluster_CI95": {
+          "low": 0.24024471363609556,
+          "high": 0.3227390847609796,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.2706485828551557,
+        "cluster_CI95": {
+          "low": 0.20753440554618033,
+          "high": 0.3393151551477398,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.315771170231264,
+        "cluster_CI95": {
+          "low": 0.26266624202644767,
+          "high": 0.3702053076586321,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/clipped": {
+      "AUROC": {
+        "mean": 0.038776886105130415,
+        "cluster_CI95": {
+          "low": -0.04252663499262135,
+          "high": 0.12714530609757954,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.23347805113362285,
+        "cluster_CI95": {
+          "low": 0.12921525641524864,
+          "high": 0.3607885471656289,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.19753979739507954,
+        "cluster_CI95": {
+          "low": 0.11825815970816811,
+          "high": 0.28709248188751796,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/full": {
+      "AUROC": {
+        "mean": 0.009382392751137725,
+        "cluster_CI95": {
+          "low": -0.026211749729225048,
+          "high": 0.039322815905818015,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.07931696473678895,
+        "cluster_CI95": {
+          "low": -0.13427756096085194,
+          "high": -0.028065822101148444,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.013640497120339545,
+        "cluster_CI95": {
+          "low": -0.043802135386644236,
+          "high": 0.06450322316083718,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/fixed_near": {
+      "AUROC": {
+        "mean": -0.002257799671592786,
+        "cluster_CI95": {
+          "low": -0.08116949615954368,
+          "high": 0.08422177522329409,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.052558782849239316,
+        "cluster_CI95": {
+          "low": -0.06452014122933722,
+          "high": 0.18312777533792024,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.12863070539419091,
+        "cluster_CI95": {
+          "low": 0.018415991848840796,
+          "high": 0.2401028138528138,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": -0.025522462486966657,
+        "cluster_CI95": {
+          "low": -0.041181657848324484,
+          "high": -0.02393197795496645,
+          "valid_replicates": 1751
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.11948853615520294,
+        "cluster_CI95": {
+          "low": -0.173202614379085,
+          "high": -0.056513409961685836,
+          "valid_replicates": 1751
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.042328042328042326,
+        "cluster_CI95": {
+          "low": 0.004789272030651344,
+          "high": 0.07434640522875817,
+          "valid_replicates": 1751
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.053667993061932484,
+        "cluster_CI95": {
+          "low": -0.14420196833547283,
+          "high": 0.1955128205128205,
+          "valid_replicates": 1927
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.04751567776169807,
+        "cluster_CI95": {
+          "low": -0.3181818181818182,
+          "high": 0.09649122807017545,
+          "valid_replicates": 1927
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.05643994211287984,
+        "cluster_CI95": {
+          "low": -0.1826156299840511,
+          "high": 0.20540935672514618,
+          "valid_replicates": 1927
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.03298006959822841,
+        "cluster_CI95": {
+          "low": -0.05963718820861674,
+          "high": 0.10181159420289855,
+          "valid_replicates": 1923
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.029368575624082238,
+        "cluster_CI95": {
+          "low": -0.08095238095238094,
+          "high": 0.03476482617586918,
+          "valid_replicates": 1923
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.0011013215859031478,
+        "cluster_CI95": {
+          "low": -0.1202380952380952,
+          "high": 0.18507157464212684,
+          "valid_replicates": 1923
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": -0.054940211877796075,
+        "cluster_CI95": {
+          "low": -0.18389610389610392,
+          "high": -0.006977565801095209,
+          "valid_replicates": 1941
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.06555981268624955,
+        "cluster_CI95": {
+          "low": -0.13745704467353956,
+          "high": -0.0017094017094017033,
+          "valid_replicates": 1941
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.019582801191996513,
+        "cluster_CI95": {
+          "low": -0.09793814432989689,
+          "high": 0.06923076923076925,
+          "valid_replicates": 1941
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": -0.012012768817204367,
+        "cluster_CI95": {
+          "low": -0.14479166666666668,
+          "high": 0.0818452380952381,
+          "valid_replicates": 1924
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.016158818097876226,
+        "cluster_CI95": {
+          "low": -0.1057971014492754,
+          "high": 0.03100775193798455,
+          "valid_replicates": 1924
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.09464450600184665,
+        "cluster_CI95": {
+          "low": -0.2739130434782609,
+          "high": 0.03846153846153851,
+          "valid_replicates": 1924
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.06319848241164583,
+        "cluster_CI95": {
+          "low": -0.13081798375916023,
+          "high": 0.07034492629168455,
+          "valid_replicates": 1914
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.17906118143459904,
+        "cluster_CI95": {
+          "low": -0.21351766513056836,
+          "high": -0.11507936507936511,
+          "valid_replicates": 1914
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.01318565400843874,
+        "cluster_CI95": {
+          "low": -0.0420634920634921,
+          "high": 0.04552845528455285,
+          "valid_replicates": 1914
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.014791172541153697,
+        "cluster_CI95": {
+          "low": -0.021814758082283944,
+          "high": 0.04843915645930574,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.0791166753608068,
+        "cluster_CI95": {
+          "low": -0.13238581953972067,
+          "high": -0.023993131651542723,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.01808381151104166,
+        "cluster_CI95": {
+          "low": -0.047525933717950206,
+          "high": 0.08657973061191279,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/clipped": {
+      "AUROC": {
+        "mean": 0.001756160153106756,
+        "cluster_CI95": {
+          "low": -0.07286033167566397,
+          "high": 0.06703321787401863,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.07959479015918947,
+        "cluster_CI95": {
+          "low": -0.1717864499675074,
+          "high": -0.004989500521942366,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.007477086348287698,
+        "cluster_CI95": {
+          "low": -0.07506908459652359,
+          "high": 0.07447021764604117,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/full": {
+      "AUROC": {
+        "mean": 0.011454203935838736,
+        "cluster_CI95": {
+          "low": -0.009488199238759343,
+          "high": 0.03530722434412457,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.017429524098211524,
+        "cluster_CI95": {
+          "low": -0.04951730867503002,
+          "high": 0.020374358915380017,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.003384864100232421,
+        "cluster_CI95": {
+          "low": -0.024235852316697847,
+          "high": 0.03394928909499231,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/fixed_near": {
+      "AUROC": {
+        "mean": -0.009164010431758851,
+        "cluster_CI95": {
+          "low": -0.045391982577843354,
+          "high": 0.04016974714710987,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.03872752420470271,
+        "cluster_CI95": {
+          "low": -0.11612984685565332,
+          "high": 0.04723447000178809,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.027662517289073207,
+        "cluster_CI95": {
+          "low": -0.0818331374853114,
+          "high": 0.03362031611092767,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.03603971168230646,
+        "cluster_CI95": {
+          "low": 0.010317460317460336,
+          "high": 0.059951365506921074,
+          "valid_replicates": 1751
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.024250440917107596,
+        "cluster_CI95": {
+          "low": -0.12908496732026142,
+          "high": 0.09865900383141767,
+          "valid_replicates": 1751
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.007936507936507908,
+        "cluster_CI95": {
+          "low": -0.06454248366013073,
+          "high": 0.05842911877394633,
+          "valid_replicates": 1751
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": -0.0045403530252015045,
+        "cluster_CI95": {
+          "low": -0.022355769230769245,
+          "high": 0.011627906976744207,
+          "valid_replicates": 1927
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.04245055475156778,
+        "cluster_CI95": {
+          "low": -0.11417322834645673,
+          "high": 0.007177033492822986,
+          "valid_replicates": 1927
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.04751567776169796,
+        "cluster_CI95": {
+          "low": -0.08005249343832022,
+          "high": -0.0058479532163742505,
+          "valid_replicates": 1927
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": -0.03159601391964573,
+        "cluster_CI95": {
+          "low": -0.06413043478260871,
+          "high": -0.006306306306306335,
+          "valid_replicates": 1923
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.05763582966226144,
+        "cluster_CI95": {
+          "low": -0.08609271523178812,
+          "high": -0.02249488752556239,
+          "valid_replicates": 1923
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.04038179148311316,
+        "cluster_CI95": {
+          "low": -0.0613496932515338,
+          "high": -0.025000000000000022,
+          "valid_replicates": 1923
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.05878195213624038,
+        "cluster_CI95": {
+          "low": 0.017753047164811853,
+          "high": 0.08406926406926407,
+          "valid_replicates": 1941
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.024265644955300147,
+        "cluster_CI95": {
+          "low": -0.04639175257731959,
+          "high": -0.00423011844331637,
+          "valid_replicates": 1941
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.01936994465730102,
+        "cluster_CI95": {
+          "low": -0.03006872852233679,
+          "high": 0.04145516074450084,
+          "valid_replicates": 1941
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.007342069892473213,
+        "cluster_CI95": {
+          "low": -0.03439153439153442,
+          "high": 0.11508951406649615,
+          "valid_replicates": 1924
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.016158818097876226,
+        "cluster_CI95": {
+          "low": -0.08831908831908834,
+          "high": 0.025839793281653717,
+          "valid_replicates": 1924
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.09602954755309329,
+        "cluster_CI95": {
+          "low": -0.031339031339031355,
+          "high": 0.20434782608695654,
+          "valid_replicates": 1924
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.016010969524516527,
+        "cluster_CI95": {
+          "low": 0.003956327056369983,
+          "high": 0.05317884729649432,
+          "valid_replicates": 1914
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.050632911392405,
+        "cluster_CI95": {
+          "low": -0.035714285714285664,
+          "high": 0.1804878048780488,
+          "valid_replicates": 1914
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.024525316455696222,
+        "cluster_CI95": {
+          "low": -0.031490015360983135,
+          "high": 0.1048780487804878,
+          "valid_replicates": 1914
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.004972651909582071,
+        "cluster_CI95": {
+          "low": -0.01920443287033845,
+          "high": 0.0358378592068152,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.019822639540949316,
+        "cluster_CI95": {
+          "low": -0.06186961974246501,
+          "high": 0.03680850960944209,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.00878108155103452,
+        "cluster_CI95": {
+          "low": -0.031281499556344274,
+          "high": 0.05562587360577906,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/clipped": {
+      "AUROC": {
+        "mean": 0.0345795002283551,
+        "cluster_CI95": {
+          "low": -0.014709936137304817,
+          "high": 0.0887898029556648,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.01410998552821996,
+        "cluster_CI95": {
+          "low": -0.04514883742995559,
+          "high": 0.020654850069273277,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.004100337674867394,
+        "cluster_CI95": {
+          "low": -0.031183772328186494,
+          "high": 0.01689380595135673,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/full": {
+      "AUROC": {
+        "mean": 0.02339205361673291,
+        "cluster_CI95": {
+          "low": 0.01290629129085325,
+          "high": 0.03341473127110278,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.009750429423057483,
+        "cluster_CI95": {
+          "low": -0.03463515020333207,
+          "high": 0.015146322948242636,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.012882691724765083,
+        "cluster_CI95": {
+          "low": -0.04766375743577241,
+          "high": 0.019952425490802287,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/fixed_near": {
+      "AUROC": {
+        "mean": -0.00177484787018245,
+        "cluster_CI95": {
+          "low": -0.029614194843066585,
+          "high": 0.019857886728272402,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.011756569847856224,
+        "cluster_CI95": {
+          "low": -0.07038869824796339,
+          "high": 0.05042128405146915,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.004149377593361203,
+        "cluster_CI95": {
+          "low": -0.07897831070944639,
+          "high": 0.08980201640877146,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.00951992384060929,
+        "cluster_CI95": {
+          "low": -0.02865961199294535,
+          "high": 0.06603067714178827,
+          "valid_replicates": 1751
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.043209876543209846,
+        "cluster_CI95": {
+          "low": -0.10784313725490195,
+          "high": 0.03256704980842914,
+          "valid_replicates": 1751
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.051587301587301626,
+        "cluster_CI95": {
+          "low": -0.17320261437908493,
+          "high": 0.09099616858237547,
+          "valid_replicates": 1751
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": -0.002244668911335568,
+        "cluster_CI95": {
+          "low": -0.014378501660964845,
+          "high": 0.029407051282051306,
+          "valid_replicates": 1927
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.0354558610709117,
+        "cluster_CI95": {
+          "low": -0.08464566929133856,
+          "high": -0.005582137161084522,
+          "valid_replicates": 1927
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.008924264351181876,
+        "cluster_CI95": {
+          "low": -0.06889763779527558,
+          "high": 0.06505847953216372,
+          "valid_replicates": 1927
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.04912738584836018,
+        "cluster_CI95": {
+          "low": 0.03079710144927535,
+          "high": 0.08674388674388674,
+          "valid_replicates": 1923
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.03854625550660784,
+        "cluster_CI95": {
+          "low": -0.013095238095238085,
+          "high": 0.09202453987730062,
+          "valid_replicates": 1923
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.022026431718061623,
+        "cluster_CI95": {
+          "low": -0.057142857142857155,
+          "high": 0.08384458077709611,
+          "valid_replicates": 1923
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.036588002461374725,
+        "cluster_CI95": {
+          "low": 0.020163471801845283,
+          "high": 0.06510822510822512,
+          "valid_replicates": 1941
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.007875691783737926,
+        "cluster_CI95": {
+          "low": -0.03214890016920472,
+          "high": 0.03076923076923077,
+          "valid_replicates": 1941
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.0031928480204342913,
+        "cluster_CI95": {
+          "low": -0.018900343642611655,
+          "high": 0.05299145299145299,
+          "valid_replicates": 1941
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": -0.003461021505376305,
+        "cluster_CI95": {
+          "low": -0.020667989417989457,
+          "high": 0.04333617504973003,
+          "valid_replicates": 1924
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.011080332409972304,
+        "cluster_CI95": {
+          "low": -0.10541310541310545,
+          "high": 0.09565217391304348,
+          "valid_replicates": 1924
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.03000923361034169,
+        "cluster_CI95": {
+          "low": -0.0584045584045584,
+          "high": 0.1144927536231884,
+          "valid_replicates": 1924
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.02450616520268878,
+        "cluster_CI95": {
+          "low": 0.00406020994256288,
+          "high": 0.034033613445378176,
+          "valid_replicates": 1914
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.010548523206751037,
+        "cluster_CI95": {
+          "low": -0.03840245775729647,
+          "high": 0.0341463414634147,
+          "valid_replicates": 1914
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.06355485232067504,
+        "cluster_CI95": {
+          "low": -0.09139784946236566,
+          "high": -0.016260162601626032,
+          "valid_replicates": 1914
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/unclipped": {
+      "AUROC": {
+        "mean": 0.009945303819164142,
+        "cluster_CI95": {
+          "low": -0.004462054458744638,
+          "high": 0.02787421040783511,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.005912015301686613,
+        "cluster_CI95": {
+          "low": -0.04258606407120881,
+          "high": 0.03289589814394072,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.009911319770474769,
+        "cluster_CI95": {
+          "low": -0.05296630654280017,
+          "high": 0.03652684889059093,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/clipped": {
+      "AUROC": {
+        "mean": 0.07095321980818153,
+        "cluster_CI95": {
+          "low": 0.023396404866153193,
+          "high": 0.11581740098433892,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": -0.015074770863482745,
+        "cluster_CI95": {
+          "low": -0.0394076465181424,
+          "high": 0.010888273523779506,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.01700434153400865,
+        "cluster_CI95": {
+          "low": -0.05482776924225936,
+          "high": 0.014260886172650913,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/full": {
+      "AUROC": {
+        "mean": 0.23532093325889536,
+        "cluster_CI95": {
+          "low": 0.2006043953311632,
+          "high": 0.2763157844246361,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.2374962109730222,
+        "cluster_CI95": {
+          "low": 0.17244921845313327,
+          "high": 0.306867141715399,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.25916944528645036,
+        "cluster_CI95": {
+          "low": 0.2025028516755789,
+          "high": 0.3185203214733353,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/fixed_near": {
+      "AUROC": {
+        "mean": 0.13299888921085667,
+        "cluster_CI95": {
+          "low": 0.04433527477003386,
+          "high": 0.23562313458143327,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.18118948824343006,
+        "cluster_CI95": {
+          "low": 0.059358609530186346,
+          "high": 0.29615740740740737,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.16943291839557395,
+        "cluster_CI95": {
+          "low": 0.06314036098310291,
+          "high": 0.2797868781623294,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.25787660365383724,
+        "cluster_CI95": {
+          "low": 0.22250280583613916,
+          "high": 0.27283950617283953,
+          "valid_replicates": 1751
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.3201058201058201,
+        "cluster_CI95": {
+          "low": 0.30065359477124187,
+          "high": 0.342911877394636,
+          "valid_replicates": 1751
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.33950617283950624,
+        "cluster_CI95": {
+          "low": 0.33620689655172403,
+          "high": 0.34232026143790845,
+          "valid_replicates": 1751
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.24191409039893874,
+        "cluster_CI95": {
+          "low": 0.07572115384615385,
+          "high": 0.42575952075310225,
+          "valid_replicates": 1927
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.19874577906415825,
+        "cluster_CI95": {
+          "low": -0.049868766404199495,
+          "high": 0.5039872408293461,
+          "valid_replicates": 1927
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.22575976845151957,
+        "cluster_CI95": {
+          "low": 0.03674540682414695,
+          "high": 0.47926634768740034,
+          "valid_replicates": 1927
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.24476695138669202,
+        "cluster_CI95": {
+          "low": 0.19693877551020408,
+          "high": 0.3083655083655083,
+          "valid_replicates": 1923
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.22246696035242286,
+        "cluster_CI95": {
+          "low": 0.15011037527593815,
+          "high": 0.37857142857142856,
+          "valid_replicates": 1923
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2422907488986784,
+        "cluster_CI95": {
+          "low": 0.09304703476482612,
+          "high": 0.425,
+          "valid_replicates": 1923
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.30009645927921635,
+        "cluster_CI95": {
+          "low": 0.2030559971736442,
+          "high": 0.4296103896103896,
+          "valid_replicates": 1941
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.2473392933163049,
+        "cluster_CI95": {
+          "low": 0.1794871794871795,
+          "high": 0.4278350515463918,
+          "valid_replicates": 1941
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2901234567901234,
+        "cluster_CI95": {
+          "low": 0.23519458544839256,
+          "high": 0.43298969072164945,
+          "valid_replicates": 1941
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.19904233870967747,
+        "cluster_CI95": {
+          "low": 0.15283446712018137,
+          "high": 0.32142857142857145,
+          "valid_replicates": 1924
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.278393351800554,
+        "cluster_CI95": {
+          "low": 0.19658119658119658,
+          "high": 0.3901808785529715,
+          "valid_replicates": 1924
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2857802400738689,
+        "cluster_CI95": {
+          "low": 0.188034188034188,
+          "high": 0.3753623188405797,
+          "valid_replicates": 1924
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.17194523485504554,
+        "cluster_CI95": {
+          "low": 0.1567599067599068,
+          "high": 0.29391958803723506,
+          "valid_replicates": 1914
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.20569620253164556,
+        "cluster_CI95": {
+          "low": 0.04920634920634922,
+          "high": 0.29032258064516125,
+          "valid_replicates": 1914
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.20622362869198319,
+        "cluster_CI95": {
+          "low": 0.11984126984126982,
+          "high": 0.28861788617886175,
+          "valid_replicates": 1914
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.2668247868308149,
+        "cluster_CI95": {
+          "low": 0.22279323933783926,
+          "high": 0.3187410415475455,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.2370022604764389,
+        "cluster_CI95": {
+          "low": 0.1753167849130177,
+          "high": 0.3014891113214312,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2735176491045035,
+        "cluster_CI95": {
+          "low": 0.22473005553507164,
+          "high": 0.3301394443004292,
+          "valid_replicates": 2000
+        }
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/clipped": {
+      "AUROC": {
+        "mean": 0.1443531023683695,
+        "cluster_CI95": {
+          "low": 0.029352895952022846,
+          "high": 0.27249098491099,
+          "valid_replicates": 2000
+        }
+      },
+      "mixed_accuracy": {
+        "mean": 0.23818137964302943,
+        "cluster_CI95": {
+          "low": 0.1530596053617428,
+          "high": 0.33284002179722605,
+          "valid_replicates": 2000
+        }
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.23926676314520012,
+        "cluster_CI95": {
+          "low": 0.1520369124880007,
+          "high": 0.3201939794144921,
+          "valid_replicates": 2000
+        }
+      }
+    }
+  },
+  "storage": {
+    "new_bytes": 5851746747,
+    "new_GiB": 5.449863846413791,
+    "free_bytes": 13517783715840,
+    "target_12_GiB_met": true,
+    "minimum_30_GiB_met": true
+  },
+  "source_commit": "6dab2359ac80957adc86535abe48e9f2867f3620",
+  "protocol_sha256": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+  "report_sha256": "9803437e7ce1120226bf54110dc0b57dc1cb5808a312298cc73a2ffffda5b5f2",
+  "evaluation_sha256": "0335463db6866b63a5cb452e977107006648702e4daa8619e517471f144b6bf9",
+  "formal_test_opened": false,
+  "interpretation": {
+    "reliable_local_full": false,
+    "reliable_local_near": false,
+    "real_future_positive_CI": true
+  },
+  "files": {
+    "schedule_195.npz": "f5320cea4bafc2666cd611ef5f43ed9abe5b8dfe41b74d458b3433bab0d95a10",
+    "schedule_197.npz": "4a2fbd36f1b41883c46fdc242fd7605f2d27c1c6799360d2c191f5f756c05091",
+    "schedule_196.npz": "fe1ad82a01d2bc38509429b8ed083d84e12479383c4dab24cf980e9edd4d16b4",
+    "assets/dinov2/conda.yaml": "4806691bed328df4460ba60b4f2be549529a414bd9137867a7c1cc600b218f21",
+    "assets/dinov2/setup.py": "8ec72d3be027aee099a7b7b1c36c874be6d7ade4dd9eb69baff3975b586820ae",
+    "assets/dinov2/hubconf.py": "c1f5090e78ff940b72c076d2bf9c0310d1707c946b3d10e2d6f2b0bdf56a6f64",
+    "assets/dinov2/conda-extras.yaml": "14b710eedcad4c36d480cf8852bf8862d77aed8038de21dec538704953205394",
+    "assets/dinov2/dinov2/__init__.py": "0d2b87b7e71c7f7279ccc4b4f8b541d26071425284a0ea01a5a435fac4511cfe",
+    "assets/dinov2/dinov2/thirdparty/CLIP/clip/simple_tokenizer.py": "47b4a3678fed8a7a8b9ca614e7728c33c6ccda5aea3bd2acebf24c081cb25b64",
+    "assets/dinov2/dinov2/run/__init__.py": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f",
+    "assets/dinov2/dinov2/run/submit.py": "64597db2041e9c16a7640eeac00a299cb2761329af980f33f26a6dd025ffb541",
+    "assets/dinov2/dinov2/run/train/train.py": "b469e29aaa460e509d52f19c787aad50963265d242200cad5f9ee3ce85938ba5",
+    "assets/dinov2/dinov2/run/eval/linear.py": "f89eb0a2eccdd2f35e27f7a5ca91ded95e4a5699f57e8e568c58547625f87ac5",
+    "assets/dinov2/dinov2/run/eval/knn.py": "21d1ed25bc9206b412e2d17bac150549f69929f5d0c924b7400a72d1bd295c31",
+    "assets/dinov2/dinov2/run/eval/log_regression.py": "b4c4ddd086408c681b8b5642a26858b6c9e1a798c483a5283a983f2cd2b44c46",
+    "assets/dinov2/dinov2/run/eval/cell_dino/linear.py": "efb20708485a41bacd8db2a6a274988fac3e1e7cfec5290050293a8b587e7601",
+    "assets/dinov2/dinov2/run/eval/cell_dino/knn.py": "944113cdf344910011150a52e7874dce69640e0afb8e438a4c7e582349bbe1ff",
+    "assets/dinov2/dinov2/models/__init__.py": "b93329ce676f3eb0c9a7790d1b3b2b114a0855ea8dc76e32e262d1a7dc6c55ae",
+    "assets/dinov2/dinov2/models/vision_transformer.py": "7799a260f2d7d0fe197331d08502fb8c542f9b7424723650f6a39b64fa2639ea",
+    "assets/dinov2/dinov2/train/__init__.py": "64dde70804b782a876524b529b00b9775559314a88d738cf4aee914bd4dbb9c4",
+    "assets/dinov2/dinov2/train/ssl_meta_arch.py": "a97cdcc721e9312f5e088f78257dbbeb98cb3af40e3e3b975aefbd6bfd1996c4",
+    "assets/dinov2/dinov2/train/train.py": "04c4829d6cb428df546536cba4b2a313fae38bac084abf82758bf69483b03e89",
+    "assets/dinov2/dinov2/hub/utils.py": "579613e3d7b82c2a387eddc215ad9f076b8740f9618229628395fe5755dbd131",
+    "assets/dinov2/dinov2/hub/classifiers.py": "e2dcf8c2aaec1c695bb20dae8f808811e28f27032338f3450f2ac17e309e0e1d",
+    "assets/dinov2/dinov2/hub/__init__.py": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f",
+    "assets/dinov2/dinov2/hub/dinotxt.py": "9124df0f7f8f21995f33a86a4e6545c11e25591f7bafcbe96a299ae6bd070677",
+    "assets/dinov2/dinov2/hub/backbones.py": "871fca671b12a9ff02e810654baf509e97ccf461bf8196ce5ddeefff2fd87d3e",
+    "assets/dinov2/dinov2/hub/depthers.py": "098e10859c1e8188d5245318911025eef1c5f37331d01e6014167027b25cd5b7",
+    "assets/dinov2/dinov2/hub/xray_dino/backbones.py": "23c4513ac900815772d6076d2dd8c6e8564cd85ec11873c8ebe62e5de0647d03",
+    "assets/dinov2/dinov2/hub/depth/encoder_decoder.py": "1baf6f59269fb99faf274900f12910a22e038a3bb6d81c6fc712c0c482041a57",
+    "assets/dinov2/dinov2/hub/depth/__init__.py": "de8f3fbecabae6552ebb8f3d7dee27987b1dbc11e94143c95137c438e86a9123",
+    "assets/dinov2/dinov2/hub/depth/decode_heads.py": "04eb9639a4441409b80651c3d019a6e850c32b7e709236ceb6dbbaeb9fa17713",
+    "assets/dinov2/dinov2/hub/depth/ops.py": "85d58e303eff9a0a306d97101c8b35c24196bfe55e8da019df1e4817411a4dc7",
+    "assets/dinov2/dinov2/hub/text/vision_tower.py": "2496418c885c01ba7b7b9172d72906911ad950211c08a6e085ef2ee574405ebb",
+    "assets/dinov2/dinov2/hub/text/dinotxt_model.py": "7ef7bfceaacfd1566a3984038a691edeaf9b9f42910583e5de62a00e3cf852d0",
+    "assets/dinov2/dinov2/hub/text/text_tower.py": "fa591e45ad0e7400290e716ff0ddca102fd646edc2da448807c1006a5b94744f",
+    "assets/dinov2/dinov2/hub/text/text_transformer.py": "7138271bc95251d33a172cead1392434b9f8f7b1401fe1e0b4c37e64ff2bf354",
+    "assets/dinov2/dinov2/hub/text/tokenizer.py": "85078188841107932343123f29104288615b41ca4e5d1eb2d8623e02a8ac749a",
+    "assets/dinov2/dinov2/hub/text/dinov2_wrapper.py": "834423f869038ce7c2b1794564018e0d3ca8194faa6d4c17f0d208b1625d0c64",
+    "assets/dinov2/dinov2/hub/cell_dino/backbones.py": "5e2be2a84f04bab20050f8e9c6e14870d5a2d3e7894631dd8747e00f3b5299d2",
+    "assets/dinov2/dinov2/fsdp/__init__.py": "672fc23d385c86530e439c42f8c73abb585a5bb96ce87c6ad5e8fb004e631efa",
+    "assets/dinov2/dinov2/loss/koleo_loss.py": "ddccd75b7985d5e584f0fe6f3fb1ac474b9cbd9a6fd6fb6c6ae471ca479085d1",
+    "assets/dinov2/dinov2/loss/__init__.py": "e5ae2143dd98108f81d26c276e2048fa339cde5f5fe369e2d6797acea09912bf",
+    "assets/dinov2/dinov2/loss/dino_clstoken_loss.py": "49f0b2b75c2feba83b3fc9dfb40ef5eb4e3db350ab1e12a63d75d3060a88f7df",
+    "assets/dinov2/dinov2/loss/ibot_patch_loss.py": "19c0ffc85c8af01657ad2e6cffc2d4d311415b10807f63c2d6341195c7a62ddb",
+    "assets/dinov2/dinov2/utils/checkpoint.py": "36335648d4574417c41e0fe82ddb8cc23653bbbc251b580541167b73a83b8eff",
+    "assets/dinov2/dinov2/utils/utils.py": "4e1419e8dd4a24d48689357ca48d304d1f895fa49f5dbf42d400ac941216e9f7",
+    "assets/dinov2/dinov2/utils/cluster.py": "be49f48f01edbc7d209941e1078be309bef7d06631da851cafcfdec7112d269f",
+    "assets/dinov2/dinov2/utils/__init__.py": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f",
+    "assets/dinov2/dinov2/utils/dtype.py": "610251537bcf55de8961a17dd625560eae5cfa5082e9382bbd9ded86db92e1c6",
+    "assets/dinov2/dinov2/utils/param_groups.py": "ec1daae9eb7c50492091504f97087e3179d46a080d7b7f131967c07cb15cf6d4",
+    "assets/dinov2/dinov2/utils/config.py": "588574a78951ccfe7ffaad9ef7cab53d37e837e3ae98cfc1b6a976189073d87c",
+    "assets/dinov2/dinov2/distributed/__init__.py": "b6aaa4151999c88a4ff031e786dc66bb2ecbc8b5421ffe72169c9c305c1414e5",
+    "assets/dinov2/dinov2/logging/helpers.py": "5c2ee4b35f6c160836c7f5e7f3db1246662499ecc6ec8e53d06f14fef71504ae",
+    "assets/dinov2/dinov2/logging/__init__.py": "fff00c7e5d5381b55d8f820ba3a1f8f0902af15dacb3159fe5c6e3b542771c40",
+    "assets/dinov2/dinov2/data/masking.py": "4fcbc5aa4cfa069a32200b3eb39f86e09de3ac476afa7a12a2fbdfb160a892c3",
+    "assets/dinov2/dinov2/data/accumulators.py": "f7b8677699afbaaef17bb42573db0d45e1bc9a5e6f7da16573672a35f1f9a06f",
+    "assets/dinov2/dinov2/data/transforms.py": "725823be317c6a549810740c6566a2a448ba1eba85eea87769c10b986dda2e5b",
+    "assets/dinov2/dinov2/data/adapters.py": "1d24004ce6ead1e35408f590867d0b1c09a4a3a65278771f574f1a3ba0d7ccba",
+    "assets/dinov2/dinov2/data/__init__.py": "a3d422bc188029270a69b231306eed8482093c0317b0ba406867a115f2e67f01",
+    "assets/dinov2/dinov2/data/samplers.py": "5f19029f6da99de6c81ec5e8d313d85739c66020cf8447b5b35e7f80c9071ebb",
+    "assets/dinov2/dinov2/data/augmentations.py": "10e949f266c7cffa57ffc8c5cf9dc094a8e701cdc74f1a3fefd2e02f78f8cdf7",
+    "assets/dinov2/dinov2/data/collate.py": "0d2bb0060094b8c86838ad5af2572a9ff0e66c73660b61be70d60f64b9508570",
+    "assets/dinov2/dinov2/data/loaders.py": "1f6c2f709f880c8b94717fc3ee2531f18e034ff98986c0a7e90096dc42b82b6e",
+    "assets/dinov2/dinov2/data/datasets/extended.py": "4f042450ff939a13d284df30a859a16f8c13ac8e3ece48e3437b8bca473980f0",
+    "assets/dinov2/dinov2/data/datasets/__init__.py": "00057731a94738bf3fdbc15af2bcc64f8c21e954e7ff79c0e48dae38b79202f2",
+    "assets/dinov2/dinov2/data/datasets/image_net.py": "748a6d9f39b1ca9e94a2bdd61a78c40d1655508fcfae40057057fe8c74bb611b",
+    "assets/dinov2/dinov2/data/datasets/image_net_22k.py": "e94c0bffc3f1aa78d770c871ecb72fbbf66a5dfcd0703f8319b263708698e351",
+    "assets/dinov2/dinov2/data/datasets/decoders.py": "a43ca26d46b973943ff17c5e6d0d4115cd07e01851e4fc9d46e4b13738da17f8",
+    "assets/dinov2/dinov2/data/datasets/cell_dino/chammi_wtc.py": "e90ddea42e9273495f294ef584c467667bb8002758707cb154da55d37a24dc37",
+    "assets/dinov2/dinov2/data/datasets/cell_dino/chammi_hpa.py": "dc40cfc28ae02d2275b896189520c85c0c5d8aa9ad1d06f0ed3cd4a760ef488a",
+    "assets/dinov2/dinov2/data/datasets/cell_dino/hpaone.py": "16b080fd09d61c8241409d0e444d0b23464f7590f11df612e45efd354526ffe2",
+    "assets/dinov2/dinov2/data/datasets/cell_dino/hpafov.py": "065108a515651ef21411e6951fa64197646e2887c8b772185673d3df65c4a779",
+    "assets/dinov2/dinov2/data/datasets/cell_dino/chammi_cp.py": "bd35d07dec62ab3b5f99c78d97cdfa3fad8a617db5b844e81ded17142ef90361",
+    "assets/dinov2/dinov2/data/cell_dino/transforms.py": "18f435ff0a346d972a95c66d8b20bb1fee2fa275740e0fcc99253d982f5e3cd8",
+    "assets/dinov2/dinov2/data/cell_dino/augmentations.py": "b87c8283f717945c8429f220a769aeb0278604a38ded1c75b8adadfa1d2f3ddf",
+    "assets/dinov2/dinov2/layers/swiglu_ffn.py": "e46d2948fb97e497cf991ff82ce30cb59b59fdf2e12a19568417113716b4f119",
+    "assets/dinov2/dinov2/layers/patch_embed.py": "40da6add3d811198ea3e17cb99cdd4e5cda59e369efbbe3d18d89308618cf142",
+    "assets/dinov2/dinov2/layers/mlp.py": "255825c73b60a916dd00eb1e38aacbcdbf316e40d6a005efb46e245b7edb43aa",
+    "assets/dinov2/dinov2/layers/layer_scale.py": "dadd5aafe178f1bf72a205a02a6645c7e635cacbad585d4a7369c200c6e89135",
+    "assets/dinov2/dinov2/layers/__init__.py": "1b55deed39d5ab0b589bef421bbfe06f24a10cd590a0f8403234c9ee4e34109d",
+    "assets/dinov2/dinov2/layers/block.py": "60c0ac7dfa4474be313fabfa5a23d82faf6f0cecd4e720a88be35de9788cb636",
+    "assets/dinov2/dinov2/layers/attention.py": "79c7be7a452b3aad96698ec38d5d5150b9f4d8ac084fa93324510dc9f624775d",
+    "assets/dinov2/dinov2/layers/dino_head.py": "9fdb1fa61c0609dc0876f711f9d0d828c33bf9fd972aab3d9c968d44e16b98d1",
+    "assets/dinov2/dinov2/layers/drop_path.py": "b9f8236e86054b9d9a71275efcad2a9ecaa1f86b529d4b8d6109ddb5e806f67a",
+    "assets/dinov2/dinov2/configs/ssl_default_config.yaml": "96c66043a1113bee3de8e59fa4bde6a7bd4c117c740056c65c6d29a4c709c30f",
+    "assets/dinov2/dinov2/configs/__init__.py": "be6503fea5e43bf81c504247a35f731f12541e567b18607152eff102137f8dc0",
+    "assets/dinov2/dinov2/configs/train/vitg14.yaml": "55dc02f08ecc75e6b92da3b60f90cd7ebcb43f37ee5bfd8bb009c7d05eeff213",
+    "assets/dinov2/dinov2/configs/train/vitl16_short.yaml": "ad77b37189f2def02b1aba4b75c23dfce57c612394830689de69d10b58891e8f",
+    "assets/dinov2/dinov2/configs/train/vitl14.yaml": "825c11b9a9bfbfe327b0adcd21838e7a1aafa621e3a0b9e4e4787fe260b0378b",
+    "assets/dinov2/dinov2/configs/train/cell_dino/vitl16_hpaone.yaml": "b5d333b1c0f4a6d7e443c3999b2dff63ef28bcfc22de3afb00fec889e86e6e94",
+    "assets/dinov2/dinov2/configs/train/cell_dino/vitl16_hpafov.yaml": "6d1afbfda85f5a94b433a0197f015ce0417ac15891373bdfb5040881a9005c3a",
+    "assets/dinov2/dinov2/configs/train/cell_dino/vitl16_boc_hpafov.yaml": "ff5b224d4fff05b4138ff2e6c4546adade2a02a8d096e51bc4a7cdd5156f1a93",
+    "assets/dinov2/dinov2/configs/eval/vitb14_pretrain.yaml": "03d40aabe4f9bc261a9a78c1e25970943c9675a7fe76eeb2c6068a6f98d6ac2e",
+    "assets/dinov2/dinov2/configs/eval/vitg14_pretrain.yaml": "9723c21852aa1ccf6eb822636f39221bc803e666f325a6837271a99ef1dbf95c",
+    "assets/dinov2/dinov2/configs/eval/vitl14_pretrain.yaml": "3ac4306146a1ecdd172cc40a957129cfbbc39e4151f189dfaab2ece539b7d46f",
+    "assets/dinov2/dinov2/configs/eval/vitg14_reg4_pretrain.yaml": "3da0e06003ee5d6320d66ab9d3a189cd3f088e726ab751d544838e967b767742",
+    "assets/dinov2/dinov2/configs/eval/vitb14_reg4_pretrain.yaml": "682d34d1c90c1533e32dc5afa26cc51541d6e4308d4a11b793c6e702e5823c7e",
+    "assets/dinov2/dinov2/configs/eval/vits14_reg4_pretrain.yaml": "91e1df34dc74d7ead96be9b0d0087fea0e9b5d687782964e192e8fa44919254c",
+    "assets/dinov2/dinov2/configs/eval/vits14_pretrain.yaml": "d9479987edb86fc9c65091133a377a9b06d90603a7649f4d89fd355f50be351f",
+    "assets/dinov2/dinov2/configs/eval/vitl14_reg4_pretrain.yaml": "b9fedf1dc4b0d1c3a16cf74cafd7962fd8960d5944de7077291e862555861c60",
+    "assets/dinov2/dinov2/configs/eval/cell_dino/vitl16_channel_adaptive_pretrain.yaml": "6afb61e965344ea240675bd38517c36a64022670dd52bfea7c0fd193ee17bef3",
+    "assets/dinov2/dinov2/configs/eval/cell_dino/vitl16_pretrain.yaml": "69328d10d124e7ca785d34d92eb252196543b5c033b7eff77b3e77e9490c2ad4",
+    "assets/dinov2/dinov2/eval/utils.py": "3eb42fa16c97b21c8e69c229e71388b2db04923097912e42c29676c82f03ed44",
+    "assets/dinov2/dinov2/eval/metrics.py": "2f436b2a67949955bddce0b6b58d73fe338ba362a3de4834290593f7a134e9aa",
+    "assets/dinov2/dinov2/eval/setup.py": "629eea62ca20ad2694b4979a91fb85e644cda429049580360a3a86be4bbe477c",
+    "assets/dinov2/dinov2/eval/linear.py": "cd6cb057561ab180557711b20d2f5f4916393a848375b0cefae11ff61d339865",
+    "assets/dinov2/dinov2/eval/knn.py": "5f59977c5d697579d64b1acb19244d819c54a253cdcf1b023b818418bdf841e1",
+    "assets/dinov2/dinov2/eval/__init__.py": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f",
+    "assets/dinov2/dinov2/eval/log_regression.py": "273648c0937183af4b2f516b8009e7ef4ffda91b599e8512422e2c3b51829615",
+    "assets/dinov2/dinov2/eval/depth/__init__.py": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f",
+    "assets/dinov2/dinov2/eval/depth/ops/__init__.py": "1640dd76d0d09a1db46df8a1c767ff04d2a0d6004d9c9b6134d80a0f53f6c4e7",
+    "assets/dinov2/dinov2/eval/depth/ops/wrappers.py": "85d58e303eff9a0a306d97101c8b35c24196bfe55e8da019df1e4817411a4dc7",
+    "assets/dinov2/dinov2/eval/depth/models/__init__.py": "6d2d9aa7396eafa2c3d04d5609b39c068b210a5ca8368d2f7cd47f5fc3e7d152",
+    "assets/dinov2/dinov2/eval/depth/models/builder.py": "0b1dcd672ba5a6b5acec2fa70cfea70ee280aba264a3236e7c1139976b2d02dc",
+    "assets/dinov2/dinov2/eval/depth/models/decode_heads/decode_head.py": "4d163967518b4ef251dbd400792a295033983a7c3eb9ce2b362df32f1bc57046",
+    "assets/dinov2/dinov2/eval/depth/models/decode_heads/__init__.py": "38268a3d08272273b7a1cf03b88b1eff6604cbef519637476e9652dcef4f43bc",
+    "assets/dinov2/dinov2/eval/depth/models/decode_heads/linear_head.py": "bf6c448f2635a5db0eb0423bf7854899c1e36f0e0897107c14dfb2bf064d0160",
+    "assets/dinov2/dinov2/eval/depth/models/decode_heads/dpt_head.py": "4de04fd7fd8681d0bb5977f250be89d76314f97d626f717d1d09eeff14e059f7",
+    "assets/dinov2/dinov2/eval/depth/models/losses/gradientloss.py": "61d625dd618ca3fb2443d1e831949f1e79c2bc4081d72355ff932a41c8b47f89",
+    "assets/dinov2/dinov2/eval/depth/models/losses/__init__.py": "5dacc4c02607b64ee63906bbda9de9158d59d50fc2d1e4cf360455f6f749bee0",
+    "assets/dinov2/dinov2/eval/depth/models/losses/sigloss.py": "97ff67edf57ebfd6570be45859545580171cfbca489803429005529ccc0e4135",
+    "assets/dinov2/dinov2/eval/depth/models/backbones/__init__.py": "e6e25365ad291aad30d8bce4c9f9b906580f204c141d62be4bcc3699e563d901",
+    "assets/dinov2/dinov2/eval/depth/models/backbones/vision_transformer.py": "9aa72220970247ccb8399e5a95d82721679c479e0f0c0096c4ef0bdff4fe6735",
+    "assets/dinov2/dinov2/eval/depth/models/depther/encoder_decoder.py": "96d0d2ff321707888191b52ee9180ef6f38d6b7212f5d604891c764b4b46d248",
+    "assets/dinov2/dinov2/eval/depth/models/depther/__init__.py": "a00bcccdea87b79d23b0085ad3db9728169103c236749dfda09184dc0fefa8aa",
+    "assets/dinov2/dinov2/eval/depth/models/depther/base.py": "59233aeb2bdf0266937213d5d1f12628835bc5a204f11a7b6982838f61adf28f",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/__init__.py": "7fb45f0041dd007542578ecf31414a883a9e028a591f9570eec0d25afd928e9d",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/ops/modules/__init__.py": "2b1c15f2a30741376faebf09ac22e3fdf672b768c1717a3b7bbffaa844c0f111",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/ops/modules/ms_deform_attn.py": "ef8d800b0e3139b6ec2dbe22de3a39da653dcc88129bc246239fc47abf6524ec",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/__init__.py": "2c8e40b6362d507e4d1ad18700feb53897ec7403e32033065d7927dae6ccf818",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/builder.py": "e96e68e45a5139d16e3238c7f5690d72d4e7838c9fe9fc85273215a3b7a0115f",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/decode_heads/__init__.py": "8bea632762d84b954373d0fb2e35a224786eb4692f2bf6acf4b61b0c5fc89c06",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/decode_heads/mask2former_head.py": "c7b5d0d307da7737ac087b368de5d8160053d2e7fb9c705e805e7930ad9446ad",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/losses/cross_entropy_loss.py": "b5cf193e70a20c9a0936222dab0546918940b9dee714cac2c4836197ed6bf940",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/losses/match_costs.py": "4cccb76ea151a0c38581f73d4da727ecb1d95a4b92ac294680adb588e6534046",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/losses/dice_loss.py": "d6dc52a33494d569b98dc165f176c1444060d2f6bd8c8f458aabcea72d2edeee",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/losses/__init__.py": "ca75161c95771d281968c329697642f7f84e0deaa6ec780262f4fe2c4a33fd4c",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/segmentors/__init__.py": "02bc4c748360de2f9b4fe61b112fbd49cfcd943265f0c6f78afc2802b0d11a96",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/segmentors/encoder_decoder_mask2former.py": "06fdad9b0f24a0a3af4e4213bc1beb288fca7ad9010b24b3284103f2b9ea4e04",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/backbones/vit_adapter.py": "cb89b1d4943049c0ee3e3993738fb56806239221dce72345ea054fc7fa8785b0",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/backbones/adapter_modules.py": "e103c8bdff5c3427a59a0bf84dc70677d5fef5ac9d43445815da16537944ccbe",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/backbones/__init__.py": "f35535dbddb96f998a9bd1a7734cbc02abb652c18a5c6df7a47e7548ac33440c",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/backbones/vit.py": "7ad30e14310c5bee54743459f128b076195554760eefd60e1593fbfde2234021",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/backbones/drop_path.py": "068b166f953c0939f5479ef1735736116d91bc9942990472b60d104d95f9c83a",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/plugins/__init__.py": "80ed4eab0a7f3c8a03c96a328a94cd972fb804cff30ccfc68e87b066ffb08fb5",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/plugins/msdeformattn_pixel_decoder.py": "66fc2f5a58638747576492250ce43e076bb119fe54a5e82569f4e6bd88a5a95b",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/utils/transformer.py": "6bc659898dd0d4e75bbb941bb1720f696eb840667cda52fbac46feab1eac20ab",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/utils/point_sample.py": "e4f2dc0a1a4d5db984a590a85a0fb4ef224cfbfa013c1a212ee9cbcb8b49a9ae",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/utils/assigner.py": "47d015ce3a022c720fa5c8d37260c1bd39b19f77808b51dae25a0a9c7fdd70f3",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/utils/__init__.py": "091931518ac32103e9ef30be7a7b57839c1970bb4a8658f5bce0643735c73bb2",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/models/utils/positional_encoding.py": "3b07f2b2127f03048dcd10266e3d14818334becb56970a8cfe9ac680ec0b8753",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/__init__.py": "99e3920edbb8635012e51b583c4264556f540f098a80dee90534a454c34b4c68",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/utils/misc.py": "97409a32ac290d34da2bb7d28a3f6ecbc975537a3aa76060fd16ab5924de400f",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/utils/dist_utils.py": "a3747a307397dbc10c09838d44fa90438f758977254ed305647ce96bd16bd045",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/utils/__init__.py": "17ecc2ee748e92194c272e63a0db74dae0bb2ef921cecedc9cffe5c23b86dea9",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/box/__init__.py": "7b0b68761110103819b5e8ef0733327021bcca5ac78168e8f27a5a721b1bfa43",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/box/builder.py": "93ad53a18707547dc53c28c52ae616da19e43064d7e4f30240d08ea50dfb955f",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/box/samplers/mask_pseudo_sampler.py": "3ac44707526239d782a1653ad641d447ecb1003eea399e0a718790a92a476305",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/box/samplers/base_sampler.py": "91fd7bc656e0519b6f732a55a0f00457ba339bd98c6d3393d7ba35280442a1ed",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/box/samplers/__init__.py": "b3383233672410d9f13fdfb9dc47ae4543a98c45ee2361a0cc825afc5dd00e32",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/box/samplers/mask_sampling_result.py": "527d952b5001c86ca285a3f7895d804d12dd47b9d3c07535b6494a8b35e21d39",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/box/samplers/sampling_result.py": "c4b34191ab9589a098b0e46116ca9a53eedeae3adda515b8078f635096b1d492",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/anchor/point_generator.py": "23ff9cf80fef4472cf8a361d2df8f211fab4092925d6bb9cce18bb68a60cd6f0",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/anchor/__init__.py": "cd269c97e28579d99706f3f31241173b22210429249742005b8a00bc8528d366",
+    "assets/dinov2/dinov2/eval/segmentation_m2f/core/anchor/builder.py": "fa8456a4f2941fb3b6bc88d210c6ce43298d0b081d00af9ac0ea9050edf6d16e",
+    "assets/dinov2/dinov2/eval/cell_dino/utils.py": "4117190b6b216f0ad48b2dab91cea55a09a861d27cb8d8993677274b01a76fd6",
+    "assets/dinov2/dinov2/eval/cell_dino/linear.py": "0f103e6a5578138c614a445fc36c8555a74751cc5b6a90218fe0a417baf43df8",
+    "assets/dinov2/dinov2/eval/cell_dino/knn.py": "1360aaaf72fa561315e269e1c714d431aa6e5aa0ec64abe4d1c26be14b4c1750",
+    "assets/dinov2/dinov2/eval/segmentation/__init__.py": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f",
+    "assets/dinov2/dinov2/eval/segmentation/hooks/optimizer.py": "1c116c35dfad8fa9abdfa5738c7e621e75c9277304fd009f48c2592571204ab1",
+    "assets/dinov2/dinov2/eval/segmentation/hooks/__init__.py": "590638a03129a24077f4dff2477b3d9326e234f23590d5c5715c37dff26b5638",
+    "assets/dinov2/dinov2/eval/segmentation/models/__init__.py": "8d3601782bc10c5477243d1d6760c94e78a8ef8e7028476c70ee4781a693fd36",
+    "assets/dinov2/dinov2/eval/segmentation/models/decode_heads/__init__.py": "f440e7a342f485db7c5766359f5b747f0ed810172e89521b218e50057a94c5e4",
+    "assets/dinov2/dinov2/eval/segmentation/models/decode_heads/linear_head.py": "14500d7aa301797f77774348bd6912ee2ee3e68909c9f511a2730ff340349340",
+    "assets/dinov2/dinov2/eval/segmentation/models/backbones/__init__.py": "e6e25365ad291aad30d8bce4c9f9b906580f204c141d62be4bcc3699e563d901",
+    "assets/dinov2/dinov2/eval/segmentation/models/backbones/vision_transformer.py": "ed687476a2381bc708c6035b5f77e7b2560baaee36313c55f5e26aa5253adbb7",
+    "assets/dinov2/dinov2/eval/segmentation/utils/__init__.py": "2932e94a2d67be87b717c49468214c1127be7864aedf37f5891d26be7bc1437f",
+    "assets/dinov2/dinov2/eval/segmentation/utils/colormaps.py": "5c421de6f63e74b098fa9bd75f5410d816336bb3bcee0194e483682766aa4036",
+    "assets/dinov2/.github/workflows/lint.yaml": "843ad6a49b4b9d5c852ac97c2261038424bc14dc3ccee1f5cdbdc4f79a4fbbaf",
+    "runs/dino_current_local/195/best.pt": "987dda2fbefd11289b146c6ef376b3226b8046de7ec39717b47cce4281ffdf26",
+    "runs/dino_current_local/195/latest.pt": "d203995c1fe082692ca6433a79a7a7ffa1751ec5294566dce1aed278517fbd91",
+    "runs/dino_current_local/197/best.pt": "8dd0058cd01423a2e242c9f2e1dcf51766f69ec41057b78ca0b5b14e8c993787",
+    "runs/dino_current_local/197/latest.pt": "91843c4a3f04845e6dea300c6f962edb410973ab125410b4be5cb7df32ab724b",
+    "runs/dino_current_local/196/best.pt": "fea214376906a25e990ac589ee1fe0e680205d3419e6d1021364a2424fd9831a",
+    "runs/dino_current_local/196/latest.pt": "e8a0f7bd8b3aa735886f615a4f1322d20634555c0490ce4ebd10d6992bb7b813",
+    "runs/dino_real_dual/195/best.pt": "4f22f68e0b579bb2a4decc5f364eb1b76b95979b2058d98be8ef411da172ec2e",
+    "runs/dino_real_dual/195/latest.pt": "39014765d2422c584742714cda93f6e7b7b4186f4c389912a4a54e41902833dd",
+    "runs/dino_real_dual/197/best.pt": "23741a70665b1c42a3d8e6482265f20387235706b76b2c9d04a5ff8e470df59f",
+    "runs/dino_real_dual/197/latest.pt": "9a940ede316a501fa10ea865773b8ebe375e60e416bfcbb559381aee3aea5aeb",
+    "runs/dino_real_dual/196/best.pt": "f885b7b512a8b10d27079973f0dbdef891d6ccb8e219fa631fa4c42fc78a9642",
+    "runs/dino_real_dual/196/latest.pt": "978644a58aab7bb86873d45ee5b8efb5a9ab0d64c4643c50cd64e51b3ca86b66",
+    "runs/dino_dual/195/best.pt": "6b51bc4c8aee0d6a484eb66c3e22da03e95d698e62339c79754b81cfe0715a8f",
+    "runs/dino_dual/195/latest.pt": "3bba1755c2c2d9f9a28c7bfff7c0ab8a29454d3354d6543082660fab8132dcf6",
+    "runs/dino_dual/197/best.pt": "733402440b1a4682c8e04eae92feb1c5a1f6eac1dd0f91c31624056979d30712",
+    "runs/dino_dual/197/latest.pt": "c88a57117aa9300645aa35828188251f05811584f52940bc1e397680bc80357d",
+    "runs/dino_dual/196/best.pt": "d4906e5fc45fa99bcb5e73109d0526cdc66e9b56cb6555915aaf7c580477f04a",
+    "runs/dino_dual/196/latest.pt": "787f9588942a6fedcb85def4b7e3e457db1193535bd09c2baaab033da1ecf11d",
+    "runs/vae_dual/195/best.pt": "c1fb32e46895002a6a751cbb9445b7dbc0fca7ee28c965ebeb64107fe3186ec4",
+    "runs/vae_dual/195/latest.pt": "4659212658d362a631ec27e5e099a0f76ca4a11e8cbe612b03345bcccd77d676",
+    "runs/vae_dual/197/best.pt": "49ccb7bbc8cebe5a813a89327977529ea28fadd04e5a8110414713aa7d0b0456",
+    "runs/vae_dual/197/latest.pt": "03bb752af355629fe72998ba3de546afc151a53dd50ee6816ebd8a9175fb9b60",
+    "runs/vae_dual/196/best.pt": "238bc65538441f5317a146347942837f17462717641ea9871583ea773109e3db",
+    "runs/vae_dual/196/latest.pt": "5d01e468baabb0ec3102927f3f1ed8deeede3e882b2219c5f4b036fd984cf134",
+    "runs/dino_task_local/195/best.pt": "1843db54f664ecc16412e8e010f67ce1a1f7214da3c4e8d10990da30c84fb5d8",
+    "runs/dino_task_local/195/latest.pt": "6df24f4799f4934297fbc3d7c33ef50b98b2c3c6633e80b22f1a496543b693bf",
+    "runs/dino_task_local/197/best.pt": "78f86e439c50856291b0ffd439a9f4b232e36e9da11af3bfeb297bac50020a91",
+    "runs/dino_task_local/197/latest.pt": "395dc46740e45fc061488e37247a7802dda6af94c76fbcd5d634ae3e35eaa70c",
+    "runs/dino_task_local/196/best.pt": "9a0de27783e383741435f3e53e384decb04b12351aa0a3162a7b154df3a94b8c",
+    "runs/dino_task_local/196/latest.pt": "f0d42123df8c4b3953e832419241f9d2725dc80f558ecb2655fd003a89defd3d",
+    "scores/dino_current_local_197_endpoint.npz": "ce05f7948fed0cf1766741d454d18a929d009f2e3d8de927019a4a11336e0e60",
+    "scores/dino_current_local_197_best.npz": "1fd58efaf4a0c68c0d26663d110800a9e029b00fd1982a1f595d542364189385",
+    "scores/dino_task_local_195_best.npz": "4d4f37cf72d73e4d723c16fe08cb5fd107d7cc4ca21f52f588cc52fb5eaece32",
+    "scores/dino_current_local_196_endpoint.npz": "cf6570b735de776673bc5936ec21d48e638f075a518df70299554c1752faa530",
+    "scores/dino_dual_197_best.npz": "35615bcc900bfc6f6ff10636c9a3a5dcbf33b78bd3f474335ff74340d31d3b5f",
+    "scores/vae_dual_197_endpoint.npz": "c9635a88df1cdd3960dcba52191fc576ecbf761c6969e2b5763a59fe59288190",
+    "scores/dino_real_dual_195_endpoint.npz": "3ddf01a18988c0dc92a17027a00355666cebb9020c6f41222349c721323fcacd",
+    "scores/dino_dual_197_endpoint.npz": "da2edaf1e6ea5ac6aca09528ee3ef9709b1c3e43a449fc7ac4a0b985bc56d92e",
+    "scores/dino_real_dual_197_best.npz": "3b72c2fb4a8f557bb2fbac1965fa103c397d6ef3912381fc06eefdb65decb760",
+    "scores/vae_dual_196_endpoint.npz": "cb206979080b65b645b492d457c14d7863bd55dea637785eae27bc555a8f17ae",
+    "scores/dino_real_dual_197_endpoint.npz": "2bb7df2717279e69dfe4e7356162d01a05c96499ebf14d67b226b8953ad7a020",
+    "scores/dino_dual_195_best.npz": "692dd5dd017df7d9fe6cd5f294f77d621bb67df9732849972c122c85cfbfb4e2",
+    "scores/dino_real_dual_195_best.npz": "c869e49b5c91f60c14ec6434f2b41a0e3272e1ce8754dba5ca4c01023d9f07ed",
+    "scores/dino_dual_196_endpoint.npz": "1c43c1dcdbf69334455c62835d49bfdc7e0f5a60918924b628b00cd5dba51d10",
+    "scores/dino_task_local_197_endpoint.npz": "710185904e4e54451a527536217e939ec94b30273f4537f2cf34fd2f957f8abe",
+    "scores/dino_real_dual_196_endpoint.npz": "d966ca63753a2df79c72369f738d915625a31d4f0fb0dcc06c5a9665321a0c55",
+    "scores/vae_dual_197_best.npz": "9075ade82b6c395086821f8808d503873e698fd879959b894bd42ec878173311",
+    "scores/dino_current_local_195_best.npz": "7ed346dbd7db54e5c0a791e77a3d0822d455af9d4699e2e05f634730c7e71791",
+    "scores/dino_current_local_195_endpoint.npz": "f4de6eac75eddb64486199f90c80bf387398894329fc1af6f10d78c2ab42bc6e",
+    "scores/dino_task_local_196_best.npz": "01d761772e8c494553fcf08962a41b2a515bdfb3d510255ba3af96f81105bb11",
+    "scores/vae_dual_195_best.npz": "8ec060f485c23af9b9c25e93f402156dcacd53ad990cd24b5b94b197e78579c5",
+    "scores/dino_dual_195_endpoint.npz": "810f245c156beb9e6de9890f5259c49829f0bae9a0db8f191595122b9b1891db",
+    "scores/vae_dual_196_best.npz": "ad613a058ad06ef29836042e63dc5ae06448b3043e5e4db3f5794a8d70dacd3a",
+    "scores/dino_dual_196_best.npz": "e4955f6e5ee937e3cbcccf323457111dc5699e98b356e9cc6a03508402a321ab",
+    "scores/vae_dual_195_endpoint.npz": "a769145f306fb0a0f5fcabf7e1ab20d642616928cb774ec13aa9020713b56f43",
+    "scores/dino_current_local_196_best.npz": "35c4a51a03b9496a82daeecabe602af24bf4369c3b1f81e38a248450ff5d1112",
+    "scores/dino_task_local_197_best.npz": "40cf687282c8168e0ff0940d0be9cbbdfbf159309d1c03280d55f6fad1af16ac",
+    "scores/dino_task_local_195_endpoint.npz": "cde84fd0bd61455c17e231755db5415307783c0b64602ef53d0d2abad85b840d",
+    "scores/dino_task_local_196_endpoint.npz": "f2e4ae3d0ee9a3b3525712e4d88d9d3d120339c81cc23cb2a47c5753d72c3006",
+    "scores/dino_real_dual_196_best.npz": "fcd409f8de98a9fdce4900651f31027bc8dcef9a4123c22fcf7f05335b1f30a2"
+  }
+}

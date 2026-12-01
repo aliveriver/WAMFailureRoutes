@@ -1,0 +1,22 @@
+{
+ "cases": {
+  "distinct": {
+   "O1": 0.5,
+   "Oin": 0.5,
+   "OL": 0.25
+  },
+  "tie_between_two": {
+   "O1": 0.6666666666666667,
+   "Oin": 0.16666666666666669,
+   "OL": -0.3333333333333333
+  },
+  "all_equal": {
+   "O1": 0.0,
+   "Oin": 0.0,
+   "OL": 0.0
+  }
+ },
+ "formulas_ok": true,
+ "renorm_ok": true,
+ "pass": true
+}

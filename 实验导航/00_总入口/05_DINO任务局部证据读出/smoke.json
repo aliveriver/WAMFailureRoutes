@@ -1,0 +1,315 @@
+{
+  "status": "passed",
+  "seed": 195,
+  "train_only": true,
+  "models": {
+    "vae_dual": {
+      "initial": {
+        "loss": 1.3904291987419128,
+        "value_loss": 0.6972553133964539,
+        "rank_loss": 0.693173885345459,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 0.53125
+      },
+      "final": {
+        "loss": 1.3864872455596924,
+        "value_loss": 0.6932904720306396,
+        "rank_loss": 0.6931967735290527,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 0.5
+      },
+      "constraints": {
+        "v1_isolation": 0.0,
+        "v2_isolation": 0.0,
+        "independent": 0.0,
+        "swap": 0.0,
+        "identical": 0.0
+      },
+      "all_parameters_finite_nonzero_gradient": true,
+      "resume_exact": true,
+      "seconds": 2.4550769939960446,
+      "parameters": 1342145,
+      "denominator_probe": {
+        "loss": 1.390795260525206,
+        "value_loss": 0.697620291458933,
+        "rank_loss": 0.6931749690662731,
+        "pairs": 19,
+        "mixed_pairs": 11,
+        "mixed_accuracy": 0.5454545454545454
+      },
+      "peak_allocated_bytes": 1364635648,
+      "identity": {
+        "name": "vae_dual",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128"
+      }
+    },
+    "dino_dual": {
+      "initial": {
+        "loss": 1.4021911025047302,
+        "value_loss": 0.7089369893074036,
+        "rank_loss": 0.6932541131973267,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 0.4375
+      },
+      "final": {
+        "loss": 0.9941325485706329,
+        "value_loss": 0.6641008257865906,
+        "rank_loss": 0.33003172278404236,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 1.0
+      },
+      "constraints": {
+        "v1_isolation": 0.0,
+        "v2_isolation": 0.0,
+        "independent": 0.0,
+        "swap": 0.0,
+        "identical": 0.0
+      },
+      "all_parameters_finite_nonzero_gradient": true,
+      "resume_exact": true,
+      "seconds": 2.963038909001625,
+      "parameters": 1389249,
+      "denominator_probe": {
+        "loss": 0.9646571823284387,
+        "value_loss": 0.6640522103560599,
+        "rank_loss": 0.30060497197237884,
+        "pairs": 19,
+        "mixed_pairs": 11,
+        "mixed_accuracy": 1.0
+      },
+      "peak_allocated_bytes": 1802284544,
+      "identity": {
+        "name": "dino_dual",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128"
+      }
+    },
+    "dino_task_local": {
+      "initial": {
+        "loss": 1.3993295431137085,
+        "value_loss": 0.7063041925430298,
+        "rank_loss": 0.6930253505706787,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 0.625
+      },
+      "final": {
+        "loss": 0.6620838046073914,
+        "value_loss": 0.5086585879325867,
+        "rank_loss": 0.1534252166748047,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 1.0
+      },
+      "constraints": {
+        "v1_isolation": 0.0,
+        "v2_isolation": 0.0,
+        "independent": 0.0,
+        "swap": 0.0,
+        "identical": 0.0,
+        "task_query_change": 1.5282467603683472
+      },
+      "all_parameters_finite_nonzero_gradient": true,
+      "resume_exact": true,
+      "seconds": 3.1773430820030626,
+      "parameters": 1374849,
+      "denominator_probe": {
+        "loss": 0.9037869090668893,
+        "value_loss": 0.6901120386625591,
+        "rank_loss": 0.21367487040433017,
+        "pairs": 19,
+        "mixed_pairs": 11,
+        "mixed_accuracy": 1.0
+      },
+      "peak_allocated_bytes": 1802284544,
+      "identity": {
+        "name": "dino_task_local",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128"
+      }
+    },
+    "dino_current_local": {
+      "initial": {
+        "loss": 1.39849191904068,
+        "value_loss": 0.7052835822105408,
+        "rank_loss": 0.6932083368301392,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 0.4375
+      },
+      "final": {
+        "loss": 0.6466282308101654,
+        "value_loss": 0.4918774366378784,
+        "rank_loss": 0.154750794172287,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 1.0
+      },
+      "constraints": {
+        "v1_isolation": 0.0,
+        "v2_isolation": 0.0,
+        "independent": 0.0,
+        "swap": 0.0,
+        "identical": 0.0,
+        "task_query_change": 0.0
+      },
+      "all_parameters_finite_nonzero_gradient": true,
+      "resume_exact": true,
+      "seconds": 3.415542987000663,
+      "parameters": 1374849,
+      "denominator_probe": {
+        "loss": 0.8989512418445788,
+        "value_loss": 0.682295749061986,
+        "rank_loss": 0.21665549278259277,
+        "pairs": 19,
+        "mixed_pairs": 11,
+        "mixed_accuracy": 1.0
+      },
+      "peak_allocated_bytes": 1802284544,
+      "identity": {
+        "name": "dino_current_local",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128"
+      }
+    },
+    "dino_real_dual": {
+      "initial": {
+        "loss": 1.4084778428077698,
+        "value_loss": 0.7151015996932983,
+        "rank_loss": 0.6933762431144714,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 0.34375
+      },
+      "final": {
+        "loss": 0.6307882070541382,
+        "value_loss": 0.26112836599349976,
+        "rank_loss": 0.3696598410606384,
+        "pairs": 16,
+        "mixed_pairs": 16,
+        "mixed_accuracy": 1.0
+      },
+      "constraints": {
+        "v1_isolation": 0.0,
+        "v2_isolation": 0.0,
+        "independent": 0.0,
+        "swap": 0.0,
+        "identical": 0.0
+      },
+      "all_parameters_finite_nonzero_gradient": true,
+      "resume_exact": true,
+      "seconds": 3.0751746089954395,
+      "parameters": 1389249,
+      "denominator_probe": {
+        "loss": 1.028751912299526,
+        "value_loss": 0.6593166777962133,
+        "rank_loss": 0.36943523450331256,
+        "pairs": 19,
+        "mixed_pairs": 11,
+        "mixed_accuracy": 1.0
+      },
+      "peak_allocated_bytes": 1813401088,
+      "identity": {
+        "name": "dino_real_dual",
+        "seed": 195,
+        "hashes": {
+          "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+          "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+          "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+          "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+          "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+          "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+        },
+        "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+        "torch": "2.7.0+cu128"
+      }
+    }
+  },
+  "device": "0",
+  "formal_initialization": "fresh_seed_initialization",
+  "encoder_frozen": {
+    "status": "passed",
+    "train_only": true,
+    "shape": [
+      2,
+      257,
+      384
+    ],
+    "repeated_max_abs": 0.0,
+    "camera_order_max_abs": 0.0,
+    "peak_allocated_bytes": 127909376,
+    "all_parameters_frozen": true,
+    "all_modules_eval": true,
+    "cache_dtype": "float32",
+    "encoder_dtype": "float32"
+  },
+  "real_alignment_sha256": "fcf99feea507f7cd7dc206cde9b47253c32da941bc3c98add2d0e8cd634e764c",
+  "independent_validation_denominator_check": {
+    "status": "passed",
+    "device": "cpu",
+    "train_only": true,
+    "pairs": 19,
+    "streamed_batches": [
+      16,
+      3
+    ],
+    "mixed_pairs": 11,
+    "streamed": {
+      "loss": 1.3525770144029097,
+      "value_loss": 0.6614928245544434,
+      "rank_loss": 0.6910841898484663,
+      "pairs": 19,
+      "mixed_pairs": 11,
+      "mixed_accuracy": 0.6363636363636364
+    },
+    "independently_summed": {
+      "value_loss": 0.6614928245544434,
+      "rank_loss": 0.6910842061042786,
+      "loss": 1.3525769710540771
+    },
+    "max_abs_error": 4.334883252354871e-08,
+    "tolerance": 2e-06,
+    "checkpoint_sha256": "c1fb32e46895002a6a751cbb9445b7dbc0fca7ee28c965ebeb64107fe3186ec4"
+  }
+}

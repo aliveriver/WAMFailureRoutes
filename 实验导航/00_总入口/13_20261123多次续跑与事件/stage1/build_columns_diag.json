@@ -1,0 +1,43 @@
+{
+ "columns_used": 7,
+ "columns_seen": 8,
+ "design_states": 70,
+ "per_column_counts": {
+  "1": 20,
+  "2": 20,
+  "3": 20,
+  "4": 70,
+  "5": 70,
+  "6": 70,
+  "7": 70,
+  "8": 14
+ },
+ "intersection": [
+  4,
+  5,
+  6,
+  7
+ ],
+ "states_missing_top": [
+  "state_2556bcd2a68e2128cac3a8a92ddc9295",
+  "state_2da9b39d7a35439c2718ac6b6a80bd0f",
+  "state_34315f3ed4f40291fcfecfd8a699d041",
+  "state_357e1c5220d2de0a0c6efce154407ac8",
+  "state_39a3475048a62968c8a131535d287a89",
+  "state_4c6d6cc72a7e44e8befff01e6ed0d161",
+  "state_4f5929f70ad83fbc8cd0287672094346",
+  "state_52d659fa85f3dbb51280f71be3be4634",
+  "state_52ef05572231cd1b2f135157824cf972",
+  "state_57e34c35d87fbaf07c7f7de30bfdd728",
+  "state_5a1b0e849f72e79d5309639faf192e25",
+  "state_5f853f68c3f972623c5359157e22b18a",
+  "state_6410d0fb797918ca46d10166641f3eec",
+  "state_6432c32eb45dff4113195978698cdcb6",
+  "state_658d110db7d46447d1b7d7f8e794a285",
+  "state_66975859a1227f97838d796aab84d541",
+  "state_69fe99380f8579f7f923bb1bdca07bb7",
+  "state_6c4621301597a7881524e82980b730a7",
+  "state_6d094a997d912aac3fffe9451a4abe72",
+  "state_706191be475477be624f118394160826"
+ ]
+}

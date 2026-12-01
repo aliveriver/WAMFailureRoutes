@@ -1,0 +1,14 @@
+{
+  "complete_measured_branches": 8,
+  "reference_seconds": 185.31635737419128,
+  "restore_wall_seconds": 937.3610475063324,
+  "reference_bytes": 181597366,
+  "seconds_per_branch": 23.16454467177391,
+  "bytes_per_branch": 22699670.75,
+  "estimated_remaining_restore_seconds": 27183.47037768364,
+  "estimated_all_source_restore_seconds": 37494.441900253296,
+  "estimated_remaining_pilot_seconds": 5930.123435974121,
+  "estimated_remaining_full_seconds": 29650.617179870605,
+  "estimated_raw_full_bytes": 29055578560.0,
+  "method": "eight complete full-policy branches, restoration repeats separately counted"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "device": "3",
+  "fit_candidate": "8edefc19a978ef466371c55384ae2af73185850181cb6888b8f41adbe90d614d",
+  "checkpoint_step": 2000,
+  "DINO_historical_max_error": 0.0,
+  "features_shape": [
+    2,
+    257,
+    384
+  ],
+  "repeated_RGB_exact": true,
+  "frozen": {
+    "parameters_unchanged": true,
+    "gradients_absent": true,
+    "parameter_count": 2083305971
+  },
+  "eval_used": false
+}

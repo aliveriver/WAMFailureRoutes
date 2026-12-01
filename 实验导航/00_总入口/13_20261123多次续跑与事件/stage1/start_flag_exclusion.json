@@ -1,0 +1,36 @@
+{
+ "E_contact": {
+  "M": {
+   "selected": 30,
+   "excluded": 0,
+   "remaining": 30
+  },
+  "F": {
+   "selected": 8,
+   "excluded": 0,
+   "remaining": 8
+  },
+  "S": {
+   "selected": 32,
+   "excluded": 18,
+   "remaining": 14
+  }
+ },
+ "E_lift": {
+  "M": {
+   "selected": 30,
+   "excluded": 0,
+   "remaining": 30
+  },
+  "F": {
+   "selected": 8,
+   "excluded": 0,
+   "remaining": 8
+  },
+  "S": {
+   "selected": 32,
+   "excluded": 15,
+   "remaining": 17
+  }
+ }
+}

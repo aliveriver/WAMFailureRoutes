@@ -1,0 +1,414 @@
+{
+  "status": "pass",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "e58d12d284c6dbeb4f8787aced100f97957b203e9d64cdf4a3d6f1866be51534",
+    "collection_sha256": "c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "scope": "two pilot fit source groups from two different tasks, four formal candidates each",
+  "formal_branch_count": 8,
+  "source_groups": [
+    "group_c5d13a3697fdd6fb8f83521d",
+    "group_ea658c036d87985130e98924"
+  ],
+  "tasks": [
+    "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  ],
+  "restoration_orders": [
+    "forward",
+    "reverse",
+    "fixed_random",
+    "independent_process"
+  ],
+  "formal_branches": [
+    {
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group": "group_c5d13a3697fdd6fb8f83521d",
+      "decision_step": 0,
+      "candidate_slot": 0,
+      "candidate_id": "candidate_f14323cbfa5f0758969e25223858760d",
+      "data_sha256": "894e98472dbb0e28350e7784c7e9c0332d4b1d9a047a14b65fb253a69f41728e"
+    },
+    {
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group": "group_c5d13a3697fdd6fb8f83521d",
+      "decision_step": 0,
+      "candidate_slot": 1,
+      "candidate_id": "candidate_0415b2df4555b547f613a33c38e62da0",
+      "data_sha256": "0837d5ac60da03a483fd831f05a02de93ed2c6d692e8ee8b2ca95caa1b52c2b8"
+    },
+    {
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group": "group_c5d13a3697fdd6fb8f83521d",
+      "decision_step": 0,
+      "candidate_slot": 2,
+      "candidate_id": "candidate_f9532ed9f5679ad7e3538bfc1c4ab066",
+      "data_sha256": "99eca3e9e261ad52fc45f2c815cc3b661285521b26939f60323440e098e67ffc"
+    },
+    {
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group": "group_c5d13a3697fdd6fb8f83521d",
+      "decision_step": 0,
+      "candidate_slot": 3,
+      "candidate_id": "candidate_d1938a307076743d2bb9a539c162b2e1",
+      "data_sha256": "f66c76a7849151d3a4a71820680fe9370c6883680089e18362e53bd94a7dc8d5"
+    },
+    {
+      "order": "forward",
+      "candidate_slot": 0,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_forward_0.json",
+        "sha256": "b705242879247dd21ff3ecc0b53c3ceffccb1febd8598ba2647609f9bd3d9836",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "forward",
+      "candidate_slot": 1,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_forward_1.json",
+        "sha256": "069179037cf62c7a2a9a5a7c79265a1cbff695eda58a7c71d0930c6575b31984",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "forward",
+      "candidate_slot": 2,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_forward_2.json",
+        "sha256": "474cf787eee9d9b6f9c56d2374784480bc7ec891d34e462eb9eaf4553604b6d3",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "forward",
+      "candidate_slot": 3,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_forward_3.json",
+        "sha256": "d427c07906e31d31e996d47b52888e171465dd8b706c9e4ec216439f86dac402",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "reverse",
+      "candidate_slot": 3,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_reverse_3.json",
+        "sha256": "d427c07906e31d31e996d47b52888e171465dd8b706c9e4ec216439f86dac402",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "reverse",
+      "candidate_slot": 2,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_reverse_2.json",
+        "sha256": "474cf787eee9d9b6f9c56d2374784480bc7ec891d34e462eb9eaf4553604b6d3",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "reverse",
+      "candidate_slot": 1,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_reverse_1.json",
+        "sha256": "069179037cf62c7a2a9a5a7c79265a1cbff695eda58a7c71d0930c6575b31984",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "reverse",
+      "candidate_slot": 0,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_reverse_0.json",
+        "sha256": "b705242879247dd21ff3ecc0b53c3ceffccb1febd8598ba2647609f9bd3d9836",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "fixed_random",
+      "candidate_slot": 2,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_fixed_random_2.json",
+        "sha256": "d4badc9237986d1c47d81b1e52bc08df0aed4569300f3d3d2c0ffc64e777db46",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "fixed_random",
+      "candidate_slot": 3,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_fixed_random_3.json",
+        "sha256": "ec146c5cc4bb3159a759c4164fb6bed8d4cd1ba87a27df4c059e540a51587e15",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "fixed_random",
+      "candidate_slot": 0,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_fixed_random_0.json",
+        "sha256": "48ea7b7dac8c51ea0ab75962120e1c8049ba7c424c72f3c0f86b5ec57f24184f",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "fixed_random",
+      "candidate_slot": 1,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_fixed_random_1.json",
+        "sha256": "00170d2dd193f802e62af037e114059632b0eccb582b5156854367088dbc88e8",
+        "bytes": 63640
+      }
+    },
+    {
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group": "group_ea658c036d87985130e98924",
+      "decision_step": 0,
+      "candidate_slot": 0,
+      "candidate_id": "candidate_6433ad5d2ba66435ad7cdcc9b1d83c2e",
+      "data_sha256": "21f3e5f5ba290661a9f8915680ee6683c423a2605b5cf15c6b894cd31be9e7f1"
+    },
+    {
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group": "group_ea658c036d87985130e98924",
+      "decision_step": 0,
+      "candidate_slot": 1,
+      "candidate_id": "candidate_04ca10063ce7a0a68ac8c06999c77629",
+      "data_sha256": "926ae565b2b0b68acff607100513455dfbab6acdde26b4864845ace064ecf533"
+    },
+    {
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group": "group_ea658c036d87985130e98924",
+      "decision_step": 0,
+      "candidate_slot": 2,
+      "candidate_id": "candidate_087f691e014cd26f05c955da2490decb",
+      "data_sha256": "8232b939cb0a0b74b5a7dfca48b0ff4073831974aa9f488e19c56c2fc0be7348"
+    },
+    {
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group": "group_ea658c036d87985130e98924",
+      "decision_step": 0,
+      "candidate_slot": 3,
+      "candidate_id": "candidate_f2f16d5b61a6ac635a868bae8da686a0",
+      "data_sha256": "8e9ac1b4f33f5f41d417e5e1e33fc79dcc42bda93a985ea203f62dea7b96adea"
+    },
+    {
+      "order": "forward",
+      "candidate_slot": 0,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_forward_0.json",
+        "sha256": "eaf01724363d7a9a6def84964897df282430ec17c3b0d2b4f4a8ea0217d5851a",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "forward",
+      "candidate_slot": 1,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_forward_1.json",
+        "sha256": "f85982958d9740dace74ac3f2484ca2f7ac2ad940f9f421440b599c2e1592914",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "forward",
+      "candidate_slot": 2,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_forward_2.json",
+        "sha256": "b3265f79b6ade0a681b7a2bf1b9b35fa233c7372a4f56e5a835795455c053722",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "forward",
+      "candidate_slot": 3,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_forward_3.json",
+        "sha256": "4249a15d572c95d550d78741681ea78b1b7642c5ce4ddb9165716958d37ff808",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "reverse",
+      "candidate_slot": 3,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_reverse_3.json",
+        "sha256": "4249a15d572c95d550d78741681ea78b1b7642c5ce4ddb9165716958d37ff808",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "reverse",
+      "candidate_slot": 2,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_reverse_2.json",
+        "sha256": "b3265f79b6ade0a681b7a2bf1b9b35fa233c7372a4f56e5a835795455c053722",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "reverse",
+      "candidate_slot": 1,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_reverse_1.json",
+        "sha256": "f85982958d9740dace74ac3f2484ca2f7ac2ad940f9f421440b599c2e1592914",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "reverse",
+      "candidate_slot": 0,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_reverse_0.json",
+        "sha256": "eaf01724363d7a9a6def84964897df282430ec17c3b0d2b4f4a8ea0217d5851a",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "fixed_random",
+      "candidate_slot": 3,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_fixed_random_3.json",
+        "sha256": "3b068ff2ac0392bebb54fb66aa0fa1e85194eac34ccb0c24c3fb956c4939cda4",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "fixed_random",
+      "candidate_slot": 1,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_fixed_random_1.json",
+        "sha256": "88f0cedb49bf80b389baaaaabcd0e1d2f9ca442678b4363d0c0c4e841223b9f1",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "fixed_random",
+      "candidate_slot": 2,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_fixed_random_2.json",
+        "sha256": "761661840f3a1a1379b97d1f979f31c4fcc3838fc0011f60efab80088c568e2e",
+        "bytes": 63640
+      }
+    },
+    {
+      "order": "fixed_random",
+      "candidate_slot": 0,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_fixed_random_0.json",
+        "sha256": "3bb82b912f1811229d443d2d8391c05814ade58af4145470728ad5f1916e57dd",
+        "bytes": 63640
+      }
+    }
+  ],
+  "independent_process_checks": [
+    {
+      "candidate_slot": 0,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_independent_0.json",
+        "sha256": "5431afe9f617e93c50c7f51b2dd2ba49bf9d529708d73a7e9b066c57cbd652a4",
+        "bytes": 63640
+      }
+    },
+    {
+      "candidate_slot": 1,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_independent_1.json",
+        "sha256": "d53076c7acebe7bf88b5358d80406a550e42e4ee627cbeaedcdb6612ad4e3d77",
+        "bytes": 63640
+      }
+    },
+    {
+      "candidate_slot": 2,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_independent_2.json",
+        "sha256": "6bcaba132deda923f60cad76a68941f388c4a6cf799b131ddfc4cd35a038dffd",
+        "bytes": 63640
+      }
+    },
+    {
+      "candidate_slot": 3,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_c5d13a3697fdd6fb8f83521d_independent_3.json",
+        "sha256": "dff6b1514e8b71d2924514970d04e1199e276d46c17138a6ef1f7c1044ae6c18",
+        "bytes": 63640
+      }
+    },
+    {
+      "candidate_slot": 0,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_independent_0.json",
+        "sha256": "21690fe48b7515341661aa8cd860482a66a07a63a227d2be69ddb8f57fa11421",
+        "bytes": 63640
+      }
+    },
+    {
+      "candidate_slot": 1,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_independent_1.json",
+        "sha256": "904a877ec0ff021034114051999095b5d1468631f2384a343cbd45a104dcf984",
+        "bytes": 63640
+      }
+    },
+    {
+      "candidate_slot": 2,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_independent_2.json",
+        "sha256": "66f7b8953e36045dd5beceea341f983dd2bc1035611831a69aa929252d1987ab",
+        "bytes": 63640
+      }
+    },
+    {
+      "candidate_slot": 3,
+      "status": "pass",
+      "evidence": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/engineering/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_ea658c036d87985130e98924_independent_3.json",
+        "sha256": "9efeea5eec2dde071cc4494a893e443dc74ebc40aeb8f4cdb1d5286c86119d0b",
+        "bytes": 63640
+      }
+    }
+  ],
+  "model_inference": {
+    "frozen": true,
+    "optimizer_updates": 0,
+    "same_input_same_seed_checked": true
+  },
+  "pilot_unlocked": false,
+  "time": "2026-11-17T13:38:59.627059+00:00"
+}

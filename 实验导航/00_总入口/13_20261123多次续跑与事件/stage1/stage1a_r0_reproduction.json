@@ -1,0 +1,34 @@
+{
+  "checked": 2,
+  "exact": 0,
+  "candidates": [
+    {
+      "candidate_id": "candidate_d8b32a36a0cb1ec421fc857a778dc526",
+      "state_id": "state_34315f3ed4f40291fcfecfd8a699d041",
+      "slot": 0,
+      "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+      "steps_stored": 204,
+      "steps_fresh": 204,
+      "exact": false,
+      "first_difference": {
+        "step": 0,
+        "field": "proprio"
+      },
+      "seconds": 27.771045684814453
+    },
+    {
+      "candidate_id": "candidate_10004d6f683d667436b08a11fcbeb388",
+      "state_id": "state_34315f3ed4f40291fcfecfd8a699d041",
+      "slot": 1,
+      "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+      "steps_stored": 204,
+      "steps_fresh": 204,
+      "exact": false,
+      "first_difference": {
+        "step": 0,
+        "field": "proprio"
+      },
+      "seconds": 19.930680990219116
+    }
+  ]
+}

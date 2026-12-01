@@ -1,0 +1,20 @@
+{
+  "status": "not_executed_gate_not_triggered",
+  "gate": {
+    "triggered": false,
+    "checks": {
+      "full_gain_at_least_two_points": true,
+      "full_CI_lower_positive": true,
+      "at_least_two_seeds_positive": true,
+      "fixed_near_nonnegative": true,
+      "DINO_pair_error_decreases": false,
+      "no_reliable_matched_reversal": true
+    },
+    "generator_seed_differences": {
+      "195": 0.07855915934121449,
+      "196": 0.09321006365565321,
+      "197": -0.0005557239567546279
+    }
+  },
+  "episodes": 0
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 5,
+  "execution_id": "spatial_quantum_20261118_restore-check",
+  "protocol_path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_action_consequence_20261118_quantum.json",
+  "plan_sha256": "06c2182f9ade6280330c45134bfed433d261f3ddb580caf920a12ed519d72fec",
+  "data_root": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/work",
+  "execution_authorized": true,
+  "authorized_scope": [
+    "inventory",
+    "code",
+    "frozen_inference",
+    "collection",
+    "data_audit",
+    "sync"
+  ],
+  "authorized_stages": [
+    "revision-validation",
+    "restore-check"
+  ],
+  "training": false,
+  "optimizer_updates": false,
+  "final_test": false,
+  "settling_steps": 10,
+  "settling_action": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+  ],
+  "storage_cap_gib": 256,
+  "free_space_reserve_gib": 30,
+  "source_manifest_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+  "source_structure_manifest_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+  "authorization": {
+    "path": "/srv/wam/code/WAMFailureRoutes/prompts/goal_libero_spatial_revise_restore_collect_20261118.md",
+    "sha256": "127546717a0a7c5f40fd816c186972539747370718a528a5e87570565d560163",
+    "bytes": 19596
+  },
+  "storage_update": "User changed active Goal storage limit to 256 GiB on 2026-11-18",
+  "code": {
+    "commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+    "tracked_patch_sha256": "24064d6928f5ec217c2799bb7d999fa95014932cea4ac75cf13b361cc55697a3",
+    "files": {
+      "controlled_audit.py": "8fe022e467c3bf9b1867f6486d4a9aa29429012a139e2d885d4c257624d32d6f",
+      "controlled_common.py": "e2093444de3dd7649c249724613840942e1dd1c658e5e2be21b93d38c79ddc62",
+      "controlled_consequence.py": "d2b6d26b2e7e92f40df9b552ed14cb271536038cd57255160a6985f5883e2eb4",
+      "controlled_contracts.py": "8dd2bbaca3ac4570ed649f3d441177fef39d4eb7e4c2867aa1a374ba06073afe",
+      "controlled_cpu_audit.py": "da56436eed4c05ea19ac3f5348b3b5f67c5acd52433531b6a0636cdf0cf8f5cc",
+      "controlled_features.py": "bcde606491a15ec2fa77727dafa52ffb9b75caccd12d99d97fe21804e21034fc",
+      "controlled_image_diagnostic.py": "d0603e4c9f2be07be5920789f01a1911393559817bfe4c120ac6ac98fefcf4ed",
+      "controlled_independent.py": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+      "controlled_inventory.py": "db3bb49adcc595eace8d1de72d461354828f956be126a6fb9bc36f5c58ad563b",
+      "controlled_metadata_audit.py": "140c59b09ffffbd716c9554364b41a3449b68f35dc844e30bf84995dffc6b083",
+      "controlled_model.py": "c137dd68baead99af8623737c5c34dcd569f535ff117ed29472fd5fa0dddc8d1",
+      "controlled_preview.py": "39d16a1022d19c6163c30886066c74e84de2d2ff6b201590c60a44a737f80453",
+      "controlled_restore.py": "63a4c60e8b1b844c7187e63943e444ad6ba813424a17e800ca7498cee430b192",
+      "controlled_runtime.py": "a375bc34692310b66ff856d8e3472a72319df822cf2bb549b9189ed9f0823772",
+      "controlled_schema_audit.py": "0349571e7abbd582befdff60f93a783b2ceae587935b3ef4f45d72ad6decba5b",
+      "spatial_revision.py": "fa240fd2de1bce194abd7fbcea771c6f00b08f8a70f2a79b75920ac4cc40b481"
+    },
+    "collection_sha256": "b7c91f5dbf0d61a0eb7a462ac6cfe63387b39d91f19718c6b61e5923784ef704"
+  },
+  "issued_at": "2026-11-18T12:06:01.451080+00:00"
+}

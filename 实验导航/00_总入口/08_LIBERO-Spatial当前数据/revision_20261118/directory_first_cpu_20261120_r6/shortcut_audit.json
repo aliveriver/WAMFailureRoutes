@@ -1,0 +1,337 @@
+{
+  "categorical_associations": {
+    "decision_step": {
+      "0": {
+        "n": 80,
+        "rate": 0.9375,
+        "successes": 75
+      },
+      "112": {
+        "n": 24,
+        "rate": 0.8333333333333334,
+        "successes": 20
+      },
+      "128": {
+        "n": 12,
+        "rate": 0.6666666666666666,
+        "successes": 8
+      },
+      "144": {
+        "n": 8,
+        "rate": 0.5,
+        "successes": 4
+      },
+      "16": {
+        "n": 80,
+        "rate": 1.0,
+        "successes": 80
+      },
+      "160": {
+        "n": 4,
+        "rate": 0.0,
+        "successes": 0
+      },
+      "176": {
+        "n": 4,
+        "rate": 0.0,
+        "successes": 0
+      },
+      "192": {
+        "n": 4,
+        "rate": 0.0,
+        "successes": 0
+      },
+      "32": {
+        "n": 80,
+        "rate": 0.9875,
+        "successes": 79
+      },
+      "48": {
+        "n": 80,
+        "rate": 0.9875,
+        "successes": 79
+      },
+      "64": {
+        "n": 80,
+        "rate": 0.9375,
+        "successes": 75
+      },
+      "80": {
+        "n": 68,
+        "rate": 0.9411764705882353,
+        "successes": 64
+      },
+      "96": {
+        "n": 40,
+        "rate": 0.9,
+        "successes": 36
+      }
+    },
+    "slot": {
+      "0": {
+        "n": 141,
+        "rate": 0.9219858156028369,
+        "successes": 130
+      },
+      "1": {
+        "n": 141,
+        "rate": 0.9078014184397163,
+        "successes": 128
+      },
+      "2": {
+        "n": 141,
+        "rate": 0.9290780141843972,
+        "successes": 131
+      },
+      "3": {
+        "n": 141,
+        "rate": 0.9290780141843972,
+        "successes": 131
+      }
+    },
+    "source_group": {
+      "group_21e3239e4441066f8f6e8f09": {
+        "n": 36,
+        "rate": 0.9722222222222222,
+        "successes": 35
+      },
+      "group_2cbd1748afbfaaa7bcd7608f": {
+        "n": 24,
+        "rate": 1.0,
+        "successes": 24
+      },
+      "group_2cf48a1ec7ecacc08559ef92": {
+        "n": 32,
+        "rate": 0.96875,
+        "successes": 31
+      },
+      "group_35f4f990fb3fbf41fa81e411": {
+        "n": 20,
+        "rate": 1.0,
+        "successes": 20
+      },
+      "group_3bcfe6248179cfad9dda3a96": {
+        "n": 28,
+        "rate": 1.0,
+        "successes": 28
+      },
+      "group_600d4dd1c1c49e7fb6e23426": {
+        "n": 20,
+        "rate": 0.9,
+        "successes": 18
+      },
+      "group_687e6c17cac9b296cc6660c0": {
+        "n": 24,
+        "rate": 1.0,
+        "successes": 24
+      },
+      "group_7c26ce1d0cee4cf9b7c6f2d1": {
+        "n": 24,
+        "rate": 0.9166666666666666,
+        "successes": 22
+      },
+      "group_87326a9e15c00d3b6c3f2463": {
+        "n": 20,
+        "rate": 1.0,
+        "successes": 20
+      },
+      "group_88030e0a931a158c3009b939": {
+        "n": 24,
+        "rate": 1.0,
+        "successes": 24
+      },
+      "group_97bda09f1a6ae28a1e67f799": {
+        "n": 28,
+        "rate": 1.0,
+        "successes": 28
+      },
+      "group_9c4fb219b8652bf1090a8cd6": {
+        "n": 28,
+        "rate": 0.9285714285714286,
+        "successes": 26
+      },
+      "group_9e328fcb8fe5211e008f28c9": {
+        "n": 40,
+        "rate": 1.0,
+        "successes": 40
+      },
+      "group_9ebf87727de41c688353122a": {
+        "n": 24,
+        "rate": 1.0,
+        "successes": 24
+      },
+      "group_a7b55c1f0fd4a774c63383b2": {
+        "n": 32,
+        "rate": 1.0,
+        "successes": 32
+      },
+      "group_af96f16d28f966a4d183f888": {
+        "n": 32,
+        "rate": 1.0,
+        "successes": 32
+      },
+      "group_bca90324a093c0b0417ed99a": {
+        "n": 52,
+        "rate": 0.3076923076923077,
+        "successes": 16
+      },
+      "group_d1994dc8c11fc60bb1e453ee": {
+        "n": 24,
+        "rate": 1.0,
+        "successes": 24
+      },
+      "group_df9e56337f4c5115f4a70113": {
+        "n": 24,
+        "rate": 1.0,
+        "successes": 24
+      },
+      "group_e0f0eb81b9a36943a91668cd": {
+        "n": 28,
+        "rate": 1.0,
+        "successes": 28
+      }
+    },
+    "task": {
+      "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+        "n": 40,
+        "rate": 0.95,
+        "successes": 38
+      },
+      "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+        "n": 48,
+        "rate": 1.0,
+        "successes": 48
+      },
+      "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+        "n": 76,
+        "rate": 0.9868421052631579,
+        "successes": 75
+      },
+      "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+        "n": 56,
+        "rate": 1.0,
+        "successes": 56
+      },
+      "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+        "n": 48,
+        "rate": 1.0,
+        "successes": 48
+      },
+      "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+        "n": 60,
+        "rate": 0.9833333333333333,
+        "successes": 59
+      },
+      "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+        "n": 44,
+        "rate": 1.0,
+        "successes": 44
+      },
+      "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+        "n": 48,
+        "rate": 0.9583333333333334,
+        "successes": 46
+      },
+      "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+        "n": 84,
+        "rate": 0.5714285714285714,
+        "successes": 48
+      },
+      "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+        "n": 60,
+        "rate": 0.9666666666666667,
+        "successes": 58
+      }
+    }
+  },
+  "denominator_candidates": 564,
+  "failures": 44,
+  "input_identity_checks": {
+    "all_have_four_raw_rows": true,
+    "complete_four_candidate_states": 141,
+    "within_state_action_hashes_unique": true,
+    "within_state_metadata_identity_consistent": true,
+    "within_state_start_primary_equal": true,
+    "within_state_start_proprio_equal": true,
+    "within_state_start_sim_state_equal": true,
+    "within_state_start_wrist_equal": true
+  },
+  "interpretation": "这些是 CPU 描述性关联，不等于后果理解；candidate slot 和来源若有差异不能当独立证据。",
+  "numeric_action_associations": {
+    "action_l1": {
+      "auc_success": 0.7099650349650349,
+      "mean_failure": 30.385203258234103,
+      "mean_success": 35.015205340188935
+    },
+    "action_l2": {
+      "auc_success": 0.7604895104895105,
+      "mean_failure": 4.722698401346673,
+      "mean_success": 5.157771842817312
+    },
+    "action_max_abs": {
+      "auc_success": 0.5,
+      "mean_failure": 1.0,
+      "mean_success": 1.0
+    },
+    "action_mean_dim_0": {
+      "auc_success": 0.509833916083916,
+      "mean_failure": 0.14182267501548101,
+      "mean_success": 0.1585121459502261
+    },
+    "action_mean_dim_1": {
+      "auc_success": 0.5060314685314685,
+      "mean_failure": 0.1382445796149444,
+      "mean_success": 0.14791143861097786
+    },
+    "action_mean_dim_2": {
+      "auc_success": 0.31577797202797203,
+      "mean_failure": 0.05198068017224697,
+      "mean_success": -0.19984804230849618
+    },
+    "action_mean_dim_3": {
+      "auc_success": 0.4256993006993007,
+      "mean_failure": -0.0013693015490360194,
+      "mean_success": -0.004988108905422637
+    },
+    "action_mean_dim_4": {
+      "auc_success": 0.40030594405594405,
+      "mean_failure": -0.006486550015820699,
+      "mean_success": -0.019477407589483145
+    },
+    "action_mean_dim_5": {
+      "auc_success": 0.6156468531468532,
+      "mean_failure": -0.023573801328711463,
+      "mean_success": -0.017250082217958415
+    },
+    "action_mean_dim_6": {
+      "auc_success": 0.5374781468531469,
+      "mean_failure": 0.2466485553675077,
+      "mean_success": 0.14146197764919355
+    },
+    "decision_step": {
+      "auc_success": 0.1993006993006993,
+      "mean_failure": 108.0,
+      "mean_success": 47.723076923076924
+    },
+    "gripper_abs_mean": {
+      "auc_success": 0.6445585664335665,
+      "mean_failure": 0.9831838408823718,
+      "mean_success": 0.9990207576694397
+    },
+    "gripper_mean": {
+      "auc_success": 0.5374781468531469,
+      "mean_failure": 0.2466485553675077,
+      "mean_success": 0.14146197764919355
+    },
+    "slot": {
+      "auc_success": 0.5184877622377623,
+      "mean_failure": 1.4318181818181819,
+      "mean_success": 1.5057692307692307
+    }
+  },
+  "same_action_repeat_noise": {
+    "available_in_current_dev": false,
+    "reason": "当前每个状态是四个不同候选；没有同动作重复执行记录，不能从本批估计重复噪声 Q99。"
+  },
+  "successes": 520
+}

@@ -1,0 +1,333 @@
+{
+  "time": "2026-11-15T13:55:24.849331+00:00",
+  "phase": "pilot",
+  "identity": {
+    "protocol_sha256": "a7d56268684dfc0e414d9f6cb8fdc964671fc3ef8496f634bb19cddb7e5b5ea8",
+    "execution_sha256": "37c4c78e76c9375e96ae101e96a55b7ad8ceba0044eb9ebcfd180ca3b1cbd051",
+    "collection_sha256": "5ae9fffbb098c305644a64c228bea07269cd98405cf70833322b1cc07d228675",
+    "sources_sha256": "46aceff12ab0688cfc0a6bb7db95491b2c8662881a78bf911d253a0ae5f3bfe9",
+    "assets_sha256": "352d32e350c451bb361ec1d3d637e584650ad1bd14092e1c42929f8c6eea1ce7"
+  },
+  "measured": {
+    "candidates": 168,
+    "complete_states": 42,
+    "pairs": 252,
+    "mixed_pairs": 6,
+    "mixed_groups": 1
+  },
+  "independent_counts_equal": true,
+  "results": [
+    {
+      "metric_id": "source_isolation",
+      "stage": "pilot",
+      "value": true,
+      "n": 168,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "restoration",
+      "stage": "pilot",
+      "value": true,
+      "n": 16,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "input_mapping",
+      "stage": "pilot",
+      "value": true,
+      "n": 168,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "alignment",
+      "stage": "pilot",
+      "value": true,
+      "n": 168,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "ids_and_commits",
+      "stage": "pilot",
+      "value": true,
+      "n": 168,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "labels",
+      "stage": "pilot",
+      "value": true,
+      "n": 168,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "action_uniqueness",
+      "stage": "pilot",
+      "value": 1.0,
+      "n": 42,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "consequence_difference",
+      "stage": "pilot",
+      "value": 1.0,
+      "n": 2,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        },
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/dino_feature_audit.json",
+          "sha256": "6b670dc2cf181aba7cbc5de1c0588b1f3e124ed16f111754dbb579cd881e76cb",
+          "bytes": 21712
+        }
+      ]
+    },
+    {
+      "metric_id": "metadata_structure",
+      "stage": "pilot",
+      "value": 0.5,
+      "n": 6,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ],
+      "metadata_tie_rate": 1.0,
+      "distinct_seed_count": 168,
+      "decision_steps": [
+        16,
+        48,
+        80,
+        112
+      ]
+    },
+    {
+      "metric_id": "source_isolation",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "restoration",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "input_mapping",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "alignment",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "ids_and_commits",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "labels",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "action_uniqueness",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "consequence_difference",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "metadata_structure",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "pilot_mixed_pairs",
+      "stage": "pilot",
+      "value": 6,
+      "n": 252,
+      "status": "fail",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "pilot_mixed_groups",
+      "stage": "pilot",
+      "value": 1,
+      "n": 1,
+      "status": "fail",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+          "sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+          "bytes": 164895
+        }
+      ]
+    },
+    {
+      "metric_id": "development_groups",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "development_mixed_states",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "development_mixed_groups",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "development_mixed_per_task",
+      "stage": "full",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "future_reliability",
+      "stage": "research_deferred",
+      "value": null,
+      "n": 0,
+      "status": "deferred",
+      "evidence": []
+    },
+    {
+      "metric_id": "future_decision_gain",
+      "stage": "research_deferred",
+      "value": null,
+      "n": 0,
+      "status": "deferred",
+      "evidence": []
+    },
+    {
+      "metric_id": "future_decision_ci",
+      "stage": "research_deferred",
+      "value": null,
+      "n": 0,
+      "status": "deferred",
+      "evidence": []
+    },
+    {
+      "metric_id": "adapted_generator_gain",
+      "stage": "research_deferred",
+      "value": null,
+      "n": 0,
+      "status": "deferred",
+      "evidence": []
+    },
+    {
+      "metric_id": "final_task_success",
+      "stage": "research_deferred",
+      "value": null,
+      "n": 0,
+      "status": "deferred",
+      "evidence": []
+    }
+  ],
+  "unresolved": []
+}

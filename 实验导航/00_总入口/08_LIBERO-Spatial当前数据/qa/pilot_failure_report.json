@@ -1,0 +1,76 @@
+{
+  "status": "PILOT_BLOCKED",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "49fcd7a3fba6d939f994ff00b64089b3c878bb74d90770e403dd16318157a530",
+    "collection_sha256": "cb8c5a400aa1270f3db72001851a71bd6ab304b2cda36a5457047947d32e6339",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "collection_complete": true,
+  "engineering_required_passed": true,
+  "failed_required_metrics": [
+    {
+      "metric_id": "pilot_mixed_pairs",
+      "stage": "pilot",
+      "value": 13,
+      "n": 804,
+      "status": "fail",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "pilot_mixed_groups",
+      "stage": "pilot",
+      "value": 3,
+      "n": 3,
+      "status": "fail",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    }
+  ],
+  "measured": {
+    "pilot_groups_declared": 20,
+    "pilot_groups_observed": 20,
+    "candidates": 536,
+    "candidate_successes": 527,
+    "candidate_failures": 9,
+    "complete_states": 134,
+    "pairs": 804,
+    "mixed_states": 4,
+    "mixed_pairs": 13,
+    "mixed_groups": 3
+  },
+  "thresholds": {
+    "pilot_mixed_pairs_minimum": 50,
+    "pilot_mixed_groups_minimum": 8
+  },
+  "metadata_diagnostic": {
+    "candidate_n": 536,
+    "candidate_successes": 527,
+    "candidate_failures": 9,
+    "pair_n": 804,
+    "pair_mixed": 13,
+    "pair_tie_score": 0.5,
+    "candidate_baseline_interpretation": "Candidate-level leave-one-group-out and leave-one-demo-out baselines are reported separately from pair-level results."
+  },
+  "full_collection_locked": true,
+  "lock_basis": "pilot_gate.json status fail. Full collection requires pilot_mixed_pairs and pilot_mixed_groups to pass.",
+  "engineering_gate_status": "pass",
+  "full_stage_fail_closed": {
+    "name": "full_stage_fail_closed",
+    "pass": true,
+    "detail": "full collection requires execution authorization and a matching passed pilot gate"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "planned": 57,
+  "completed": 57,
+  "failures": 0,
+  "successes": 57,
+  "failure_rate": 0.0,
+  "failure_rate_wilson95_episode_independence_assumption": [
+    0.0,
+    0.06313883485297894
+  ],
+  "source_bootstrap": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "valid": 2000,
+    "attempted": 2000,
+    "groups": 19,
+    "reason": null,
+    "limitation": null
+  },
+  "independent_sources": 19,
+  "failure_sources": 0,
+  "decision": "stop_below_5_percent",
+  "projected_decision_at_current_rate": "stop_below_5_percent",
+  "errors": [],
+  "errors_count": 0,
+  "sufficient_for_architecture_conclusion": false,
+  "paired_E1_gap": null,
+  "E4_sensitivity_ratio": null,
+  "paired_metrics_reason": "No controlled successful counterpart exists for closed-loop outcomes",
+  "updated_at": "2026-11-05T21:37:08+0800",
+  "by_task": {
+    "put_the_bowl_on_the_plate": {
+      "completed": 27,
+      "failures": 0,
+      "failure_rate": 0.0,
+      "source_bootstrap": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 9,
+        "reason": null,
+        "limitation": null
+      }
+    },
+    "put_the_wine_bottle_on_the_rack": {
+      "completed": 30,
+      "failures": 0,
+      "failure_rate": 0.0,
+      "source_bootstrap": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 10,
+        "reason": null,
+        "limitation": null
+      }
+    }
+  },
+  "executed_this_run": 55,
+  "skipped_this_run": 2
+}

@@ -1,0 +1,60 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "candidate_d8b32a36a0cb1ec421fc857a778dc526",
+      "slot": 0,
+      "decision_step": 16,
+      "steps_stored": 204,
+      "steps_fresh": 204,
+      "frame0": {
+        "sim_state": 0.0,
+        "proprio": 0.0004335235783935881,
+        "object_pose": 0.0
+      },
+      "block_1_16": {
+        "sim_state": 0.0,
+        "proprio": 0.00046214884352591135,
+        "object_pose": 0.0
+      },
+      "after_16": {
+        "sim_state": 10.264177991629014,
+        "proprio": 0.20699114054312612,
+        "object_pose": 0.2310909168895438
+      },
+      "contact_frames_differing": 39,
+      "stored_success": true,
+      "fresh_success": false,
+      "stored_first_success": 62,
+      "fresh_first_success": null,
+      "seconds": 22.70285415649414
+    },
+    {
+      "candidate_id": "candidate_10004d6f683d667436b08a11fcbeb388",
+      "slot": 1,
+      "decision_step": 16,
+      "steps_stored": 204,
+      "steps_fresh": 204,
+      "frame0": {
+        "sim_state": 0.0,
+        "proprio": 0.0004335235783935881,
+        "object_pose": 0.0
+      },
+      "block_1_16": {
+        "sim_state": 0.0,
+        "proprio": 0.00046674193947948694,
+        "object_pose": 0.0
+      },
+      "after_16": {
+        "sim_state": 6.354453674546979,
+        "proprio": 0.25002886930838986,
+        "object_pose": 0.15579444260990188
+      },
+      "contact_frames_differing": 4,
+      "stored_success": true,
+      "fresh_success": true,
+      "stored_first_success": 60,
+      "fresh_first_success": 64,
+      "seconds": 19.467535495758057
+    }
+  ]
+}

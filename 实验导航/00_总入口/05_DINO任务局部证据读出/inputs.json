@@ -1,0 +1,123 @@
+{
+  "status": "passed",
+  "partitions": {
+    "fit": {
+      "groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ],
+      "pairs": 6846,
+      "states": 152,
+      "candidates": 1325
+    },
+    "validation": {
+      "groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ],
+      "pairs": 3552,
+      "states": 68,
+      "candidates": 616
+    },
+    "eval": {
+      "groups": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_3",
+        "libero_goal/put_the_bowl_on_the_plate/demo_6",
+        "libero_goal/put_the_bowl_on_the_stove/demo_0",
+        "libero_goal/put_the_bowl_on_the_stove/demo_3",
+        "libero_goal/put_the_bowl_on_the_stove/demo_6",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_0",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_3",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_6",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_0",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_3",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_6",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_0",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_3",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_6",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_0",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_3",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_6"
+      ],
+      "pairs": 7108,
+      "states": 168,
+      "candidates": 1425
+    }
+  },
+  "old_cache_shapes": {
+    "condition_seconds": [
+      3075,
+      3
+    ],
+    "current_done": [
+      388
+    ],
+    "current_features": [
+      388,
+      2,
+      196,
+      16
+    ],
+    "current_rgb": [
+      388,
+      2,
+      224,
+      224,
+      3
+    ],
+    "future_done": [
+      3075
+    ],
+    "future_features": [
+      3075,
+      2,
+      196,
+      16
+    ],
+    "future_rgb": [
+      3075,
+      2,
+      224,
+      224,
+      3
+    ],
+    "native_value": [
+      3075
+    ],
+    "raw_actions": [
+      3366,
+      16,
+      7
+    ],
+    "state_initialization_seconds": [
+      388
+    ]
+  },
+  "previous_cache_sha256": "d74e7a008ea1c297fbcb3fc384adb567b0b30f865adf707d04d7f0e55d36b31c",
+  "manifests": {
+    "candidates.jsonl": "1ed0372df2f93f115330e12b814198cd134476d576d37aa165f1a8ca86363a38",
+    "pairs.jsonl": "0f0723915de8bfe7228f8ce64a435f48cf0046e1e401f4e64e3ca604a62cbe73",
+    "cache_index.json": "92fbdd82b60f2a81b9025c4fa69826717d20fac1646ab854a0d5de6485d395ff",
+    "model_input_precision.json": "bcc9f0cb287400efe0371fbb17caccfb235ae3e7b688e54094817b3ac3e6cb5e"
+  },
+  "formal_test_opened": false
+}

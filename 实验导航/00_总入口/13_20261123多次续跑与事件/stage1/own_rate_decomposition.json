@@ -1,0 +1,32 @@
+{
+ "K": 7,
+ "rows": [
+  {
+   "label": "success",
+   "states": 8.0,
+   "rho_own_rates": 0.44353182751540043,
+   "rho_measured": 0.49253731343283585,
+   "difference": -0.04900548591743542,
+   "sigma2_c": 0.057610544217687076,
+   "sigma2_r": 0.04591836734693878
+  },
+  {
+   "label": "E_lift",
+   "states": 8.0,
+   "rho_own_rates": 0.6893617021276596,
+   "rho_measured": 0.7741935483870966,
+   "difference": -0.08483184625943707,
+   "sigma2_c": 0.015518707482993197,
+   "sigma2_r": 0.034438775510204085
+  },
+  {
+   "label": "E_hold",
+   "states": 8.0,
+   "rho_own_rates": null,
+   "rho_measured": 0.5795636014188608,
+   "difference": null,
+   "sigma2_c": 105.97959183673471,
+   "sigma2_r": -2214.0522959183677
+  }
+ ]
+}

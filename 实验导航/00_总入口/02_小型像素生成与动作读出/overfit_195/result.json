@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "steps": 300,
+  "seed": 195,
+  "parameters": 10135047,
+  "seconds": 81.87105136199989,
+  "peak_allocated": 419851264,
+  "peak_reserved": 444596224,
+  "code": {
+    "commit": "0e01b3305216db1d039bb5799c8e548012c49fab",
+    "files": {
+      "audit.py": "cb43a46b0b4eaff97c0e208f5e4f7dcd019a61b4a2201adb461a6675351f8dfc",
+      "check_contracts.py": "39387c122090aaf8f8fd5cdbc3956623c31a06f977c118d3c303328dc84f386b",
+      "common.py": "36518d1af274c44e0441b974973abdf2a60cdf79dcc357307ff04f6566a69882",
+      "data.py": "ee2276df31888aeb1375a828e03dc0cf87182867d11a7f33757664a9899ce72b",
+      "e1.py": "b69340902347bdb2cb324418f7e28f673dc45215f3a8a5cc34cd765808a1c0c4",
+      "launch.py": "7b4d10ce6eb39f8b400ef200e9e464f62115d99bd328ba2cea3d2f60ebef29db",
+      "metrics.py": "f55e1141de4faec8fd051fcc238677537a02db7f639d4209f9760e5d6f0a94e3",
+      "model.py": "5975c4b9f49b78c10f3cfa05e2696c9bcdf1c043b42768cc88d3a9621064dfc0",
+      "train.py": "d3876bd69914ee2876834290ba1cb10e0e431dfc9d030c027082f52ca873c090"
+    }
+  },
+  "manifest_sha256": "3710046fff99c3b0dc09ef256119c562b3844d3ba7453f7eea328efd576c4c35",
+  "checkpoint_sha256": "82fa44f1828e1aa410cbb56a50bae11b475dc099f2298d52bad678e7c4ae10ab",
+  "config": {
+    "size": 224,
+    "patch": 16,
+    "width": 256,
+    "heads": 4,
+    "encoder_layers": 3,
+    "decoder_layers": 3,
+    "proprio_dim": 9,
+    "language_dim": 1024,
+    "horizon": 16,
+    "action_dim": 7
+  },
+  "micro_batch": 4,
+  "effective_batch": 16,
+  "training_windows": 32
+}

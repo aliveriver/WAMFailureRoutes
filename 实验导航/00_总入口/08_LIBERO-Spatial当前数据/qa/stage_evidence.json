@@ -1,0 +1,73 @@
+{
+  "stage": "full",
+  "time": "2026-11-17T15:23:27.774875+00:00",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "e58d12d284c6dbeb4f8787aced100f97957b203e9d64cdf4a3d6f1866be51534",
+    "collection_sha256": "c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "inputs": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/sources.json",
+      "sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+      "bytes": 1216744
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+      "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+      "bytes": 555751
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/full_acceptance_results.json",
+      "sha256": "7ddc2b42eb8f6c28f0db5f3cb077d53136761ea1bd53de7877cf0a64d5f8052a",
+      "bytes": 3478
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/states.jsonl",
+      "sha256": "b123eee231a97690ecf686b1f3f666bdec2e00cc31265eead214d4eeaff8ca49",
+      "bytes": 75226
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/candidates.jsonl",
+      "sha256": "88d22b5e933c2db4258d315fd6fd003ddcde5eba59744082208f217045d8cbd0",
+      "bytes": 39411112
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/pairs.jsonl",
+      "sha256": "fc7851e15cfefcc134b9293366352925b076c1b9642b943961f07dcbc32eaa69",
+      "bytes": 263699
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/development_gate.json",
+      "sha256": "283d109a0605e88a21b821ef6b8639dd38338a9fd5c4ab74b9d68b4d8bc097e6",
+      "bytes": 3224
+    }
+  ],
+  "independent_checks": {
+    "raw_recount": "pass",
+    "counts_equal": true,
+    "recovery_audit": "pass"
+  },
+  "expected": {
+    "candidates": "actual committed files",
+    "complete_states": "actual four-slot states"
+  },
+  "measured": {
+    "candidates": 536,
+    "candidate_successes": 527,
+    "candidate_failures": 9,
+    "complete_states": 134,
+    "pairs": 804,
+    "pair_mixed": 13,
+    "pair_same_outcome": 791,
+    "mixed_pairs": 13,
+    "mixed_groups": 3
+  },
+  "judgement": "fail",
+  "exclusions": []
+}

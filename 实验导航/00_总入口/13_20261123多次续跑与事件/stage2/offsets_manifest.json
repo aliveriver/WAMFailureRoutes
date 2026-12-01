@@ -1,0 +1,3041 @@
+{
+ "kappa_per_axis": {
+  "x": 0.3043,
+  "y": 0.2568,
+  "z": 0.272
+ },
+ "amplitude_cm": 5.0,
+ "clip_rule": "np.clip(block + delta, -1, 1) on all seven channels",
+ "axes": [
+  "x+",
+  "x-",
+  "y+",
+  "y-",
+  "z+",
+  "z-"
+ ],
+ "predicted_displacement_m": {
+  "x": 0.05,
+  "y": 0.05,
+  "z": 0.05
+ },
+ "measured_m_per_unit_step": {
+  "x": 0.01027,
+  "y": 0.01217,
+  "z": 0.01149
+ },
+ "candidate_count": 7,
+ "entries": [
+  {
+   "state_id": "state_fa80bdbc295814146edc2e8f0cca19f3",
+   "source_group": "group_bca90324a093c0b0417ed99a",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_0046804d957288064a469e3200f6216e",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_57e34c35d87fbaf07c7f7de30bfdd728",
+   "source_group": "group_3ed0f893579ca9a9c08431e6",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_01386f4e842b83a3d2245f9deed43059",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_8425f1b552c02d7b74f26f8b3df41c08",
+   "source_group": "group_4d2f6e710e5314155f0edf32",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_05103cb6feb62592c2ed25ca8a758c21",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_52d659fa85f3dbb51280f71be3be4634",
+   "source_group": "group_7f2fb698d4717c73a406f341",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_068c5b2e5b750b933cbc21b59fb2abc6",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.2736367881298065
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_6d094a997d912aac3fffe9451a4abe72",
+   "source_group": "group_4354bdb3fb5da035efbbf5ba",
+   "decision_step": 48,
+   "native_candidate_id": "candidate_0e2585ab5927658a84810408e1171320",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_706191be475477be624f118394160826",
+   "source_group": "group_87326a9e15c00d3b6c3f2463",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_0fb3101dd91f1f4ce70ee4efa830bd4b",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_7813553c009e5960b2d100cbeb826261",
+   "source_group": "group_a7b55c1f0fd4a774c63383b2",
+   "decision_step": 48,
+   "native_candidate_id": "candidate_16fc67ce44dac61c84af3b553d5d570c",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_ec307b834ec3c4d085dc003e3af02544",
+   "source_group": "group_e76c6366bb227fce1f0f8790",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_1fb0a37512076d54aebc3e54bbd13685",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_0ca0332034c97347f1b12016ac4208e3",
+   "source_group": "group_7f2fb698d4717c73a406f341",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_2354d48a2714c966ea73e89d160e845b",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.12957187741994858
+    }
+   ]
+  },
+  {
+   "state_id": "state_0453b6347c59bb94eb3e69b60132f848",
+   "source_group": "group_9c4fb219b8652bf1090a8cd6",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_27c341c90a56bff758cc39ecb309cd67",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_180055b4b1d445340f837e152bca1e2c",
+   "source_group": "group_91eea0ac0480fac13e3d0284",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_2912c80c6b3953f7ec495bee2ca669e4",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_98b48d17e209a6f3d1023ebf103fe7e1",
+   "source_group": "group_88030e0a931a158c3009b939",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_2a1e8ded21a48a4c36bc6e56ad9225a1",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_66975859a1227f97838d796aab84d541",
+   "source_group": "group_600d4dd1c1c49e7fb6e23426",
+   "decision_step": 48,
+   "native_candidate_id": "candidate_327fb42519558802159cae16acb92ca4",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_dd29511a1bff94b058aa80ebfe0fade7",
+   "source_group": "group_76ecc49e2187190eb296d1d7",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_33bb0d8e7c78b9c3c92dbad5ee3bbf9e",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_13108b122b371920c63079b5944a3bfb",
+   "source_group": "group_4d2f6e710e5314155f0edf32",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_3f5949bb9615d232ddeca62412eee346",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_0045d32c467256da93ce62dd33409940",
+   "source_group": "group_21e3239e4441066f8f6e8f09",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_3fef5efcb45e8fd8052d98f687a61e7f",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_e55b2cf13a54271641de613a3eec4147",
+   "source_group": "group_2a3633043a7f6423e55f00a2",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_40a63158b3112ad09845e78f808bb5c9",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_ed8e55c8892e5e30bb96b7397cf9ed1e",
+   "source_group": "group_4e8357b5964bb0fd258f389b",
+   "decision_step": 112,
+   "native_candidate_id": "candidate_414b3bef81175f657103d3eceb7d15a2",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_0574e83678f65144002ba242798287c9",
+   "source_group": "group_3ed0f893579ca9a9c08431e6",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_4460f754e2d651a9cdc9680aabf2a849",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_030c8e9a5f05ca0e9b30ff8498051a89",
+   "source_group": "group_2cf48a1ec7ecacc08559ef92",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_454aa2b574f58d5c5bb5f4341eaa4e0b",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_a6e254f10349e72d7353cc206c6c3b01",
+   "source_group": "group_7c26ce1d0cee4cf9b7c6f2d1",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_45b0e6682ed826237d71aff6cff6acb2",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_4f5929f70ad83fbc8cd0287672094346",
+   "source_group": "group_bca90324a093c0b0417ed99a",
+   "decision_step": 160,
+   "native_candidate_id": "candidate_46011c02d0fb966c436b91b05de09c6a",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_f565df29cc13a9b31c304d9183f64e34",
+   "source_group": "group_492725ef069e730bcd2ef357",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_46ebd759f94b65531436c277a31893f2",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_2556bcd2a68e2128cac3a8a92ddc9295",
+   "source_group": "group_4d2f6e710e5314155f0edf32",
+   "decision_step": 144,
+   "native_candidate_id": "candidate_482c0160dd1167ba15e9bb6fae9f6d41",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_bdff7124b2f229541288d731733b756e",
+   "source_group": "group_4354bdb3fb5da035efbbf5ba",
+   "decision_step": 144,
+   "native_candidate_id": "candidate_4855a56f4d009d0e7289167c0e174dc0",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_0143600e7c4a25fe1b032229547b4d4f",
+   "source_group": "group_3bcfe6248179cfad9dda3a96",
+   "decision_step": 80,
+   "native_candidate_id": "candidate_48d24afab2ab1b1e59d3e7c8eee27032",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_a76b058eb761c490d24ef1e5c10b9839",
+   "source_group": "group_492725ef069e730bcd2ef357",
+   "decision_step": 48,
+   "native_candidate_id": "candidate_4d0a150057293c5f0ab882aa2c328f68",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+   "source_group": "group_7c26ce1d0cee4cf9b7c6f2d1",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_50c98bf28d838052c37c0930d21103b2",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_73c45ca35a112515eaefb9c86728c20d",
+   "source_group": "group_a1bb2354fef3bc464ce221ab",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_53587bb610b36f7e99a2e9e5636f348c",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_d6e5ea5dcb496c1f5613a68677afacc6",
+   "source_group": "group_aa201bda8a25d1a7718dc822",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_5b7f2e20d25eaaeff0f89d8641f9c40e",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_aa920ca307ade4ffb79787079d306f69",
+   "source_group": "group_6004c664e147b8f727d026c2",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_5e7a751aa56e0e7855fb148b140d6b30",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_07051c8a5e660e4f62e45bd716033712",
+   "source_group": "group_ea658c036d87985130e98924",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_6433ad5d2ba66435ad7cdcc9b1d83c2e",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_b855e1aeb4b75093e0a74b54496e223a",
+   "source_group": "group_b2f4af4bdb5398835f89dcee",
+   "decision_step": 80,
+   "native_candidate_id": "candidate_678f87c84ee67f58b86cd789df8afbef",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_6432c32eb45dff4113195978698cdcb6",
+   "source_group": "group_e0f0eb81b9a36943a91668cd",
+   "decision_step": 48,
+   "native_candidate_id": "candidate_68d4f3584dc4815085a624c144cfe9aa",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_357e1c5220d2de0a0c6efce154407ac8",
+   "source_group": "group_43feda5997872e92fa9f369c",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_7659acde888a2485e87a56f8492d4bfc",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_76ca43a20daf62ee8ace06978d0723dd",
+   "source_group": "group_76ecc49e2187190eb296d1d7",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_78201f41d29524e98394b24ff5ac37f0",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_e2aa551f0ca3dcc1eca64b166cd43611",
+   "source_group": "group_4f9c7de0fa74009701979bdd",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_7eda91daaef1728eaa20d0fcc988692f",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_2da9b39d7a35439c2718ac6b6a80bd0f",
+   "source_group": "group_7e9a8f1ff18e7092639e1f5e",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_8290cda146486c543898acf25b34ee87",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_cc678c92153aa502d753f43f9bbacea4",
+   "source_group": "group_88030e0a931a158c3009b939",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_82dee3c811d382f89901f819693b66ed",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_69fe99380f8579f7f923bb1bdca07bb7",
+   "source_group": "group_0c9f4dc54c23211d6fe90fd9",
+   "decision_step": 80,
+   "native_candidate_id": "candidate_8867aa01f7512016cd917812c685eeee",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_6410d0fb797918ca46d10166641f3eec",
+   "source_group": "group_bca90324a093c0b0417ed99a",
+   "decision_step": 128,
+   "native_candidate_id": "candidate_89e3644946ca6ecedcc0b435a618aa46",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_0589ba92d77de4644687c540e83ec126",
+   "source_group": "group_4354bdb3fb5da035efbbf5ba",
+   "decision_step": 80,
+   "native_candidate_id": "candidate_8bbed25a6937661dc8c4e3e32dc126bc",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_9d7e90a300c682f80e5659d52cf2f7a3",
+   "source_group": "group_21e3239e4441066f8f6e8f09",
+   "decision_step": 96,
+   "native_candidate_id": "candidate_8e706f3449b45405949fccc887bad675",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_a0d8e3ff172d709b72619f35d2850280",
+   "source_group": "group_0c9c5da9f7bff200c8fb3f53",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_919e0117c5938a562c376546101b6aa2",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_24a8c40b6974495ee25e8d42e91d14f9",
+   "source_group": "group_25c7eea8908808aec195dea2",
+   "decision_step": 80,
+   "native_candidate_id": "candidate_92777fa8ebe314d813d8d8c9e362b15a",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_a7809109b42375c9e62757d179e513b1",
+   "source_group": "group_76ecc49e2187190eb296d1d7",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_93537be16fbbac7553b18634fae6b69e",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_d0ba2a12ac08d4c5899f877c8df05add",
+   "source_group": "group_0b8e1bfcef83a563b21e4b62",
+   "decision_step": 80,
+   "native_candidate_id": "candidate_94f44b708649ce7d13c07769ddd4e93c",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_52ef05572231cd1b2f135157824cf972",
+   "source_group": "group_492725ef069e730bcd2ef357",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_96a447209558e05b00f9c4e7ba7bb2dd",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_82cfb45982161a429357840216a84998",
+   "source_group": "group_d7d88b386895e75349d859f5",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_9d2e772d8015d2b4d52a22d4628773d4",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_9ef7fac4d787303b6effc2c410b169b3",
+   "source_group": "group_d7d88b386895e75349d859f5",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_a183e7477316bfc258e1efe0631946ec",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+   "source_group": "group_4e8357b5964bb0fd258f389b",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_a5c1f59b36acc450bfdb0373e4ad728e",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_658d110db7d46447d1b7d7f8e794a285",
+   "source_group": "group_69f58a51f3ab70ba66fc0a77",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_a70a540d52c03e317879df88c9d146d8",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_1d145190d9bc05d922eb3cabf742fca2",
+   "source_group": "group_3ed0f893579ca9a9c08431e6",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_af6ac025440eb0f40817e43d78e38375",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_ca0da09ea5510b186c7f3a85dfcfb569",
+   "source_group": "group_600d4dd1c1c49e7fb6e23426",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_bcfa7b19f9d226cc1aacfc45d33c4410",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_39a3475048a62968c8a131535d287a89",
+   "source_group": "group_2c6a41727aac5c8515143cc2",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_c5f81841a5654c9932a5bc64906ef5cd",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_6c4621301597a7881524e82980b730a7",
+   "source_group": "group_492725ef069e730bcd2ef357",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_d2a6f22edbd88cdc99cff345cd2f2701",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_083782b57fcb0532f836c5d7d3364173",
+   "source_group": "group_bca90324a093c0b0417ed99a",
+   "decision_step": 112,
+   "native_candidate_id": "candidate_d399e40d45bf03527c2d6b179d6a5feb",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_34315f3ed4f40291fcfecfd8a699d041",
+   "source_group": "group_c5d13a3697fdd6fb8f83521d",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_d8b32a36a0cb1ec421fc857a778dc526",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_8a2a4e5b0b2e4faefb4152611006b451",
+   "source_group": "group_43feda5997872e92fa9f369c",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_e3ac12f672e9ad291f5e8e4edd9c6593",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_84e4aeed49ec51b46acef293a8f9fb77",
+   "source_group": "group_9aec0d6cc1610ed1c303f3d6",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_e4becf5224c42110ebcee58fd0206e1c",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_b41915550aba554600245cc1eb83f21a",
+   "source_group": "group_4354bdb3fb5da035efbbf5ba",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_e8042fcf0eff502941bd923f74a01f14",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_5a1b0e849f72e79d5309639faf192e25",
+   "source_group": "group_bca90324a093c0b0417ed99a",
+   "decision_step": 192,
+   "native_candidate_id": "candidate_e924234b71ada648f3352ce5fd1fb920",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_e316848c9b92f8b3376f21472695c9ee",
+   "source_group": "group_342060aea5fa0c9f8b24a58d",
+   "decision_step": 64,
+   "native_candidate_id": "candidate_ea422bdfa11adcce01dfe63d57c3320c",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_ef2feb644123586d79e718372c6a7ac3",
+   "source_group": "group_2cf48a1ec7ecacc08559ef92",
+   "decision_step": 80,
+   "native_candidate_id": "candidate_f0893fafbd5df6797dbcf5999793c426",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_aace6dadf158329e40460db981fece12",
+   "source_group": "group_aa201bda8a25d1a7718dc822",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_f7a1ce56f223cc626d6f7fafcd960153",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_bac255caa1589cf96bb012033950bf96",
+   "source_group": "group_2819051359116d495f07e4a5",
+   "decision_step": 32,
+   "native_candidate_id": "candidate_f85a681bd24dcaa15ce8f556210d9705",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_5f853f68c3f972623c5359157e22b18a",
+   "source_group": "group_492725ef069e730bcd2ef357",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_fc961e0bde1691d3ca7d1478780fab38",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+   "source_group": "group_4d2f6e710e5314155f0edf32",
+   "decision_step": 0,
+   "native_candidate_id": "candidate_fcc8a7a5ea823191ea1c80bef0be660e",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_dea0297f26fdf41745fb429e76632812",
+   "source_group": "group_97bda09f1a6ae28a1e67f799",
+   "decision_step": 80,
+   "native_candidate_id": "candidate_fd9fdc819ae010b7487a5c965d390611",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.304284323271665
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.25677896466721445
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  },
+  {
+   "state_id": "state_4c6d6cc72a7e44e8befff01e6ed0d161",
+   "source_group": "group_0b8e1bfcef83a563b21e4b62",
+   "decision_step": 16,
+   "native_candidate_id": "candidate_fe083048a9dc32463d0e4073a86cd1e4",
+   "slots": [
+    {
+     "slot": 0,
+     "axis": "native",
+     "max_abs_delta": 0.0
+    },
+    {
+     "slot": 1,
+     "axis": "x+",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 2,
+     "axis": "x-",
+     "max_abs_delta": 0.30428432327166505
+    },
+    {
+     "slot": 3,
+     "axis": "y+",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 4,
+     "axis": "y-",
+     "max_abs_delta": 0.2567789646672145
+    },
+    {
+     "slot": 5,
+     "axis": "z+",
+     "max_abs_delta": 0.2719756309834639
+    },
+    {
+     "slot": 6,
+     "axis": "z-",
+     "max_abs_delta": 0.2719756309834639
+    }
+   ]
+  }
+ ],
+ "note": "kappa is a per-axis constant added to channels [0:3] for all 16 steps, solved so each axis moves 5 cm in 16 steps; the realised displacement is measured on the stage-2 check states"
+}

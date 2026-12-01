@@ -1,0 +1,156 @@
+{
+  "selection": "first_sorted_mixed_pair_per_task_before_new_eval",
+  "pairs": [
+    {
+      "pair_id": "004be6f397be6df866d70511143b1b0e872896552b291924db32d085058d1f9e",
+      "state_id": "72c1f369ef11c9a515bc0234a391f171edb932243b8998c92db42995336932b2",
+      "candidate1": "18436d81b106d3dbbd388e396b8b5aea8905929661b690290bbb9c1571642316",
+      "candidate2": "f17a1c35f4ad7f8cfedd7f331aa8e09d52b7b48220432179739905da8685ed9d",
+      "split": "eval",
+      "task": "put_the_bowl_on_the_plate",
+      "association_group": "libero_goal/put_the_bowl_on_the_plate/demo_6",
+      "families1": [
+        "premature_release"
+      ],
+      "families2": [
+        "insufficient_grip"
+      ],
+      "severities1": [
+        0.8
+      ],
+      "severities2": [
+        0.4
+      ],
+      "outcome": "mixed",
+      "continuous_distance": 0.0,
+      "gripper_disagreement": 1.0,
+      "near": false
+    },
+    {
+      "pair_id": "00a80f343fc9cd523ecbda069cc6f7c080b45f06d05b02340e8af400d1ac6aee",
+      "state_id": "8a49bf248eabd02d790c9d32df2e67da08fa22c80f3438ec12a4074e87d350bc",
+      "candidate1": "0d3955024cac6a4dfe0b307400eb6590ab4fdd3aaaaf2b173e5243432d32b595",
+      "candidate2": "86daaf2584eb9c85897a1ae3d438f3ab4b604d25ec20ad3f29d7829094ffd92a",
+      "split": "eval",
+      "task": "put_the_bowl_on_the_stove",
+      "association_group": "libero_goal/put_the_bowl_on_the_stove/demo_0",
+      "families1": [
+        "carry_slip"
+      ],
+      "families2": [
+        "contact_oscillation"
+      ],
+      "severities1": [
+        1.0
+      ],
+      "severities2": [
+        0.8
+      ],
+      "outcome": "mixed",
+      "continuous_distance": 0.4188448975349848,
+      "gripper_disagreement": 0.3125,
+      "near": false
+    },
+    {
+      "pair_id": "008e997f22f6429e7404d02fe46c171a247df01e62279d4d0eb08a8506283759",
+      "state_id": "bd628a7da7c8972aedf27ba62b40aa800bb1dde4152d1c0df43b0bb95ed3b404",
+      "candidate1": "21b1ced7b3daabb2923d200cad5425ec96f36401256eb49d912ffe948f998339",
+      "candidate2": "651c71f96627d1bc0c2871e3b604fcd36b991f799086123427902c86ef665bb2",
+      "split": "eval",
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "association_group": "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_6",
+      "families1": [
+        "approach_overshoot"
+      ],
+      "families2": [
+        "approach_overshoot"
+      ],
+      "severities1": [
+        0.2
+      ],
+      "severities2": [
+        0.4
+      ],
+      "outcome": "mixed",
+      "continuous_distance": 0.2192093100901881,
+      "gripper_disagreement": 0.0,
+      "near": true
+    },
+    {
+      "pair_id": "0091b18f7a363d619b6be65fba4b3ef845f6eb7102820d9cd85ba5e50a73078d",
+      "state_id": "2ceded6e7b1bf0198fa1db6a9d5f0d1e811ce43f0abaa518a81fccf27c020268",
+      "candidate1": "a55472fc9877fc30803ad09126081665d30f55d92838b48f95a5dcc3624f44f0",
+      "candidate2": "b09117d10f689f0639376a4aae43734718897a91a10ac4c874c1da174e75033b",
+      "split": "eval",
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "association_group": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_0",
+      "families1": [
+        "approach_overshoot"
+      ],
+      "families2": [
+        "contact_oscillation"
+      ],
+      "severities1": [
+        1.0
+      ],
+      "severities2": [
+        0.8
+      ],
+      "outcome": "mixed",
+      "continuous_distance": 1.1686564949591436,
+      "gripper_disagreement": 0.0,
+      "near": false
+    },
+    {
+      "pair_id": "00075ae47319715136b0f58d7ae569450353bf1b246ba6c5493521cab9d5c3a7",
+      "state_id": "3b3aaf40cc07506e464d0dcf8551c3712183b4eac122b68269cddae10f1e6972",
+      "candidate1": "987013c00bb33bb006954c928f58f6d47f79587607d977c3b6994b72e2dc7e01",
+      "candidate2": "f874cc17b91fa21c50e60c791db1b5fd66cb70faefac8be2aa249d618581271a",
+      "split": "eval",
+      "task": "put_the_wine_bottle_on_the_rack",
+      "association_group": "libero_goal/put_the_wine_bottle_on_the_rack/demo_0",
+      "families1": [
+        "carry_slip"
+      ],
+      "families2": [
+        "carry_slip"
+      ],
+      "severities1": [
+        0.2
+      ],
+      "severities2": [
+        1.0
+      ],
+      "outcome": "mixed",
+      "continuous_distance": 0.451338593932052,
+      "gripper_disagreement": 0.625,
+      "near": false
+    },
+    {
+      "pair_id": "00d1655f7bdb59006ad0b097fea0cf030500f9eb07611a66a8bf0ff5ff178287",
+      "state_id": "4b4d1b52e6588d26c1f9642f96a95d55f6085c55d161612c8ffb968e08baec34",
+      "candidate1": "160c1dc2cc09810a1f423d0ec83ea09fd19511e04c2f94105685c9f0ea2658d2",
+      "candidate2": "f566f0e3396548af6c71efda35cb7d2753eedf3adeb19bcb398a5e45c7bf7456",
+      "split": "eval",
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "association_group": "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_6",
+      "families1": [
+        "carry_slip"
+      ],
+      "families2": [
+        "carry_slip"
+      ],
+      "severities1": [
+        0.2
+      ],
+      "severities2": [
+        0.8
+      ],
+      "outcome": "mixed",
+      "continuous_distance": 0.19150742517324407,
+      "gripper_disagreement": 0.5,
+      "near": false
+    }
+  ],
+  "chosen_using_new_model_results": false
+}

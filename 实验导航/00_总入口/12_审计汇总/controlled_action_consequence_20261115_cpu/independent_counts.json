@@ -1,0 +1,85 @@
+{
+  "complete_four_candidate_states": 42,
+  "failure_candidate_ids": [
+    "candidate_2b64456fa2341c726ef881b3570b30ee",
+    "candidate_372b9a989e7bc1bd457e09ab481a905d",
+    "candidate_4eab08ab0556e55f88dcc7139693e919",
+    "candidate_528f6d01eb6b3c88304f19b6254df76c",
+    "candidate_5cdca454e725cdc27aec8d2f93657237",
+    "candidate_6c0b849cc0c99276bbdb04cbd99c8443",
+    "candidate_964d9bd0277199a6523d2b67e66d58a6",
+    "candidate_9ff6a269f5d9ffbaaf04b2d28f87baab",
+    "candidate_b493d6cbdee5d106f5b4388781cdede5",
+    "candidate_fcdcec013e6d7a92da1c7c2fcdcaa9b3"
+  ],
+  "manifest_candidate_count": 168,
+  "manifest_mismatch_count": 0,
+  "manifest_mismatches": [],
+  "mixed_result_groups": 1,
+  "mixed_result_pairs": 6,
+  "prefix_collection_audit": {
+    "collections": {
+      "0c0ee3128789a0fb70e5e610ba5520fa6613c5db0f66f093e5e501d61afd1860": {
+        "bound_to_current_candidate_identity": false,
+        "exclusions_by_reason": {
+          "prefix_true_termination": 1
+        },
+        "prefix_file_count": 1,
+        "raw_exclusion_count": 1,
+        "unique_exclusion_count": 1
+      },
+      "3a56ef9b05c579ff09d4c0a8ecc25deeff237c083a05621e6e865ee017b643bd": {
+        "bound_to_current_candidate_identity": false,
+        "exclusions_by_reason": {
+          "prefix_true_termination": 1
+        },
+        "prefix_file_count": 1,
+        "raw_exclusion_count": 1,
+        "unique_exclusion_count": 1
+      },
+      "5ae9fffbb098c305644a64c228bea07269cd98405cf70833322b1cc07d228675": {
+        "bound_to_current_candidate_identity": true,
+        "exclusions_by_reason": {
+          "prefix_already_successful": 20
+        },
+        "prefix_file_count": 16,
+        "raw_exclusion_count": 20,
+        "unique_exclusion_count": 20
+      },
+      "72ebb09a4048901571ad5f53b7665faaf65342100917cfab8ae617c2ebbb760e": {
+        "bound_to_current_candidate_identity": false,
+        "exclusions_by_reason": {
+          "prefix_already_successful": 22
+        },
+        "prefix_file_count": 16,
+        "raw_exclusion_count": 22,
+        "unique_exclusion_count": 22
+      }
+    },
+    "current_bound_exclusions_by_reason": {
+      "prefix_already_successful": 20
+    },
+    "current_bound_prefix_already_successful": 20,
+    "current_collection_sha256": "5ae9fffbb098c305644a64c228bea07269cd98405cf70833322b1cc07d228675",
+    "interpretation": "Only the prefix collection whose directory equals the candidate metadata collection_sha256 is bound to the current HDF5 package. Other collections are retained as historical evidence and excluded from current counts.",
+    "unbound_collections_with_prefix_already_successful_22": [
+      "72ebb09a4048901571ad5f53b7665faaf65342100917cfab8ae617c2ebbb760e"
+    ]
+  },
+  "prefix_exclusion_unique_rows": 20,
+  "prefix_exclusions_by_reason": {
+    "prefix_already_successful": 20
+  },
+  "raw_hdf5_count": 168,
+  "source": "raw HDF5 enumeration plus HDF5 truth arrays and metadata, compared with existing manifest",
+  "state_patterns": {
+    "all_failure": 1,
+    "all_success": 39,
+    "mixed": 2
+  },
+  "status": "pass",
+  "termination_reasons": {
+    "horizon": 168
+  },
+  "unordered_candidate_pairs": 252
+}

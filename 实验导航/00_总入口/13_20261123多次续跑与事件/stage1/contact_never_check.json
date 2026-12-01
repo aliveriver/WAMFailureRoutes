@@ -1,0 +1,12 @@
+{
+ "states": 30,
+ "K": 7,
+ "cells": 576,
+ "candidates": 120,
+ "cell_hold_zero": 1,
+ "cell_hold_lt3": 1,
+ "cell_contact_one": 575,
+ "candidate_never_contacted": 0,
+ "cell_gap_hold_zero_vs_lt3": 0,
+ "fraction_never_contacted": 0.0
+}

@@ -1,0 +1,130 @@
+[
+ {
+  "r": 4,
+  "returncode": 1,
+  "seconds": 24.537811517715454,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Traceback (most recent call last):\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 256, in <module>\n    main()\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 235, in main\n    policy = runtime.Policy(context)\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 35, in __init__\n    ready = self.receive()\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 50, in receive\n    raise RuntimeError(f\"Frozen model exited {self.process.poll()}. Log {self.log.name}\")\nRuntimeError: Frozen model exited 1. Log /srv/wam/data/WAMFailureRoutes/\u5b9e\u9a8c\u5bfc\u822a/00_\u603b\u5165\u53e3/08_LIBERO-Spatial\u5f53\u524d\u6570\u636e/logs/model_1609e27183d344eaa0b8530d73b92562.log\n"
+ },
+ {
+  "r": 4,
+  "returncode": 0,
+  "seconds": 5812.616194009781,
+  "completed": 280,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 5,
+  "returncode": 0,
+  "seconds": 5453.855418682098,
+  "completed": 280,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 6,
+  "returncode": 0,
+  "seconds": 5403.657263278961,
+  "completed": 280,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 7,
+  "returncode": 0,
+  "seconds": 5375.796779155731,
+  "completed": 280,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 8,
+  "returncode": 0,
+  "seconds": 5840.903304338455,
+  "completed": 280,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 4,
+  "returncode": 1,
+  "seconds": 36.909810304641724,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Traceback (most recent call last):\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 256, in <module>\n    main()\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 235, in main\n    policy = runtime.Policy(context)\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 35, in __init__\n    ready = self.receive()\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 50, in receive\n    raise RuntimeError(f\"Frozen model exited {self.process.poll()}. Log {self.log.name}\")\nRuntimeError: Frozen model exited 1. Log /srv/wam/data/WAMFailureRoutes/\u5b9e\u9a8c\u5bfc\u822a/00_\u603b\u5165\u53e3/08_LIBERO-Spatial\u5f53\u524d\u6570\u636e/logs/model_019b853190734f018e50960dc2522ff4.log\n"
+ },
+ {
+  "r": 4,
+  "returncode": 0,
+  "seconds": 5482.577872037888,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 5,
+  "returncode": 1,
+  "seconds": 17.613017797470093,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Traceback (most recent call last):\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 256, in <module>\n    main()\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 235, in main\n    policy = runtime.Policy(context)\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 35, in __init__\n    ready = self.receive()\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 50, in receive\n    raise RuntimeError(f\"Frozen model exited {self.process.poll()}. Log {self.log.name}\")\nRuntimeError: Frozen model exited 1. Log /srv/wam/data/WAMFailureRoutes/\u5b9e\u9a8c\u5bfc\u822a/00_\u603b\u5165\u53e3/08_LIBERO-Spatial\u5f53\u524d\u6570\u636e/logs/model_c4aea7c055c049f7bfd8895460b480cb.log\n"
+ },
+ {
+  "r": 4,
+  "returncode": 0,
+  "seconds": 5351.761038780212,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 5,
+  "returncode": 0,
+  "seconds": 5468.610888957977,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 6,
+  "returncode": 0,
+  "seconds": 5396.555143594742,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 7,
+  "returncode": 1,
+  "seconds": 37.16911745071411,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Traceback (most recent call last):\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 256, in <module>\n    main()\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 235, in main\n    policy = runtime.Policy(context)\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 35, in __init__\n    ready = self.receive()\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 50, in receive\n    raise RuntimeError(f\"Frozen model exited {self.process.poll()}. Log {self.log.name}\")\nRuntimeError: Frozen model exited 1. Log /srv/wam/data/WAMFailureRoutes/\u5b9e\u9a8c\u5bfc\u822a/00_\u603b\u5165\u53e3/08_LIBERO-Spatial\u5f53\u524d\u6570\u636e/logs/model_da79a85ad26b4f4884932f901409adc2.log\n"
+ },
+ {
+  "r": 4,
+  "returncode": 0,
+  "seconds": 5715.4638702869415,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n"
+ },
+ {
+  "r": 5,
+  "returncode": 1,
+  "seconds": 27.797768592834473,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Traceback (most recent call last):\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 256, in <module>\n    main()\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 235, in main\n    policy = runtime.Policy(context)\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 35, in __init__\n    ready = self.receive()\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 50, in receive\n    raise RuntimeError(f\"Frozen model exited {self.process.poll()}. Log {self.log.name}\")\nRuntimeError: Frozen model exited 1. Log /srv/wam/data/WAMFailureRoutes/\u5b9e\u9a8c\u5bfc\u822a/00_\u603b\u5165\u53e3/08_LIBERO-Spatial\u5f53\u524d\u6570\u636e/logs/model_9aef8d5520994e45a5afc4daa9a2e95a.log\n"
+ },
+ {
+  "r": 4,
+  "returncode": 1,
+  "seconds": 22.761709213256836,
+  "completed": 0,
+  "errors": 0,
+  "stderr": "Traceback (most recent call last):\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 256, in <module>\n    main()\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/repeated_continuation.py\", line 235, in main\n    policy = runtime.Policy(context)\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 35, in __init__\n    ready = self.receive()\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_runtime.py\", line 50, in receive\n    raise RuntimeError(f\"Frozen model exited {self.process.poll()}. Log {self.log.name}\")\nRuntimeError: Frozen model exited 1. Log /srv/wam/data/WAMFailureRoutes/\u5b9e\u9a8c\u5bfc\u822a/00_\u603b\u5165\u53e3/08_LIBERO-Spatial\u5f53\u524d\u6570\u636e/logs/model_dba79f93db634f839c0338b15f2e19b5.log\n"
+ }
+]

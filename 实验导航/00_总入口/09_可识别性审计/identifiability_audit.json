@@ -1,0 +1,571 @@
+{
+ "A1_family_severity_rates": [
+  {
+   "family": "approach_overshoot",
+   "severity": "0.2",
+   "n": 17,
+   "fail": 2,
+   "success": 15,
+   "rate": 0.8823529411764706
+  },
+  {
+   "family": "approach_overshoot",
+   "severity": "0.4",
+   "n": 17,
+   "fail": 5,
+   "success": 12,
+   "rate": 0.7058823529411765
+  },
+  {
+   "family": "approach_overshoot",
+   "severity": "0.6",
+   "n": 17,
+   "fail": 5,
+   "success": 12,
+   "rate": 0.7058823529411765
+  },
+  {
+   "family": "approach_overshoot",
+   "severity": "0.8",
+   "n": 17,
+   "fail": 8,
+   "success": 9,
+   "rate": 0.5294117647058824
+  },
+  {
+   "family": "approach_overshoot",
+   "severity": "1.0",
+   "n": 17,
+   "fail": 7,
+   "success": 10,
+   "rate": 0.5882352941176471
+  },
+  {
+   "family": "carry_slip",
+   "severity": "0.2",
+   "n": 66,
+   "fail": 20,
+   "success": 46,
+   "rate": 0.696969696969697
+  },
+  {
+   "family": "carry_slip",
+   "severity": "0.4",
+   "n": 66,
+   "fail": 57,
+   "success": 9,
+   "rate": 0.13636363636363635
+  },
+  {
+   "family": "carry_slip",
+   "severity": "0.6",
+   "n": 66,
+   "fail": 62,
+   "success": 4,
+   "rate": 0.06060606060606061
+  },
+  {
+   "family": "carry_slip",
+   "severity": "0.8",
+   "n": 66,
+   "fail": 62,
+   "success": 4,
+   "rate": 0.06060606060606061
+  },
+  {
+   "family": "carry_slip",
+   "severity": "1.0",
+   "n": 66,
+   "fail": 62,
+   "success": 4,
+   "rate": 0.06060606060606061
+  },
+  {
+   "family": "contact_oscillation",
+   "severity": "0.2",
+   "n": 46,
+   "fail": 0,
+   "success": 46,
+   "rate": 1.0
+  },
+  {
+   "family": "contact_oscillation",
+   "severity": "0.4",
+   "n": 46,
+   "fail": 3,
+   "success": 43,
+   "rate": 0.9347826086956522
+  },
+  {
+   "family": "contact_oscillation",
+   "severity": "0.6",
+   "n": 46,
+   "fail": 17,
+   "success": 29,
+   "rate": 0.6304347826086957
+  },
+  {
+   "family": "contact_oscillation",
+   "severity": "0.8",
+   "n": 46,
+   "fail": 28,
+   "success": 18,
+   "rate": 0.391304347826087
+  },
+  {
+   "family": "contact_oscillation",
+   "severity": "1.0",
+   "n": 46,
+   "fail": 34,
+   "success": 12,
+   "rate": 0.2608695652173913
+  },
+  {
+   "family": "insufficient_grip",
+   "severity": "0.2",
+   "n": 31,
+   "fail": 0,
+   "success": 31,
+   "rate": 1.0
+  },
+  {
+   "family": "insufficient_grip",
+   "severity": "0.4",
+   "n": 31,
+   "fail": 0,
+   "success": 31,
+   "rate": 1.0
+  },
+  {
+   "family": "insufficient_grip",
+   "severity": "0.6",
+   "n": 31,
+   "fail": 31,
+   "success": 0,
+   "rate": 0.0
+  },
+  {
+   "family": "insufficient_grip",
+   "severity": "0.8",
+   "n": 31,
+   "fail": 31,
+   "success": 0,
+   "rate": 0.0
+  },
+  {
+   "family": "insufficient_grip",
+   "severity": "1.0",
+   "n": 31,
+   "fail": 31,
+   "success": 0,
+   "rate": 0.0
+  },
+  {
+   "family": "nominal",
+   "severity": "0",
+   "n": 88,
+   "fail": 0,
+   "success": 88,
+   "rate": 1.0
+  },
+  {
+   "family": "premature_release",
+   "severity": "0.2",
+   "n": 88,
+   "fail": 0,
+   "success": 88,
+   "rate": 1.0
+  },
+  {
+   "family": "premature_release",
+   "severity": "0.4",
+   "n": 70,
+   "fail": 18,
+   "success": 52,
+   "rate": 0.7428571428571429
+  },
+  {
+   "family": "premature_release",
+   "severity": "0.6",
+   "n": 61,
+   "fail": 61,
+   "success": 0,
+   "rate": 0.0
+  },
+  {
+   "family": "premature_release",
+   "severity": "0.8",
+   "n": 68,
+   "fail": 68,
+   "success": 0,
+   "rate": 0.0
+  },
+  {
+   "family": "premature_release",
+   "severity": "1.0",
+   "n": 57,
+   "fail": 57,
+   "success": 0,
+   "rate": 0.0
+  },
+  {
+   "family": "wrist_tilt",
+   "severity": "0.2",
+   "n": 54,
+   "fail": 6,
+   "success": 48,
+   "rate": 0.8888888888888888
+  },
+  {
+   "family": "wrist_tilt",
+   "severity": "0.4",
+   "n": 54,
+   "fail": 19,
+   "success": 35,
+   "rate": 0.6481481481481481
+  },
+  {
+   "family": "wrist_tilt",
+   "severity": "0.6",
+   "n": 54,
+   "fail": 33,
+   "success": 21,
+   "rate": 0.3888888888888889
+  },
+  {
+   "family": "wrist_tilt",
+   "severity": "0.8",
+   "n": 54,
+   "fail": 38,
+   "success": 16,
+   "rate": 0.2962962962962963
+  },
+  {
+   "family": "wrist_tilt",
+   "severity": "1.0",
+   "n": 54,
+   "fail": 46,
+   "success": 8,
+   "rate": 0.14814814814814814
+  }
+ ],
+ "A2_baselines": [
+  {
+   "predictor": "metadata one-hot (LOGO logistic)",
+   "full": 0.9615034859048196,
+   "near": 0.983402489626556,
+   "auroc": 0.9241636777694325
+  },
+  {
+   "predictor": "metadata + action readout",
+   "full": 0.9642315853288875,
+   "near": 0.979253112033195,
+   "auroc": 0.9382312422432594
+  },
+  {
+   "predictor": "action-only readout (3 seeds)",
+   "full": 0.9351318581388299,
+   "near": 0.8236514522821576,
+   "auroc": 0.8999827293284118
+  },
+  {
+   "predictor": "frozen_Cosmos [pref]",
+   "full": 0.6041729817116298,
+   "near": 0.5165975103734439,
+   "auroc": 0.5710263063120958
+  },
+  {
+   "predictor": "frozen_Cosmos [logit]",
+   "full": 0.6186218045872487,
+   "near": 0.5497925311203319,
+   "auroc": 0.5710263063120958
+  },
+  {
+   "predictor": "ordinary_action_base [pref]",
+   "full": 0.5323330302111751,
+   "near": 0.5631627478100507,
+   "auroc": 0.5390901792356545
+  },
+  {
+   "predictor": "ordinary_action_base [logit]",
+   "full": 0.5302616954632717,
+   "near": 0.5647763946519133,
+   "auroc": 0.5390901792356545
+  },
+  {
+   "predictor": "ordinary_action_base_effect [pref]",
+   "full": 0.5637230137078576,
+   "near": 0.5636237897648686,
+   "auroc": 0.5476981809564739
+  },
+  {
+   "predictor": "ordinary_action_base_effect [logit]",
+   "full": 0.5672931191270082,
+   "near": 0.5726141078838174,
+   "auroc": 0.5476981809564739
+  },
+  {
+   "predictor": "reference_consequence_base [pref]",
+   "full": 0.6319928597891618,
+   "near": 0.5765329644997694,
+   "auroc": 0.6040601474567263
+  },
+  {
+   "predictor": "reference_consequence_base [logit]",
+   "full": 0.6352935232898859,
+   "near": 0.5629322268326418,
+   "auroc": 0.6040601474567263
+  },
+  {
+   "predictor": "reference_consequence_base_effect [pref]",
+   "full": 0.620794180054562,
+   "near": 0.5813739050253572,
+   "auroc": 0.6034623680098965
+  },
+  {
+   "predictor": "reference_consequence_base_effect [logit]",
+   "full": 0.6344178370549999,
+   "near": 0.5594744121715076,
+   "auroc": 0.6034623680098965
+  }
+ ],
+ "A2_increment_over_metadata": {
+  "frozen_Cosmos": -0.0013135293523289422,
+  "reference_consequence_base_effect": -0.0020544946280017054
+ },
+ "A3_transfer": {
+  "task+family+severity": {
+   "full": 0.9502879660503183,
+   "near": 0.983402489626556,
+   "tie_fraction": 0.0
+  },
+  "family+severity": {
+   "full": 0.9499848438920885,
+   "near": 0.983402489626556,
+   "tie_fraction": 0.0
+  },
+  "severity+task": {
+   "full": 0.8795089421036678,
+   "near": 0.9813278008298755,
+   "tie_fraction": 0.07972112761442861
+  },
+  "family+task": {
+   "full": 0.7431039709002728,
+   "near": 0.4605809128630705,
+   "tie_fraction": 0.21551985450136404
+  },
+  "severity only": {
+   "full": 0.879205819945438,
+   "near": 0.9813278008298755,
+   "tie_fraction": 0.09002728099424068
+  },
+  "family only": {
+   "full": 0.74022431039709,
+   "near": 0.470954356846473,
+   "tie_fraction": 0.23643528341921793
+  }
+ },
+ "B1_pair_structure": {
+  "mixed": 3299,
+  "cross_cell": 3048,
+  "within_cell": 0,
+  "ambiguous": 251,
+  "near": 241
+ },
+ "B2_recoverable_pairs": 0,
+ "C1_within_cell": {
+  "cells": 27,
+  "candidates": 240
+ },
+ "C1_scores": {
+  "action-only readout (3 seeds)": 0.5780632411067194,
+  "REAL future DINO (3 seeds)": 0.48221343873517786,
+  "frozen_Cosmos [logit]": 0.39064558629776025,
+  "ordinary_action_base_effect [logit]": 0.4152393500219587,
+  "reference_consequence_base_effect [logit]": 0.45849802371541504
+ },
+ "D1_action_block_only": {
+  "full": 0.49196726280691117,
+  "near": 0.49377593360995853,
+  "auroc": 0.48650076111448043
+ },
+ "D2_meta_ambiguous": {
+  "pairs": 295,
+  "near": 58
+ },
+ "D2_differences": {
+  "difference+effect - ordinary+effect / full": {
+   "pp": 6.712471792799168,
+   "n": 3299,
+   "ci_approx_low": 1.3619734381462134,
+   "ci_approx_high": 12.88476059809415
+  },
+  "difference+effect - ordinary+effect / near": {
+   "pp": -1.3139695712309774,
+   "n": 241,
+   "ci_approx_low": -7.3175440248610935,
+   "ci_approx_high": 11.893507638072842
+  },
+  "difference+effect - ordinary+effect / meta_ambiguous": {
+   "pp": -2.4670433145009385,
+   "n": 295,
+   "ci_approx_low": -17.355759903775265,
+   "ci_approx_high": 13.591721512453203
+  },
+  "difference+effect - frozen Cosmos / full": {
+   "pp": 1.5796032467751187,
+   "n": 3299,
+   "ci_approx_low": -0.6343188709389702,
+   "ci_approx_high": 12.35517238947042
+  },
+  "difference+effect - frozen Cosmos / near": {
+   "pp": 0.9681881051175734,
+   "n": 241,
+   "ci_approx_low": -9.333606557377054,
+   "ci_approx_high": 17.857868757259
+  },
+  "difference+effect - frozen Cosmos / meta_ambiguous": {
+   "pp": -9.679849340866287,
+   "n": 295,
+   "ci_approx_low": -15.53686813459914,
+   "ci_approx_high": 1.923363095238087
+  }
+ },
+ "E1_same_family": {
+  "mixed_pairs": 793,
+  "share": 0.2403758714762049,
+  "near": 214
+ },
+ "E1_ordinal_rule": {
+  "full": 0.879205819945438,
+  "near": 0.9813278008298755,
+  "same_family": 0.9899117276166457,
+  "ties_full": 297
+ },
+ "E2_preference_heads": {
+  "frozen_Cosmos": {
+   "full": 0.6041729817116298,
+   "meta_ambiguous": 0.5971751412429379,
+   "amb_near": 0.5775862068965517
+  },
+  "ordinary_action_base_effect": {
+   "full": 0.5637230137078576,
+   "meta_ambiguous": 0.5514124293785311,
+   "amb_near": 0.578544061302682
+  },
+  "reference_consequence_base_effect": {
+   "full": 0.620794180054562,
+   "meta_ambiguous": 0.5274952919020717,
+   "amb_near": 0.5526819923371649
+  },
+  "real_future": {
+   "full": 0.8439931292310802,
+   "meta_ambiguous": 0.7909604519774011,
+   "amb_near": 0.7528735632183908
+  }
+ },
+ "E3_rung_survey": {
+  "tasks": 10,
+  "strictly_decreasing": 10,
+  "marginal": {
+   "anchor": 0.6113333333333333,
+   "noise_sigma_0.05": 0.5246666666666666,
+   "noise_sigma_0.15": 0.44,
+   "noise_sigma_0.35": 0.248,
+   "single_dim_freeze": 0.30933333333333335,
+   "cross_demo": 0.246
+  },
+  "per_task": {
+   "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+    "rates": [
+     0.56,
+     0.49333333333333335,
+     0.3466666666666667,
+     0.2733333333333333
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+    "rates": [
+     0.7333333333333333,
+     0.62,
+     0.5666666666666667,
+     0.38
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+    "rates": [
+     0.5466666666666666,
+     0.38,
+     0.2733333333333333,
+     0.12
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+    "rates": [
+     0.68,
+     0.6266666666666667,
+     0.5266666666666666,
+     0.3
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+    "rates": [
+     0.78,
+     0.6933333333333334,
+     0.62,
+     0.44
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+    "rates": [
+     0.6533333333333333,
+     0.5666666666666667,
+     0.49333333333333335,
+     0.22
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+    "rates": [
+     0.6,
+     0.4866666666666667,
+     0.4,
+     0.15333333333333332
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+    "rates": [
+     0.62,
+     0.5533333333333333,
+     0.4666666666666667,
+     0.29333333333333333
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+    "rates": [
+     0.52,
+     0.44,
+     0.4,
+     0.18666666666666668
+    ],
+    "strictly_decreasing": true
+   },
+   "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+    "rates": [
+     0.42,
+     0.38666666666666666,
+     0.30666666666666664,
+     0.11333333333333333
+    ],
+    "strictly_decreasing": true
+   }
+  }
+ }
+}

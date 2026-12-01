@@ -1,0 +1,11 @@
+{
+  "counts": [
+    388,
+    3075,
+    3366
+  ],
+  "float32_feature_bytes": 5391522816,
+  "free_bytes_before": 13695132950528,
+  "shared": true,
+  "no_copied_RGB": true
+}

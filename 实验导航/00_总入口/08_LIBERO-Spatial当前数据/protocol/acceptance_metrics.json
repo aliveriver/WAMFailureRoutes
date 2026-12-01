@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "source_plan": {
+    "path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_action_consequence_20261116.json",
+    "sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071"
+  },
+  "status": "FROZEN_FOR_PILOT",
+  "conflicts": [],
+  "unresolved_operational_definitions": [],
+  "metrics": [
+    {
+      "metric_id": "engineering_gate",
+      "stage": "pilot_precondition",
+      "required_this_stage": true,
+      "threshold": true,
+      "definition": "qa/small_sample_gate.json pass with exactly two tasks and eight formal branches",
+      "source_field": "qa/small_sample_gate.json"
+    },
+    {
+      "metric_id": "source_isolation",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": true,
+      "definition": "official source manifest only, no formal test or historical source overlap"
+    },
+    {
+      "metric_id": "restoration",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": true,
+      "definition": "full trajectory equality in forward, reverse, fixed random and independent process checks"
+    },
+    {
+      "metric_id": "input_mapping",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": true,
+      "definition": "four unique 16x7 executed and normalized action blocks per valid state"
+    },
+    {
+      "metric_id": "alignment",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": true,
+      "definition": "dual-view time indices and exact t+16 alignment with no terminal padding"
+    },
+    {
+      "metric_id": "ids_and_commits",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": true,
+      "definition": "atomic commit records, external SHA-256 and identity fields agree"
+    },
+    {
+      "metric_id": "labels",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": true,
+      "definition": "success, done and returned_done labels independently recompute"
+    },
+    {
+      "metric_id": "action_uniqueness",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": 0.8,
+      "definition": "at least 80 percent of complete states have four unique model action blocks"
+    },
+    {
+      "metric_id": "pilot_mixed_pairs",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": 50,
+      "definition": "sum k*(4-k) over complete mixed pilot states"
+    },
+    {
+      "metric_id": "pilot_mixed_groups",
+      "stage": "pilot",
+      "required_this_stage": true,
+      "threshold": 8,
+      "definition": "distinct pilot source groups with at least one mixed state"
+    },
+    {
+      "metric_id": "consequence_difference",
+      "stage": "diagnostic",
+      "required_this_stage": false,
+      "threshold": 0.8,
+      "definition": "mixed states above predeclared repeat-noise Q99"
+    },
+    {
+      "metric_id": "metadata_structure",
+      "stage": "diagnostic",
+      "required_this_stage": false,
+      "threshold": [
+        0.45,
+        0.55
+      ],
+      "definition": "real candidate-level metadata baseline, reported separately from pair-level score"
+    },
+    {
+      "metric_id": "development_gate",
+      "stage": "full",
+      "required_this_stage": true,
+      "threshold": {
+        "mixed_states": 40,
+        "mixed_groups": 16,
+        "tasks_with_mixed_group": 8
+      },
+      "definition": "predeclared development denominator and source-group gate"
+    }
+  ],
+  "resolved_operational_definitions": [
+    {
+      "name": "decision_steps",
+      "value": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128,
+        144,
+        160,
+        176,
+        192
+      ],
+      "source": "plan.collection.decision_steps"
+    },
+    {
+      "name": "pilot_caps",
+      "value": {
+        "maximum_states": 260,
+        "maximum_candidate_branches": 1040
+      },
+      "source": "plan.pilot"
+    },
+    {
+      "name": "gpu_hour_caps",
+      "value": {
+        "restore_and_pilot": null,
+        "full_collection": null,
+        "encoding": null
+      },
+      "policy": "null means no hourly stop condition. timestamps and storage guards remain active"
+    },
+    {
+      "name": "storage_cap",
+      "value": {
+        "cap_gib": 128,
+        "free_space_reserve_gib": 30,
+        "batch_candidates": 8
+      },
+      "source": "user protocol"
+    }
+  ],
+  "evidence_requirements": {
+    "pilot_gate": [
+      "qa/small_sample_gate.json",
+      "qa/restoration.json",
+      "qa/independent_recount.json",
+      "manifests/index_hashes.json",
+      "qa/acceptance_results.json"
+    ],
+    "full_gate": [
+      "pilot_gate.json",
+      "development recount",
+      "source coverage audit"
+    ]
+  }
+}

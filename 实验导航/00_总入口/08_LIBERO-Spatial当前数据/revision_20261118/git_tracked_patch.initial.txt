@@ -1,0 +1,70 @@
+diff --git a/RESEARCH.md b/RESEARCH.md
+index 63cbe6b..e637745 100644
+--- a/RESEARCH.md
++++ b/RESEARCH.md
+@@ -547,3 +547,10 @@ cd 'LOCAL_WORKSPACE'
+ 差分结构六次1500→2000验证损失均下降，平均相对下降3.380%；普通适配均值0.954%，4/6下降、2/6略回升。两结构收敛程度不一致是固定预算比较的限制，普通适配并非全部平台。未续训。独立复算核对两种读出主方法相对冻结模型的完整集区间和全部六种组合增量区间，最大差2.14e-16，165个源文件哈希不变。区间条件于既有训练种子及固定交叉拟合预测。
+ 
+ 第1和第3项均未支持所要求的增量。这说明在现有固定数据与读出协议下，预测图像无法在动作之外证明价值。下一步需要讨论评估协议，而不是继续调整生成结构。
++
++
++## 2026-11-13 服务器目录整理
++
++Data3 根目录的 97 个条目已归类，其中 7 个目录、90 个文件。早期小模型产物归入 pixel_generation_20261108/，像素结构启动记录归入 pixel_structure_20261108/launch_logs/，FACT 启动记录归入 fact/launch_logs/，接口结果归入 fact/fact.json。旧根路径保留相对符号链接，项目级 .vscode/settings.json 隐藏兼容入口及缓存。补充离线复核导航，directory_layout.py 同步更新。
++
++同一文件系统内移动，90 个文件核对 SHA-256、大小和 inode，7 个目录核对 inode，导航及兼容链接全部可解析。可回退清单位于 /srv/wam/data/WAMFailureRoutes/.cache/directory_reorganization_20261113.json，含新旧路径与校验值。
+diff --git a/directory_layout.py b/directory_layout.py
+index 3f524be..5aecfca 100644
+--- a/directory_layout.py
++++ b/directory_layout.py
+@@ -105,7 +105,7 @@ def main():
+         link(old, label, ROOT / folder)
+         guide(ROOT / folder, label, f'''属于2026-11-08小型像素生成与动作／视觉读出轮次。
+ 
+-本目录实际名称为 `{folder}`。导航见 ../实验导航/02_20261108_小型像素生成与动作视觉读出/。
++本目录实际名称为 `{folder}`。导航见 {os.path.relpath(old, (ROOT / folder).resolve())}/。
+ 
+ generator_195中 comparison_2000.pt 是2000步对照，latest.pt 是8000步终点。overfit_195是300步工程过拟合检查。
+ scores系列中 D 为当前状态＋动作，H 为其加预测RGB，V 为当前状态＋预测RGB，R为使用真实RGB的同结构读出。下划线数字是评分器种子。
+@@ -245,10 +245,40 @@ outputs中的01_success、02_counterfactual、03_before_after为早期预览；t
+ ''')
+     guide(ROOT / 'fact', 'FACT 发布模型资产及原生接口检查', '''
+ base/为基础模型组件，checkpoint/为发布Transformer权重，examples/为原生示例。
+-接口验证结论和运行记录位于项目根fact.json、fact_native*、fact_assets*。
++接口验证结论位于 fact.json，启动日志和资源记录位于 launch_logs/。
+ 本资产属于历史发布接口可行性验证，与2026-11-10的Cosmos适配训练分开归档。
+ ''')
+     link(nav / rounds[6][0], '接口验证记录.json', ROOT / 'fact.json')
++    historical = ROOT / 'pixel_generation_20261108'
++    if historical.is_dir():
++        guide(historical, '2026-11-08 小型像素生成与动作视觉读出',
++              '本目录收纳原根目录的生成器、RGB缓存、读出、结果、清单和启动日志，保留原文件名。\n\n'
++              '按条件浏览见 ../实验导航/02_20261108_小型像素生成与动作视觉读出/。')
++        guide(ROOT, 'Data3 实验目录总览', """
++更新于2026-11-13。按研究轮次浏览请进入 [实验导航](实验导航/README.md)。
++
++|目录|用途|
++|---|---|
++|legacy_curewm/|早期 CureWM 探索、原始数据与共享权重|
++|pixel_generation_20261108/|早期小型像素生成器、RGB缓存、读出、结果与启动日志|
++|pixel_structure_20261108/|像素残差值域与位移结构对照，启动日志在 launch_logs/|
++|frozen_consequence_20261109/|冻结 Cosmos 未来读出对照|
++|task_local_evidence_20261109/|DINOv2 与任务局部证据|
++|action_consequence_generation_20261110/|参考动作后果生成适配|
++|offline_audit_20261112/|离线增量复核|
++|fact/|FACT 发布资产，接口结果在 fact.json，启动日志在 launch_logs/|
++
++旧根路径通过相对符号链接兼容，项目 .vscode/settings.json 隐藏兼容入口及缓存。
++整理清单、文件校验和与原目录 inode 保存在 .cache/directory_reorganization_20261113.json，可按清单逆序恢复。
++代码仓库位于 /srv/wam/code/WAMFailureRoutes。共享原始数据与权重的归属见各轮文档。
++""")
++    offline = nav / '07_20261112_离线增量复核'
++    guide(offline, '2026-11-12 离线增量复核', '读取报告、审计和独立复算，检查已有生成分数相对冻结模型及动作基线的增量。')
++    for filename in ('report.md', 'audit.json', 'independent_recompute.json'):
++        link(offline, filename, ROOT / 'offline_audit_20261112' / filename)
++    link(offline, '全部产物', ROOT / 'offline_audit_20261112')
++    with (nav / 'README.md').open('a', encoding='utf-8') as stream:
++        stream.write('\n离线复核见 [07_20261112_离线增量复核](07_20261112_离线增量复核/README.md)。\n')
+     broken = [str(p) for p in nav.rglob('*') if p.is_symlink() and not p.exists()]
+     if broken:
+         raise RuntimeError(f'Broken navigation links: {broken}')

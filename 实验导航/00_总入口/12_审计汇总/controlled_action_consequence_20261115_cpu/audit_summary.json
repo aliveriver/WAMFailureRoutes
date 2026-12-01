@@ -1,0 +1,225 @@
+{
+  "conclusion": {
+    "consequence_difference_sufficient_sample_support": false,
+    "independent_sources_sufficient": false,
+    "metadata_structure_old_gate_is_hardcoded": true,
+    "missing_fields_preventing_conclusions": [
+      "collision_event",
+      "drop_event",
+      "grasp_event",
+      "placement_event",
+      "contact_time",
+      "check_success_per_step"
+    ],
+    "native_candidate_fixed_branch_protocol_can_reach_development_gate_under_current_observed_distribution": false,
+    "next_step_requires_protocol_redetermination_before_full_collection": true
+  },
+  "counts": {
+    "candidate_total": 168,
+    "complete_four_candidate_states": 42,
+    "mixed_result_groups": 1,
+    "mixed_result_pairs": 6,
+    "mixed_result_states": 2,
+    "prefix_already_successful_current_bound": 20,
+    "prefix_already_successful_excluded": 20,
+    "prefix_already_successful_unbound_historical_22_collections": [
+      "72ebb09a4048901571ad5f53b7665faaf65342100917cfab8ae617c2ebbb760e"
+    ],
+    "prefix_count_discrepancy": true,
+    "prefix_exclusions_by_reason": {
+      "prefix_already_successful": 20
+    },
+    "state_result_patterns": {
+      "all_failure": 1,
+      "all_success": 39,
+      "mixed": 2
+    },
+    "termination_reasons": {
+      "horizon": 168
+    },
+    "unordered_candidate_pairs": 252
+  },
+  "dino_audit": {
+    "all_dino_mixed_states_same_group": true,
+    "dino_above_q99": 2,
+    "dino_candidate_count": 168,
+    "dino_complete_states": 42,
+    "dino_consequence_difference": 1.0,
+    "dino_consequence_difference_denominator": 2,
+    "dino_mixed_states": 2,
+    "mixed_groups_from_raw": [
+      "group_3bc71489c9f41e56be161e0d"
+    ],
+    "mixed_states_from_raw": 2,
+    "repeat_noise_encoded_observations": 84,
+    "repeat_noise_q99": 0.0,
+    "repeat_noise_q99_method": "numpy.quantile(distances, 0.99, method='linear') as implemented in controlled_features.py",
+    "repeat_noise_repeats_per_state": 2,
+    "repeat_noise_sample_states": 42,
+    "small_sample_description": "descriptive only because the denominator is two mixed states and one association group"
+  },
+  "evidence_map": {
+    "corrected_map": {
+      "dino_feature_audit": [
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/dino_feature_audit.json",
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/repeat_noise.json"
+      ],
+      "independent_recount": [
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json"
+      ],
+      "manifest_counts": [
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/candidates.jsonl",
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/states.jsonl",
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/pairs.jsonl"
+      ],
+      "pilot_gate": [
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/pilot_gate.json"
+      ],
+      "restoration": [
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/restoration.json",
+        "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_restoration_files.json"
+      ]
+    },
+    "old_gate_is_not_rewritten": true,
+    "old_gate_restoration_evidence": [
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json"
+    ],
+    "repository": "/srv/wam/code/WAMFailureRoutes",
+    "restoration_file_consistency": {
+      "both_status_pass": true,
+      "independent_checked_branches": 8,
+      "independent_checked_states": 2,
+      "independent_restoration_files_status": "pass",
+      "restoration_json_status": "pass",
+      "restoration_verified_source_groups": 16,
+      "scope_comparison": "different scopes. restoration.json covers the pilot restoration set, independent_restoration_files.json covers eight current-code reference branches"
+    },
+    "status": "evidence mapping error found"
+  },
+  "manifest_mismatches": [],
+  "metadata_baseline_note": {
+    "failure_concentration": "Failures are evaluated as candidate labels. Demo-only and task-only results require leave-one-demo-out or leave-one-group-out to assess transfer.",
+    "old_gate_behavior": "controlled_audit.py assigned 0.5 to every mixed pair. That value was a fixed tie check, not a fitted metadata baseline.",
+    "pair_level_caveat": "The six mixed unordered pairs are retained in source_independence. Candidate-level baselines provide the requested success/failure baseline sample size, while pair-level mechanism evidence remains descriptive."
+  },
+  "projection_gate_thresholds": {
+    "mixed_groups_minimum": 16,
+    "mixed_groups_per_task_minimum": 8,
+    "mixed_states_minimum": 40
+  },
+  "protocol": {
+    "action_dimension": 7,
+    "action_horizon": 16,
+    "automatic_route_or_generator_change_allowed": false,
+    "branch_steps": [
+      16,
+      48,
+      80,
+      112
+    ],
+    "candidates_per_state": 4,
+    "episode_step_limit": 300,
+    "groups_per_task": {
+      "calibration": 5,
+      "development": 10,
+      "fit": 20,
+      "validation": 5
+    },
+    "pilot_groups_per_task": 8,
+    "prefix_already_successful_definition": "exclude branch points at or after the first prefix step where check_success was true, as implemented by controlled_runtime.py prefix()",
+    "qualification": {
+      "development_groups_with_mixed_states_minimum": 16,
+      "development_groups_with_mixed_states_per_task_minimum": 8,
+      "development_independent_groups_minimum": 20,
+      "development_mixed_states_minimum": 40,
+      "metadata_chance_sufficient": false,
+      "metadata_pair_accuracy_range": [
+        0.45,
+        0.55
+      ],
+      "mixed_state_difference_above_repeat_noise_fraction_minimum": 0.8,
+      "oracle_combination_selection_gain_ci_lower_gt": 0.0,
+      "oracle_combination_selection_gain_minimum": 0.03,
+      "pilot_independent_groups_minimum": 8,
+      "pilot_mixed_pairs_minimum": 50,
+      "real_future_preference_accuracy_ci_lower_gt": 0.5,
+      "repeat_noise_quantile": 0.99,
+      "thresholds_are": "prespecified_investment_gates_not_empirical_findings",
+      "unique_four_action_state_fraction_minimum": 0.8
+    },
+    "target_independent_groups_per_task": 40
+  },
+  "schema_missing_fields": {
+    "action_block": {
+      "shape": [
+        16,
+        7
+      ],
+      "source": "actions/executed_actions",
+      "status": "present"
+    },
+    "check_success_per_step": {
+      "reason": "no dataset or metadata field named check_success",
+      "status": "missing"
+    },
+    "collision_event": {
+      "reason": "no collision event dataset or label",
+      "status": "missing"
+    },
+    "contact_event": {
+      "contact_time": "missing",
+      "source": "truth/finger_contacts per step",
+      "status": "partial"
+    },
+    "controller_state": {
+      "format": "JSON strings",
+      "source": "truth/controller_json",
+      "status": "present"
+    },
+    "drop_event": {
+      "reason": "no drop event dataset or label",
+      "status": "missing"
+    },
+    "file_record_hash_or_commit_id": {
+      "git_commit_id": "missing in HDF5",
+      "source": "raw file SHA-256 and metadata protocol/collection identity",
+      "status": "partial"
+    },
+    "grasp_event": {
+      "reason": "finger_contacts is present but no grasp event label or time",
+      "status": "missing"
+    },
+    "image_or_image_index": {
+      "source": "model_input/*_image and truth/image_steps",
+      "status": "present"
+    },
+    "placement_event": {
+      "reason": "no placement event dataset or label",
+      "status": "missing"
+    },
+    "record_id_dataset": {
+      "reason": "record IDs are HDF5 metadata attributes",
+      "status": "missing"
+    },
+    "start_state": {
+      "source": "truth/sim_state[0] and model_input/proprio",
+      "status": "present"
+    },
+    "success_per_step": {
+      "source": "truth/success",
+      "status": "present"
+    },
+    "task_demo_group_decision_step_candidate_slot_seed": {
+      "source": "HDF5 metadata JSON attribute",
+      "status": "present"
+    },
+    "termination_reason": {
+      "source": "HDF5 metadata termination",
+      "status": "present",
+      "values": [
+        "horizon"
+      ]
+    }
+  },
+  "status": "BLOCKED"
+}

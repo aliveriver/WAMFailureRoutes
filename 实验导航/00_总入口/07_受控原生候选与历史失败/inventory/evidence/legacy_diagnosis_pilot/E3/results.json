@@ -1,0 +1,234 @@
+{
+  "provenance": {
+    "plan": "/srv/wam/code/CureWM/configs/diagnosis_pilot.json",
+    "jobs": "/srv/wam/code/CureWM/configs/diagnosis_pilot.jsonl",
+    "seed_results": "/srv/wam/code/CureWM/outputs/diagnosis/pilot_jobs.jsonl",
+    "plan_sha256": "6faaae5d979a7aefb8a9f28f15e646b922dc84ebc7a1e067ca45c67b1967bfeb",
+    "jobs_sha256": "1437632821814b9f0e939182ac0aba72f9c60882c9efb30d5f24b6bc5a117957",
+    "core_versions": [
+      {
+        "commit": "81f66dd08fb4f79dd548fc0390f15b6315e22e81",
+        "scripts_sha256": "bd70f4acef81905942d887f32f016eca17f74d04d4e7ca4a00b290b11bb1b9e9"
+      }
+    ],
+    "analysis_sha256": "07e56cfabe846ec478bc82ffca94f8b8f910db5f9fe5520286838d9f96057a76",
+    "metrics_sha256": "619a25031bbaa0bd448d43884d5fbc7b052b6960bd85dcdbfd7a6db75f707e04",
+    "default_seeds": [
+      195,
+      196,
+      197
+    ],
+    "success_control_seeds": [
+      198,
+      199,
+      200
+    ],
+    "weights": {
+      "repository": "nvidia/Cosmos-Policy-LIBERO-Predict2-2B",
+      "revision": "cb689ec0e3347c13667d70a78a3447388f5c3bb8",
+      "file": "Cosmos-Policy-LIBERO-Predict2-2B.pt",
+      "bytes": 3913017345,
+      "sha256": "8818528d8c9150cda0ddf8c711b0f221b21dac8ac379bd26d5690235954d33e2"
+    },
+    "runtime_config": {
+      "suite": "libero",
+      "model_family": "cosmos",
+      "config": "cosmos_predict2_2b_480p_libero__inference_only",
+      "ckpt_path": "/srv/wam/code/CureWM/models/libero/policy.pt",
+      "planning_model_config_name": "",
+      "planning_model_ckpt_path": "",
+      "config_file": "cosmos_policy/config/config.py",
+      "use_third_person_image": true,
+      "num_third_person_images": 1,
+      "use_wrist_image": true,
+      "num_wrist_images": 1,
+      "use_proprio": true,
+      "flip_images": false,
+      "use_variance_scale": false,
+      "use_jpeg_compression": true,
+      "ar_future_prediction": false,
+      "ar_value_prediction": false,
+      "ar_qvalue_prediction": false,
+      "num_denoising_steps_action": 5,
+      "num_denoising_steps_future_state": 1,
+      "num_denoising_steps_value": 1,
+      "unnormalize_actions": true,
+      "normalize_proprio": true,
+      "dataset_stats_path": "/srv/wam/code/CureWM/models/libero/statistics.json",
+      "t5_text_embeddings_path": "/srv/wam/code/CureWM/models/libero/t5_embeddings.pkl",
+      "trained_with_image_aug": true,
+      "chunk_size": 16,
+      "num_open_loop_steps": 16,
+      "deterministic": true,
+      "deterministic_reset": false,
+      "deterministic_reset_seed": null,
+      "use_ensemble_future_state_predictions": false,
+      "num_future_state_predictions_in_ensemble": 3,
+      "future_state_ensemble_aggregation_scheme": "average",
+      "use_ensemble_value_predictions": false,
+      "num_value_predictions_in_ensemble": 5,
+      "value_ensemble_aggregation_scheme": "average",
+      "search_depth": 1,
+      "mask_current_state_action_for_value_prediction": false,
+      "mask_future_state_for_qvalue_prediction": false,
+      "num_queries_best_of_n": 1,
+      "use_parallel_inference": false,
+      "available_gpus": "0,1,2,3,4,5,6,7",
+      "parallel_timeout": 15,
+      "task_suite_name": "libero_goal",
+      "num_trials_per_task": 1,
+      "initial_states_path": "DEFAULT",
+      "env_img_res": 256,
+      "local_log_dir": "./experiments/logs",
+      "run_id_note": null,
+      "use_wandb": false,
+      "wandb_entity": "YOUR_ENTITY",
+      "wandb_project": "YOUR_PROJECT",
+      "seed": 195,
+      "randomize_seed": false,
+      "data_collection": false,
+      "jpeg_compress": true,
+      "task": "put_the_bowl_on_the_plate",
+      "language": "put the bowl on the plate"
+    },
+    "denoising": {
+      "action": 5,
+      "future": 1,
+      "value": 1
+    }
+  },
+  "pilot_only": true,
+  "total_trajectories": 62,
+  "eligible_failure_pairs": 25,
+  "n_sources": 2,
+  "source_limit": "two source demonstrations; source bootstrap CI does not establish generalization",
+  "expected_seed_calls": 1350,
+  "recorded_seed_calls": 1350,
+  "successful_seed_calls": 1350,
+  "errors": [],
+  "skipped_pairs": [],
+  "complete_accounting": true,
+  "historical_error_records": [
+    {
+      "job_id": "demo_3_insufficient_grip_s0.6__failure__zero_text",
+      "seed": 195,
+      "error": "Traceback (most recent call last):\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 259, in batch\n    row.update(run_job(runtime, job, seed, output))\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 149, in run_job\n    language = np.zeros(tuple(runtime[4].t5_text_embeddings_cache[language].shape), dtype=np.float32)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/numpy/core/numeric.py\", line 129, in zeros_like\n    res = empty_like(a, dtype=dtype, order=order, subok=subok, shape=shape)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/torch/_tensor.py\", line 1225, in __array__\n    return self.numpy()\nTypeError: can't convert cuda:0 device type tensor to numpy. Use Tensor.cpu() to copy the tensor to host memory first.\n"
+    },
+    {
+      "job_id": "demo_3_insufficient_grip_s0.6__failure__zero_text",
+      "seed": 196,
+      "error": "Traceback (most recent call last):\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 259, in batch\n    row.update(run_job(runtime, job, seed, output))\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 149, in run_job\n    language = np.zeros(tuple(runtime[4].t5_text_embeddings_cache[language].shape), dtype=np.float32)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/numpy/core/numeric.py\", line 129, in zeros_like\n    res = empty_like(a, dtype=dtype, order=order, subok=subok, shape=shape)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/torch/_tensor.py\", line 1225, in __array__\n    return self.numpy()\nTypeError: can't convert cuda:0 device type tensor to numpy. Use Tensor.cpu() to copy the tensor to host memory first.\n"
+    },
+    {
+      "job_id": "demo_3_insufficient_grip_s0.6__failure__zero_text",
+      "seed": 197,
+      "error": "Traceback (most recent call last):\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 259, in batch\n    row.update(run_job(runtime, job, seed, output))\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 149, in run_job\n    language = np.zeros(tuple(runtime[4].t5_text_embeddings_cache[language].shape), dtype=np.float32)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/numpy/core/numeric.py\", line 129, in zeros_like\n    res = empty_like(a, dtype=dtype, order=order, subok=subok, shape=shape)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/torch/_tensor.py\", line 1225, in __array__\n    return self.numpy()\nTypeError: can't convert cuda:0 device type tensor to numpy. Use Tensor.cpu() to copy the tensor to host memory first.\n"
+    }
+  ],
+  "historical_record_count": 2724,
+  "status": "executed",
+  "conditions": {
+    "earlier_observation": {
+      "denominator": 50,
+      "mean_change": -0.04349585254987082,
+      "mean_absolute_change": 0.04349585254987082,
+      "bootstrap": {
+        "ci95": [
+          -0.04794636451535755,
+          -0.03938768765865229
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      },
+      "zero_text_ood_reference_only": false
+    },
+    "other_source_first_frame": {
+      "denominator": 50,
+      "mean_change": -0.26465785086154936,
+      "mean_absolute_change": 0.26465785086154936,
+      "bootstrap": {
+        "ci95": [
+          -0.30868951852122944,
+          -0.22401323456030622
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      },
+      "zero_text_ood_reference_only": false
+    },
+    "scene_language": {
+      "denominator": 50,
+      "mean_change": -0.04411282459894816,
+      "mean_absolute_change": 0.044405743281046545,
+      "bootstrap": {
+        "ci95": [
+          -0.0636837167872323,
+          -0.026047385655916657
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      },
+      "zero_text_ood_reference_only": false
+    },
+    "unrelated_language": {
+      "denominator": 50,
+      "mean_change": -0.09042838335037232,
+      "mean_absolute_change": 0.09625455458958943,
+      "bootstrap": {
+        "ci95": [
+          -0.10023842338058682,
+          -0.08137296178402048
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      },
+      "zero_text_ood_reference_only": false
+    },
+    "zero_text": {
+      "denominator": 50,
+      "mean_change": -0.08315500378608703,
+      "mean_absolute_change": 0.08445189356803894,
+      "bootstrap": {
+        "ci95": [
+          -0.08802174114518695,
+          -0.07866263083922556
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      },
+      "zero_text_ood_reference_only": true
+    }
+  },
+  "success_to_failure_action_gap": {
+    "denominator": 25,
+    "mean": 0.0011879460016886512,
+    "mean_absolute": 0.00853400707244874,
+    "median": 0.0033160845438640063,
+    "bootstrap": {
+      "ci95": [
+        0.0005623163321079636,
+        0.0018657114770677292
+      ],
+      "valid": 2000,
+      "attempted": 2000,
+      "groups": 2,
+      "reason": null,
+      "limitation": "only two source demonstrations; CI is not generalization evidence"
+    }
+  }
+}

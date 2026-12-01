@@ -1,0 +1,39 @@
+{
+ "M/E_contact": {
+  "candidates": 32,
+  "violations": 0,
+  "worst_gap": 0.0,
+  "examples": []
+ },
+ "M/E_lift": {
+  "candidates": 32,
+  "violations": 0,
+  "worst_gap": 0.0,
+  "examples": []
+ },
+ "F/E_contact": {
+  "candidates": 16,
+  "violations": 0,
+  "worst_gap": 0.0,
+  "examples": []
+ },
+ "F/E_lift": {
+  "candidates": 16,
+  "violations": 0,
+  "worst_gap": 0.0,
+  "examples": []
+ },
+ "S/E_contact": {
+  "candidates": 32,
+  "violations": 0,
+  "worst_gap": 0.0,
+  "examples": []
+ },
+ "S/E_lift": {
+  "candidates": 32,
+  "violations": 0,
+  "worst_gap": 0.0,
+  "examples": []
+ },
+ "total_violations": 0
+}

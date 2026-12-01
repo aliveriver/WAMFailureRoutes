@@ -1,0 +1,10 @@
+{
+ "q_hat": 0.07978723404255317,
+ "p_b_hat": 0.6304347826086957,
+ "good_class_rate": 0.9202127659574468,
+ "cells_good": 188,
+ "cells_bad": 92,
+ "hand_agrees": true,
+ "q_exactly_zero": false,
+ "pass": true
+}

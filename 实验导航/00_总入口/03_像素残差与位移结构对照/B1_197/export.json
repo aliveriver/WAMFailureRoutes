@@ -1,0 +1,6 @@
+{
+  "sha256": "5a2c129a385010d850c58f2faa4703798f7b3c06ffba3a455778f098c6ee68ed",
+  "source_checkpoint_sha256": "a4d9e6eef0a260e63adc6128b4b2f2001eb73270b0983c9b8313fbd575e99593",
+  "step": 8000,
+  "future_mode": "B1"
+}

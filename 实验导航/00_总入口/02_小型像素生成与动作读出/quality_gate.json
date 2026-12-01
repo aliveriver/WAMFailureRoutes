@@ -1,0 +1,9 @@
+{
+  "generator_steps": 2000,
+  "change_error_below_copy": true,
+  "output_valid_and_contracts_passed": true,
+  "generator_checkpoint": "400c7fa90157066aaf57f9c6d572e779efdb1c257a966c20dc461baafd4239f3",
+  "source": "/srv/wam/legacy-data/WAMFailureRoutes/generator_195/result.json",
+  "eval_used_for": "development quality analysis; no hyperparameter or checkpoint selection",
+  "passed": true
+}

@@ -1,0 +1,468 @@
+{
+  "gpu": "2",
+  "gpu_snapshot_before": "Mon Nov  9 21:13:38 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 595.99.02              Driver Version: 595.99.02      CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4090        Off |   00000000:17:00.0 Off |                    0 |\n| 44%   62C    P2            305W /  450W |   18752MiB /  23028MiB |     58%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA GeForce RTX 4090        Off |   00000000:31:00.0 Off |                    0 |\n| 48%   70C    P2            292W /  450W |   22506MiB /  23028MiB |     44%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   2  NVIDIA GeForce RTX 4090        Off |   00000000:98:00.0 Off |                    0 |\n|  0%   32C    P8             24W /  450W |       4MiB /  23028MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   3  NVIDIA GeForce RTX 4090        Off |   00000000:B1:00.0 Off |                    0 |\n| 30%   41C    P2             85W /  450W |   19293MiB /  23028MiB |     98%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A         1444407      C   ...s/llamafactory/bin/python3.11      18742MiB |\n|    1   N/A  N/A         1274969      C   ...s/llamafactory/bin/python3.11      21714MiB |\n|    3   N/A  N/A         3392496      C   ...nda3/envs/LR_EEG_L/bin/python       9638MiB |\n|    3   N/A  N/A         3392841      C   ...nda3/envs/LR_EEG_L/bin/python       9640MiB |\n+-----------------------------------------------------------------------------------------+\n",
+  "new_training": false,
+  "test_opened": false,
+  "runs": {
+    "primary/current_single_future_transformer/195": {
+      "checkpoint_hash": "e11d60ec9ba8a47fd6e96b90f4fea420c4eeff16af2173f425dc6a8d3dbaf670",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 82,
+      "parameter_tensors": 82,
+      "train_first5_mean_loss": 1.3781714916229248,
+      "train_last5_mean_loss": 1.2535351753234862,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50271875,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_dual_future_transformer/195": {
+      "checkpoint_hash": "e6386fea6180e818e83071c85822c28c6b67332bc23827bf22851aa6a06bd8eb",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 85,
+      "parameter_tensors": 85,
+      "train_first5_mean_loss": 1.3766832590103149,
+      "train_last5_mean_loss": 1.3027027606964112,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50271875,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_matched_dual_future_difference/195": {
+      "checkpoint_hash": "5b9f6f6156fd07097845fabf6968e9247900409a39be522a9be823e271c84319",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 93,
+      "parameter_tensors": 93,
+      "train_first5_mean_loss": 1.3053378582000732,
+      "train_last5_mean_loss": 1.151436173915863,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50271875,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_dual_action_transformer/195": {
+      "checkpoint_hash": "1b2a97aeef37bfb70d0b7b805caa6b99947e491e2a95a0247725d9ca9895c717",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 88,
+      "parameter_tensors": 88,
+      "train_first5_mean_loss": 0.4819166958332062,
+      "train_last5_mean_loss": 0.1271190870553255,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50271875,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_single_future_transformer/196": {
+      "checkpoint_hash": "aa308a1a906dee05e2eee24f56fcd348178abb3ce21195e8c98f26e7030a7b53",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 82,
+      "parameter_tensors": 82,
+      "train_first5_mean_loss": 1.3849162101745605,
+      "train_last5_mean_loss": 1.2802827596664428,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50403125,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_dual_future_transformer/196": {
+      "checkpoint_hash": "f61a4c5bbc794e81b15a8e7b7771b5965ed17d865c31c3478fece06ddeb13de4",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 85,
+      "parameter_tensors": 85,
+      "train_first5_mean_loss": 1.3833086967468262,
+      "train_last5_mean_loss": 0.9878633975982666,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50403125,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_matched_dual_future_difference/196": {
+      "checkpoint_hash": "1b15df8a2fcbef19247352d6fbb195b1d483197eef44f0ab05fe9a866576985b",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 93,
+      "parameter_tensors": 93,
+      "train_first5_mean_loss": 1.3594812631607056,
+      "train_last5_mean_loss": 1.1612172245979309,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50403125,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_dual_action_transformer/196": {
+      "checkpoint_hash": "e1b00724259895317902878afc51a906d4e34e5d17bf02677733d1008a3445a9",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 88,
+      "parameter_tensors": 88,
+      "train_first5_mean_loss": 0.6126033455133438,
+      "train_last5_mean_loss": 0.12528266869485377,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50403125,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_single_future_transformer/197": {
+      "checkpoint_hash": "ed80483583e26288bd15548ae149cdd0476dbebc7670f449e74a58e21803e54a",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 82,
+      "parameter_tensors": 82,
+      "train_first5_mean_loss": 1.3844695329666137,
+      "train_last5_mean_loss": 1.2638335943222045,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50315625,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_dual_future_transformer/197": {
+      "checkpoint_hash": "1aead28c24a634c26631ca60758066f3b13ee447d4fc9d89591dfe8f247da3fc",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 85,
+      "parameter_tensors": 85,
+      "train_first5_mean_loss": 1.3720125675201416,
+      "train_last5_mean_loss": 0.9806458950042725,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50315625,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_matched_dual_future_difference/197": {
+      "checkpoint_hash": "72d6140e860ed2b493a26fae945c61aacf23848ad54762a8d54dd006137f8cd5",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 93,
+      "parameter_tensors": 93,
+      "train_first5_mean_loss": 1.3741517543792725,
+      "train_last5_mean_loss": 1.0704056024551392,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50315625,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "primary/current_dual_action_transformer/197": {
+      "checkpoint_hash": "541e4c7f5d01589f169f6879e0c11a5437ffd0274e0224071dcda075c97e7c9a",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 88,
+      "parameter_tensors": 88,
+      "train_first5_mean_loss": 0.5189087808132171,
+      "train_last5_mean_loss": 0.19691264620050788,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50315625,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_single_future_transformer/195": {
+      "checkpoint_hash": "28b273066bcfa81b8689e3c2526ae69e15030a4afba280f14afdb648eb2cfad1",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 82,
+      "parameter_tensors": 82,
+      "train_first5_mean_loss": 1.394624376296997,
+      "train_last5_mean_loss": 1.1841815948486327,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.49709375,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_dual_future_transformer/195": {
+      "checkpoint_hash": "dcb12acf3a52836e63bb7175e2e0bca4b06e9272374040a2f90f56557ebeebaf",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 85,
+      "parameter_tensors": 85,
+      "train_first5_mean_loss": 1.3586017608642578,
+      "train_last5_mean_loss": 0.9601897716522216,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.49709375,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_matched_dual_future_difference/195": {
+      "checkpoint_hash": "94492ecab3fd92a0a0f32841516eb76fad77d02aa085585db627d387489162ca",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 93,
+      "parameter_tensors": 93,
+      "train_first5_mean_loss": 1.3214184761047363,
+      "train_last5_mean_loss": 1.060297393798828,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.49709375,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_dual_action_transformer/195": {
+      "checkpoint_hash": "d0a85886bce4ab368b9564ff39aee949955e533d306c8d27689e7eafb478ec52",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 88,
+      "parameter_tensors": 88,
+      "train_first5_mean_loss": 0.46669682711362837,
+      "train_last5_mean_loss": 0.07864651679992676,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.49709375,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_single_future_transformer/196": {
+      "checkpoint_hash": "723e3dd7cca4f85aabb77d5315165c86f34d305820aed2f68f5d784c046ffdfc",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 82,
+      "parameter_tensors": 82,
+      "train_first5_mean_loss": 1.383017659187317,
+      "train_last5_mean_loss": 1.2666118144989014,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50059375,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_dual_future_transformer/196": {
+      "checkpoint_hash": "b10fcf3d3278abb1c3e4661e026f803eea99f7f09c5d82019b47c2b207ac60c4",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 85,
+      "parameter_tensors": 85,
+      "train_first5_mean_loss": 1.3652229070663453,
+      "train_last5_mean_loss": 0.9201066613197326,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50059375,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_matched_dual_future_difference/196": {
+      "checkpoint_hash": "7206b37772e02cf5185f6914336938b6b7375ff44d057288812658cf357b587c",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 93,
+      "parameter_tensors": 93,
+      "train_first5_mean_loss": 1.3150418519973754,
+      "train_last5_mean_loss": 1.110687756538391,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50059375,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_dual_action_transformer/196": {
+      "checkpoint_hash": "4fdd512a157b4618d28cd6aeac1aab5681622a7aac61001bacf2f9e6aeaa6703",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 88,
+      "parameter_tensors": 88,
+      "train_first5_mean_loss": 0.6851561784744262,
+      "train_last5_mean_loss": 0.2105908066034317,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.50059375,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_single_future_transformer/197": {
+      "checkpoint_hash": "85280620dba27c87957da69b86f231058fe4aae433a4855e377ef6c728e369e6",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 82,
+      "parameter_tensors": 82,
+      "train_first5_mean_loss": 1.3918680191040038,
+      "train_last5_mean_loss": 1.0799817323684693,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.497125,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_dual_future_transformer/197": {
+      "checkpoint_hash": "79d5b400a8537ffa5526d782fd9695a353d64ab0d0c20d0b6e285d0374716ed6",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 85,
+      "parameter_tensors": 85,
+      "train_first5_mean_loss": 1.3806769371032714,
+      "train_last5_mean_loss": 0.7571987032890319,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.497125,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_matched_dual_future_difference/197": {
+      "checkpoint_hash": "4d4cc050ee35bcc0ffca66fbae8fb81a146f2ab8263dffc59bdf2ee8bbed817f",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 93,
+      "parameter_tensors": 93,
+      "train_first5_mean_loss": 1.3403473377227784,
+      "train_last5_mean_loss": 1.1136458396911622,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.497125,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    },
+    "wrist_tilt_holdout/current_dual_action_transformer/197": {
+      "checkpoint_hash": "746d276eac86129bcbd9e7e5ca1a0f9ba45d836c04d38d3366a1e6307b219448",
+      "optimizer_steps": [
+        2000
+      ],
+      "log_steps": 20,
+      "changed_parameter_tensors": 88,
+      "parameter_tensors": 88,
+      "train_first5_mean_loss": 0.4902938425540924,
+      "train_last5_mean_loss": 0.06276068352162838,
+      "candidate_logits_max_error": 0.0,
+      "pair_logits_max_error": 0.0,
+      "branch_isolation_error": 0.0,
+      "swap_error": 0.0,
+      "identical_pair_error": 0.0,
+      "swap_fraction": 0.497125,
+      "candidate_checks": 48,
+      "pair_checks": 48
+    }
+  },
+  "failures": [],
+  "cache_hash_verified": true,
+  "seconds": 7.21015348599758,
+  "passed": true
+}

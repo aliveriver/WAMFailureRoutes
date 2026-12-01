@@ -1,0 +1,647 @@
+{
+  "status": "pass",
+  "protocol_sha256": "cdeec089288c5c151379b51e2043d50a34bff3b98add4550e5765c9ae0a28e02",
+  "states": [
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "sha256": "083dfd73be8e6588294d133a27d8977414dfdd8b575da600d6e563aab60674c7"
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "sha256": "0b724e29761cf6306c424837df88c2a582abfa727b2e4202c54f1687953526db"
+    }
+  ],
+  "offset_units": 24,
+  "event_reader_loadable": true,
+  "outcomes_inspected": false,
+  "signed_displacement_median_cm": 5.489383060596106,
+  "signed_displacement_by_axis_median_cm": {
+    "x": 5.542337478892749,
+    "y": 5.095576731042984,
+    "z": 5.491072440943412
+  },
+  "signed_displacement_window_cm": [
+    3.5,
+    6.5
+  ],
+  "displacement_ok": true,
+  "prefix_bitwise_equal": true,
+  "seed_sensitive_pairs": 12,
+  "pairs_expected": 12,
+  "pairs": [
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "offset_slot": 1,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off1_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off1_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "offset_slot": 2,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off2_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off2_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "offset_slot": 3,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off3_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off3_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "offset_slot": 4,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off4_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off4_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "offset_slot": 5,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off5_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off5_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "offset_slot": 6,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off6_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off6_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "offset_slot": 1,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off1_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off1_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "offset_slot": 2,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off2_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off2_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "offset_slot": 3,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off3_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off3_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "offset_slot": 4,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off4_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off4_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "offset_slot": 5,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off5_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off5_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "offset_slot": 6,
+      "r1_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off6_rep1.hdf5",
+      "r2_path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off6_rep2.hdf5",
+      "prefix_differences": [],
+      "post_16_physical_fields_differ": [
+        "sim_state",
+        "proprio",
+        "object_pose",
+        "finger_contacts",
+        "controller_json"
+      ],
+      "post_16_actions_differ": true
+    }
+  ],
+  "cells": [
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        1,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off1_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep1.hdf5",
+      "axis": "x+",
+      "difference_world_xyz_cm": [
+        5.4895018687937505,
+        -0.02428316208276382,
+        -0.610708326425935
+      ],
+      "length_cm": 5.523421502965058,
+      "signed_cm": 5.4895018687937505,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        1,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off1_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep2.hdf5",
+      "axis": "x+",
+      "difference_world_xyz_cm": [
+        5.4895018687937505,
+        -0.02428316208276382,
+        -0.610708326425935
+      ],
+      "length_cm": 5.523421502965058,
+      "signed_cm": 5.4895018687937505,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        2,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off2_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep1.hdf5",
+      "axis": "x-",
+      "difference_world_xyz_cm": [
+        -5.631540488770343,
+        0.09028548974777534,
+        0.41298525362611915
+      ],
+      "length_cm": 5.647384931632635,
+      "signed_cm": 5.631540488770343,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        2,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off2_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep2.hdf5",
+      "axis": "x-",
+      "difference_world_xyz_cm": [
+        -5.631540488770343,
+        0.09028548974777534,
+        0.41298525362611915
+      ],
+      "length_cm": 5.647384931632635,
+      "signed_cm": 5.631540488770343,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        3,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off3_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep1.hdf5",
+      "axis": "y+",
+      "difference_world_xyz_cm": [
+        0.08280787827499858,
+        5.1235239704479225,
+        0.03980149051228121
+      ],
+      "length_cm": 5.124347683276951,
+      "signed_cm": 5.1235239704479225,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        3,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off3_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep2.hdf5",
+      "axis": "y+",
+      "difference_world_xyz_cm": [
+        0.08280787827499858,
+        5.1235239704479225,
+        0.03980149051228121
+      ],
+      "length_cm": 5.124347683276951,
+      "signed_cm": 5.1235239704479225,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        4,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off4_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep1.hdf5",
+      "axis": "y-",
+      "difference_world_xyz_cm": [
+        -0.21509789958773506,
+        -5.0857788324984625,
+        -0.0961351835459423
+      ],
+      "length_cm": 5.091233191773078,
+      "signed_cm": 5.0857788324984625,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        4,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off4_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep2.hdf5",
+      "axis": "y-",
+      "difference_world_xyz_cm": [
+        -0.21509789958773506,
+        -5.0857788324984625,
+        -0.0961351835459423
+      ],
+      "length_cm": 5.091233191773078,
+      "signed_cm": 5.0857788324984625,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        5,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off5_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep1.hdf5",
+      "axis": "z+",
+      "difference_world_xyz_cm": [
+        0.04156332074719826,
+        -0.012466654645766628,
+        5.4892642523984625
+      ],
+      "length_cm": 5.489435759690539,
+      "signed_cm": 5.4892642523984625,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        5,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off5_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep2.hdf5",
+      "axis": "z+",
+      "difference_world_xyz_cm": [
+        0.04156332074719826,
+        -0.012466654645766628,
+        5.4892642523984625
+      ],
+      "length_cm": 5.489435759690539,
+      "signed_cm": 5.4892642523984625,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        6,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off6_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r1/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep1.hdf5",
+      "axis": "z-",
+      "difference_world_xyz_cm": [
+        -0.20392799893775015,
+        0.03178732330293699,
+        -5.551494797395207
+      ],
+      "length_cm": 5.55533001253567,
+      "signed_cm": 5.551494797395207,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        6,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_fcc8a7a5ea823191ea1c80bef0be660e_off6_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r2/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep2.hdf5",
+      "axis": "z-",
+      "difference_world_xyz_cm": [
+        -0.20392799893775015,
+        0.03178732330293699,
+        -5.551494797395207
+      ],
+      "length_cm": 5.55533001253567,
+      "signed_cm": 5.551494797395207,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        1,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off1_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep1.hdf5",
+      "axis": "x+",
+      "difference_world_xyz_cm": [
+        5.5124624605072485,
+        -0.016658044001743866,
+        -0.6495443537564816
+      ],
+      "length_cm": 5.550624085310455,
+      "signed_cm": 5.5124624605072485,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        1,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off1_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep2.hdf5",
+      "axis": "x+",
+      "difference_world_xyz_cm": [
+        5.5124624605072485,
+        -0.016658044001743866,
+        -0.6495443537564816
+      ],
+      "length_cm": 5.550624085310455,
+      "signed_cm": 5.5124624605072485,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        2,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off2_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep1.hdf5",
+      "axis": "x-",
+      "difference_world_xyz_cm": [
+        -5.572212497278251,
+        -0.030815470313465265,
+        0.5482719847758499
+      ],
+      "length_cm": 5.599205646993563,
+      "signed_cm": 5.572212497278251,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        2,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off2_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep2.hdf5",
+      "axis": "x-",
+      "difference_world_xyz_cm": [
+        -5.572212497278251,
+        -0.030815470313465265,
+        0.5482719847758499
+      ],
+      "length_cm": 5.599205646993563,
+      "signed_cm": 5.572212497278251,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        3,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off3_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep1.hdf5",
+      "axis": "y+",
+      "difference_world_xyz_cm": [
+        -0.28104658844070873,
+        5.075756334256874,
+        -0.15045401711999418
+      ],
+      "length_cm": 5.085757166921214,
+      "signed_cm": 5.075756334256874,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        3,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off3_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep2.hdf5",
+      "axis": "y+",
+      "difference_world_xyz_cm": [
+        -0.28104658844070873,
+        5.075756334256874,
+        -0.15045401711999418
+      ],
+      "length_cm": 5.085757166921214,
+      "signed_cm": 5.075756334256874,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        4,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off4_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep1.hdf5",
+      "axis": "y-",
+      "difference_world_xyz_cm": [
+        0.1784774865492278,
+        -5.105374629587506,
+        0.09110865816097657
+      ],
+      "length_cm": 5.109305736519648,
+      "signed_cm": 5.105374629587506,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        4,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off4_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep2.hdf5",
+      "axis": "y-",
+      "difference_world_xyz_cm": [
+        0.1784774865492278,
+        -5.105374629587506,
+        0.09110865816097657
+      ],
+      "length_cm": 5.109305736519648,
+      "signed_cm": 5.105374629587506,
+      "predicted_cm": 4.999999999999999
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        5,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off5_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep1.hdf5",
+      "axis": "z+",
+      "difference_world_xyz_cm": [
+        -0.14807933822758856,
+        0.005189231091901059,
+        5.389856972027984
+      ],
+      "length_cm": 5.391893229418394,
+      "signed_cm": 5.389856972027984,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        5,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off5_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep2.hdf5",
+      "axis": "z+",
+      "difference_world_xyz_cm": [
+        -0.14807933822758856,
+        0.005189231091901059,
+        5.389856972027984
+      ],
+      "length_cm": 5.391893229418394,
+      "signed_cm": 5.389856972027984,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        6,
+        1
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_50c98bf28d838052c37c0930d21103b2_off6_rep1.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r1/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep1.hdf5",
+      "axis": "z-",
+      "difference_world_xyz_cm": [
+        0.00961746733972868,
+        -0.025076058498629816,
+        -5.492880629488361
+      ],
+      "length_cm": 5.49294628721202,
+      "signed_cm": 5.492880629488361,
+      "predicted_cm": 5.000000000000001
+    },
+    {
+      "cell": [
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        6,
+        2
+      ],
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage2/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_50c98bf28d838052c37c0930d21103b2_off6_rep2.hdf5",
+      "native": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r2/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep2.hdf5",
+      "axis": "z-",
+      "difference_world_xyz_cm": [
+        0.00961746733972868,
+        -0.025076058498629816,
+        -5.492880629488361
+      ],
+      "length_cm": 5.49294628721202,
+      "signed_cm": 5.492880629488361,
+      "predicted_cm": 5.000000000000001
+    }
+  ]
+}

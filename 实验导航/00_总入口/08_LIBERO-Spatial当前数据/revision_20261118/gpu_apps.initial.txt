@@ -1,0 +1,4 @@
+gpu_uuid, pid, process_name, used_gpu_memory [MiB]
+GPU-a55d433d-a09a-7d56-4234-78cbe810e553, 1500181, /home/Data3/chenli/experiments/libero-safety-l1-comparison-20261115/pi05_safety_comparison_20261116/env/bin/python, 17334 MiB
+GPU-ff82cbb5-b8f4-ed70-88b5-18fbf67016b1, 1741311, /home/Data3/chenli/experiments/libero-safety-l1-comparison-20261115/pi05_safety_comparison_20261116/env/bin/python, 8606 MiB
+GPU-1015daa5-64f9-e6c0-7154-2d06eef53dd9, 1622303, /home/Data3/chenli/experiments/libero-safety-l1-comparison-20261115/pi05_safety_comparison_20261116/env/bin/python, 17466 MiB

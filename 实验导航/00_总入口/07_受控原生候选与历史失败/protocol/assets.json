@@ -1,0 +1,132 @@
+{
+  "assets": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/models/libero/policy.pt",
+      "sha256": "8818528d8c9150cda0ddf8c711b0f221b21dac8ac379bd26d5690235954d33e2",
+      "bytes": 3913017345
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/models/libero/statistics.json",
+      "sha256": "5b119a98ad7824507ddff3c6c7507ca244261ee416dcfa623876702160c580d3",
+      "bytes": 2372
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/models/libero/t5_embeddings.pkl",
+      "sha256": "8a03499676c6c196127c577144b9fd09bb02c30f9caf058adbcef09bb99ad8f5",
+      "bytes": 41957938
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/models/tokenizer/tokenizer.pth",
+      "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+      "bytes": 507609880
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/task_local_evidence_20261109/assets/dinov2_vits14_pretrain.pth",
+      "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+      "bytes": 88283115
+    },
+    {
+      "path": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_goal/put_the_bowl_on_the_plate.bddl",
+      "sha256": "358b7781437e412c67d6a7648c1c28796b6b1bf117a25e61316cb8dfeb940e5b",
+      "bytes": 2927
+    },
+    {
+      "path": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_goal/put_the_cream_cheese_in_the_bowl.bddl",
+      "sha256": "81c54eace32b92466598103b3b6e8435ce90f10996ef18cec4a35fe6c4d31a98",
+      "bytes": 2948
+    }
+  ],
+  "versions": {
+    "cosmos": "18a2accadf4e7a3531e56754102af5a24d2316da",
+    "simulation": "ce59d7eb5b5d5ac20b922f4c11769b0da870113d"
+  },
+  "official_horizon": 300,
+  "horizon_evidence": {
+    "path": "/srv/wam/code/CureWM/third_party/cosmos-policy/cosmos_policy/experiments/robot/libero/run_libero_eval.py",
+    "sha256": "4a103710d9057e484b415da46d5b40c054abeb736e751ac80ad5a879c5b4ac10",
+    "bytes": 46874
+  },
+  "horizon_matches_protocol": true,
+  "official_settling_steps": 10,
+  "task_mapping": {
+    "put_the_bowl_on_the_plate": {
+      "task": "put_the_bowl_on_the_plate",
+      "language": "put the bowl on the plate",
+      "bddl_language": "Put the bowl on the plate",
+      "bddl": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_goal/put_the_bowl_on_the_plate.bddl",
+      "initial_states": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/init_files/libero_goal/put_the_bowl_on_the_plate.pruned_init",
+      "bddl_sha256": "358b7781437e412c67d6a7648c1c28796b6b1bf117a25e61316cb8dfeb940e5b",
+      "init_sha256": "ef3466ffad734754dc40eba1f6f5712e37aa46b9692c595e0da34f16d3a0c668",
+      "base_scene": "LIBERO_Tabletop_Manipulation; original, no Plus variation",
+      "target_body": "akita_black_bowl_1_main"
+    },
+    "put_the_bowl_on_the_stove": {
+      "task": "put_the_bowl_on_the_stove",
+      "language": "put the bowl on the stove",
+      "bddl_language": "Put the bowl on the stove",
+      "bddl": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_goal/put_the_bowl_on_the_stove.bddl",
+      "initial_states": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/init_files/libero_goal/put_the_bowl_on_the_stove.pruned_init",
+      "bddl_sha256": "c6812d6c988be830412aa6fc4801af04d60f8c4565d2625763b6a0f2b843a87f",
+      "init_sha256": "7c1819725af8d08988078d6efb98ddb6dbefadb2e6d20df4ed23a2074f4d9ed1",
+      "base_scene": "LIBERO_Tabletop_Manipulation; original, no Plus variation",
+      "target_body": "akita_black_bowl_1_main"
+    },
+    "put_the_wine_bottle_on_the_rack": {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "language": "put the wine bottle on the rack",
+      "bddl_language": "Put the wine bottle on the rack",
+      "bddl": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_goal/put_the_wine_bottle_on_the_rack.bddl",
+      "initial_states": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/init_files/libero_goal/put_the_wine_bottle_on_the_rack.pruned_init",
+      "bddl_sha256": "3d3ee18139056aa3780572cde17b1c50dc20ae0d299403f65e514e8471ba0e8e",
+      "init_sha256": "fa09aa4ade871c1c6be3dd8c93eb3437ea15190fd7dc73b8c986c8d2d3cfb062",
+      "base_scene": "LIBERO_Tabletop_Manipulation; original, no Plus variation",
+      "target_body": "wine_bottle_1_main"
+    },
+    "put_the_wine_bottle_on_top_of_the_cabinet": {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "language": "put the wine bottle on top of the cabinet",
+      "bddl_language": "Put the wine bottle on the top of the drawer",
+      "bddl": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl",
+      "initial_states": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/init_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.pruned_init",
+      "bddl_sha256": "2ef6f403a8451e216af44158c1a6c975cf8e5058ad02d78367ac0be443d096fe",
+      "init_sha256": "b8c659d17c722bf848065bec6b4d088ab8e90f48b5ae991b2f118b0f2b5bbe4b",
+      "base_scene": "LIBERO_Tabletop_Manipulation; original, no Plus variation",
+      "target_body": "wine_bottle_1_main"
+    },
+    "put_the_bowl_on_top_of_the_cabinet": {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "language": "put the bowl on top of the cabinet",
+      "bddl_language": "Put the bowl on the top of the drawer",
+      "bddl": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl",
+      "initial_states": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/init_files/libero_goal/put_the_bowl_on_top_of_the_cabinet.pruned_init",
+      "bddl_sha256": "2ffba859a154f50c3c99ffb3420743fa5aa65c70bf7d4cd26f5bc81d07be5713",
+      "init_sha256": "c0b7baf82f36f5304488bac91d788800a1c93d0a9fd19a73f448992d5366e145",
+      "base_scene": "LIBERO_Tabletop_Manipulation; original, no Plus variation",
+      "target_body": "akita_black_bowl_1_main"
+    },
+    "put_the_cream_cheese_in_the_bowl": {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "language": "put the cream cheese in the bowl",
+      "bddl_language": "Put the cream cheese on the bowl",
+      "bddl": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_goal/put_the_cream_cheese_in_the_bowl.bddl",
+      "initial_states": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/init_files/libero_goal/put_the_cream_cheese_in_the_bowl.pruned_init",
+      "bddl_sha256": "81c54eace32b92466598103b3b6e8435ce90f10996ef18cec4a35fe6c4d31a98",
+      "init_sha256": "524de11d240f33b93d5218b1779a1ded1037950fcf865f07d0c0029cc48cf3f5",
+      "base_scene": "LIBERO_Tabletop_Manipulation; original, no Plus variation",
+      "target_body": "cream_cheese_1_main"
+    }
+  },
+  "runtime_dependencies": [
+    {
+      "path": "/srv/wam/code/CureWM/scripts/model_runtime.py",
+      "sha256": "64d91c7333d2dfd6ac30e4705fd67cdc7ea66173eb88d13e971c62af70af8b82",
+      "bytes": 3635
+    },
+    {
+      "path": "/srv/wam/code/CureWM/scripts/visibility.py",
+      "sha256": "0b5d468da31072a62eec13711e4774a0acdc377215e49609ae8ea71d944af27a",
+      "bytes": 5960
+    }
+  ],
+  "historical_repositories_read_only": true
+}

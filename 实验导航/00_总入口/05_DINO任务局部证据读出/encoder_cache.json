@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "seconds": 179.4424348760076,
+  "device": "2",
+  "encoder": {
+    "name": "dinov2_vits14",
+    "repository": "https://github.com/facebookresearch/dinov2",
+    "revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "weights_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+    "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "frozen": true,
+    "input": "uint8_RGB_224x224",
+    "preprocessing": "official_eval_transform_resize224_crop224_bicubic_imagenet_normalize",
+    "preprocessing_reason": "preserve_entire_existing_224_image_no_enlargement_or_crop",
+    "camera_order": [
+      "primary",
+      "wrist"
+    ],
+    "output": "normalized_CLS_then_256_normalized_spatial_patch_tokens_384_channels",
+    "cache_dtype": "float32"
+  },
+  "parameters": 22056576,
+  "features": {
+    "current": {
+      "rows": 388,
+      "sha256": "ea5ae0b5cae43e77dceb77b9a9491045c6d0c94b324f82668c561e97f5256049",
+      "bytes": 306327680
+    },
+    "predicted": {
+      "rows": 3075,
+      "sha256": "22180e5a2d7c9b92838f25b7c7d9a7ffd630af87e74b602cdb7ecf35dad6c431",
+      "bytes": 2427724928
+    },
+    "real": {
+      "rows": 3366,
+      "sha256": "0ffdafe149c9cece4709d35a4e97215715cb4665a5f89a51bbe32ab6aea4d5bf",
+      "bytes": 2657470592
+    }
+  },
+  "previous_cache_sha256": "d74e7a008ea1c297fbcb3fc384adb567b0b30f865adf707d04d7f0e55d36b31c",
+  "frozen_DINO_unchanged": true,
+  "Cosmos_and_Wan_not_loaded": true,
+  "torch": "2.7.0+cu128",
+  "torchvision": "0.22.0+cu128",
+  "peak_allocated_bytes": 127909376,
+  "CUDA_VISIBLE_DEVICES": "2"
+}

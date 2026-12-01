@@ -1,0 +1,218 @@
+{
+  "provenance": {
+    "plan": "configs/diagnosis_full.json",
+    "jobs": "configs/diagnosis_full.jsonl",
+    "seed_results": "outputs/diagnosis_full/jobs.jsonl",
+    "plan_sha256": "a7e2921c16c74d753c6cb67808112dbfa34745007c69aea42d5f7cccf623c50a",
+    "jobs_sha256": "f438ce74a7fde8cdc9379b0de9ce5240364bc9b50b17daaeeb97a4d85a2215de",
+    "core_versions": [
+      {
+        "commit": "81f66dd08fb4f79dd548fc0390f15b6315e22e81",
+        "scripts_sha256": "f8479dc6e2b123c64481e9a8ec8d396a55f45e504ddd40e5fb686299fbb72ac8"
+      }
+    ],
+    "analysis_sha256": "605bc09262f8b11e6ca5c8ca3817183e4c8cc79ab9bf9bc61e4bbdcf63e1f438",
+    "metrics_sha256": "371dbdf862834ec86bc248c9b791488a9461f637921ea252c08bf3086ab284eb",
+    "default_seeds": [
+      195,
+      196,
+      197
+    ],
+    "success_control_seeds": [
+      198,
+      199,
+      200
+    ],
+    "weights": {
+      "repository": "nvidia/Cosmos-Policy-LIBERO-Predict2-2B",
+      "revision": "cb689ec0e3347c13667d70a78a3447388f5c3bb8",
+      "file": "Cosmos-Policy-LIBERO-Predict2-2B.pt",
+      "bytes": 3913017345,
+      "sha256": "8818528d8c9150cda0ddf8c711b0f221b21dac8ac379bd26d5690235954d33e2"
+    },
+    "runtime_config": {
+      "suite": "libero",
+      "model_family": "cosmos",
+      "config": "cosmos_predict2_2b_480p_libero__inference_only",
+      "ckpt_path": "/srv/wam/code/CureWM/models/libero/policy.pt",
+      "planning_model_config_name": "",
+      "planning_model_ckpt_path": "",
+      "config_file": "cosmos_policy/config/config.py",
+      "use_third_person_image": true,
+      "num_third_person_images": 1,
+      "use_wrist_image": true,
+      "num_wrist_images": 1,
+      "use_proprio": true,
+      "flip_images": false,
+      "use_variance_scale": false,
+      "use_jpeg_compression": true,
+      "ar_future_prediction": false,
+      "ar_value_prediction": false,
+      "ar_qvalue_prediction": false,
+      "num_denoising_steps_action": 5,
+      "num_denoising_steps_future_state": 1,
+      "num_denoising_steps_value": 1,
+      "unnormalize_actions": true,
+      "normalize_proprio": true,
+      "dataset_stats_path": "/srv/wam/code/CureWM/models/libero/statistics.json",
+      "t5_text_embeddings_path": "/srv/wam/code/CureWM/models/libero/t5_embeddings.pkl",
+      "trained_with_image_aug": true,
+      "chunk_size": 16,
+      "num_open_loop_steps": 16,
+      "deterministic": true,
+      "deterministic_reset": false,
+      "deterministic_reset_seed": null,
+      "use_ensemble_future_state_predictions": false,
+      "num_future_state_predictions_in_ensemble": 3,
+      "future_state_ensemble_aggregation_scheme": "average",
+      "use_ensemble_value_predictions": false,
+      "num_value_predictions_in_ensemble": 5,
+      "value_ensemble_aggregation_scheme": "average",
+      "search_depth": 1,
+      "mask_current_state_action_for_value_prediction": false,
+      "mask_future_state_for_qvalue_prediction": false,
+      "num_queries_best_of_n": 1,
+      "use_parallel_inference": false,
+      "available_gpus": "0,1,2,3,4,5,6,7",
+      "parallel_timeout": 15,
+      "task_suite_name": "libero_goal",
+      "num_trials_per_task": 1,
+      "initial_states_path": "DEFAULT",
+      "env_img_res": 256,
+      "local_log_dir": "./experiments/logs",
+      "run_id_note": null,
+      "use_wandb": false,
+      "wandb_entity": "YOUR_ENTITY",
+      "wandb_project": "YOUR_PROJECT",
+      "seed": 195,
+      "randomize_seed": false,
+      "data_collection": false,
+      "jpeg_compress": true,
+      "task": "put_the_bowl_on_the_plate",
+      "language": "put the bowl on the plate"
+    },
+    "denoising": {
+      "action": 5,
+      "future": 1,
+      "value": 1
+    }
+  },
+  "pilot_only": false,
+  "total_trajectories": 1767,
+  "eligible_failure_pairs": 952,
+  "n_sources": 57,
+  "source_limit": null,
+  "expected_seed_calls": 19824,
+  "recorded_seed_calls": 19824,
+  "successful_seed_calls": 19824,
+  "errors": [],
+  "skipped_pairs": [],
+  "complete_accounting": true,
+  "historical_error_records": [],
+  "historical_record_count": 19824,
+  "status": "executed",
+  "conditions": {
+    "earlier_observation": {
+      "denominator": 400,
+      "mean_change": -0.027926684866348903,
+      "mean_absolute_change": 0.053676499476035436,
+      "bootstrap": {
+        "ci95": [
+          -0.04699169819476404,
+          0.000716780619133484
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 56,
+        "reason": null,
+        "limitation": null
+      },
+      "zero_text_ood_reference_only": false
+    },
+    "other_source_first_frame": {
+      "denominator": 400,
+      "mean_change": -0.2731360133488973,
+      "mean_absolute_change": 0.2912045251826445,
+      "bootstrap": {
+        "ci95": [
+          -0.3166540369107794,
+          -0.22477527468954314
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 56,
+        "reason": null,
+        "limitation": null
+      },
+      "zero_text_ood_reference_only": false
+    },
+    "scene_language": {
+      "denominator": 400,
+      "mean_change": 0.050102684423327444,
+      "mean_absolute_change": 0.08014140042165917,
+      "bootstrap": {
+        "ci95": [
+          0.006578512872033742,
+          0.10585374986114462
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 56,
+        "reason": null,
+        "limitation": null
+      },
+      "zero_text_ood_reference_only": false
+    },
+    "unrelated_language": {
+      "denominator": 400,
+      "mean_change": -0.04034692021707694,
+      "mean_absolute_change": 0.043389128421743715,
+      "bootstrap": {
+        "ci95": [
+          -0.06285952443673667,
+          -0.024687539704187716
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 56,
+        "reason": null,
+        "limitation": null
+      },
+      "zero_text_ood_reference_only": false
+    },
+    "zero_text": {
+      "denominator": 400,
+      "mean_change": -0.040869807824492455,
+      "mean_absolute_change": 0.04302225656807423,
+      "bootstrap": {
+        "ci95": [
+          -0.062232585003989344,
+          -0.025753038725894104
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 56,
+        "reason": null,
+        "limitation": null
+      },
+      "zero_text_ood_reference_only": true
+    }
+  },
+  "success_to_failure_action_gap": {
+    "denominator": 952,
+    "mean": -7.465232361932086e-05,
+    "mean_absolute": 0.010329398777888939,
+    "median": 0.0014448662598928186,
+    "bootstrap": {
+      "ci95": [
+        -0.003484275260527568,
+        0.0022180826698231797
+      ],
+      "valid": 2000,
+      "attempted": 2000,
+      "groups": 57,
+      "reason": null,
+      "limitation": null
+    }
+  }
+}

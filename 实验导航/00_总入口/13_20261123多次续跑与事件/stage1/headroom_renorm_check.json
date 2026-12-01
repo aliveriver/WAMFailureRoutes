@@ -1,0 +1,10 @@
+{
+ "complete_states": 8,
+ "max_diff_complete": 0.0,
+ "O1": 0.11458333333333334,
+ "OL": 0.0625,
+ "anchor_ok": true,
+ "identity_ok": true,
+ "understates_when_gaps": true,
+ "pass": true
+}

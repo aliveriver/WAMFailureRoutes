@@ -1,0 +1,7 @@
+{
+  "status": "interface_passed",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "returncode": 0,
+  "finished_at": 1794223041.570749,
+  "log": "/srv/wam/data/WAMFailureRoutes/frozen_consequence_20261109/interface.log"
+}

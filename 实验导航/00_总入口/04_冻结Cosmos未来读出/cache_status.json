@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "completed_conditions": 3075,
+  "total_conditions": 3075,
+  "completed_states": 388,
+  "candidates": 3366,
+  "elapsed_seconds_this_session": 1349.5721288950008,
+  "freeze": "both_roots_versions_modes_buffers_gradients_unchanged",
+  "conditions": "all_actual_future_DiT_action_checks_exact_future_masks_zero",
+  "base_reuse": "four_train_candidate_fresh_comparisons_exact_and_no_base_mutation",
+  "index_sha256": "92fbdd82b60f2a81b9025c4fa69826717d20fac1646ab854a0d5de6485d395ff",
+  "shared_cache_sha256": "d74e7a008ea1c297fbcb3fc384adb567b0b30f865adf707d04d7f0e55d36b31c",
+  "code_sha256": "5f880d8a613f09e1ba283e4657477ecf0e12a03868a496f32b1887c8b2283976",
+  "protocol_sha256": "1b669c3c5f67ac87f732bfe612fa8b578a70402a577ec693921543a67791c722",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "peak_allocated_bytes": 8144570368,
+  "peak_reserved_bytes": 8275361792,
+  "expected_uncompressed_bytes": 1129436672,
+  "shared_cache_bytes": 821798929,
+  "generation_cost": {
+    "sum_state_initialization_seconds": 162.27069589494204,
+    "mean_future_seconds": 0.277823414959092,
+    "mean_two_camera_encoding_seconds": 0.015178624877793244,
+    "mean_native_value_seconds": 0.06115689919372771,
+    "sum_condition_seconds": [
+      854.307000999208,
+      46.67427149921423,
+      188.0574650207127
+    ]
+  },
+  "test_opened": false
+}

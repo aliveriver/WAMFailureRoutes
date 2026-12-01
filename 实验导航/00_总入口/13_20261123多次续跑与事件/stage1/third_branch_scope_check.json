@@ -1,0 +1,9 @@
+{
+ "scope": "（结论限定于 M 层：M 层是按 r=0 有失败筛出的，不能推广到全体状态）",
+ "checks": {
+  "names M layer": true,
+  "says cannot generalise": true,
+  "mentions the r=0 filter": true
+ },
+ "pass": true
+}

@@ -1,0 +1,35 @@
+{
+  "sampling_seed": 195,
+  "checks": [
+    {
+      "cell": [
+        "state_bdff7124b2f229541288d731733b756e",
+        3,
+        2
+      ],
+      "expected": 3346246844,
+      "observed": 3346246844,
+      "matches": true
+    },
+    {
+      "cell": [
+        "state_84e4aeed49ec51b46acef293a8f9fb77",
+        1,
+        1
+      ],
+      "expected": 2093403256,
+      "observed": 2093403256,
+      "matches": true
+    },
+    {
+      "cell": [
+        "state_0574e83678f65144002ba242798287c9",
+        3,
+        2
+      ],
+      "expected": 198867191,
+      "observed": 198867191,
+      "matches": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "eval_unique_queries": 406,
+  "residual_scale": 0.5,
+  "unreachable_channel_fraction": 0.038636372710260214,
+  "unavoidable_global_l1_floor": 0.0034424795480685654,
+  "actual_query_prediction_l1": 0.06370563245179973,
+  "unavoidable_change_region_l1_floor": 0.011144317650364794,
+  "note": "decoder reachable-range lower bound on query RGB targets, not a physical or statistical upper bound"
+}

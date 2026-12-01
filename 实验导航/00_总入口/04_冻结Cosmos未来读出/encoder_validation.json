@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "candidate_id": "4f0949609e31e164f85d176bf5d198b17c28f2ae4c3ced9faaa7494bd6bb579d",
+  "split": "train",
+  "encoder": "installed_Wan2pt1_tokenizer_pure_RGB_encode_T_equals_1",
+  "preprocessing": "uint8_RGB_to_float32_minus1_plus1_no_JPEG_or_augmentation",
+  "production_camera_batch": 1,
+  "feature_shape_per_camera": [
+    16,
+    14,
+    14
+  ],
+  "pooling": "average_2x2_stride2_on_28x28_latent_grid",
+  "repeat_max_abs": 0.0,
+  "camera_batch_vs_separate_max_abs": 0.00677490234375,
+  "no_mixed_condition_latents": true,
+  "freeze": "both_roots_parameters_buffers_modes_gradients_unchanged",
+  "seconds_for_five_camera_batch_calls": 0.30035516498901416,
+  "tokenizer_sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+  "interface_sha256": "ef1a820e6f31c7f7c20622cd6907f485fe68c4ea876cdae6413d2748e8a3405f",
+  "code_sha256": "0e3c2a30fb5fe9315b4ff29f0aa5e1ed1f7227cd156b76ef1aa914efe629510e",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "peak_allocated_bytes": 8144570368
+}

@@ -1,0 +1,1535 @@
+{
+  "type": "exploratory_existing_trajectory_pricing_not_a_frozen_gate_or_model_result",
+  "data_root": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123",
+  "frozen_file_sha256": {
+    "stage1/protocol.json": "b156778dbff8cc7cc7747ddf4cda26eeda546774d620661ae7027026ab038ce6",
+    "stage1/protocol_final.json": "95077bee4c80b692de08a08a44d4a612407ff0659976410acaf7c8d80248ebbb",
+    "stage0/events/events.py": "51249e798034a6b0948b61b856bc6eeddebdda193687965df5ea8fcce4291f01",
+    "stage0/events/initial_heights.json": "e9c0982592d69ba6bf3edb2611ebfa1b0629d0492b5f7ddd97c563f9b457ea82",
+    "stage1/results.json": "18194edd6ef5febfc090d5cc8d1c5c552cacbb08177703f43025b858ab67c7c2"
+  },
+  "derived_grid_sha256": "a827bf334f3aa17984ec7350fc88d32b4f9413c5c851641dd43ab14f2fc56dff",
+  "units": "differences in success probability (multiply by 100 for percentage points)",
+  "design": {
+    "states_used": 70,
+    "states_expected": 70,
+    "cells_used": 2240,
+    "cells_expected": 2240,
+    "allowed_partitions": [
+      "calibration",
+      "development",
+      "fit",
+      "validation"
+    ],
+    "r": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "slots": 4,
+    "seed_cluster": "four slots share the complete schedule within each state/column",
+    "bootstrap": {
+      "unit": "source_group within stratum; paired across selectors",
+      "draws": 2000,
+      "seed": 195,
+      "interval": "pointwise percentile"
+    },
+    "selection_budgets": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "tie_rule": "uniform among all maxima",
+    "event_scores": "mean per selection column; negate E_drop; raw frame count for E_hold",
+    "prefix": "same frozen thresholds on first 16 actions (frames 0..16), not whole-run onset"
+  },
+  "strata": {
+    "M": {
+      "states_used": 30,
+      "states_expected": 30,
+      "sources": 20,
+      "partition_counts": {
+        "development": 7,
+        "fit": 11,
+        "calibration": 8,
+        "validation": 4
+      },
+      "states_with_any_mixed_fresh_column": 24,
+      "prefix_varying_across_columns_candidate_cells": {
+        "prefix_E_contact": 0,
+        "prefix_E_lift": 0,
+        "prefix_E_hold": 0,
+        "prefix_E_drop": 0
+      },
+      "prefix_varying_across_candidates_states": {
+        "prefix_E_contact": 2,
+        "prefix_E_lift": 1,
+        "prefix_E_hold": 4,
+        "prefix_E_drop": 0
+      },
+      "budgets": {
+        "1": {
+          "success_gain": {
+            "point": 0.06974206349206348,
+            "lo95": 0.03178514983579638,
+            "hi95": 0.11667299434436522
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.140625,
+            "lo95": 0.08870341035159583,
+            "hi95": 0.19674665178571418
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.00029761904761903794,
+                "lo95": -1.4137996329210978e-17,
+                "hi95": 0.0008640552995391594
+              },
+              "vs_success": {
+                "point": -0.06944444444444445,
+                "lo95": -0.11648113479262673,
+                "hi95": -0.03124844990079366
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.025892857142857127,
+                "lo95": 0.004410406403940868,
+                "hi95": 0.05256389508928568
+              },
+              "vs_success": {
+                "point": -0.04384920634920634,
+                "lo95": -0.07560690780761693,
+                "hi95": -0.01418100508432541
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.03124999999999999,
+                "lo95": -0.048362468935385615,
+                "hi95": 0.1014454175067203
+              },
+              "vs_success": {
+                "point": -0.03849206349206349,
+                "lo95": -0.11657422438672439,
+                "hi95": 0.007899305555555548
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": -0.000942460317460327,
+                "lo95": -0.0022114158163265437,
+                "hi95": -5.3100442763318166e-05
+              },
+              "vs_success": {
+                "point": -0.07068452380952381,
+                "lo95": -0.11748239160033513,
+                "hi95": -0.0332265264976959
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": -0.0010416666666666768,
+                "lo95": -0.025568181818181827,
+                "hi95": 0.024999999999999988
+              },
+              "vs_success": {
+                "point": -0.07078373015873016,
+                "lo95": -0.1147243148561508,
+                "hi95": -0.031186980449507396
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.008333333333333325,
+                "lo95": -1.5931222209802838e-17,
+                "hi95": 0.028846153846153837
+              },
+              "vs_success": {
+                "point": -0.06140873015873015,
+                "lo95": -0.10396538093955254,
+                "hi95": -0.023750472411186718
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": -0.0010416666666666773,
+                "lo95": -0.03224810431985294,
+                "hi95": 0.034482758620689655
+              },
+              "vs_success": {
+                "point": -0.07078373015873016,
+                "lo95": -0.12035856564412599,
+                "hi95": -0.02471246889959688
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": -9.656627349604226e-18,
+                "lo95": -1.723208501179375e-17,
+                "hi95": -2.2675314007411176e-18
+              },
+              "vs_success": {
+                "point": -0.0697420634920635,
+                "lo95": -0.11667299434436532,
+                "hi95": -0.031785149835796396
+              }
+            }
+          }
+        },
+        "2": {
+          "success_gain": {
+            "point": 0.08148148148148147,
+            "lo95": 0.03896866732804233,
+            "hi95": 0.13201387819854948
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.14340277777777777,
+            "lo95": 0.09155286354993386,
+            "hi95": 0.2005373343894008
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0005952380952380877,
+                "lo95": -1.2649254806441464e-17,
+                "hi95": 0.0017281105990783348
+              },
+              "vs_success": {
+                "point": -0.08088624338624338,
+                "lo95": -0.131454399288451,
+                "hi95": -0.038495606575963716
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.03141534391534392,
+                "lo95": 0.00671662296731817,
+                "hi95": 0.06205187433719895
+              },
+              "vs_success": {
+                "point": -0.05006613756613756,
+                "lo95": -0.08581862342638204,
+                "hi95": -0.0168988332494659
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.03260582010582009,
+                "lo95": -0.04928640432987711,
+                "hi95": 0.10799960208442347
+              },
+              "vs_success": {
+                "point": -0.04887566137566138,
+                "lo95": -0.12171760766088043,
+                "hi95": 0.0006032100340136028
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": -0.0029431216931217028,
+                "lo95": -0.005988214969896015,
+                "hi95": -0.00011446886446887106
+              },
+              "vs_success": {
+                "point": -0.08442460317460318,
+                "lo95": -0.13624545304232805,
+                "hi95": -0.04190963036449155
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": -0.0010416666666666736,
+                "lo95": -0.025568181818181823,
+                "hi95": 0.024999999999999988
+              },
+              "vs_success": {
+                "point": -0.08252314814814814,
+                "lo95": -0.1298501570767196,
+                "hi95": -0.03750328346137306
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.008333333333333325,
+                "lo95": -1.2758893517020414e-17,
+                "hi95": 0.02884615384615384
+              },
+              "vs_success": {
+                "point": -0.07314814814814814,
+                "lo95": -0.1190814393939394,
+                "hi95": -0.03126584167320775
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": -0.0010416666666666742,
+                "lo95": -0.032248104319852956,
+                "hi95": 0.034482758620689655
+              },
+              "vs_success": {
+                "point": -0.08252314814814815,
+                "lo95": -0.13682255664362517,
+                "hi95": -0.030569793503821288
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": -7.682346822183003e-18,
+                "lo95": -1.3977190216517255e-17,
+                "hi95": -1.1732408664974044e-18
+              },
+              "vs_success": {
+                "point": -0.08148148148148147,
+                "lo95": -0.1320138781985495,
+                "hi95": -0.03896866732804235
+              }
+            }
+          }
+        },
+        "4": {
+          "success_gain": {
+            "point": 0.09000000000000002,
+            "lo95": 0.0430925091431557,
+            "hi95": 0.1416363835856923
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.14764880952380952,
+            "lo95": 0.09348249716553288,
+            "hi95": 0.2080386904761905
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0011904761904761904,
+                "lo95": 0.0,
+                "hi95": 0.003456221198156682
+              },
+              "vs_success": {
+                "point": -0.08880952380952382,
+                "lo95": -0.14110007440476188,
+                "hi95": -0.04192907173645326
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.03574404761904762,
+                "lo95": 0.005404683169564121,
+                "hi95": 0.07182909592577562
+              },
+              "vs_success": {
+                "point": -0.054255952380952384,
+                "lo95": -0.09448905529953917,
+                "hi95": -0.018152709359605924
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.032559523809523795,
+                "lo95": -0.055706581221198155,
+                "hi95": 0.11566590909090908
+              },
+              "vs_success": {
+                "point": -0.057440476190476195,
+                "lo95": -0.12928419686840253,
+                "hi95": -0.003624899612622837
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": -0.007648809523809514,
+                "lo95": -0.016361430423930408,
+                "hi95": -0.00022893772893772888
+              },
+              "vs_success": {
+                "point": -0.09764880952380953,
+                "lo95": -0.15179046618647457,
+                "hi95": -0.047598054846938936
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": -0.0010416666666666667,
+                "lo95": -0.02556818181818182,
+                "hi95": 0.025
+              },
+              "vs_success": {
+                "point": -0.09104166666666669,
+                "lo95": -0.14283511838770988,
+                "hi95": -0.039674744897959226
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.008333333333333333,
+                "lo95": 0.0,
+                "hi95": 0.028846153846153848
+              },
+              "vs_success": {
+                "point": -0.08166666666666669,
+                "lo95": -0.1308879973723724,
+                "hi95": -0.03564065065681446
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": -0.0010416666666666667,
+                "lo95": -0.03224810431985294,
+                "hi95": 0.034482758620689655
+              },
+              "vs_success": {
+                "point": -0.09104166666666669,
+                "lo95": -0.15081224535268653,
+                "hi95": -0.0324771842740593
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": -0.09000000000000002,
+                "lo95": -0.14163638358569233,
+                "hi95": -0.043092509143155745
+              }
+            }
+          }
+        },
+        "7": {
+          "success_gain": {
+            "point": 0.08368055555555555,
+            "lo95": 0.02583796296296297,
+            "hi95": 0.1399344468390804
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.16145833333333334,
+            "lo95": 0.09499665178571429,
+            "hi95": 0.24093871662958835
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0020833333333333333,
+                "lo95": 0.0,
+                "hi95": 0.006048387096774193
+              },
+              "vs_success": {
+                "point": -0.08159722222222222,
+                "lo95": -0.1394686259920635,
+                "hi95": -0.023957368827160486
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.03888888888888889,
+                "lo95": -0.0003257833501344085,
+                "hi95": 0.08293402777777778
+              },
+              "vs_success": {
+                "point": -0.04479166666666667,
+                "lo95": -0.08586647727272727,
+                "hi95": -0.0075405377668308834
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.022916666666666665,
+                "lo95": -0.07629231110547668,
+                "hi95": 0.11178609913793101
+              },
+              "vs_success": {
+                "point": -0.06076388888888888,
+                "lo95": -0.13480435924369744,
+                "hi95": -0.002700617283950617
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": -0.014930555555555558,
+                "lo95": -0.032118675595238094,
+                "hi95": -0.00040064102564102563
+              },
+              "vs_success": {
+                "point": -0.09861111111111112,
+                "lo95": -0.15857204861111113,
+                "hi95": -0.033559027777777806
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": -0.0010416666666666667,
+                "lo95": -0.02556818181818182,
+                "hi95": 0.025
+              },
+              "vs_success": {
+                "point": -0.08472222222222221,
+                "lo95": -0.14012240783410138,
+                "hi95": -0.019751436781609222
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.008333333333333333,
+                "lo95": 0.0,
+                "hi95": 0.028846153846153848
+              },
+              "vs_success": {
+                "point": -0.07534722222222222,
+                "lo95": -0.12951941287878788,
+                "hi95": -0.017462728725749683
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": -0.0010416666666666667,
+                "lo95": -0.03224810431985294,
+                "hi95": 0.034482758620689655
+              },
+              "vs_success": {
+                "point": -0.08472222222222221,
+                "lo95": -0.14966145833333336,
+                "hi95": -0.016790274577573025
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": -0.08368055555555555,
+                "lo95": -0.13993444683908043,
+                "hi95": -0.025837962962963024
+              }
+            }
+          }
+        }
+      }
+    },
+    "F": {
+      "states_used": 8,
+      "states_expected": 8,
+      "sources": 3,
+      "partition_counts": {
+        "development": 4,
+        "fit": 2,
+        "calibration": 2
+      },
+      "states_with_any_mixed_fresh_column": 0,
+      "prefix_varying_across_columns_candidate_cells": {
+        "prefix_E_contact": 0,
+        "prefix_E_lift": 0,
+        "prefix_E_hold": 0,
+        "prefix_E_drop": 0
+      },
+      "prefix_varying_across_candidates_states": {
+        "prefix_E_contact": 0,
+        "prefix_E_lift": 0,
+        "prefix_E_hold": 0,
+        "prefix_E_drop": 0
+      },
+      "budgets": {
+        "1": {
+          "success_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            }
+          }
+        },
+        "2": {
+          "success_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            }
+          }
+        },
+        "4": {
+          "success_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            }
+          }
+        },
+        "7": {
+          "success_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "S": {
+      "states_used": 32,
+      "states_expected": 32,
+      "sources": 27,
+      "partition_counts": {
+        "calibration": 4,
+        "fit": 17,
+        "development": 10,
+        "validation": 1
+      },
+      "states_with_any_mixed_fresh_column": 0,
+      "prefix_varying_across_columns_candidate_cells": {
+        "prefix_E_contact": 0,
+        "prefix_E_lift": 0,
+        "prefix_E_hold": 0,
+        "prefix_E_drop": 0
+      },
+      "prefix_varying_across_candidates_states": {
+        "prefix_E_contact": 1,
+        "prefix_E_lift": 0,
+        "prefix_E_hold": 1,
+        "prefix_E_drop": 0
+      },
+      "budgets": {
+        "1": {
+          "success_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            }
+          }
+        },
+        "2": {
+          "success_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            }
+          }
+        },
+        "4": {
+          "success_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            }
+          }
+        },
+        "7": {
+          "success_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "evaluation_set_oracle_gain": {
+            "point": 0.0,
+            "lo95": 0.0,
+            "hi95": 0.0
+          },
+          "selectors": {
+            "E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_contact": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_lift": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_hold": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            },
+            "prefix_E_drop": {
+              "gain": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              },
+              "vs_success": {
+                "point": 0.0,
+                "lo95": 0.0,
+                "hi95": 0.0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "M_partition_sensitivity_a4": {
+    "development": {
+      "states": 7,
+      "sources": 5,
+      "point_gain": {
+        "success": 0.06972789115646258,
+        "E_contact": 0.0,
+        "E_lift": 0.03571428571428571,
+        "E_hold": 0.08137755102040815,
+        "E_drop": -0.0008503401360544215,
+        "prefix_E_contact": 0.03571428571428571,
+        "prefix_E_lift": 0.03571428571428571,
+        "prefix_E_hold": 0.07142857142857142,
+        "prefix_E_drop": 0.0
+      }
+    },
+    "nondevelopment": {
+      "states": 23,
+      "sources": 15,
+      "point_gain": {
+        "success": 0.09616977225672878,
+        "E_contact": 0.0015527950310559005,
+        "E_lift": 0.03575310559006212,
+        "E_hold": 0.01770186335403727,
+        "E_drop": -0.009717908902691499,
+        "prefix_E_contact": -0.012228260869565218,
+        "prefix_E_lift": 0.0,
+        "prefix_E_hold": -0.02309782608695652,
+        "prefix_E_drop": 0.0
+      }
+    }
+  },
+  "overall_point": {
+    "1": {
+      "success": 0.003722885951533638,
+      "E_contact": 1.5887137773258255e-05,
+      "E_lift": 0.001382180986273512,
+      "E_hold": 0.0016681494661921702,
+      "E_drop": -5.030926961531995e-05,
+      "prefix_E_contact": -5.560498220640624e-05,
+      "prefix_E_lift": 0.0004448398576512451,
+      "prefix_E_hold": -5.560498220640626e-05,
+      "prefix_E_drop": -5.154783282706882e-19
+    },
+    "2": {
+      "success": 0.004349545274812179,
+      "E_contact": 3.177427554651714e-05,
+      "E_lift": 0.0016769756538439814,
+      "E_hold": 0.0017405242049370155,
+      "E_drop": -0.00015710614020222614,
+      "prefix_E_contact": -5.5604982206406064e-05,
+      "prefix_E_lift": 0.0004448398576512451,
+      "prefix_E_hold": -5.56049822064061e-05,
+      "prefix_E_drop": -4.100896880168863e-19
+    },
+    "4": {
+      "success": 0.0048042704626334535,
+      "E_contact": 6.354855109303508e-05,
+      "E_lift": 0.0019080452465683783,
+      "E_hold": 0.0017380528723945088,
+      "E_drop": -0.0004082994407727499,
+      "prefix_E_contact": -5.56049822064057e-05,
+      "prefix_E_lift": 0.0004448398576512456,
+      "prefix_E_hold": -5.56049822064057e-05,
+      "prefix_E_drop": 0.0
+    },
+    "7": {
+      "success": 0.004466933570581257,
+      "E_contact": 0.0001112099644128114,
+      "E_lift": 0.002075919335705813,
+      "E_hold": 0.0012233096085409252,
+      "E_drop": -0.0007970047449584818,
+      "prefix_E_contact": -5.56049822064057e-05,
+      "prefix_E_lift": 0.0004448398576512456,
+      "prefix_E_hold": -5.56049822064057e-05,
+      "prefix_E_drop": 0.0
+    }
+  },
+  "checks": {
+    "known_answer_tests": "passed",
+    "published_a1_event_gain_delta_ci_all_layers": "matched",
+    "available_published_success_budget_points": "matched",
+    "absolute_tolerance": 1e-12
+  }
+}

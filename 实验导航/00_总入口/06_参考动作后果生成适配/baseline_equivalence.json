@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "device": "0",
+  "checks": [
+    {
+      "candidate_id": "8edefc19a978ef466371c55384ae2af73185850181cb6888b8f41adbe90d614d",
+      "official_latent_max_error": 0.0,
+      "historical_RGB_max_error": 0,
+      "camera_order": [
+        "primary",
+        "wrist"
+      ]
+    },
+    {
+      "candidate_id": "e4347b257786eb4bacfdb523c3df85a032c32859cb994df7a3e6add846411414",
+      "official_latent_max_error": 0.0,
+      "historical_RGB_max_error": 0,
+      "camera_order": [
+        "primary",
+        "wrist"
+      ]
+    }
+  ],
+  "frozen": {
+    "parameters_unchanged": true,
+    "gradients_absent": true,
+    "parameter_count": 2083305971
+  }
+}

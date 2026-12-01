@@ -1,0 +1,264 @@
+{
+  "status": "seed_list_fixed_initial_state_overlap_check_pending",
+  "rows": [
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111000
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111001
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111002
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111003
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111004
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111005
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111006
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111007
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111008
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "reset_seed": 2026111009
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111100
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111101
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111102
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111103
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111104
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111105
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111106
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111107
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111108
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "reset_seed": 2026111109
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111200
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111201
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111202
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111203
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111204
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111205
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111206
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111207
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111208
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "reset_seed": 2026111209
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111300
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111301
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111302
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111303
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111304
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111305
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111306
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111307
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111308
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "reset_seed": 2026111309
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111400
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111401
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111402
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111403
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111404
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111405
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111406
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111407
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111408
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "reset_seed": 2026111409
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111500
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111501
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111502
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111503
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111504
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111505
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111506
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111507
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111508
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "reset_seed": 2026111509
+    }
+  ],
+  "deployment": {
+    "trigger": "full_mean_gain_ge_0.02_and_CI_lower_gt_0_and_two_generator_seeds_positive_and_near_gain_ge_0_and_mechanism_improves_and_no_reliable_matched_readout_reversal",
+    "generator_seed": 195,
+    "fixed_readout_deployment": "arithmetic_mean_of_three_preexisting_frozen_readout_preferences",
+    "tasks": "existing_six",
+    "episodes_per_task": 10,
+    "candidates": 4,
+    "execute_steps": 16,
+    "initialization_seed_start": 2026111000,
+    "initialization_rule": "deterministic_new_reset_seed_manifest_must_verify_no_training_or_sealed_initial_state_overlap_before_execution",
+    "controllers": [
+      "direct_policy",
+      "frozen_Cosmos_RGB",
+      "ordinary_action_base_effect_RGB",
+      "reference_consequence_base_effect_RGB",
+      "existing_action_readout_when_interface_compatible"
+    ]
+  },
+  "actual_episodes_run": 0
+}

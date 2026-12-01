@@ -1,0 +1,72 @@
+COMMAND             PID  TYPE MODE  PATH
+codex           1558185 POSIX READ  
+codex           1558185 POSIX READ  
+codex           1457664 POSIX READ  
+codex           1457664 POSIX READ  
+pipewire           7869 FLOCK WRITE /run/user/1037...
+codex           1376389 FLOCK WRITE 
+codex           1457664 POSIX READ  
+codex           1457664 POSIX READ  
+(未知)          2519733 FLOCK WRITE 
+codex           1376389 POSIX READ  
+codex           1376389 POSIX READ  
+mihomo             2073 FLOCK WRITE 
+codex           2712086 POSIX READ  
+codex           2712086 POSIX READ  
+codex           1376389 FLOCK WRITE 
+codex           1457664 POSIX READ  
+codex           1457664 POSIX READ  
+codex           1376389 FLOCK WRITE 
+codex            459674 POSIX READ  
+codex            459674 POSIX READ  
+cron               2056 FLOCK WRITE /run/snapd/ns...
+snapd              2102 FLOCK WRITE 
+python          1448387 FLOCK WRITE /home/Data3...
+python          1448387 FLOCK WRITE /home/Data3...
+codex           2485246 POSIX READ  
+codex           2485246 POSIX READ  
+codex           2485246 POSIX READ  
+MainThread      1376248 POSIX READ  
+MainThread      1376248 POSIX READ  
+codex           1457664 POSIX READ  
+codex           1457664 POSIX READ  
+codex           2485246 FLOCK WRITE 
+codex           1376389 POSIX READ  
+codex           1376389 POSIX READ  
+codex           2485246 FLOCK WRITE 
+pipewire         418305 FLOCK WRITE /run/user/1035...
+pipewire           6213 FLOCK WRITE /run/user/1028...
+pipewire         482331 FLOCK WRITE /run/user/1032...
+codex            459674 POSIX READ  
+codex            459674 POSIX READ  
+codex            459674 FLOCK WRITE 
+codex           1558185 POSIX READ  
+codex           1558185 POSIX READ  
+pipewire           3034 FLOCK WRITE /run/user/1045...
+codex           1457664 FLOCK WRITE 
+codex           1558185 FLOCK WRITE 
+codex            459674 FLOCK WRITE 
+pipewire        2623172 FLOCK WRITE /run/user/1033...
+pipewire          39398 FLOCK WRITE /run/user/1042...
+MainThread      2626368 POSIX READ  
+MainThread      2626368 POSIX READ  
+nvidia-persiste    2962 POSIX WRITE /run/snapd/ns...
+python          1448387 FLOCK WRITE /home/Data3...
+codex           1376389 FLOCK WRITE 
+python          1448387 FLOCK WRITE /home/Data3...
+codex           2712086 POSIX READ  
+codex           2712086 POSIX READ  
+codex           2712086 FLOCK WRITE 
+codex           2712086 FLOCK WRITE 
+(未知)           433115 FLOCK WRITE 
+codex           2485246 POSIX READ  
+pipewire        3216636 FLOCK WRITE /run/user/1046/pipewire-0.lock
+python          1448387 FLOCK WRITE /home/Data3...
+codex           1457664 FLOCK WRITE 
+MainThread      2517419 POSIX READ  
+MainThread      2517419 POSIX READ  
+pipewire        1504878 FLOCK WRITE /run/user/1025...
+pipewire        3008381 FLOCK WRITE /run/user/1041...
+codex           1457664 FLOCK WRITE 
+codex           2485246 FLOCK WRITE 
+codex           1558185 FLOCK WRITE 

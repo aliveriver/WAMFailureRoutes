@@ -1,0 +1,8 @@
+{
+ "columns": 3,
+ "complete_states": 8,
+ "cell_states": 8,
+ "grid_states": 8,
+ "max_abs_diff": 0.0,
+ "pass": true
+}

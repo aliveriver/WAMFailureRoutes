@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "step": 2000,
+  "device": "0",
+  "seconds": 5352.134320858022,
+  "frozen": {
+    "parameters_unchanged": true,
+    "gradients_absent": true,
+    "parameter_count": 2083305971
+  }
+}

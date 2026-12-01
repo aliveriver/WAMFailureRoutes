@@ -1,0 +1,33 @@
+{
+  "time": "2026-11-17T15:23:07.828208+00:00",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "e58d12d284c6dbeb4f8787aced100f97957b203e9d64cdf4a3d6f1866be51534",
+    "collection_sha256": "c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "allowed_identities": [
+    {
+      "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+      "execution_sha256": "49fcd7a3fba6d939f994ff00b64089b3c878bb74d90770e403dd16318157a530",
+      "collection_sha256": "cb8c5a400aa1270f3db72001851a71bd6ab304b2cda36a5457047947d32e6339",
+      "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+      "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+      "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+    },
+    {
+      "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+      "execution_sha256": "e58d12d284c6dbeb4f8787aced100f97957b203e9d64cdf4a3d6f1866be51534",
+      "collection_sha256": "c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf",
+      "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+      "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+      "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+    }
+  ],
+  "verified_commits": 536,
+  "anomalies": [],
+  "status": "pass",
+  "resume_basis": "verified commit records and full artifact hashes"
+}

@@ -1,0 +1,38 @@
+{
+  "corrected_map": {
+    "dino_feature_audit": [
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/dino_feature_audit.json",
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/repeat_noise.json"
+    ],
+    "independent_recount": [
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json"
+    ],
+    "manifest_counts": [
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/candidates.jsonl",
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/states.jsonl",
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/pairs.jsonl"
+    ],
+    "pilot_gate": [
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/pilot_gate.json"
+    ],
+    "restoration": [
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/restoration.json",
+      "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_restoration_files.json"
+    ]
+  },
+  "old_gate_is_not_rewritten": true,
+  "old_gate_restoration_evidence": [
+    "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json"
+  ],
+  "repository": "/srv/wam/code/WAMFailureRoutes",
+  "restoration_file_consistency": {
+    "both_status_pass": true,
+    "independent_checked_branches": 8,
+    "independent_checked_states": 2,
+    "independent_restoration_files_status": "pass",
+    "restoration_json_status": "pass",
+    "restoration_verified_source_groups": 16,
+    "scope_comparison": "different scopes. restoration.json covers the pilot restoration set, independent_restoration_files.json covers eight current-code reference branches"
+  },
+  "status": "evidence mapping error found"
+}

@@ -1,0 +1,198 @@
+{
+  "by_task": {
+    "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 8,
+      "candidates": 40,
+      "declared_source_groups": 2,
+      "failures": 2,
+      "mixed_sources": 1,
+      "mixed_states": 2,
+      "states": 10,
+      "successes": 38
+    },
+    "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 12,
+      "candidates": 48,
+      "declared_source_groups": 2,
+      "failures": 0,
+      "mixed_sources": 0,
+      "mixed_states": 0,
+      "states": 12,
+      "successes": 48
+    },
+    "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 18,
+      "candidates": 76,
+      "declared_source_groups": 2,
+      "failures": 1,
+      "mixed_sources": 1,
+      "mixed_states": 1,
+      "states": 19,
+      "successes": 75
+    },
+    "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 14,
+      "candidates": 56,
+      "declared_source_groups": 2,
+      "failures": 0,
+      "mixed_sources": 0,
+      "mixed_states": 0,
+      "states": 14,
+      "successes": 56
+    },
+    "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 12,
+      "candidates": 48,
+      "declared_source_groups": 2,
+      "failures": 0,
+      "mixed_sources": 0,
+      "mixed_states": 0,
+      "states": 12,
+      "successes": 48
+    },
+    "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 14,
+      "candidates": 60,
+      "declared_source_groups": 2,
+      "failures": 1,
+      "mixed_sources": 1,
+      "mixed_states": 1,
+      "states": 15,
+      "successes": 59
+    },
+    "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 11,
+      "candidates": 44,
+      "declared_source_groups": 2,
+      "failures": 0,
+      "mixed_sources": 0,
+      "mixed_states": 0,
+      "states": 11,
+      "successes": 44
+    },
+    "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 10,
+      "candidates": 48,
+      "declared_source_groups": 2,
+      "failures": 2,
+      "mixed_sources": 1,
+      "mixed_states": 2,
+      "states": 12,
+      "successes": 46
+    },
+    "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+      "all_failure_states": 9,
+      "all_success_states": 12,
+      "candidates": 84,
+      "declared_source_groups": 2,
+      "failures": 36,
+      "mixed_sources": 0,
+      "mixed_states": 0,
+      "states": 21,
+      "successes": 48
+    },
+    "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+      "all_failure_states": 0,
+      "all_success_states": 14,
+      "candidates": 60,
+      "declared_source_groups": 2,
+      "failures": 2,
+      "mixed_sources": 1,
+      "mixed_states": 1,
+      "states": 15,
+      "successes": 58
+    }
+  },
+  "fixed_source_denominator": 20,
+  "source_group_denominator": {
+    "group_21e3239e4441066f8f6e8f09": {
+      "candidates": 36,
+      "has_mixed_state": true
+    },
+    "group_2cbd1748afbfaaa7bcd7608f": {
+      "candidates": 24,
+      "has_mixed_state": false
+    },
+    "group_2cf48a1ec7ecacc08559ef92": {
+      "candidates": 32,
+      "has_mixed_state": true
+    },
+    "group_35f4f990fb3fbf41fa81e411": {
+      "candidates": 20,
+      "has_mixed_state": false
+    },
+    "group_3bcfe6248179cfad9dda3a96": {
+      "candidates": 28,
+      "has_mixed_state": false
+    },
+    "group_600d4dd1c1c49e7fb6e23426": {
+      "candidates": 20,
+      "has_mixed_state": true
+    },
+    "group_687e6c17cac9b296cc6660c0": {
+      "candidates": 24,
+      "has_mixed_state": false
+    },
+    "group_7c26ce1d0cee4cf9b7c6f2d1": {
+      "candidates": 24,
+      "has_mixed_state": true
+    },
+    "group_87326a9e15c00d3b6c3f2463": {
+      "candidates": 20,
+      "has_mixed_state": false
+    },
+    "group_88030e0a931a158c3009b939": {
+      "candidates": 24,
+      "has_mixed_state": false
+    },
+    "group_97bda09f1a6ae28a1e67f799": {
+      "candidates": 28,
+      "has_mixed_state": false
+    },
+    "group_9c4fb219b8652bf1090a8cd6": {
+      "candidates": 28,
+      "has_mixed_state": true
+    },
+    "group_9e328fcb8fe5211e008f28c9": {
+      "candidates": 40,
+      "has_mixed_state": false
+    },
+    "group_9ebf87727de41c688353122a": {
+      "candidates": 24,
+      "has_mixed_state": false
+    },
+    "group_a7b55c1f0fd4a774c63383b2": {
+      "candidates": 32,
+      "has_mixed_state": false
+    },
+    "group_af96f16d28f966a4d183f888": {
+      "candidates": 32,
+      "has_mixed_state": false
+    },
+    "group_bca90324a093c0b0417ed99a": {
+      "candidates": 52,
+      "has_mixed_state": false
+    },
+    "group_d1994dc8c11fc60bb1e453ee": {
+      "candidates": 24,
+      "has_mixed_state": false
+    },
+    "group_df9e56337f4c5115f4a70113": {
+      "candidates": 24,
+      "has_mixed_state": false
+    },
+    "group_e0f0eb81b9a36943a91668cd": {
+      "candidates": 28,
+      "has_mixed_state": false
+    }
+  },
+  "time": "2026-11-19T16:59:46.347003+00:00"
+}

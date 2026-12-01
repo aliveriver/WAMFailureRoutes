@@ -1,0 +1,26 @@
+{
+  "method": "frozen parametric sources; whitelisted stage1; memfd outputs; current evidence vs fresh bytes",
+  "files": {
+    "results.json": {
+      "byte_equal": true,
+      "bytes_fresh": 58602,
+      "bytes_ref": 58602,
+      "sha256_fresh": "18194edd6ef5febfc090d5cc8d1c5c552cacbb08177703f43025b858ab67c7c2",
+      "sha256_ref": "18194edd6ef5febfc090d5cc8d1c5c552cacbb08177703f43025b858ab67c7c2"
+    },
+    "gate.json": {
+      "byte_equal": true,
+      "bytes_fresh": 10562,
+      "bytes_ref": 10562,
+      "sha256_fresh": "8d9bb230206f4dc0a0f2c91a5ca6ff669c762c2498cf7d846cf74886c1eac96e",
+      "sha256_ref": "8d9bb230206f4dc0a0f2c91a5ca6ff669c762c2498cf7d846cf74886c1eac96e"
+    },
+    "report.md": {
+      "byte_equal": true,
+      "bytes_fresh": 19709,
+      "bytes_ref": 19709,
+      "sha256_fresh": "e0f90ecbd07767435fe53a3afd7aa6a58037552eb4d53fe6548afeefe640bc43",
+      "sha256_ref": "e0f90ecbd07767435fe53a3afd7aa6a58037552eb4d53fe6548afeefe640bc43"
+    }
+  }
+}

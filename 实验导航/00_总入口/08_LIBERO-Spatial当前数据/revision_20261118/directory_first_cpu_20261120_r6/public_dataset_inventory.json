@@ -1,0 +1,26 @@
+{
+  "dataset": "Minhao-VWM-metrics/libero-branch-rollouts",
+  "evidence": [
+    "outputs/identifiability_audit_20261114/REVIEW.md §4",
+    "outputs/public_branch_dataset_review_20261116/review.md",
+    "outputs/public_branch_dataset_review_20261116/upstream/c2_branch_collect.py",
+    "outputs/public_branch_dataset_review_20261116/upstream/rung_survey.json"
+  ],
+  "label_warning": "success_final 与 success_any 口径相差 369 条，不能混用。",
+  "not_a_direct_replacement": true,
+  "reported_structure": {
+    "branch_points": 1500,
+    "demos": 500,
+    "demos_with_mixed_outcomes": 492,
+    "mixed_branch_points": 818,
+    "rollouts": 9000,
+    "rungs_per_branch": 6,
+    "success_any": {
+      "failure": 5062,
+      "success": 3938
+    },
+    "tasks": 10
+  },
+  "repository_url": "https://github.com/Minhao-VWM-metrics/libero-branch-rollouts",
+  "scope": "CPU metadata/code snapshot only; no NPZ/HDF5/model binary downloaded in this Goal"
+}

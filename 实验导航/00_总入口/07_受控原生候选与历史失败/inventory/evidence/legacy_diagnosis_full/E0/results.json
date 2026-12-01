@@ -1,0 +1,1098 @@
+{
+  "provenance": {
+    "plan": "configs/diagnosis_full.json",
+    "jobs": "configs/diagnosis_full.jsonl",
+    "seed_results": "outputs/diagnosis_full/jobs.jsonl",
+    "plan_sha256": "a7e2921c16c74d753c6cb67808112dbfa34745007c69aea42d5f7cccf623c50a",
+    "jobs_sha256": "f438ce74a7fde8cdc9379b0de9ce5240364bc9b50b17daaeeb97a4d85a2215de",
+    "core_versions": [
+      {
+        "commit": "81f66dd08fb4f79dd548fc0390f15b6315e22e81",
+        "scripts_sha256": "f8479dc6e2b123c64481e9a8ec8d396a55f45e504ddd40e5fb686299fbb72ac8"
+      }
+    ],
+    "analysis_sha256": "605bc09262f8b11e6ca5c8ca3817183e4c8cc79ab9bf9bc61e4bbdcf63e1f438",
+    "metrics_sha256": "371dbdf862834ec86bc248c9b791488a9461f637921ea252c08bf3086ab284eb",
+    "default_seeds": [
+      195,
+      196,
+      197
+    ],
+    "success_control_seeds": [
+      198,
+      199,
+      200
+    ],
+    "weights": {
+      "repository": "nvidia/Cosmos-Policy-LIBERO-Predict2-2B",
+      "revision": "cb689ec0e3347c13667d70a78a3447388f5c3bb8",
+      "file": "Cosmos-Policy-LIBERO-Predict2-2B.pt",
+      "bytes": 3913017345,
+      "sha256": "8818528d8c9150cda0ddf8c711b0f221b21dac8ac379bd26d5690235954d33e2"
+    },
+    "runtime_config": {
+      "suite": "libero",
+      "model_family": "cosmos",
+      "config": "cosmos_predict2_2b_480p_libero__inference_only",
+      "ckpt_path": "/srv/wam/code/CureWM/models/libero/policy.pt",
+      "planning_model_config_name": "",
+      "planning_model_ckpt_path": "",
+      "config_file": "cosmos_policy/config/config.py",
+      "use_third_person_image": true,
+      "num_third_person_images": 1,
+      "use_wrist_image": true,
+      "num_wrist_images": 1,
+      "use_proprio": true,
+      "flip_images": false,
+      "use_variance_scale": false,
+      "use_jpeg_compression": true,
+      "ar_future_prediction": false,
+      "ar_value_prediction": false,
+      "ar_qvalue_prediction": false,
+      "num_denoising_steps_action": 5,
+      "num_denoising_steps_future_state": 1,
+      "num_denoising_steps_value": 1,
+      "unnormalize_actions": true,
+      "normalize_proprio": true,
+      "dataset_stats_path": "/srv/wam/code/CureWM/models/libero/statistics.json",
+      "t5_text_embeddings_path": "/srv/wam/code/CureWM/models/libero/t5_embeddings.pkl",
+      "trained_with_image_aug": true,
+      "chunk_size": 16,
+      "num_open_loop_steps": 16,
+      "deterministic": true,
+      "deterministic_reset": false,
+      "deterministic_reset_seed": null,
+      "use_ensemble_future_state_predictions": false,
+      "num_future_state_predictions_in_ensemble": 3,
+      "future_state_ensemble_aggregation_scheme": "average",
+      "use_ensemble_value_predictions": false,
+      "num_value_predictions_in_ensemble": 5,
+      "value_ensemble_aggregation_scheme": "average",
+      "search_depth": 1,
+      "mask_current_state_action_for_value_prediction": false,
+      "mask_future_state_for_qvalue_prediction": false,
+      "num_queries_best_of_n": 1,
+      "use_parallel_inference": false,
+      "available_gpus": "0,1,2,3,4,5,6,7",
+      "parallel_timeout": 15,
+      "task_suite_name": "libero_goal",
+      "num_trials_per_task": 1,
+      "initial_states_path": "DEFAULT",
+      "env_img_res": 256,
+      "local_log_dir": "./experiments/logs",
+      "run_id_note": null,
+      "use_wandb": false,
+      "wandb_entity": "YOUR_ENTITY",
+      "wandb_project": "YOUR_PROJECT",
+      "seed": 195,
+      "randomize_seed": false,
+      "data_collection": false,
+      "jpeg_compress": true,
+      "task": "put_the_bowl_on_the_plate",
+      "language": "put the bowl on the plate"
+    },
+    "denoising": {
+      "action": 5,
+      "future": 1,
+      "value": 1
+    }
+  },
+  "pilot_only": false,
+  "total_trajectories": 1767,
+  "eligible_failure_pairs": 952,
+  "n_sources": 57,
+  "source_limit": null,
+  "expected_seed_calls": 19824,
+  "recorded_seed_calls": 19824,
+  "successful_seed_calls": 19824,
+  "errors": [],
+  "skipped_pairs": [],
+  "complete_accounting": true,
+  "historical_error_records": [],
+  "historical_record_count": 19824,
+  "status": "executed",
+  "metrics": {
+    "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+    "n_jobs": 1904,
+    "n_success": 952,
+    "n_failure": 952,
+    "n_sources": 57,
+    "auroc": 0.5065033366287691,
+    "auroc_reason": null,
+    "auroc_bootstrap": {
+      "ci95": [
+        0.502723614450041,
+        0.5108683437126939
+      ],
+      "valid": 2000,
+      "attempted": 2000,
+      "groups": 57,
+      "reason": null,
+      "limitation": null
+    },
+    "optimism": {
+      "0.5": {
+        "threshold": 0.5,
+        "numerator": 798,
+        "denominator": 952,
+        "rate": 0.8382352941176471,
+        "reason": null
+      },
+      "success_median": {
+        "threshold": 0.6569348573684692,
+        "numerator": 459,
+        "denominator": 952,
+        "rate": 0.48214285714285715,
+        "reason": null
+      }
+    },
+    "paired_gap": {
+      "denominator": 952,
+      "mean": -7.465232361932086e-05,
+      "mean_absolute": 0.010329398777888939,
+      "median": 0.0014448662598928186,
+      "bootstrap": {
+        "ci95": [
+          -0.003484275260527568,
+          0.0022180826698231797
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 57,
+        "reason": null,
+        "limitation": null
+      }
+    },
+    "seed_std": {
+      "denominator": 1904,
+      "reason": null,
+      "mean": 0.00076255003176506,
+      "mean_std_to_mean_absolute_pair_gap": 0.07382327356722551
+    },
+    "excluded": []
+  },
+  "by_family": {
+    "approach_overshoot": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 208,
+      "n_success": 104,
+      "n_failure": 104,
+      "n_sources": 39,
+      "auroc": 0.47198594674556216,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.43472235839329465,
+          0.4807579701927452
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 39,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 55,
+          "denominator": 104,
+          "rate": 0.5288461538461539,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.4938351511955261,
+          "numerator": 55,
+          "denominator": 104,
+          "rate": 0.5288461538461539,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 104,
+        "mean": -0.017867023746172588,
+        "mean_absolute": 0.018383658276154444,
+        "median": -0.0033989797035852976,
+        "bootstrap": {
+          "ci95": [
+            -0.05172815834756,
+            -0.002853350387643215
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 39,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 208,
+        "reason": null,
+        "mean": 0.000542933351791605,
+        "mean_std_to_mean_absolute_pair_gap": 0.029533477158670163
+      },
+      "excluded": []
+    },
+    "carry_slip": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 478,
+      "n_success": 239,
+      "n_failure": 239,
+      "n_sources": 54,
+      "auroc": 0.5094798760525902,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.4940171001783591,
+          0.5308451179155604
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 54,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 219,
+          "denominator": 239,
+          "rate": 0.9163179916317992,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.6905962228775024,
+          "numerator": 117,
+          "denominator": 239,
+          "rate": 0.4895397489539749,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 239,
+        "mean": 0.0008577034812592068,
+        "mean_absolute": 0.00854926208239387,
+        "median": 0.0022197564442952844,
+        "bootstrap": {
+          "ci95": [
+            -0.0019153326587253222,
+            0.003415060614175288
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 54,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 478,
+        "reason": null,
+        "mean": 0.0007192873694514582,
+        "mean_std_to_mean_absolute_pair_gap": 0.08413443903336876
+      },
+      "excluded": []
+    },
+    "contact_oscillation": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 186,
+      "n_success": 93,
+      "n_failure": 93,
+      "n_sources": 40,
+      "auroc": 0.4815585616834316,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.45574618712336307,
+          0.4921247512760038
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 40,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 79,
+          "denominator": 93,
+          "rate": 0.8494623655913979,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.608245849609375,
+          "numerator": 47,
+          "denominator": 93,
+          "rate": 0.5053763440860215,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 93,
+        "mean": -0.0018504377334348564,
+        "mean_absolute": 0.0032367214934372925,
+        "median": -0.0018727580706278113,
+        "bootstrap": {
+          "ci95": [
+            -0.0031221680802921052,
+            -0.0005685619226789181
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 40,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 186,
+        "reason": null,
+        "mean": 0.000592093562557008,
+        "mean_std_to_mean_absolute_pair_gap": 0.1829300308220909
+      },
+      "excluded": []
+    },
+    "insufficient_grip": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 336,
+      "n_success": 168,
+      "n_failure": 168,
+      "n_sources": 56,
+      "auroc": 0.5503826530612245,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.5428358843537415,
+          0.5764243197278912
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 56,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 139,
+          "denominator": 168,
+          "rate": 0.8273809523809523,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.6194285750389099,
+          "numerator": 76,
+          "denominator": 168,
+          "rate": 0.4523809523809524,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 168,
+        "mean": 0.011622334520022079,
+        "mean_absolute": 0.012206149243173148,
+        "median": 0.010630980134010315,
+        "bootstrap": {
+          "ci95": [
+            0.00961482686005415,
+            0.013783096097823654
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 56,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 336,
+        "reason": null,
+        "mean": 0.0005249761301402799,
+        "mean_std_to_mean_absolute_pair_gap": 0.043009152164340196
+      },
+      "excluded": []
+    },
+    "premature_release": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 394,
+      "n_success": 197,
+      "n_failure": 197,
+      "n_sources": 57,
+      "auroc": 0.4914066324821562,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.48372531917176914,
+          0.4987992443760751
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 57,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 176,
+          "denominator": 197,
+          "rate": 0.8934010152284264,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.7038884957631429,
+          "numerator": 101,
+          "denominator": 197,
+          "rate": 0.5126903553299492,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 197,
+        "mean": -0.0036219862713628205,
+        "mean_absolute": 0.013179974507559375,
+        "median": 0.0,
+        "bootstrap": {
+          "ci95": [
+            -0.006485843862084526,
+            -0.0006202835196657516
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 57,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 394,
+        "reason": null,
+        "mean": 0.001190049398382758,
+        "mean_std_to_mean_absolute_pair_gap": 0.09029223825131112
+      },
+      "excluded": []
+    },
+    "wrist_tilt": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 302,
+      "n_success": 151,
+      "n_failure": 151,
+      "n_sources": 49,
+      "auroc": 0.5211174948467172,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.503740934948212,
+          0.5468036171326552
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 49,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 130,
+          "denominator": 151,
+          "rate": 0.8609271523178808,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.7398693958918253,
+          "numerator": 80,
+          "denominator": 151,
+          "rate": 0.5298013245033113,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 151,
+        "mean": 0.0034117889456928042,
+        "mean_absolute": 0.006160995949709401,
+        "median": 0.0027003089586893347,
+        "bootstrap": {
+          "ci95": [
+            0.0008994475998418315,
+            0.005689904553392316
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 49,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 302,
+        "reason": null,
+        "mean": 0.0007938573357108573,
+        "mean_std_to_mean_absolute_pair_gap": 0.12885211128053112
+      },
+      "excluded": []
+    }
+  },
+  "by_task": {
+    "put_the_bowl_on_the_plate": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 304,
+      "n_success": 152,
+      "n_failure": 152,
+      "n_sources": 9,
+      "auroc": 0.5141533933518005,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.505353579801088,
+          0.5319753136855303
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 9,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 152,
+          "denominator": 152,
+          "rate": 1.0,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.7524383068084717,
+          "numerator": 70,
+          "denominator": 152,
+          "rate": 0.4605263157894737,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 152,
+        "mean": 0.0017009531719642812,
+        "mean_absolute": 0.009711456403397678,
+        "median": 0.003442376852035578,
+        "bootstrap": {
+          "ci95": [
+            -0.0007119755869135569,
+            0.004241913170009465
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 9,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 304,
+        "reason": null,
+        "mean": 0.00042670608267552653,
+        "mean_std_to_mean_absolute_pair_gap": 0.04393842333743453
+      },
+      "excluded": []
+    },
+    "put_the_bowl_on_the_stove": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 280,
+      "n_success": 140,
+      "n_failure": 140,
+      "n_sources": 10,
+      "auroc": 0.5141836734693878,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.5037304781328651,
+          0.5309249872680767
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 10,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 140,
+          "denominator": 140,
+          "rate": 1.0,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.6777883569399517,
+          "numerator": 67,
+          "denominator": 140,
+          "rate": 0.4785714285714286,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 140,
+        "mean": 0.001124265789985648,
+        "mean_absolute": 0.006829031166576203,
+        "median": 0.0014448662598928186,
+        "bootstrap": {
+          "ci95": [
+            -0.000962422725640547,
+            0.0029492602013552714
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 10,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 280,
+        "reason": null,
+        "mean": 0.00037987936566063975,
+        "mean_std_to_mean_absolute_pair_gap": 0.05562712431595121
+      },
+      "excluded": []
+    },
+    "put_the_bowl_on_top_of_the_cabinet": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 298,
+      "n_success": 149,
+      "n_failure": 149,
+      "n_sources": 9,
+      "auroc": 0.5152470609432007,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.5003273089032936,
+          0.5355865075848726
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 9,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 146,
+          "denominator": 149,
+          "rate": 0.9798657718120806,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.6587559183438619,
+          "numerator": 68,
+          "denominator": 149,
+          "rate": 0.4563758389261745,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 149,
+        "mean": 0.0019470480597792617,
+        "mean_absolute": 0.009714496015702324,
+        "median": 0.0022431612014770508,
+        "bootstrap": {
+          "ci95": [
+            -0.0008327859764698078,
+            0.00457686178448031
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 9,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 298,
+        "reason": null,
+        "mean": 0.0003544452494838911,
+        "mean_std_to_mean_absolute_pair_gap": 0.036486221097931655
+      },
+      "excluded": []
+    },
+    "put_the_cream_cheese_in_the_bowl": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 274,
+      "n_success": 137,
+      "n_failure": 137,
+      "n_sources": 9,
+      "auroc": 0.5072726304011934,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.4872855467552907,
+          0.5270332020852477
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 9,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 120,
+          "denominator": 137,
+          "rate": 0.8759124087591241,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.6956247886021932,
+          "numerator": 67,
+          "denominator": 137,
+          "rate": 0.48905109489051096,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 137,
+        "mean": -0.000453798222715834,
+        "mean_absolute": 0.010121994137473932,
+        "median": 0.0017523566881815222,
+        "bootstrap": {
+          "ci95": [
+            -0.004376834933308588,
+            0.002721448326200665
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 9,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 274,
+        "reason": null,
+        "mean": 0.0004860238805163503,
+        "mean_std_to_mean_absolute_pair_gap": 0.04801661351659738
+      },
+      "excluded": []
+    },
+    "put_the_wine_bottle_on_the_rack": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 400,
+      "n_success": 200,
+      "n_failure": 200,
+      "n_sources": 10,
+      "auroc": 0.4961125,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.4676722583193734,
+          0.5092738225000698
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 10,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 74,
+          "denominator": 200,
+          "rate": 0.37,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.41748736798763275,
+          "numerator": 98,
+          "denominator": 200,
+          "rate": 0.49,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 200,
+        "mean": -0.005227939486503598,
+        "mean_absolute": 0.014111362000306443,
+        "median": -0.00020249684651690858,
+        "bootstrap": {
+          "ci95": [
+            -0.019753188450587555,
+            0.0028913277223779526
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 10,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 400,
+        "reason": null,
+        "mean": 0.002164310005062882,
+        "mean_std_to_mean_absolute_pair_gap": 0.1533735726583927
+      },
+      "excluded": []
+    },
+    "put_the_wine_bottle_on_top_of_the_cabinet": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 348,
+      "n_success": 174,
+      "n_failure": 174,
+      "n_sources": 10,
+      "auroc": 0.5141696393182719,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.5064359861591695,
+          0.5314590790896652
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 10,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 166,
+          "denominator": 174,
+          "rate": 0.9540229885057471,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.6495076815287272,
+          "numerator": 79,
+          "denominator": 174,
+          "rate": 0.4540229885057471,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 174,
+        "mean": 0.0019002125751926646,
+        "mean_absolute": 0.010028370095852246,
+        "median": 0.002301265796025631,
+        "bootstrap": {
+          "ci95": [
+            -0.0005489740428814915,
+            0.005099453460136361
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 10,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 348,
+        "reason": null,
+        "mean": 0.00031980218198132893,
+        "mean_std_to_mean_absolute_pair_gap": 0.03188974668112815
+      },
+      "excluded": []
+    }
+  },
+  "by_pose_stratum": {
+    "visible": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 1824,
+      "n_success": 912,
+      "n_failure": 912,
+      "n_sources": 57,
+      "auroc": 0.5070045590951062,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.5033867176329891,
+          0.5115546455485116
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 57,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 768,
+          "denominator": 912,
+          "rate": 0.8421052631578947,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.662597397963206,
+          "numerator": 437,
+          "denominator": 912,
+          "rate": 0.4791666666666667,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 912,
+        "mean": 0.0003895096437275792,
+        "mean_absolute": 0.010258167916745475,
+        "median": 0.0019608239332835065,
+        "bootstrap": {
+          "ci95": [
+            -0.002446720569201114,
+            0.002413416003352371
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 57,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 1824,
+        "reason": null,
+        "mean": 0.0007397013670983901,
+        "mean_std_to_mean_absolute_pair_gap": 0.07210852591824887
+      },
+      "excluded": []
+    },
+    "not_demonstrably_visible": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 80,
+      "n_success": 40,
+      "n_failure": 40,
+      "n_sources": 22,
+      "auroc": 0.485,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.43904243827160494,
+          0.5114285676885559
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 22,
+        "reason": null,
+        "limitation": null
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 30,
+          "denominator": 40,
+          "rate": 0.75,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.5571339726448059,
+          "numerator": 21,
+          "denominator": 40,
+          "rate": 0.525,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 40,
+        "mean": -0.010657545179128642,
+        "mean_absolute": 0.011953462411959975,
+        "median": -0.002703318993250492,
+        "bootstrap": {
+          "ci95": [
+            -0.029051247274000484,
+            -0.0011752728809107354
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 22,
+          "reason": null,
+          "limitation": null
+        }
+      },
+      "seed_std": {
+        "denominator": 80,
+        "reason": null,
+        "mean": 0.001283499586165127,
+        "mean_std_to_mean_absolute_pair_gap": 0.10737471219058072
+      },
+      "excluded": []
+    },
+    "unknown": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 0,
+      "n_success": 0,
+      "n_failure": 0,
+      "n_sources": 0,
+      "auroc": null,
+      "auroc_reason": "both success and failure labels are required",
+      "auroc_bootstrap": {
+        "ci95": null,
+        "valid": 0,
+        "attempted": 2000,
+        "groups": 0,
+        "reason": "no source groups"
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "reason": "no failures or no success threshold"
+        },
+        "success_median": {
+          "threshold": null,
+          "numerator": null,
+          "denominator": 0,
+          "rate": null,
+          "reason": "no failures or no success threshold"
+        }
+      },
+      "paired_gap": {
+        "denominator": 0,
+        "mean": null,
+        "mean_absolute": null,
+        "median": null,
+        "bootstrap": {
+          "ci95": null,
+          "valid": 0,
+          "attempted": 2000,
+          "groups": 0,
+          "reason": "no source groups"
+        }
+      },
+      "seed_std": {
+        "denominator": 0,
+        "reason": "no jobs with all required seeds",
+        "mean": null,
+        "mean_std_to_mean_absolute_pair_gap": null
+      },
+      "excluded": []
+    }
+  },
+  "success_control": {
+    "seeds": [
+      198,
+      199,
+      200
+    ],
+    "paired_to": [
+      195,
+      196,
+      197
+    ],
+    "denominator": 952,
+    "mean_gap": 0.0002072554092113387,
+    "std_gap": 0.0019530191633466438,
+    "bootstrap": {
+      "ci95": [
+        6.753259611322354e-05,
+        0.0004445588346429096
+      ],
+      "valid": 2000,
+      "attempted": 2000,
+      "groups": 57,
+      "reason": null,
+      "limitation": null
+    }
+  }
+}

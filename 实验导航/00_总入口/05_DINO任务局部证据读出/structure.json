@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "counts": {
+    "vae_dual": 1342145,
+    "dino_dual": 1389249,
+    "dino_task_local": 1374849,
+    "dino_current_local": 1374849,
+    "dino_real_dual": 1389249
+  },
+  "dino_max_ratio": 1.0104738774949102,
+  "config": {
+    "width": 128,
+    "heads": 4,
+    "transformer_blocks": 6,
+    "independent_blocks": 3,
+    "joint_blocks": 3,
+    "ordinary_feedforward": 608,
+    "local_feedforward": 512,
+    "queries_per_camera": 8,
+    "query_condition": "current_CLS_and_current_spatial_tokens_plus_task_only_for_task_local",
+    "local_retrieval": "separate_camera_shared_parameters_full_future_patch_cross_attention",
+    "global_path": "current_and_own_future_CLS",
+    "preference": "half_ordered_score_difference",
+    "vae_global_path": "none_no_CLS_in_existing_cache",
+    "parameter_matching": "actual_feedforward_capacity_fixed_without_eval"
+  },
+  "code_sha256": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406"
+}

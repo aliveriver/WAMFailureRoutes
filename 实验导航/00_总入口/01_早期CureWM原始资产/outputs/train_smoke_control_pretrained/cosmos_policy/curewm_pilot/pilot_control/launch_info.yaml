@@ -1,0 +1,32 @@
+cmd: scripts/train_smoke.py --arm control --steps 2 --micro-batch 1 --accum 2 --fsdp-shards
+  2
+args_cfg_path: cosmos_policy/config/config.py
+args_override:
+- --
+- experiment=cosmos_predict2_2b_480p_libero
+- checkpoint.load_path=/srv/wam/code/CureWM/models/libero/initial_dcp
+- checkpoint.load_training_state=False
+- checkpoint.load_ema_to_reg=False
+- checkpoint.strict_resume=False
+- checkpoint.save_iter=2
+- optimizer.lr=1e-5
+- scheduler.cycle_lengths=[20000,100000000000000]
+- scheduler.warm_up_steps=[200,0]
+- scheduler.f_start=[1e-6,0.06]
+- scheduler.f_max=[1.0,0.06]
+- scheduler.f_min=[0.3,0.06]
+- trainer.max_iter=2
+- trainer.grad_accum_iter=2
+- trainer.seed=0
+- trainer.logging_iter=1
+- model.config.fsdp_shard_size=2
+- dataloader_train.batch_size=1
+- dataloader_train.num_workers=1
+- dataloader_train.dataset.data_dir=/srv/wam/code/CureWM/data/demonstrations
+- dataloader_train.dataset.rollout_data_dir=/srv/wam/code/CureWM/data/control_rollouts
+- dataloader_train.dataset.t5_text_embeddings_path=/srv/wam/code/CureWM/models/libero/t5_embeddings.pkl
+- dataloader_train.dataset.demonstration_sampling_prob=1.0
+- dataloader_train.dataset.success_rollout_sampling_prob=0.5
+- job.name=pilot_control
+- job.group=curewm_pilot
+- upload_reproducible_setup=False

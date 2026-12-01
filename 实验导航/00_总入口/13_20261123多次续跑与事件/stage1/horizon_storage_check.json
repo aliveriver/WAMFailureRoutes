@@ -1,0 +1,16 @@
+{
+ "runs": 631,
+ "terminations": {
+  "horizon": 631
+ },
+ "horizon_violations": [],
+ "n_horizon_violations": 0,
+ "median_mb": 6.002072,
+ "mean_mb": 5.683919792393027,
+ "written_gib": 3.34023813623935,
+ "projected_gib": 8.940897384798495,
+ "cap_gib": 256.0,
+ "free_gib": 8974.784145355225,
+ "within_cap": true,
+ "reserve_kept": true
+}

@@ -1,0 +1,23 @@
+{
+ "per_layer": {
+  "M": {
+   "frozen_n": 30,
+   "on_disk": 29,
+   "missing": 1,
+   "extra": 0
+  },
+  "F": {
+   "frozen_n": 8,
+   "on_disk": 8,
+   "missing": 0,
+   "extra": 0
+  },
+  "S": {
+   "frozen_n": 32,
+   "on_disk": 30,
+   "missing": 2,
+   "extra": 0
+  }
+ },
+ "problems": []
+}

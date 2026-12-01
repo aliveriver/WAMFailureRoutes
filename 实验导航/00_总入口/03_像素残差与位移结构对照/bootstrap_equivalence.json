@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "case": "actual_406",
+      "repeats": 2000,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "reference_seconds": 7.29747351900005,
+      "batch_seconds": 0.021969274996081367
+    },
+    {
+      "case": "tied_scores_complete_pairs",
+      "repeats": 2000,
+      "max_absolute_difference": 0,
+      "reference_seconds": 3.3083573109979625,
+      "batch_seconds": 0.0036656660013250075
+    },
+    {
+      "case": "unpaired_single_class_sources_invalid_draws",
+      "repeats": 2000,
+      "max_absolute_difference": 0,
+      "valid_draws": 1976
+    }
+  ],
+  "same_source_draws_and_metrics": true,
+  "reference_commit": "6b54701",
+  "implementation_sha256": "3345386c5d675690735e13a51f92be686864cab25acabe288de4a85d4af3675e",
+  "manifest_sha256": "3710046fff99c3b0dc09ef256119c562b3844d3ba7453f7eea328efd576c4c35",
+  "protocol_sha256": "e35c336bd960819c4e6bb824c07b7e96a747b82a4a7479a36a81d0fc86eef350"
+}

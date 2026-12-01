@@ -1,0 +1,1957 @@
+{
+  "created_at": "2026-11-19T15:07:18.513215+00:00",
+  "files": [
+    {
+      "relative_path": "revision/binding.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/binding.json",
+        "sha256": "2c4922e0d70f83bfddf142bc81d702a2fb83add5deff5d54655bd6116551ec01",
+        "bytes": 180345
+      },
+      "sha256": "2c4922e0d70f83bfddf142bc81d702a2fb83add5deff5d54655bd6116551ec01",
+      "bytes": 180345
+    },
+    {
+      "relative_path": "revision/restore.execution.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restore.execution.json",
+        "sha256": "8f770da2b73aae4521d09224a44d8198e2e83c2a5e6e91d59fd801ecdc09f697",
+        "bytes": 3379
+      },
+      "sha256": "8f770da2b73aae4521d09224a44d8198e2e83c2a5e6e91d59fd801ecdc09f697",
+      "bytes": 3379
+    },
+    {
+      "relative_path": "revision/collect.execution.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/collect.execution.json",
+        "sha256": "1cd5446f7bc77709f70fa7cc2f1e62c79d47508a3984142b48385fe0633ebb2a",
+        "bytes": 71413
+      },
+      "sha256": "1cd5446f7bc77709f70fa7cc2f1e62c79d47508a3984142b48385fe0633ebb2a",
+      "bytes": 71413
+    },
+    {
+      "relative_path": "revision/collection_identity.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/collection_identity.json",
+        "sha256": "6c351e21b28646990a1408d4758dc2d22f407d780c7d958148372a43fe29a277",
+        "bytes": 553
+      },
+      "sha256": "6c351e21b28646990a1408d4758dc2d22f407d780c7d958148372a43fe29a277",
+      "bytes": 553
+    },
+    {
+      "relative_path": "revision/cpu_contract.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/cpu_contract.json",
+        "sha256": "8251519bc7250d534bbcc911f6adbede0fcc354e8a4baaac150081c0e4311ebe",
+        "bytes": 274391
+      },
+      "sha256": "8251519bc7250d534bbcc911f6adbede0fcc354e8a4baaac150081c0e4311ebe",
+      "bytes": 274391
+    },
+    {
+      "relative_path": "revision/cpu_revision_review.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/cpu_revision_review.json",
+        "sha256": "78a7e4beec5fa6ae5c96b1173607d98e96848c24fb313ecadaab88ff6823a883",
+        "bytes": 303809
+      },
+      "sha256": "78a7e4beec5fa6ae5c96b1173607d98e96848c24fb313ecadaab88ff6823a883",
+      "bytes": 303809
+    },
+    {
+      "relative_path": "revision/revision_validation.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/revision_validation.json",
+        "sha256": "14ebb0d00ac35829c695b2153ac4cba36704ad862fe60666cbbad02a6d1b8b76",
+        "bytes": 6926
+      },
+      "sha256": "14ebb0d00ac35829c695b2153ac4cba36704ad862fe60666cbbad02a6d1b8b76",
+      "bytes": 6926
+    },
+    {
+      "relative_path": "revision/restoration_summary.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_summary.json",
+        "sha256": "eef8781d9bac9891a4d2ca0401197dc9a17afee823ae92037d8f35da1909f0f2",
+        "bytes": 373427
+      },
+      "sha256": "eef8781d9bac9891a4d2ca0401197dc9a17afee823ae92037d8f35da1909f0f2",
+      "bytes": 373427
+    },
+    {
+      "relative_path": "revision/collection_summary.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/collection_summary.json",
+        "sha256": "bb862b1ac04dc20a67bf2dcea92d819ae0966564806ea21ef4049a9685f8bb96",
+        "bytes": 2670354
+      },
+      "sha256": "bb862b1ac04dc20a67bf2dcea92d819ae0966564806ea21ef4049a9685f8bb96",
+      "bytes": 2670354
+    },
+    {
+      "relative_path": "revision/resource_ledger.jsonl",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/resource_ledger.jsonl",
+        "sha256": "c214008ca1535add7556db16eea203d9d8dc80a956c7712dcbdbb606526acad3",
+        "bytes": 1071128
+      },
+      "sha256": "c214008ca1535add7556db16eea203d9d8dc80a956c7712dcbdbb606526acad3",
+      "bytes": 1071128
+    },
+    {
+      "relative_path": "revision/gpu_jobs.jsonl",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/gpu_jobs.jsonl",
+        "sha256": "79d7b3d127fd6a68915a80b2208815307de526a26bd9d79ab5058196b0b5bc12",
+        "bytes": 11094
+      },
+      "sha256": "79d7b3d127fd6a68915a80b2208815307de526a26bd9d79ab5058196b0b5bc12",
+      "bytes": 11094
+    },
+    {
+      "relative_path": "revision/active_job.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/active_job.json",
+        "sha256": "2afaaec2eecadb46a6e7967ce08852f1fbcbc85bbe1e8b1902a5a40ab0a782d4",
+        "bytes": 3022
+      },
+      "sha256": "2afaaec2eecadb46a6e7967ce08852f1fbcbc85bbe1e8b1902a5a40ab0a782d4",
+      "bytes": 3022
+    },
+    {
+      "relative_path": "revision/baseline_code_hashes.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/baseline_code_hashes.json",
+        "sha256": "905c38a148664f3199422a0a8cc93e3536b710263315865d86196a2dcb653e62",
+        "bytes": 1459
+      },
+      "sha256": "905c38a148664f3199422a0a8cc93e3536b710263315865d86196a2dcb653e62",
+      "bytes": 1459
+    },
+    {
+      "relative_path": "revision/git_status.initial.txt",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/git_status.initial.txt",
+        "sha256": "51bd11567103ff95ab996391439823c5c468680c5313b210c8cde445f84650b2",
+        "bytes": 506
+      },
+      "sha256": "51bd11567103ff95ab996391439823c5c468680c5313b210c8cde445f84650b2",
+      "bytes": 506
+    },
+    {
+      "relative_path": "revision/git_head.initial.txt",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/git_head.initial.txt",
+        "sha256": "3d440602ad860332b4d90ac08284dcfd859231a06a5820f1577dfd1411c69af8",
+        "bytes": 41
+      },
+      "sha256": "3d440602ad860332b4d90ac08284dcfd859231a06a5820f1577dfd1411c69af8",
+      "bytes": 41
+    },
+    {
+      "relative_path": "revision/git_branch.initial.txt",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/git_branch.initial.txt",
+        "sha256": "50b3c1be76fe8051ec1ab17d838c52a71319b77a6a3cecd124c46ff7bfdc04bb",
+        "bytes": 39
+      },
+      "sha256": "50b3c1be76fe8051ec1ab17d838c52a71319b77a6a3cecd124c46ff7bfdc04bb",
+      "bytes": 39
+    },
+    {
+      "relative_path": "revision/final_audit.launch.log",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit.launch.log",
+        "sha256": "3a893e316dd4ea69ce333f39f70d8a9367acb2e8db0550bfd6cd706d111f8e29",
+        "bytes": 941
+      },
+      "sha256": "3a893e316dd4ea69ce333f39f70d8a9367acb2e8db0550bfd6cd706d111f8e29",
+      "bytes": 941
+    },
+    {
+      "relative_path": "revision/validate_prelaunch.gpu.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validate_prelaunch.gpu.json",
+        "sha256": "caf70febd0264249ab90f2055b85e13416bcf6612f86328872c96d7cc1b02294",
+        "bytes": 131594
+      },
+      "sha256": "caf70febd0264249ab90f2055b85e13416bcf6612f86328872c96d7cc1b02294",
+      "bytes": 131594
+    },
+    {
+      "relative_path": "revision/restore_prelaunch.gpu.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restore_prelaunch.gpu.json",
+        "sha256": "e1ce277fe518c6b1986b3c8fa14627e0f3accf92c27fc7de0db1c624ad98a896",
+        "bytes": 130648
+      },
+      "sha256": "e1ce277fe518c6b1986b3c8fa14627e0f3accf92c27fc7de0db1c624ad98a896",
+      "bytes": 130648
+    },
+    {
+      "relative_path": "revision/collect_prelaunch.gpu.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/collect_prelaunch.gpu.json",
+        "sha256": "4769b01bbf9fb305a7a8e9c52066fa195f84b708690695e833a7c46db971fcc7",
+        "bytes": 142102
+      },
+      "sha256": "4769b01bbf9fb305a7a8e9c52066fa195f84b708690695e833a7c46db971fcc7",
+      "bytes": 142102
+    },
+    {
+      "relative_path": "revision/collect_immediate_prelaunch.gpu.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/collect_immediate_prelaunch.gpu.json",
+        "sha256": "60b6d92e4e3eab723bb903d787b1ffa1139dd5701575b93e94742f0603e672b0",
+        "bytes": 137838
+      },
+      "sha256": "60b6d92e4e3eab723bb903d787b1ffa1139dd5701575b93e94742f0603e672b0",
+      "bytes": 137838
+    },
+    {
+      "relative_path": "final_audit/audit_summary.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/audit_summary.json",
+        "sha256": "2515a1ae13d7e3947dadeadad58a3b36b947f407788295ebcac1aca6656aed98",
+        "bytes": 14961
+      },
+      "sha256": "2515a1ae13d7e3947dadeadad58a3b36b947f407788295ebcac1aca6656aed98",
+      "bytes": 14961
+    },
+    {
+      "relative_path": "final_audit/candidates.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/candidates.json",
+        "sha256": "7265e49a74a0678b5ab9dda4d93f8306f5a7991e37e0a8b2930288a31fe94b32",
+        "bytes": 4865358
+      },
+      "sha256": "7265e49a74a0678b5ab9dda4d93f8306f5a7991e37e0a8b2930288a31fe94b32",
+      "bytes": 4865358
+    },
+    {
+      "relative_path": "final_audit/development_gate.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/development_gate.json",
+        "sha256": "b3da03506dbd6a3372e4fd6613530d18127b86e005b578ad79a3186612ad9671",
+        "bytes": 9642
+      },
+      "sha256": "b3da03506dbd6a3372e4fd6613530d18127b86e005b578ad79a3186612ad9671",
+      "bytes": 9642
+    },
+    {
+      "relative_path": "final_audit/independent_recount.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/independent_recount.json",
+        "sha256": "e33d1249babb00c794710085a4f15bf4b39fae9c6a0694306bece8937aa6c4b7",
+        "bytes": 2340033
+      },
+      "sha256": "e33d1249babb00c794710085a4f15bf4b39fae9c6a0694306bece8937aa6c4b7",
+      "bytes": 2340033
+    },
+    {
+      "relative_path": "final_audit/indexes/candidates.jsonl",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/indexes/candidates.jsonl",
+        "sha256": "4122723d878b100faa68f64cbd23e0b3aaed2c7c6567e4123f334c6bf34135f5",
+        "bytes": 165364258
+      },
+      "sha256": "4122723d878b100faa68f64cbd23e0b3aaed2c7c6567e4123f334c6bf34135f5",
+      "bytes": 165364258
+    },
+    {
+      "relative_path": "final_audit/indexes/index_hashes.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/indexes/index_hashes.json",
+        "sha256": "0d5038ab9407b73c535b9e75ab1eae2b16338f4590520504173b5c5a4d90061f",
+        "bytes": 819
+      },
+      "sha256": "0d5038ab9407b73c535b9e75ab1eae2b16338f4590520504173b5c5a4d90061f",
+      "bytes": 819
+    },
+    {
+      "relative_path": "final_audit/indexes/pairs.jsonl",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/indexes/pairs.jsonl",
+        "sha256": "02a51d9f9db27a0ee57e38250545cab611f098b7dbd8887de5dd6cac3c848d5b",
+        "bytes": 856173
+      },
+      "sha256": "02a51d9f9db27a0ee57e38250545cab611f098b7dbd8887de5dd6cac3c848d5b",
+      "bytes": 856173
+    },
+    {
+      "relative_path": "final_audit/indexes/states.jsonl",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/indexes/states.jsonl",
+        "sha256": "1e1e866f329afb8b1b7b10e231307a1b3b64065f11185a004e80f76a603f675c",
+        "bytes": 286520
+      },
+      "sha256": "1e1e866f329afb8b1b7b10e231307a1b3b64065f11185a004e80f76a603f675c",
+      "bytes": 286520
+    },
+    {
+      "relative_path": "final_audit/pairs.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/pairs.json",
+        "sha256": "dd917671f55c55b4d675a9bd95ba244d9e8a80df1d3809b8d8107a853f92e599",
+        "bytes": 960708
+      },
+      "sha256": "dd917671f55c55b4d675a9bd95ba244d9e8a80df1d3809b8d8107a853f92e599",
+      "bytes": 960708
+    },
+    {
+      "relative_path": "final_audit/source_dispositions_80.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/source_dispositions_80.json",
+        "sha256": "a0971cabd0f5524515a157b45a189ec6d475c36e4c4a6b18f051c650be1dd684",
+        "bytes": 107121
+      },
+      "sha256": "a0971cabd0f5524515a157b45a189ec6d475c36e4c4a6b18f051c650be1dd684",
+      "bytes": 107121
+    },
+    {
+      "relative_path": "final_audit/states.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/states.json",
+        "sha256": "75a1f4de80fbcff240a11e653384f39ddc80f348823f9d381c947002aaaabebc",
+        "bytes": 329797
+      },
+      "sha256": "75a1f4de80fbcff240a11e653384f39ddc80f348823f9d381c947002aaaabebc",
+      "bytes": 329797
+    },
+    {
+      "relative_path": "directory/README.md",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/README.md",
+        "sha256": "332062ef56644898120ea2b2b80f270f69b9c6e20907bcd82fdf67288691f5cb",
+        "bytes": 8157
+      },
+      "sha256": "332062ef56644898120ea2b2b80f270f69b9c6e20907bcd82fdf67288691f5cb",
+      "bytes": 8157
+    },
+    {
+      "relative_path": "directory/files.jsonl",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/files.jsonl",
+        "sha256": "b784cea8bd81eda2553a9093ae7cc7d967a76ae06813cf9c0164bcd39bfb7584",
+        "bytes": 24837421
+      },
+      "sha256": "b784cea8bd81eda2553a9093ae7cc7d967a76ae06813cf9c0164bcd39bfb7584",
+      "bytes": 24837421
+    },
+    {
+      "relative_path": "directory/inventory.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/inventory.json",
+        "sha256": "a7a13cf964f7e91df5de782d1782dcbaa07641d3426fe9993dbc548a9303795e",
+        "bytes": 31495
+      },
+      "sha256": "a7a13cf964f7e91df5de782d1782dcbaa07641d3426fe9993dbc548a9303795e",
+      "bytes": 31495
+    },
+    {
+      "relative_path": "directory/locks.txt",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/locks.txt",
+        "sha256": "03b448ffb4ecdc25db26211fc42227c40441b8900ea2e4c9c3034859b167ac39",
+        "bytes": 2894
+      },
+      "sha256": "03b448ffb4ecdc25db26211fc42227c40441b8900ea2e4c9c3034859b167ac39",
+      "bytes": 2894
+    },
+    {
+      "relative_path": "directory/navigation_README.before.md",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/navigation_README.before.md",
+        "sha256": "57db7798d7437c45e0470895128c5f6b5fe2748563f2569ffd97c2fd69949127",
+        "bytes": 1093
+      },
+      "sha256": "57db7798d7437c45e0470895128c5f6b5fe2748563f2569ffd97c2fd69949127",
+      "bytes": 1093
+    },
+    {
+      "relative_path": "directory/path_map.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/path_map.json",
+        "sha256": "a29c61431172d90cf7644f26ce87223d44d3bb83886bb13617a4ccbdd353b911",
+        "bytes": 15028
+      },
+      "sha256": "a29c61431172d90cf7644f26ce87223d44d3bb83886bb13617a4ccbdd353b911",
+      "bytes": 15028
+    },
+    {
+      "relative_path": "directory/processes.txt",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/processes.txt",
+        "sha256": "953d959ffb8dcea9f551b374753522474661a306543c1f0e45780c94bb6d4f46",
+        "bytes": 124950
+      },
+      "sha256": "953d959ffb8dcea9f551b374753522474661a306543c1f0e45780c94bb6d4f46",
+      "bytes": 124950
+    },
+    {
+      "relative_path": "directory/project_README.before.md",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/project_README.before.md",
+        "sha256": "50038cba67558eb1a06787d21fb70adaca99b4dee1b08b3a5b1add76af3e7487",
+        "bytes": 3299
+      },
+      "sha256": "50038cba67558eb1a06787d21fb70adaca99b4dee1b08b3a5b1add76af3e7487",
+      "bytes": 3299
+    },
+    {
+      "relative_path": "directory/rollback.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory/rollback.json",
+        "sha256": "1fe073e4c678d0b47f44d55075cbc3a3230d23d803b90738c6fa1c8a7aa8cd1f",
+        "bytes": 1125
+      },
+      "sha256": "1fe073e4c678d0b47f44d55075cbc3a3230d23d803b90738c6fa1c8a7aa8cd1f",
+      "bytes": 1125
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_0b8e1bfcef83a563b21e4b62.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_0b8e1bfcef83a563b21e4b62.json",
+        "sha256": "801bbf1af466a70b6fe9c0ebc642117c440469a699c5cd09552f78a6a69ab11b",
+        "bytes": 5496
+      },
+      "sha256": "801bbf1af466a70b6fe9c0ebc642117c440469a699c5cd09552f78a6a69ab11b",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_0c9f4dc54c23211d6fe90fd9.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_0c9f4dc54c23211d6fe90fd9.json",
+        "sha256": "b496cde134a92bc38289490aa224388a06be5639bf1d0dd15987d88bd5232bb4",
+        "bytes": 5496
+      },
+      "sha256": "b496cde134a92bc38289490aa224388a06be5639bf1d0dd15987d88bd5232bb4",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_1a74fdad527c4aa98c2c7863.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_1a74fdad527c4aa98c2c7863.json",
+        "sha256": "b6a066a8379680b415cbcee228a7b541d9b946b33844f7d901c557f89dbf5d03",
+        "bytes": 5496
+      },
+      "sha256": "b6a066a8379680b415cbcee228a7b541d9b946b33844f7d901c557f89dbf5d03",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_1b55123b354b0ca2f6ad99db.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_1b55123b354b0ca2f6ad99db.json",
+        "sha256": "8d7d541baf6040bf898ab23763471d684146a10c7472eb2745c3344d82e79333",
+        "bytes": 5496
+      },
+      "sha256": "8d7d541baf6040bf898ab23763471d684146a10c7472eb2745c3344d82e79333",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_21e3239e4441066f8f6e8f09.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_21e3239e4441066f8f6e8f09.json",
+        "sha256": "22f7832fb936d172b7e245d7ed8bec6eac9257dc03aeeda8b12dbdd24b37fd49",
+        "bytes": 5496
+      },
+      "sha256": "22f7832fb936d172b7e245d7ed8bec6eac9257dc03aeeda8b12dbdd24b37fd49",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_22837909a4e6748a3bcc4b2d.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_22837909a4e6748a3bcc4b2d.json",
+        "sha256": "f754d32727fd089a2ae07c89386165a71838610a03076740200b3df8da91d74a",
+        "bytes": 7155
+      },
+      "sha256": "f754d32727fd089a2ae07c89386165a71838610a03076740200b3df8da91d74a",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_25c7eea8908808aec195dea2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_25c7eea8908808aec195dea2.json",
+        "sha256": "557a9039b57db434e5ac1fb06fec99d9d3ba909e65880a12bf8f0471f62855ef",
+        "bytes": 5496
+      },
+      "sha256": "557a9039b57db434e5ac1fb06fec99d9d3ba909e65880a12bf8f0471f62855ef",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_2819051359116d495f07e4a5.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_2819051359116d495f07e4a5.json",
+        "sha256": "1406106c8afc62482ac6cc67a49ee79f55bd0c4d41559f808e835c36260dbcd8",
+        "bytes": 5496
+      },
+      "sha256": "1406106c8afc62482ac6cc67a49ee79f55bd0c4d41559f808e835c36260dbcd8",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_2c6a41727aac5c8515143cc2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_2c6a41727aac5c8515143cc2.json",
+        "sha256": "5ffcdbb4b28ed75ab1617b112b94086ffa3ef230a2df6b55a1366fe9204083f1",
+        "bytes": 5496
+      },
+      "sha256": "5ffcdbb4b28ed75ab1617b112b94086ffa3ef230a2df6b55a1366fe9204083f1",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_2cbd1748afbfaaa7bcd7608f.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_2cbd1748afbfaaa7bcd7608f.json",
+        "sha256": "a427856ffa74c0b9198254d2f903ede881828b64774b9a680d4766118c1b91c8",
+        "bytes": 5496
+      },
+      "sha256": "a427856ffa74c0b9198254d2f903ede881828b64774b9a680d4766118c1b91c8",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_2cf48a1ec7ecacc08559ef92.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_2cf48a1ec7ecacc08559ef92.json",
+        "sha256": "ac4db9524d4687e01e394d4868860e6ef1f23b2371768a6e33acd8d1b19ea9a3",
+        "bytes": 5496
+      },
+      "sha256": "ac4db9524d4687e01e394d4868860e6ef1f23b2371768a6e33acd8d1b19ea9a3",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_35f4f990fb3fbf41fa81e411.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_35f4f990fb3fbf41fa81e411.json",
+        "sha256": "1c362bf124d78bb32491751bb9100431d0c2411035676dfd914c8a7208e8f05b",
+        "bytes": 5496
+      },
+      "sha256": "1c362bf124d78bb32491751bb9100431d0c2411035676dfd914c8a7208e8f05b",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_3bcfe6248179cfad9dda3a96.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_3bcfe6248179cfad9dda3a96.json",
+        "sha256": "e64ac4c27e660dcf7d6c255cdef5b1f846f41c9581d17db772ea4aded446aca4",
+        "bytes": 5496
+      },
+      "sha256": "e64ac4c27e660dcf7d6c255cdef5b1f846f41c9581d17db772ea4aded446aca4",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_3cef03bf69bde78e15acef2a.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_3cef03bf69bde78e15acef2a.json",
+        "sha256": "adedd07f4e2baf2ba5a838c45b37af7ae44c226dbce32e3d90e5b491a669a644",
+        "bytes": 5496
+      },
+      "sha256": "adedd07f4e2baf2ba5a838c45b37af7ae44c226dbce32e3d90e5b491a669a644",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_4164cf7bff265f41678f7bb1.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_4164cf7bff265f41678f7bb1.json",
+        "sha256": "45dcf5014b6c453f6a8907afa0c10138f58408c982613524dd57bb13b7c8a527",
+        "bytes": 5496
+      },
+      "sha256": "45dcf5014b6c453f6a8907afa0c10138f58408c982613524dd57bb13b7c8a527",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_4354bdb3fb5da035efbbf5ba.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_4354bdb3fb5da035efbbf5ba.json",
+        "sha256": "74f8b709354f238bd85eeb34e7ac95eaa90b39593714bbd9bd16895bf6febca5",
+        "bytes": 7155
+      },
+      "sha256": "74f8b709354f238bd85eeb34e7ac95eaa90b39593714bbd9bd16895bf6febca5",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_43cb1a679cdf9e782529c9fb.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_43cb1a679cdf9e782529c9fb.json",
+        "sha256": "9893d127169a073978f838be9926c0e22113735b516f0cf5d3042207b82241de",
+        "bytes": 7155
+      },
+      "sha256": "9893d127169a073978f838be9926c0e22113735b516f0cf5d3042207b82241de",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_43feda5997872e92fa9f369c.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_43feda5997872e92fa9f369c.json",
+        "sha256": "44d233b41de4ddcd0c98eea64463bc73b3cb4a7695eb29d270f3287278a0e145",
+        "bytes": 5496
+      },
+      "sha256": "44d233b41de4ddcd0c98eea64463bc73b3cb4a7695eb29d270f3287278a0e145",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_492725ef069e730bcd2ef357.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_492725ef069e730bcd2ef357.json",
+        "sha256": "2af77658099b04e23438e24fb99c86da33b8e3d9807ae5b4ad96e839ca5d09bf",
+        "bytes": 7155
+      },
+      "sha256": "2af77658099b04e23438e24fb99c86da33b8e3d9807ae5b4ad96e839ca5d09bf",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_4d2f6e710e5314155f0edf32.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_4d2f6e710e5314155f0edf32.json",
+        "sha256": "306f1b5c3a6dee0db10837dbba74d818711e1bc57a33cb1810a5861482ed5de9",
+        "bytes": 5496
+      },
+      "sha256": "306f1b5c3a6dee0db10837dbba74d818711e1bc57a33cb1810a5861482ed5de9",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_4e8357b5964bb0fd258f389b.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_4e8357b5964bb0fd258f389b.json",
+        "sha256": "2803fec702a827bbe5e4fa8aab00316e147fe0e75879672bb7bfe24c56abfbc7",
+        "bytes": 5496
+      },
+      "sha256": "2803fec702a827bbe5e4fa8aab00316e147fe0e75879672bb7bfe24c56abfbc7",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_4f9c7de0fa74009701979bdd.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_4f9c7de0fa74009701979bdd.json",
+        "sha256": "3dd96361c236bdb4447392da274e1234077af37154691f833161d036beebc800",
+        "bytes": 7155
+      },
+      "sha256": "3dd96361c236bdb4447392da274e1234077af37154691f833161d036beebc800",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_500807a6d9b813118f9c4fae.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_500807a6d9b813118f9c4fae.json",
+        "sha256": "ad97dc25a0a36ad155cdcaffff0a7b8b7a1be7dbf4ef3b416f2d6cd67d5a49cb",
+        "bytes": 7155
+      },
+      "sha256": "ad97dc25a0a36ad155cdcaffff0a7b8b7a1be7dbf4ef3b416f2d6cd67d5a49cb",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_5eaf10fa0fcec10212a48240.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_5eaf10fa0fcec10212a48240.json",
+        "sha256": "37b11c412c38147bffab486de244739e0b35ec2d2aecca197d3818c63640adc1",
+        "bytes": 5496
+      },
+      "sha256": "37b11c412c38147bffab486de244739e0b35ec2d2aecca197d3818c63640adc1",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_6004c664e147b8f727d026c2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_6004c664e147b8f727d026c2.json",
+        "sha256": "f9710d194f432a21d01f295cdea0298bf9b0ea09e13e29169e9533326b4b4e98",
+        "bytes": 5496
+      },
+      "sha256": "f9710d194f432a21d01f295cdea0298bf9b0ea09e13e29169e9533326b4b4e98",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_600d4dd1c1c49e7fb6e23426.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_600d4dd1c1c49e7fb6e23426.json",
+        "sha256": "504cf7e4349748ee08227c8ff4702db850494207cb99c7cd963194518d1ab8cf",
+        "bytes": 5496
+      },
+      "sha256": "504cf7e4349748ee08227c8ff4702db850494207cb99c7cd963194518d1ab8cf",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_687e6c17cac9b296cc6660c0.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_687e6c17cac9b296cc6660c0.json",
+        "sha256": "5253018ebee7d7e43b70f91b64dcdfe8d6a24b7b03d1bf65e46186a919ca5690",
+        "bytes": 5496
+      },
+      "sha256": "5253018ebee7d7e43b70f91b64dcdfe8d6a24b7b03d1bf65e46186a919ca5690",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_69f58a51f3ab70ba66fc0a77.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_69f58a51f3ab70ba66fc0a77.json",
+        "sha256": "4f060a17f37b0b14a8d888d5631252f266b085d366e70aafd80c326c9ad4de4e",
+        "bytes": 5496
+      },
+      "sha256": "4f060a17f37b0b14a8d888d5631252f266b085d366e70aafd80c326c9ad4de4e",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_757fbce55bae04fb461357bc.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_757fbce55bae04fb461357bc.json",
+        "sha256": "4e66dc278e281ef38715ebe1db7880b48f8106a8d76e6ddef35f6bd14d89bee4",
+        "bytes": 5496
+      },
+      "sha256": "4e66dc278e281ef38715ebe1db7880b48f8106a8d76e6ddef35f6bd14d89bee4",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_76ecc49e2187190eb296d1d7.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_76ecc49e2187190eb296d1d7.json",
+        "sha256": "0f1ca30bd06843afe6988bbd7ed6523a0d325bf547eaf9a3101142bc01b24fe1",
+        "bytes": 7155
+      },
+      "sha256": "0f1ca30bd06843afe6988bbd7ed6523a0d325bf547eaf9a3101142bc01b24fe1",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_7a0a3f6abb7510fab1db832f.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_7a0a3f6abb7510fab1db832f.json",
+        "sha256": "c42f52fa2df3a467aa2a6689f3b8a618dc2399f905127059c0b39f5e5141a1b6",
+        "bytes": 5496
+      },
+      "sha256": "c42f52fa2df3a467aa2a6689f3b8a618dc2399f905127059c0b39f5e5141a1b6",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_7c26ce1d0cee4cf9b7c6f2d1.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_7c26ce1d0cee4cf9b7c6f2d1.json",
+        "sha256": "33da91e593a634acfc1b7abfb010b50c70c278315fb414f5e20486062cacfc2a",
+        "bytes": 5496
+      },
+      "sha256": "33da91e593a634acfc1b7abfb010b50c70c278315fb414f5e20486062cacfc2a",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_7f2fb698d4717c73a406f341.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_7f2fb698d4717c73a406f341.json",
+        "sha256": "4a62624c438e185d5a569adae8d9ad576d328dce16a64b4da9445f8670df0708",
+        "bytes": 5496
+      },
+      "sha256": "4a62624c438e185d5a569adae8d9ad576d328dce16a64b4da9445f8670df0708",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_83908ec77bb6ea04cafca828.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_83908ec77bb6ea04cafca828.json",
+        "sha256": "0da45520330bcca2f44c7084e38411e84ce65826cb801493e13c3b3a7eff8aa2",
+        "bytes": 5496
+      },
+      "sha256": "0da45520330bcca2f44c7084e38411e84ce65826cb801493e13c3b3a7eff8aa2",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_87326a9e15c00d3b6c3f2463.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_87326a9e15c00d3b6c3f2463.json",
+        "sha256": "8f165be4cf356f3d71df9fdf4951a6eef5296fef43e0aa48bd57f6215b5a18b2",
+        "bytes": 5496
+      },
+      "sha256": "8f165be4cf356f3d71df9fdf4951a6eef5296fef43e0aa48bd57f6215b5a18b2",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_88030e0a931a158c3009b939.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_88030e0a931a158c3009b939.json",
+        "sha256": "e1e46bd5bedcfe441c1acffbf3d6f7f7ebee8e862d8ea719d2c12d4149d884f3",
+        "bytes": 5496
+      },
+      "sha256": "e1e46bd5bedcfe441c1acffbf3d6f7f7ebee8e862d8ea719d2c12d4149d884f3",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_91eea0ac0480fac13e3d0284.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_91eea0ac0480fac13e3d0284.json",
+        "sha256": "f6271fa4d9af039eb24774086f5d7320738ec39a32d85af23a82cce2c5cf93f3",
+        "bytes": 5496
+      },
+      "sha256": "f6271fa4d9af039eb24774086f5d7320738ec39a32d85af23a82cce2c5cf93f3",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_965aa66c47b840eaa29eef21.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_965aa66c47b840eaa29eef21.json",
+        "sha256": "69cbbae1e3f9789fec67688be92c1ad91c5660bca9e93e2379344aa4fa272995",
+        "bytes": 5496
+      },
+      "sha256": "69cbbae1e3f9789fec67688be92c1ad91c5660bca9e93e2379344aa4fa272995",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_97bda09f1a6ae28a1e67f799.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_97bda09f1a6ae28a1e67f799.json",
+        "sha256": "2059835206b087cfc0c9b6b4602d2a24b1b5081efb4e763046b8fcb8a712bfc6",
+        "bytes": 5496
+      },
+      "sha256": "2059835206b087cfc0c9b6b4602d2a24b1b5081efb4e763046b8fcb8a712bfc6",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_9aec0d6cc1610ed1c303f3d6.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_9aec0d6cc1610ed1c303f3d6.json",
+        "sha256": "1f8634082c7fa926e3ca464557d619704233a315be077a8a13179df43228ed02",
+        "bytes": 7155
+      },
+      "sha256": "1f8634082c7fa926e3ca464557d619704233a315be077a8a13179df43228ed02",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_9c4fb219b8652bf1090a8cd6.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_9c4fb219b8652bf1090a8cd6.json",
+        "sha256": "7b8be451072f4d5b6a81b2649d186fd09b7c6df82164422df11af6a345f6dc25",
+        "bytes": 5496
+      },
+      "sha256": "7b8be451072f4d5b6a81b2649d186fd09b7c6df82164422df11af6a345f6dc25",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_9e328fcb8fe5211e008f28c9.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_9e328fcb8fe5211e008f28c9.json",
+        "sha256": "1029a19005e8de572a3c3705f5682392b8229af02c22d08974b52e810d143330",
+        "bytes": 5496
+      },
+      "sha256": "1029a19005e8de572a3c3705f5682392b8229af02c22d08974b52e810d143330",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_9ebf87727de41c688353122a.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_9ebf87727de41c688353122a.json",
+        "sha256": "b36ba2243691919e37827eb2ed2cffe6f69bbad3bc0dbee62b1d07a5848c79aa",
+        "bytes": 5496
+      },
+      "sha256": "b36ba2243691919e37827eb2ed2cffe6f69bbad3bc0dbee62b1d07a5848c79aa",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_9eedea6d36a75269c0d4523a.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_9eedea6d36a75269c0d4523a.json",
+        "sha256": "eed06304780812ab1fb895c28da6dbf9c098c25e004cc90662adb3098801c7c4",
+        "bytes": 7155
+      },
+      "sha256": "eed06304780812ab1fb895c28da6dbf9c098c25e004cc90662adb3098801c7c4",
+      "bytes": 7155
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_a1bb2354fef3bc464ce221ab.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_a1bb2354fef3bc464ce221ab.json",
+        "sha256": "848d44f9ab61dd9be84f4e9315c372f40aaa4c101d1dc85cc6cc06fe3512899a",
+        "bytes": 5496
+      },
+      "sha256": "848d44f9ab61dd9be84f4e9315c372f40aaa4c101d1dc85cc6cc06fe3512899a",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_a245cf0c288410e840f4af7c.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_a245cf0c288410e840f4af7c.json",
+        "sha256": "e83bd2dc4647ade1579fc3af1151768927b774da989f99bbac52f9c6d5197f3d",
+        "bytes": 5496
+      },
+      "sha256": "e83bd2dc4647ade1579fc3af1151768927b774da989f99bbac52f9c6d5197f3d",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_a7b55c1f0fd4a774c63383b2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_a7b55c1f0fd4a774c63383b2.json",
+        "sha256": "91190dfa780986f57263decb7092d07b1cb6307665f1de39b7ec8ffaed7b8376",
+        "bytes": 5496
+      },
+      "sha256": "91190dfa780986f57263decb7092d07b1cb6307665f1de39b7ec8ffaed7b8376",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_adf2621a7fd5db8671d8dc6e.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_adf2621a7fd5db8671d8dc6e.json",
+        "sha256": "99e7d993869c89da18accfa455a6b6c42b6c7a033fdd1f2a7fd685fdddabd9b9",
+        "bytes": 5496
+      },
+      "sha256": "99e7d993869c89da18accfa455a6b6c42b6c7a033fdd1f2a7fd685fdddabd9b9",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_af96f16d28f966a4d183f888.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_af96f16d28f966a4d183f888.json",
+        "sha256": "f4b749bce06117780bd6c82ee6d024f060c10e2965ea1032b7f61951920a9777",
+        "bytes": 5496
+      },
+      "sha256": "f4b749bce06117780bd6c82ee6d024f060c10e2965ea1032b7f61951920a9777",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_b2f4af4bdb5398835f89dcee.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_b2f4af4bdb5398835f89dcee.json",
+        "sha256": "8c161f9206fecd86782afccd381fa060e80f26a45928f66d67028c543a845a66",
+        "bytes": 5496
+      },
+      "sha256": "8c161f9206fecd86782afccd381fa060e80f26a45928f66d67028c543a845a66",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_ba27718c5ece7fc25c204b43.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_ba27718c5ece7fc25c204b43.json",
+        "sha256": "102be5f86653671fd9b5f2e945424b940ddaf3206b7ab711239e75a7e3ac13e8",
+        "bytes": 5496
+      },
+      "sha256": "102be5f86653671fd9b5f2e945424b940ddaf3206b7ab711239e75a7e3ac13e8",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_bca90324a093c0b0417ed99a.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_bca90324a093c0b0417ed99a.json",
+        "sha256": "bbc710ac4c7db5c13563acedd2fc6766b36042b0598f98fb40b155b19137995e",
+        "bytes": 5496
+      },
+      "sha256": "bbc710ac4c7db5c13563acedd2fc6766b36042b0598f98fb40b155b19137995e",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_ce48ec6bdd664cecff0cc3df.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_ce48ec6bdd664cecff0cc3df.json",
+        "sha256": "549600a5ba6f94e77652b38d72f04d42f1f80cca72640471f87ef5b1e11a6187",
+        "bytes": 5496
+      },
+      "sha256": "549600a5ba6f94e77652b38d72f04d42f1f80cca72640471f87ef5b1e11a6187",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_d110fcd7af23ef824f999b7b.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_d110fcd7af23ef824f999b7b.json",
+        "sha256": "acb3b3a8b31116899bbb09856a568bcdce669732f5fe8658b911548a3846963a",
+        "bytes": 5496
+      },
+      "sha256": "acb3b3a8b31116899bbb09856a568bcdce669732f5fe8658b911548a3846963a",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_d1994dc8c11fc60bb1e453ee.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_d1994dc8c11fc60bb1e453ee.json",
+        "sha256": "65e9faee634e2e97adefb9dbc572c0161db4aaf600ed4b88e3da30060169a01e",
+        "bytes": 5496
+      },
+      "sha256": "65e9faee634e2e97adefb9dbc572c0161db4aaf600ed4b88e3da30060169a01e",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_df9e56337f4c5115f4a70113.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_df9e56337f4c5115f4a70113.json",
+        "sha256": "57f402463c3711997514da97f457a1194c3cd46a8241b60caf278a18024bdaab",
+        "bytes": 5496
+      },
+      "sha256": "57f402463c3711997514da97f457a1194c3cd46a8241b60caf278a18024bdaab",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_e0f0eb81b9a36943a91668cd.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_e0f0eb81b9a36943a91668cd.json",
+        "sha256": "6f5644d3bff176e9763727c5bc8229310d83fde9437498f6cb7eedda8317a753",
+        "bytes": 5496
+      },
+      "sha256": "6f5644d3bff176e9763727c5bc8229310d83fde9437498f6cb7eedda8317a753",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_e76c6366bb227fce1f0f8790.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_e76c6366bb227fce1f0f8790.json",
+        "sha256": "51707f2a3f5d9dcd34e544a35730635388153658c68b367d1a4ab59aba7f377a",
+        "bytes": 5496
+      },
+      "sha256": "51707f2a3f5d9dcd34e544a35730635388153658c68b367d1a4ab59aba7f377a",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_ecbd1bc1baef43222f769f7e.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_ecbd1bc1baef43222f769f7e.json",
+        "sha256": "45777a52d3297173e58e9f54253755a02db47b9d6f1b740db7bb56b59dea2f1e",
+        "bytes": 5496
+      },
+      "sha256": "45777a52d3297173e58e9f54253755a02db47b9d6f1b740db7bb56b59dea2f1e",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "restoration_checkpoints/group_f3b2c39cdc2c2d532a3948d2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_checkpoints/group_f3b2c39cdc2c2d532a3948d2.json",
+        "sha256": "deeae199e20fd07fb18d6f6170d5fb2238be4ae3db1fa9695d8fa97b5d0008f7",
+        "bytes": 5496
+      },
+      "sha256": "deeae199e20fd07fb18d6f6170d5fb2238be4ae3db1fa9695d8fa97b5d0008f7",
+      "bytes": 5496
+    },
+    {
+      "relative_path": "source_dispositions/group_0b8e1bfcef83a563b21e4b62.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_0b8e1bfcef83a563b21e4b62.json",
+        "sha256": "e52c12fdea4ed51bd2adf2b85e39ed2ae7555cb66f82e17a3da9d7d72773b98c",
+        "bytes": 42003
+      },
+      "sha256": "e52c12fdea4ed51bd2adf2b85e39ed2ae7555cb66f82e17a3da9d7d72773b98c",
+      "bytes": 42003
+    },
+    {
+      "relative_path": "source_dispositions/group_0c9f4dc54c23211d6fe90fd9.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_0c9f4dc54c23211d6fe90fd9.json",
+        "sha256": "57b1a733d8f3b1cd4ee44dd7fa1253b45854f622bdb813fd1252bf9ca5addd23",
+        "bytes": 41979
+      },
+      "sha256": "57b1a733d8f3b1cd4ee44dd7fa1253b45854f622bdb813fd1252bf9ca5addd23",
+      "bytes": 41979
+    },
+    {
+      "relative_path": "source_dispositions/group_1a74fdad527c4aa98c2c7863.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_1a74fdad527c4aa98c2c7863.json",
+        "sha256": "5e803fda7347e8105728077e1d2020f1fae4c80228801fc5c734979be5bfc25f",
+        "bytes": 41978
+      },
+      "sha256": "5e803fda7347e8105728077e1d2020f1fae4c80228801fc5c734979be5bfc25f",
+      "bytes": 41978
+    },
+    {
+      "relative_path": "source_dispositions/group_1b55123b354b0ca2f6ad99db.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_1b55123b354b0ca2f6ad99db.json",
+        "sha256": "7f942a0992e2261213840843d3b3a523cb67b80a38b919f40e238bfc81b1469e",
+        "bytes": 42012
+      },
+      "sha256": "7f942a0992e2261213840843d3b3a523cb67b80a38b919f40e238bfc81b1469e",
+      "bytes": 42012
+    },
+    {
+      "relative_path": "source_dispositions/group_21e3239e4441066f8f6e8f09.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_21e3239e4441066f8f6e8f09.json",
+        "sha256": "33c971a8096a8096b85b9de6b33eae49bb6746fd709ae8bea6295c90df8e52f0",
+        "bytes": 41893
+      },
+      "sha256": "33c971a8096a8096b85b9de6b33eae49bb6746fd709ae8bea6295c90df8e52f0",
+      "bytes": 41893
+    },
+    {
+      "relative_path": "source_dispositions/group_22837909a4e6748a3bcc4b2d.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_22837909a4e6748a3bcc4b2d.json",
+        "sha256": "775cebfacefd3e5e3ff87c8e65443ba91dc21b2ae10b839919407d266c4d65d1",
+        "bytes": 42695
+      },
+      "sha256": "775cebfacefd3e5e3ff87c8e65443ba91dc21b2ae10b839919407d266c4d65d1",
+      "bytes": 42695
+    },
+    {
+      "relative_path": "source_dispositions/group_25c7eea8908808aec195dea2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_25c7eea8908808aec195dea2.json",
+        "sha256": "e776f7dc4c17a96062fda55bf211174234729570d0a0c948a02162cf14537eaa",
+        "bytes": 41976
+      },
+      "sha256": "e776f7dc4c17a96062fda55bf211174234729570d0a0c948a02162cf14537eaa",
+      "bytes": 41976
+    },
+    {
+      "relative_path": "source_dispositions/group_2819051359116d495f07e4a5.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_2819051359116d495f07e4a5.json",
+        "sha256": "8f3df67e98c140ee06e6728716b747f7b3dcb35030992e66b032ef1dd31c7a61",
+        "bytes": 41870
+      },
+      "sha256": "8f3df67e98c140ee06e6728716b747f7b3dcb35030992e66b032ef1dd31c7a61",
+      "bytes": 41870
+    },
+    {
+      "relative_path": "source_dispositions/group_2c6a41727aac5c8515143cc2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_2c6a41727aac5c8515143cc2.json",
+        "sha256": "27417914edd5565e462bcfaf9a77afdbea6ef78de9d96fba4c466849dc8479e8",
+        "bytes": 42119
+      },
+      "sha256": "27417914edd5565e462bcfaf9a77afdbea6ef78de9d96fba4c466849dc8479e8",
+      "bytes": 42119
+    },
+    {
+      "relative_path": "source_dispositions/group_2cbd1748afbfaaa7bcd7608f.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_2cbd1748afbfaaa7bcd7608f.json",
+        "sha256": "961b710e10b1f335b55513cbe7bd886cacd1e1646db260618c383b73ade2aa30",
+        "bytes": 42119
+      },
+      "sha256": "961b710e10b1f335b55513cbe7bd886cacd1e1646db260618c383b73ade2aa30",
+      "bytes": 42119
+    },
+    {
+      "relative_path": "source_dispositions/group_2cf48a1ec7ecacc08559ef92.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_2cf48a1ec7ecacc08559ef92.json",
+        "sha256": "a1abc0a7065e27a042ddb9a6979fde7f11654d5d4a1d2fdd4d118f1580d0f114",
+        "bytes": 41894
+      },
+      "sha256": "a1abc0a7065e27a042ddb9a6979fde7f11654d5d4a1d2fdd4d118f1580d0f114",
+      "bytes": 41894
+    },
+    {
+      "relative_path": "source_dispositions/group_35f4f990fb3fbf41fa81e411.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_35f4f990fb3fbf41fa81e411.json",
+        "sha256": "577430dd5d82440b08634688b5fd88d8829c998a59f3f5e33f17f8db1bbf8e4d",
+        "bytes": 42242
+      },
+      "sha256": "577430dd5d82440b08634688b5fd88d8829c998a59f3f5e33f17f8db1bbf8e4d",
+      "bytes": 42242
+    },
+    {
+      "relative_path": "source_dispositions/group_3bcfe6248179cfad9dda3a96.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_3bcfe6248179cfad9dda3a96.json",
+        "sha256": "1d3aae59c707a2ea9ab655eb5aa39e5d4b357ae59be1f8e2435b279dfb886dc0",
+        "bytes": 42033
+      },
+      "sha256": "1d3aae59c707a2ea9ab655eb5aa39e5d4b357ae59be1f8e2435b279dfb886dc0",
+      "bytes": 42033
+    },
+    {
+      "relative_path": "source_dispositions/group_3cef03bf69bde78e15acef2a.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_3cef03bf69bde78e15acef2a.json",
+        "sha256": "71cf74d575c305f68ff0267f9ee3739f690a6323df5c9f5f879f546331c56c0d",
+        "bytes": 42009
+      },
+      "sha256": "71cf74d575c305f68ff0267f9ee3739f690a6323df5c9f5f879f546331c56c0d",
+      "bytes": 42009
+    },
+    {
+      "relative_path": "source_dispositions/group_4164cf7bff265f41678f7bb1.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_4164cf7bff265f41678f7bb1.json",
+        "sha256": "c7f6bda6b9d29d483e645b3401fb0a1cdf24b520fd5cebb890be9a104b12f944",
+        "bytes": 42116
+      },
+      "sha256": "c7f6bda6b9d29d483e645b3401fb0a1cdf24b520fd5cebb890be9a104b12f944",
+      "bytes": 42116
+    },
+    {
+      "relative_path": "source_dispositions/group_4354bdb3fb5da035efbbf5ba.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_4354bdb3fb5da035efbbf5ba.json",
+        "sha256": "4f3471db5310fd04558fe99796df9e0f18feb50c2bc1a48e2afebbd5a352a5c6",
+        "bytes": 41727
+      },
+      "sha256": "4f3471db5310fd04558fe99796df9e0f18feb50c2bc1a48e2afebbd5a352a5c6",
+      "bytes": 41727
+    },
+    {
+      "relative_path": "source_dispositions/group_43cb1a679cdf9e782529c9fb.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_43cb1a679cdf9e782529c9fb.json",
+        "sha256": "b0235a1a5e17471a57c5a2a289345d221f85082beddd42d3ab47ab246d6d853e",
+        "bytes": 42489
+      },
+      "sha256": "b0235a1a5e17471a57c5a2a289345d221f85082beddd42d3ab47ab246d6d853e",
+      "bytes": 42489
+    },
+    {
+      "relative_path": "source_dispositions/group_43feda5997872e92fa9f369c.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_43feda5997872e92fa9f369c.json",
+        "sha256": "3642c645daa12862b24251dc39e4794327611c92fc3c9e5d3165415f502877f1",
+        "bytes": 42197
+      },
+      "sha256": "3642c645daa12862b24251dc39e4794327611c92fc3c9e5d3165415f502877f1",
+      "bytes": 42197
+    },
+    {
+      "relative_path": "source_dispositions/group_492725ef069e730bcd2ef357.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_492725ef069e730bcd2ef357.json",
+        "sha256": "94d674490d578ea474bf2183ca5d981643e98768039ed6e1bde8ef43d33b7a58",
+        "bytes": 42434
+      },
+      "sha256": "94d674490d578ea474bf2183ca5d981643e98768039ed6e1bde8ef43d33b7a58",
+      "bytes": 42434
+    },
+    {
+      "relative_path": "source_dispositions/group_4d2f6e710e5314155f0edf32.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_4d2f6e710e5314155f0edf32.json",
+        "sha256": "ed2d458406028e5e89a0ef2386e0055c2c5c5077cea9293b30b1f8442c8c4072",
+        "bytes": 41217
+      },
+      "sha256": "ed2d458406028e5e89a0ef2386e0055c2c5c5077cea9293b30b1f8442c8c4072",
+      "bytes": 41217
+    },
+    {
+      "relative_path": "source_dispositions/group_4e8357b5964bb0fd258f389b.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_4e8357b5964bb0fd258f389b.json",
+        "sha256": "ab7684383605026d13feb5b6e1f1341dba160a87e7f9f45756c3c287c019c582",
+        "bytes": 41748
+      },
+      "sha256": "ab7684383605026d13feb5b6e1f1341dba160a87e7f9f45756c3c287c019c582",
+      "bytes": 41748
+    },
+    {
+      "relative_path": "source_dispositions/group_4f9c7de0fa74009701979bdd.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_4f9c7de0fa74009701979bdd.json",
+        "sha256": "f789493acf96eb8f1e1624720bc15858d17590ff70e76c72f1f0b43df281bea7",
+        "bytes": 42471
+      },
+      "sha256": "f789493acf96eb8f1e1624720bc15858d17590ff70e76c72f1f0b43df281bea7",
+      "bytes": 42471
+    },
+    {
+      "relative_path": "source_dispositions/group_500807a6d9b813118f9c4fae.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_500807a6d9b813118f9c4fae.json",
+        "sha256": "c85c6409fa2e96199a70d3c319909775fd2b3a658661cb3ce1c68a4785843b2d",
+        "bytes": 42560
+      },
+      "sha256": "c85c6409fa2e96199a70d3c319909775fd2b3a658661cb3ce1c68a4785843b2d",
+      "bytes": 42560
+    },
+    {
+      "relative_path": "source_dispositions/group_5eaf10fa0fcec10212a48240.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_5eaf10fa0fcec10212a48240.json",
+        "sha256": "0482e473d6c0b714d9837cdd5fdd825f7fbc0445c8c15e045759cbadd6769cc4",
+        "bytes": 42009
+      },
+      "sha256": "0482e473d6c0b714d9837cdd5fdd825f7fbc0445c8c15e045759cbadd6769cc4",
+      "bytes": 42009
+    },
+    {
+      "relative_path": "source_dispositions/group_6004c664e147b8f727d026c2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_6004c664e147b8f727d026c2.json",
+        "sha256": "b858f0d447a576e84a347b6e074bee9ef80c7615b514c3627c7729c0f5021873",
+        "bytes": 42101
+      },
+      "sha256": "b858f0d447a576e84a347b6e074bee9ef80c7615b514c3627c7729c0f5021873",
+      "bytes": 42101
+    },
+    {
+      "relative_path": "source_dispositions/group_600d4dd1c1c49e7fb6e23426.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_600d4dd1c1c49e7fb6e23426.json",
+        "sha256": "e5e3e57e2b827b399de5bb0c073cf65e2d1603cb78600a043c4e6f7b70502f90",
+        "bytes": 42335
+      },
+      "sha256": "e5e3e57e2b827b399de5bb0c073cf65e2d1603cb78600a043c4e6f7b70502f90",
+      "bytes": 42335
+    },
+    {
+      "relative_path": "source_dispositions/group_687e6c17cac9b296cc6660c0.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_687e6c17cac9b296cc6660c0.json",
+        "sha256": "4581afd806ece6b1c35f0a27ec7f564ebbd3c935fefd71654194214c393890c0",
+        "bytes": 42119
+      },
+      "sha256": "4581afd806ece6b1c35f0a27ec7f564ebbd3c935fefd71654194214c393890c0",
+      "bytes": 42119
+    },
+    {
+      "relative_path": "source_dispositions/group_69f58a51f3ab70ba66fc0a77.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_69f58a51f3ab70ba66fc0a77.json",
+        "sha256": "adf301acedcc60e6a98f1924f7803fb6058e7dcd30557b2f5e7325b48cb2c288",
+        "bytes": 42011
+      },
+      "sha256": "adf301acedcc60e6a98f1924f7803fb6058e7dcd30557b2f5e7325b48cb2c288",
+      "bytes": 42011
+    },
+    {
+      "relative_path": "source_dispositions/group_757fbce55bae04fb461357bc.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_757fbce55bae04fb461357bc.json",
+        "sha256": "f9c653ab76e520a4b955a56104071fecfb253ced8f73b832fc9e07191a034d11",
+        "bytes": 42314
+      },
+      "sha256": "f9c653ab76e520a4b955a56104071fecfb253ced8f73b832fc9e07191a034d11",
+      "bytes": 42314
+    },
+    {
+      "relative_path": "source_dispositions/group_76ecc49e2187190eb296d1d7.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_76ecc49e2187190eb296d1d7.json",
+        "sha256": "1c478b32258972a9234a4bc048b132778841cfa2334aeeacbce64c16b16cb75b",
+        "bytes": 42426
+      },
+      "sha256": "1c478b32258972a9234a4bc048b132778841cfa2334aeeacbce64c16b16cb75b",
+      "bytes": 42426
+    },
+    {
+      "relative_path": "source_dispositions/group_7a0a3f6abb7510fab1db832f.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_7a0a3f6abb7510fab1db832f.json",
+        "sha256": "ab6ec5133fa0e701261f18f9d78080ab0c20ff0efdc95d0a8a78df6ee5f7608b",
+        "bytes": 42311
+      },
+      "sha256": "ab6ec5133fa0e701261f18f9d78080ab0c20ff0efdc95d0a8a78df6ee5f7608b",
+      "bytes": 42311
+    },
+    {
+      "relative_path": "source_dispositions/group_7c26ce1d0cee4cf9b7c6f2d1.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_7c26ce1d0cee4cf9b7c6f2d1.json",
+        "sha256": "a39c9fadab3380bc30868683378a0e9f413726d2b36777a1628ec7c11582c4e2",
+        "bytes": 42104
+      },
+      "sha256": "a39c9fadab3380bc30868683378a0e9f413726d2b36777a1628ec7c11582c4e2",
+      "bytes": 42104
+    },
+    {
+      "relative_path": "source_dispositions/group_7f2fb698d4717c73a406f341.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_7f2fb698d4717c73a406f341.json",
+        "sha256": "5d15f32471a2a05380181afd3f75055cd8be3c118d560c396cad61d02f848d15",
+        "bytes": 42332
+      },
+      "sha256": "5d15f32471a2a05380181afd3f75055cd8be3c118d560c396cad61d02f848d15",
+      "bytes": 42332
+    },
+    {
+      "relative_path": "source_dispositions/group_83908ec77bb6ea04cafca828.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_83908ec77bb6ea04cafca828.json",
+        "sha256": "851d0baf0fe8d70e60b2de6b722f7df65a30938919f04ec4e3274d558ae2fbd9",
+        "bytes": 42116
+      },
+      "sha256": "851d0baf0fe8d70e60b2de6b722f7df65a30938919f04ec4e3274d558ae2fbd9",
+      "bytes": 42116
+    },
+    {
+      "relative_path": "source_dispositions/group_87326a9e15c00d3b6c3f2463.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_87326a9e15c00d3b6c3f2463.json",
+        "sha256": "b698939e6f74554bf1ae141f9240949e0e5a0d12fd16bdf7d424c3d144aae177",
+        "bytes": 42338
+      },
+      "sha256": "b698939e6f74554bf1ae141f9240949e0e5a0d12fd16bdf7d424c3d144aae177",
+      "bytes": 42338
+    },
+    {
+      "relative_path": "source_dispositions/group_88030e0a931a158c3009b939.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_88030e0a931a158c3009b939.json",
+        "sha256": "1b1c0a88d6387688718d6a9f8b8c4955fe811e566fe7ad2f4277c7a602983bf1",
+        "bytes": 42104
+      },
+      "sha256": "1b1c0a88d6387688718d6a9f8b8c4955fe811e566fe7ad2f4277c7a602983bf1",
+      "bytes": 42104
+    },
+    {
+      "relative_path": "source_dispositions/group_91eea0ac0480fac13e3d0284.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_91eea0ac0480fac13e3d0284.json",
+        "sha256": "168a140d10fb072fca5aea79a5f451d3cb5a17f97b8f81069cf34019f9198757",
+        "bytes": 41990
+      },
+      "sha256": "168a140d10fb072fca5aea79a5f451d3cb5a17f97b8f81069cf34019f9198757",
+      "bytes": 41990
+    },
+    {
+      "relative_path": "source_dispositions/group_965aa66c47b840eaa29eef21.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_965aa66c47b840eaa29eef21.json",
+        "sha256": "e15d543925c3c331de22edc7e7a907e9e70ee1fdac7888490a620b88da144a7d",
+        "bytes": 41828
+      },
+      "sha256": "e15d543925c3c331de22edc7e7a907e9e70ee1fdac7888490a620b88da144a7d",
+      "bytes": 41828
+    },
+    {
+      "relative_path": "source_dispositions/group_97bda09f1a6ae28a1e67f799.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_97bda09f1a6ae28a1e67f799.json",
+        "sha256": "0887d6c4c8c9c0a64370a66ce6ef1b49382545c37dd1043107197241738a5cd8",
+        "bytes": 42015
+      },
+      "sha256": "0887d6c4c8c9c0a64370a66ce6ef1b49382545c37dd1043107197241738a5cd8",
+      "bytes": 42015
+    },
+    {
+      "relative_path": "source_dispositions/group_9aec0d6cc1610ed1c303f3d6.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_9aec0d6cc1610ed1c303f3d6.json",
+        "sha256": "613622aa9434d3ae968ddb56dff006913fae812cddc02bec6223874c8f345f27",
+        "bytes": 42470
+      },
+      "sha256": "613622aa9434d3ae968ddb56dff006913fae812cddc02bec6223874c8f345f27",
+      "bytes": 42470
+    },
+    {
+      "relative_path": "source_dispositions/group_9c4fb219b8652bf1090a8cd6.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_9c4fb219b8652bf1090a8cd6.json",
+        "sha256": "067021732336ee46e9806dca83eec0bb68a9a880b305b0ddfb2105967331fc4d",
+        "bytes": 42027
+      },
+      "sha256": "067021732336ee46e9806dca83eec0bb68a9a880b305b0ddfb2105967331fc4d",
+      "bytes": 42027
+    },
+    {
+      "relative_path": "source_dispositions/group_9e328fcb8fe5211e008f28c9.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_9e328fcb8fe5211e008f28c9.json",
+        "sha256": "f133642a1928c4894026ee8f9cd958e085c2d96384a07ad4a85bf7edf994ae3e",
+        "bytes": 41769
+      },
+      "sha256": "f133642a1928c4894026ee8f9cd958e085c2d96384a07ad4a85bf7edf994ae3e",
+      "bytes": 41769
+    },
+    {
+      "relative_path": "source_dispositions/group_9ebf87727de41c688353122a.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_9ebf87727de41c688353122a.json",
+        "sha256": "1b6fb413a9f68ec711149c3a10f8c7b53dc9e9630af3f63eb2321c5d899d19b2",
+        "bytes": 42122
+      },
+      "sha256": "1b6fb413a9f68ec711149c3a10f8c7b53dc9e9630af3f63eb2321c5d899d19b2",
+      "bytes": 42122
+    },
+    {
+      "relative_path": "source_dispositions/group_9eedea6d36a75269c0d4523a.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_9eedea6d36a75269c0d4523a.json",
+        "sha256": "e183291f525125148a573abcbaa804076942be9eb8819c522031ab8d626b5a3b",
+        "bytes": 42459
+      },
+      "sha256": "e183291f525125148a573abcbaa804076942be9eb8819c522031ab8d626b5a3b",
+      "bytes": 42459
+    },
+    {
+      "relative_path": "source_dispositions/group_a1bb2354fef3bc464ce221ab.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_a1bb2354fef3bc464ce221ab.json",
+        "sha256": "1d247a7ade4df49af36fa3e295cf4f4f434d0b3adaeb719526d208bde02934b8",
+        "bytes": 42080
+      },
+      "sha256": "1d247a7ade4df49af36fa3e295cf4f4f434d0b3adaeb719526d208bde02934b8",
+      "bytes": 42080
+    },
+    {
+      "relative_path": "source_dispositions/group_a245cf0c288410e840f4af7c.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_a245cf0c288410e840f4af7c.json",
+        "sha256": "a88d5d69bc9f5c3a72d563a2e61059512101cd8f4f0d7c43f8b234af00b39077",
+        "bytes": 41903
+      },
+      "sha256": "a88d5d69bc9f5c3a72d563a2e61059512101cd8f4f0d7c43f8b234af00b39077",
+      "bytes": 41903
+    },
+    {
+      "relative_path": "source_dispositions/group_a7b55c1f0fd4a774c63383b2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_a7b55c1f0fd4a774c63383b2.json",
+        "sha256": "4220bef8f51815d97f7e6da22f531417f1c30ba72172cd0c0e64e2128be3f7ca",
+        "bytes": 41852
+      },
+      "sha256": "4220bef8f51815d97f7e6da22f531417f1c30ba72172cd0c0e64e2128be3f7ca",
+      "bytes": 41852
+    },
+    {
+      "relative_path": "source_dispositions/group_adf2621a7fd5db8671d8dc6e.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_adf2621a7fd5db8671d8dc6e.json",
+        "sha256": "c3dd72a1fe511cde82205952c79bda70f26289fceb80912db908e0d3c13a529a",
+        "bytes": 42027
+      },
+      "sha256": "c3dd72a1fe511cde82205952c79bda70f26289fceb80912db908e0d3c13a529a",
+      "bytes": 42027
+    },
+    {
+      "relative_path": "source_dispositions/group_af96f16d28f966a4d183f888.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_af96f16d28f966a4d183f888.json",
+        "sha256": "ac975ac6194c0a740052785375b78ed4821da33d441c46814a85fd78f63e3f84",
+        "bytes": 41906
+      },
+      "sha256": "ac975ac6194c0a740052785375b78ed4821da33d441c46814a85fd78f63e3f84",
+      "bytes": 41906
+    },
+    {
+      "relative_path": "source_dispositions/group_b2f4af4bdb5398835f89dcee.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_b2f4af4bdb5398835f89dcee.json",
+        "sha256": "50097a06b5e8fb93380cb36c74be549c2f7a376c277ff73d39d9e5a861c29317",
+        "bytes": 42095
+      },
+      "sha256": "50097a06b5e8fb93380cb36c74be549c2f7a376c277ff73d39d9e5a861c29317",
+      "bytes": 42095
+    },
+    {
+      "relative_path": "source_dispositions/group_ba27718c5ece7fc25c204b43.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_ba27718c5ece7fc25c204b43.json",
+        "sha256": "96f48ecefa5782d1b7e6bdad83eabd01dc35bbc1621d71448ded466f1adaf09b",
+        "bytes": 42215
+      },
+      "sha256": "96f48ecefa5782d1b7e6bdad83eabd01dc35bbc1621d71448ded466f1adaf09b",
+      "bytes": 42215
+    },
+    {
+      "relative_path": "source_dispositions/group_bca90324a093c0b0417ed99a.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_bca90324a093c0b0417ed99a.json",
+        "sha256": "4eeabb7b2c0f1fbaa6e189d6531354c95728ada9d44e0c7df814a359d3ce0495",
+        "bytes": 41241
+      },
+      "sha256": "4eeabb7b2c0f1fbaa6e189d6531354c95728ada9d44e0c7df814a359d3ce0495",
+      "bytes": 41241
+    },
+    {
+      "relative_path": "source_dispositions/group_ce48ec6bdd664cecff0cc3df.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_ce48ec6bdd664cecff0cc3df.json",
+        "sha256": "0b9c74d763c59bc5294649ab4dd595d812fb7f5807b2ecb77bc464286dff6ff0",
+        "bytes": 41849
+      },
+      "sha256": "0b9c74d763c59bc5294649ab4dd595d812fb7f5807b2ecb77bc464286dff6ff0",
+      "bytes": 41849
+    },
+    {
+      "relative_path": "source_dispositions/group_d110fcd7af23ef824f999b7b.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_d110fcd7af23ef824f999b7b.json",
+        "sha256": "632d77c560aadc051ea3584904394001feebf7a68fe175650e4f442b96dddf71",
+        "bytes": 41979
+      },
+      "sha256": "632d77c560aadc051ea3584904394001feebf7a68fe175650e4f442b96dddf71",
+      "bytes": 41979
+    },
+    {
+      "relative_path": "source_dispositions/group_d1994dc8c11fc60bb1e453ee.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_d1994dc8c11fc60bb1e453ee.json",
+        "sha256": "c4d0498d089aaa1954bf33b361b916e81782136d41aa1d7661ba88b47bd85e6b",
+        "bytes": 42119
+      },
+      "sha256": "c4d0498d089aaa1954bf33b361b916e81782136d41aa1d7661ba88b47bd85e6b",
+      "bytes": 42119
+    },
+    {
+      "relative_path": "source_dispositions/group_df9e56337f4c5115f4a70113.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_df9e56337f4c5115f4a70113.json",
+        "sha256": "0cc58afc087a73b7b7c0d9eda219550bab5bac0a2270b7d455118c70d87feb4b",
+        "bytes": 42122
+      },
+      "sha256": "0cc58afc087a73b7b7c0d9eda219550bab5bac0a2270b7d455118c70d87feb4b",
+      "bytes": 42122
+    },
+    {
+      "relative_path": "source_dispositions/group_e0f0eb81b9a36943a91668cd.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_e0f0eb81b9a36943a91668cd.json",
+        "sha256": "99bc673f4c5b30f211260690b02ddff64f08e6b7a0496bf5305f3480615a62f3",
+        "bytes": 42033
+      },
+      "sha256": "99bc673f4c5b30f211260690b02ddff64f08e6b7a0496bf5305f3480615a62f3",
+      "bytes": 42033
+    },
+    {
+      "relative_path": "source_dispositions/group_e76c6366bb227fce1f0f8790.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_e76c6366bb227fce1f0f8790.json",
+        "sha256": "386f5324637df1695ff54bfa1d172f54d7d7330cfce4038cef419fd9a366c34b",
+        "bytes": 41882
+      },
+      "sha256": "386f5324637df1695ff54bfa1d172f54d7d7330cfce4038cef419fd9a366c34b",
+      "bytes": 41882
+    },
+    {
+      "relative_path": "source_dispositions/group_ecbd1bc1baef43222f769f7e.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_ecbd1bc1baef43222f769f7e.json",
+        "sha256": "029180bfa8f08a4f92648f227a74b4de63ca53ae0bb302fec8ca218d63dec5e4",
+        "bytes": 41991
+      },
+      "sha256": "029180bfa8f08a4f92648f227a74b4de63ca53ae0bb302fec8ca218d63dec5e4",
+      "bytes": 41991
+    },
+    {
+      "relative_path": "source_dispositions/group_f3b2c39cdc2c2d532a3948d2.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/source_dispositions/group_f3b2c39cdc2c2d532a3948d2.json",
+        "sha256": "ce2a8098a8631c08601363601b5ab7ece8499347da39e6f02e1634d8de10652c",
+        "bytes": 41788
+      },
+      "sha256": "ce2a8098a8631c08601363601b5ab7ece8499347da39e6f02e1634d8de10652c",
+      "bytes": 41788
+    },
+    {
+      "relative_path": "code/controlled_audit.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_audit.py",
+        "sha256": "8fe022e467c3bf9b1867f6486d4a9aa29429012a139e2d885d4c257624d32d6f",
+        "bytes": 18228
+      },
+      "sha256": "8fe022e467c3bf9b1867f6486d4a9aa29429012a139e2d885d4c257624d32d6f",
+      "bytes": 18228
+    },
+    {
+      "relative_path": "code/controlled_common.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_common.py",
+        "sha256": "b2ee63adfc19668c76cd9af37c0a36dfba2f17390f85f9efe143087391ca52fa",
+        "bytes": 19429
+      },
+      "sha256": "b2ee63adfc19668c76cd9af37c0a36dfba2f17390f85f9efe143087391ca52fa",
+      "bytes": 19429
+    },
+    {
+      "relative_path": "code/controlled_consequence.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_consequence.py",
+        "sha256": "d2b6d26b2e7e92f40df9b552ed14cb271536038cd57255160a6985f5883e2eb4",
+        "bytes": 13500
+      },
+      "sha256": "d2b6d26b2e7e92f40df9b552ed14cb271536038cd57255160a6985f5883e2eb4",
+      "bytes": 13500
+    },
+    {
+      "relative_path": "code/controlled_contracts.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_contracts.py",
+        "sha256": "8dd2bbaca3ac4570ed649f3d441177fef39d4eb7e4c2867aa1a374ba06073afe",
+        "bytes": 10361
+      },
+      "sha256": "8dd2bbaca3ac4570ed649f3d441177fef39d4eb7e4c2867aa1a374ba06073afe",
+      "bytes": 10361
+    },
+    {
+      "relative_path": "code/controlled_cpu_audit.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_cpu_audit.py",
+        "sha256": "da56436eed4c05ea19ac3f5348b3b5f67c5acd52433531b6a0636cdf0cf8f5cc",
+        "bytes": 65877
+      },
+      "sha256": "da56436eed4c05ea19ac3f5348b3b5f67c5acd52433531b6a0636cdf0cf8f5cc",
+      "bytes": 65877
+    },
+    {
+      "relative_path": "code/controlled_features.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_features.py",
+        "sha256": "bcde606491a15ec2fa77727dafa52ffb9b75caccd12d99d97fe21804e21034fc",
+        "bytes": 17892
+      },
+      "sha256": "bcde606491a15ec2fa77727dafa52ffb9b75caccd12d99d97fe21804e21034fc",
+      "bytes": 17892
+    },
+    {
+      "relative_path": "code/controlled_image_diagnostic.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_image_diagnostic.py",
+        "sha256": "d0603e4c9f2be07be5920789f01a1911393559817bfe4c120ac6ac98fefcf4ed",
+        "bytes": 9082
+      },
+      "sha256": "d0603e4c9f2be07be5920789f01a1911393559817bfe4c120ac6ac98fefcf4ed",
+      "bytes": 9082
+    },
+    {
+      "relative_path": "code/controlled_independent.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_independent.py",
+        "sha256": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+        "bytes": 7540
+      },
+      "sha256": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+      "bytes": 7540
+    },
+    {
+      "relative_path": "code/controlled_inventory.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_inventory.py",
+        "sha256": "db3bb49adcc595eace8d1de72d461354828f956be126a6fb9bc36f5c58ad563b",
+        "bytes": 24304
+      },
+      "sha256": "db3bb49adcc595eace8d1de72d461354828f956be126a6fb9bc36f5c58ad563b",
+      "bytes": 24304
+    },
+    {
+      "relative_path": "code/controlled_metadata_audit.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_metadata_audit.py",
+        "sha256": "140c59b09ffffbd716c9554364b41a3449b68f35dc844e30bf84995dffc6b083",
+        "bytes": 11677
+      },
+      "sha256": "140c59b09ffffbd716c9554364b41a3449b68f35dc844e30bf84995dffc6b083",
+      "bytes": 11677
+    },
+    {
+      "relative_path": "code/controlled_model.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_model.py",
+        "sha256": "c137dd68baead99af8623737c5c34dcd569f535ff117ed29472fd5fa0dddc8d1",
+        "bytes": 4169
+      },
+      "sha256": "c137dd68baead99af8623737c5c34dcd569f535ff117ed29472fd5fa0dddc8d1",
+      "bytes": 4169
+    },
+    {
+      "relative_path": "code/controlled_preview.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_preview.py",
+        "sha256": "39d16a1022d19c6163c30886066c74e84de2d2ff6b201590c60a44a737f80453",
+        "bytes": 3215
+      },
+      "sha256": "39d16a1022d19c6163c30886066c74e84de2d2ff6b201590c60a44a737f80453",
+      "bytes": 3215
+    },
+    {
+      "relative_path": "code/controlled_restore.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_restore.py",
+        "sha256": "63a4c60e8b1b844c7187e63943e444ad6ba813424a17e800ca7498cee430b192",
+        "bytes": 28356
+      },
+      "sha256": "63a4c60e8b1b844c7187e63943e444ad6ba813424a17e800ca7498cee430b192",
+      "bytes": 28356
+    },
+    {
+      "relative_path": "code/controlled_runtime.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_runtime.py",
+        "sha256": "a375bc34692310b66ff856d8e3472a72319df822cf2bb549b9189ed9f0823772",
+        "bytes": 28398
+      },
+      "sha256": "a375bc34692310b66ff856d8e3472a72319df822cf2bb549b9189ed9f0823772",
+      "bytes": 28398
+    },
+    {
+      "relative_path": "code/controlled_schema_audit.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/controlled_schema_audit.py",
+        "sha256": "0349571e7abbd582befdff60f93a783b2ceae587935b3ef4f45d72ad6decba5b",
+        "bytes": 3490
+      },
+      "sha256": "0349571e7abbd582befdff60f93a783b2ceae587935b3ef4f45d72ad6decba5b",
+      "bytes": 3490
+    },
+    {
+      "relative_path": "code/spatial_revision.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/spatial_revision.py",
+        "sha256": "29132d9d5545dea6d0e25c3d7a07d30129a9fc34e5ea8967aac90a3c194bf794",
+        "bytes": 37703
+      },
+      "sha256": "29132d9d5545dea6d0e25c3d7a07d30129a9fc34e5ea8967aac90a3c194bf794",
+      "bytes": 37703
+    },
+    {
+      "relative_path": "code/spatial_finalize.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/spatial_finalize.py",
+        "sha256": "20e26c0ef76266e00137bb3525ea798db2ea03e3e0a070f81906a8650b9bd15f",
+        "bytes": 31140
+      },
+      "sha256": "20e26c0ef76266e00137bb3525ea798db2ea03e3e0a070f81906a8650b9bd15f",
+      "bytes": 31140
+    },
+    {
+      "relative_path": "code/spatial_directory.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/spatial_directory.py",
+        "sha256": "f873d7a0585540507c4ca709d31dd5bf9053bdc20e09c3a9da8e931137c5d47a",
+        "bytes": 11122
+      },
+      "sha256": "f873d7a0585540507c4ca709d31dd5bf9053bdc20e09c3a9da8e931137c5d47a",
+      "bytes": 11122
+    },
+    {
+      "relative_path": "code/spatial_delivery.py",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/spatial_delivery.py",
+        "sha256": "86dc84a5ba7dfa48c924ca448ded694d68aac39fc6b624049923031ebfe17581",
+        "bytes": 9584
+      },
+      "sha256": "86dc84a5ba7dfa48c924ca448ded694d68aac39fc6b624049923031ebfe17581",
+      "bytes": 9584
+    },
+    {
+      "relative_path": "protocol/libero_spatial_action_consequence_20261118_quantum.json",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_action_consequence_20261118_quantum.json",
+        "sha256": "06c2182f9ade6280330c45134bfed433d261f3ddb580caf920a12ed519d72fec",
+        "bytes": 31864
+      },
+      "sha256": "06c2182f9ade6280330c45134bfed433d261f3ddb580caf920a12ed519d72fec",
+      "bytes": 31864
+    },
+    {
+      "relative_path": "protocol/libero_spatial_restore_revision_20261118.md",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_restore_revision_20261118.md",
+        "sha256": "ebf36ceea2c69a8e05338126b514fdd81287ae24d798a5562af2578c856e49c0",
+        "bytes": 5843
+      },
+      "sha256": "ebf36ceea2c69a8e05338126b514fdd81287ae24d798a5562af2578c856e49c0",
+      "bytes": 5843
+    },
+    {
+      "relative_path": "protocol/libero_spatial_action_consequence_20261116.json",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_action_consequence_20261116.json",
+        "sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+        "bytes": 31750
+      },
+      "sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+      "bytes": 31750
+    },
+    {
+      "relative_path": "protocol/libero_spatial_action_consequence_20261116.schema.json",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_action_consequence_20261116.schema.json",
+        "sha256": "b9c715e482152507aec294621eb206812c7fd08ecac2b5a0b5ca803a24d5f8c9",
+        "bytes": 4934
+      },
+      "sha256": "b9c715e482152507aec294621eb206812c7fd08ecac2b5a0b5ca803a24d5f8c9",
+      "bytes": 4934
+    },
+    {
+      "relative_path": "source_manifests/sources.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/sources.json",
+        "sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+        "bytes": 1216744
+      },
+      "sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+      "bytes": 1216744
+    },
+    {
+      "relative_path": "source_manifests/partition_manifest.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/partition_manifest.json",
+        "sha256": "725c36975b6b351800e4802d609c1581d03a168954b92d15002176ab7938f63a",
+        "bytes": 96639
+      },
+      "sha256": "725c36975b6b351800e4802d609c1581d03a168954b92d15002176ab7938f63a",
+      "bytes": 96639
+    },
+    {
+      "relative_path": "source_manifests/source_hdf5_structure.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/source_hdf5_structure.json",
+        "sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+        "bytes": 253660
+      },
+      "sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+      "bytes": 253660
+    },
+    {
+      "relative_path": "protocol/asset_manifest.json",
+      "source": {
+        "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/protocol/asset_manifest.json",
+        "sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337",
+        "bytes": 927
+      },
+      "sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337",
+      "bytes": 927
+    },
+    {
+      "relative_path": "authorization/goal_libero_spatial_revise_restore_collect_20261118.md",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/prompts/goal_libero_spatial_revise_restore_collect_20261118.md",
+        "sha256": "127546717a0a7c5f40fd816c186972539747370718a528a5e87570565d560163",
+        "bytes": 19596
+      },
+      "sha256": "127546717a0a7c5f40fd816c186972539747370718a528a5e87570565d560163",
+      "bytes": 19596
+    },
+    {
+      "relative_path": "authorization/session_migration_research_history_20261118.md",
+      "source": {
+        "path": "/srv/wam/code/WAMFailureRoutes/prompts/session_migration_research_history_20261118.md",
+        "sha256": "5392b2915960b80154dea8fb5fdb91edc3355d99034082612a00f0b4f72a3cf5",
+        "bytes": 31488
+      },
+      "sha256": "5392b2915960b80154dea8fb5fdb91edc3355d99034082612a00f0b4f72a3cf5",
+      "bytes": 31488
+    }
+  ],
+  "status": "packaged",
+  "server_root": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116",
+  "snapshot": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/delivery_20261119",
+  "data_integrity": "pass",
+  "development_gate": "fail",
+  "counts": {
+    "pilot": {
+      "candidates": 536,
+      "successes": 527,
+      "failures": 9,
+      "states": 134,
+      "all_success_states": 129,
+      "all_failure_states": 1,
+      "pairs": 804,
+      "mixed_states": 4,
+      "mixed_pairs": 13,
+      "mixed_sources": 3,
+      "mixed_tasks": 3,
+      "sources_with_states": 20,
+      "declared_sources": 20
+    },
+    "added": {
+      "candidates": 1712,
+      "successes": 1558,
+      "failures": 154,
+      "states": 428,
+      "all_success_states": 372,
+      "all_failure_states": 30,
+      "pairs": 2568,
+      "mixed_states": 26,
+      "mixed_pairs": 80,
+      "mixed_sources": 17,
+      "mixed_tasks": 7,
+      "sources_with_states": 60,
+      "declared_sources": 60
+    },
+    "total": {
+      "candidates": 2248,
+      "successes": 2085,
+      "failures": 163,
+      "states": 562,
+      "all_success_states": 501,
+      "all_failure_states": 31,
+      "pairs": 3372,
+      "mixed_states": 30,
+      "mixed_pairs": 93,
+      "mixed_sources": 20,
+      "mixed_tasks": 7,
+      "sources_with_states": 80,
+      "declared_sources": 80
+    }
+  }
+}

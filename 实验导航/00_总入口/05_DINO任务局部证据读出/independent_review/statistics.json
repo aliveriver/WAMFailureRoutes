@@ -1,0 +1,1497 @@
+{
+  "passed": true,
+  "score_files": 30,
+  "numeric_points": 4200,
+  "null_points": 0,
+  "max_point_error": 0.0,
+  "paired_CIs": 240,
+  "max_CI_error": 0.0,
+  "errors": [],
+  "comparisons": {
+    "best/dino_dual_minus_vae_dual/full": {
+      "AUROC": {
+        "mean": 0.05485111743922799,
+        "low": 0.010517900276118741,
+        "high": 0.10021638496837004
+      },
+      "mixed_accuracy": {
+        "mean": -0.006062443164595255,
+        "low": -0.0709373457282071,
+        "high": 0.054221609968919865
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.04354855006567648,
+        "low": -0.014871022271453052,
+        "high": 0.10419853574504735
+      }
+    },
+    "best/dino_dual_minus_vae_dual/fixed_near": {
+      "AUROC": {
+        "mean": 0.00039843523616345244,
+        "low": -0.07801262938094985,
+        "high": 0.08438529279405817
+      },
+      "mixed_accuracy": {
+        "mean": 0.09751037344398339,
+        "low": -0.04824388318863455,
+        "high": 0.23090540213178293
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.0055325034578147525,
+        "low": -0.11553354199056266,
+        "high": 0.10756322715612193
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.009383924928600518,
+        "low": 0.0038657058264901143,
+        "high": 0.047886270108492356
+      },
+      "mixed_accuracy": {
+        "mean": 0.04982363315696636,
+        "low": 0.049019607843137226,
+        "high": 0.05076628352490422
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.13139329805996475,
+        "low": 0.0977011494252874,
+        "high": 0.16013071895424835
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.04782165085195389,
+        "low": -0.04086435601198113,
+        "high": 0.07414765444757754
+      },
+      "mixed_accuracy": {
+        "mean": 0.04896285576459236,
+        "low": -0.2456140350877193,
+        "high": 0.22769028871391075
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.00578871201157749,
+        "low": -0.1602870813397129,
+        "high": 0.11089238845144356
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.060476642412738535,
+        "low": 0.04580498866213153,
+        "high": 0.1507246376811594
+      },
+      "mixed_accuracy": {
+        "mean": -0.0675477239353891,
+        "low": -0.14404761904761904,
+        "high": 0.022494887525562352
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.09948604992657856,
+        "low": 0.04880952380952382,
+        "high": 0.1881390593047035
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.12272780189259763,
+        "low": 0.07745793352802112,
+        "high": 0.28502031443207915
+      },
+      "mixed_accuracy": {
+        "mean": 0.011494252873563204,
+        "low": -0.11254295532646046,
+        "high": 0.08079526226734346
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.019582801191996513,
+        "low": -0.11254295532646047,
+        "high": 0.2094017094017094
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.12148857526881712,
+        "low": 0.021726190476190493,
+        "high": 0.23330026455026456
+      },
+      "mixed_accuracy": {
+        "mean": -0.05540166204986152,
+        "low": -0.20155038759689922,
+        "high": 0.052706552706552744
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.016158818097876226,
+        "low": -0.12273901808785531,
+        "high": 0.08974358974358972
+      }
+    },
+    "best/dino_dual_minus_vae_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.03690873850468068,
+        "low": -0.09803921568627454,
+        "high": 0.19153069153069155
+      },
+      "mixed_accuracy": {
+        "mean": -0.04905063291139222,
+        "low": -0.14900153609831027,
+        "high": 0.10158730158730157
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.05590717299578063,
+        "low": -0.07450076804915513,
+        "high": 0.27539682539682536
+      }
+    },
+    "best/dino_dual_minus_vae_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.03907732937195685,
+        "low": -0.00413712876205634,
+        "high": 0.08991649156861303
+      },
+      "mixed_accuracy": {
+        "mean": -0.007650843331594603,
+        "low": -0.08398766045870748,
+        "high": 0.06395647662091901
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.07911667536080685,
+        "low": 0.0051400308485542705,
+        "high": 0.17189532593842935
+      }
+    },
+    "best/dino_dual_minus_vae_dual/clipped": {
+      "AUROC": {
+        "mean": 0.07780387551379914,
+        "low": -0.02180016784140036,
+        "high": 0.1771534261435676
+      },
+      "mixed_accuracy": {
+        "mean": -0.0038591413410516973,
+        "low": -0.10327747001475446,
+        "high": 0.07775678822092649
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.005788712011577268,
+        "low": -0.08492758838920535,
+        "high": 0.07356702176816578
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/full": {
+      "AUROC": {
+        "mean": 0.012155071887496982,
+        "low": -0.01012826110795366,
+        "high": 0.03472889058006755
+      },
+      "mixed_accuracy": {
+        "mean": -0.0187935738102456,
+        "low": -0.055219267603993816,
+        "high": 0.0188550810868812
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.010255633020106902,
+        "low": -0.023228235297239476,
+        "high": 0.04078166556115586
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/fixed_near": {
+      "AUROC": {
+        "mean": 0.040495508548246906,
+        "low": -0.028350207666729403,
+        "high": 0.11642181135464845
+      },
+      "mixed_accuracy": {
+        "mean": -0.0013831258644536604,
+        "low": -0.08101444627695316,
+        "high": 0.07644908060650855
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.013831258644536604,
+        "low": -0.025529617963828487,
+        "high": 0.05689732614669205
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.0005213291627000904,
+        "low": -0.06798941798941797,
+        "high": 0.041152263374485555
+      },
+      "mixed_accuracy": {
+        "mean": -0.060846560846560815,
+        "low": -0.19281045751633985,
+        "high": 0.09386973180076628
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.040564373897707284,
+        "low": -0.0980392156862745,
+        "high": 0.026819923371647514
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.007927762473217026,
+        "low": -0.013381410256410228,
+        "high": 0.0297327264239029
+      },
+      "mixed_accuracy": {
+        "mean": -0.015436565364206456,
+        "low": -0.07742782152230972,
+        "high": 0.12440191387559807
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.0383502170767005,
+        "low": -0.0045931758530183275,
+        "high": 0.1111111111111111
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.01220605293683441,
+        "low": 0.0054421768707483276,
+        "high": 0.035392535392535396
+      },
+      "mixed_accuracy": {
+        "mean": -0.044419970631424444,
+        "low": -0.0607142857142857,
+        "high": -0.026490066225165587
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.0469897209985316,
+        "low": -0.065121412803532,
+        "high": -0.022494887525562352
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.016697433850554666,
+        "low": 0.004476703039878867,
+        "high": 0.038601899092970515
+      },
+      "mixed_accuracy": {
+        "mean": -0.023627075351213223,
+        "low": -0.04991539763113365,
+        "high": 0.03675213675213677
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.03150276713495115,
+        "low": 0.006837606837606851,
+        "high": 0.05118443316412861
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.05290658602150533,
+        "low": -0.0639386189258312,
+        "high": 0.11601000625390867
+      },
+      "mixed_accuracy": {
+        "mean": 0.03462603878116344,
+        "low": -0.034782608695652174,
+        "high": 0.1201550387596899
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.022160664819944498,
+        "low": -0.009971509971509973,
+        "high": 0.049095607235142114
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": -0.01816569755453834,
+        "low": -0.10450660450660448,
+        "high": 0.04852446028916616
+      },
+      "mixed_accuracy": {
+        "mean": -0.003428270042194148,
+        "low": -0.08174603174603175,
+        "high": 0.03658536585365857
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.01793248945147674,
+        "low": -0.1166666666666667,
+        "high": 0.12764227642276424
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.026019259083835844,
+        "low": 0.00013607915265776926,
+        "high": 0.05257509434901709
+      },
+      "mixed_accuracy": {
+        "mean": -0.023474178403755763,
+        "low": -0.060293728231254395,
+        "high": 0.014976187614222312
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.005738132498695814,
+        "low": -0.04316797754712289,
+        "high": 0.05362594758762919
+      }
+    },
+    "best/dino_task_local_minus_dino_dual/clipped": {
+      "AUROC": {
+        "mean": -0.03489484787194719,
+        "low": -0.09820765983390779,
+        "high": 0.024080354234062153
+      },
+      "mixed_accuracy": {
+        "mean": -0.012301013024601959,
+        "low": -0.0615011296585582,
+        "high": 0.03869962821713985
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.016521948866377145,
+        "low": -0.028244992660235564,
+        "high": 0.0524901125905691
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/full": {
+      "AUROC": {
+        "mean": -0.003838707993107704,
+        "low": -0.01860384610267654,
+        "high": 0.011150099481174664
+      },
+      "mixed_accuracy": {
+        "mean": -0.021218551076083614,
+        "low": -0.03629066622651984,
+        "high": -0.00632696693616144
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.018844094169950587,
+        "low": -0.03375266354447975,
+        "high": -0.0053616612294885855
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/fixed_near": {
+      "AUROC": {
+        "mean": -0.014959432048681498,
+        "low": -0.04734811459567379,
+        "high": 0.012169782520420601
+      },
+      "mixed_accuracy": {
+        "mean": -0.017289073305670755,
+        "low": -0.07232137986525924,
+        "high": 0.03174802584350318
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.02835408022130015,
+        "low": -0.0676100896606515,
+        "high": 0.007247820312951081
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": -0.005009293258987246,
+        "low": -0.013668430335096978,
+        "high": 0.010662177328843966
+      },
+      "mixed_accuracy": {
+        "mean": -0.03395061728395066,
+        "low": -0.07434640522875818,
+        "high": 0.013409961685823738
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.031305114638447984,
+        "low": -0.05964052287581704,
+        "high": 0.0019157088122605526
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.009754106723803835,
+        "low": -0.008473118279569869,
+        "high": 0.013971092811803051
+      },
+      "mixed_accuracy": {
+        "mean": -0.01157742402315487,
+        "low": -0.0533625730994152,
+        "high": 0.047049441786283876
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.0033767486734200824,
+        "low": -0.027046783625731024,
+        "high": 0.03508771929824563
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.0023463039122640916,
+        "low": -0.012811791383219973,
+        "high": 0.030888030888030864
+      },
+      "mixed_accuracy": {
+        "mean": -0.005873715124816492,
+        "low": -0.013245033112582813,
+        "high": 0.00204498977505115
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.009544787077826689,
+        "low": -0.03809523809523807,
+        "high": 0.034764826175869144
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": -0.006502685891998761,
+        "low": -0.011305423070128976,
+        "high": 0.040692640692640704
+      },
+      "mixed_accuracy": {
+        "mean": -0.012345679012345623,
+        "low": -0.024914089347079043,
+        "high": 0.020512820512820513
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.0148999574286931,
+        "low": -0.026495726495726474,
+        "high": -0.010152284263959385
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.02582325268817187,
+        "low": -0.0197499289570901,
+        "high": 0.0494449656035022
+      },
+      "mixed_accuracy": {
+        "mean": -0.04755309325946455,
+        "low": -0.06956521739130438,
+        "high": -0.02991452991452992
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.014312096029547638,
+        "low": -0.042028985507246354,
+        "high": 0.019943019943019946
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": -0.01816569755453834,
+        "low": -0.04176379176379177,
+        "high": 0.01940978411566648
+      },
+      "mixed_accuracy": {
+        "mean": -0.031118143459915593,
+        "low": -0.07142857142857147,
+        "high": 0.009984639016897057
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.042457805907173074,
+        "low": -0.08492063492063491,
+        "high": 0.004878048780487809
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/unclipped": {
+      "AUROC": {
+        "mean": -0.009600836290611037,
+        "low": -0.025561724482030992,
+        "high": 0.005270801583931318
+      },
+      "mixed_accuracy": {
+        "mean": -0.022865588593288133,
+        "low": -0.04021771771771773,
+        "high": -0.006019402785499658
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.025821596244131495,
+        "low": -0.04097474601978657,
+        "high": -0.01019216527048951
+      }
+    },
+    "best/dino_task_local_minus_dino_current_local/clipped": {
+      "AUROC": {
+        "mean": 0.010085687566603552,
+        "low": -0.019473073579824203,
+        "high": 0.04478164740074432
+      },
+      "mixed_accuracy": {
+        "mean": -0.018933912204534442,
+        "low": -0.04598924080662252,
+        "high": 0.006294267521270677
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.009165460684997573,
+        "low": -0.034639664996065904,
+        "high": 0.011558699411305395
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/full": {
+      "AUROC": {
+        "mean": 0.22360264870516822,
+        "low": 0.18936645621809603,
+        "high": 0.2528882692475039
+      },
+      "mixed_accuracy": {
+        "mean": 0.2550772961503486,
+        "low": 0.18494592288004516,
+        "high": 0.33422171761838193
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2662422956451449,
+        "low": 0.21719795234464062,
+        "high": 0.3210970646032156
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/fixed_near": {
+      "AUROC": {
+        "mean": 0.13271515502752823,
+        "low": 0.017997844207878123,
+        "high": 0.22622261503026386
+      },
+      "mixed_accuracy": {
+        "mean": 0.15421853388658358,
+        "low": 0.01727137081247595,
+        "high": 0.29487327188940093
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.12448132780082988,
+        "low": -0.009809181183202897,
+        "high": 0.24573827465246195
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.19187179835894652,
+        "low": 0.1500187055742611,
+        "high": 0.2123456790123457
+      },
+      "mixed_accuracy": {
+        "mean": 0.30820105820105814,
+        "low": 0.2647058823529412,
+        "high": 0.3591954022988506
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.27116402116402116,
+        "low": 0.2679738562091503,
+        "high": 0.2749042145593869
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.27033976124885206,
+        "low": 0.14703525641025642,
+        "high": 0.39933675652545997
+      },
+      "mixed_accuracy": {
+        "mean": 0.22262421611191519,
+        "low": -0.01706036745406821,
+        "high": 0.5725677830940988
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.30680173661360344,
+        "low": 0.1496062992125984,
+        "high": 0.456140350877193
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.2331540651692503,
+        "low": 0.17301587301587304,
+        "high": 0.25920205920205924
+      },
+      "mixed_accuracy": {
+        "mean": 0.25477239353891334,
+        "low": 0.1175869120654397,
+        "high": 0.47976190476190483
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.27386196769456683,
+        "low": 0.18813905930470345,
+        "high": 0.39285714285714285
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.20865971494619906,
+        "low": 0.15699002283928362,
+        "high": 0.2193066559014987
+      },
+      "mixed_accuracy": {
+        "mean": 0.2141336739037888,
+        "low": 0.12013536379018615,
+        "high": 0.422680412371134
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.24286930608769697,
+        "low": 0.1393162393162393,
+        "high": 0.4518900343642611
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.19163306451612894,
+        "low": 0.066468253968254,
+        "high": 0.35461309523809526
+      },
+      "mixed_accuracy": {
+        "mean": 0.35780240073868885,
+        "low": 0.2592592592592593,
+        "high": 0.5
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.21698984302862412,
+        "low": -0.015669515669515688,
+        "high": 0.36434108527131787
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.14649057693100742,
+        "low": 0.08488733488733491,
+        "high": 0.24093879976232915
+      },
+      "mixed_accuracy": {
+        "mean": 0.2510548523206749,
+        "low": 0.19841269841269846,
+        "high": 0.33333333333333326
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.27056962025316456,
+        "low": 0.1849206349206349,
+        "high": 0.3560975609756097
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.28221279720789927,
+        "low": 0.24024471363609556,
+        "high": 0.3227390847609796
+      },
+      "mixed_accuracy": {
+        "mean": 0.2706485828551557,
+        "low": 0.20753440554618033,
+        "high": 0.3393151551477398
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.315771170231264,
+        "low": 0.26266624202644767,
+        "high": 0.3702053076586321
+      }
+    },
+    "best/dino_real_dual_minus_dino_dual/clipped": {
+      "AUROC": {
+        "mean": 0.038776886105130415,
+        "low": -0.04252663499262135,
+        "high": 0.12714530609757954
+      },
+      "mixed_accuracy": {
+        "mean": 0.23347805113362285,
+        "low": 0.12921525641524864,
+        "high": 0.3607885471656289
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.19753979739507954,
+        "low": 0.11825815970816811,
+        "high": 0.28709248188751796
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/full": {
+      "AUROC": {
+        "mean": 0.009382392751137725,
+        "low": -0.026211749729225048,
+        "high": 0.039322815905818015
+      },
+      "mixed_accuracy": {
+        "mean": -0.07931696473678895,
+        "low": -0.13427756096085194,
+        "high": -0.028065822101148444
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.013640497120339545,
+        "low": -0.043802135386644236,
+        "high": 0.06450322316083718
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/fixed_near": {
+      "AUROC": {
+        "mean": -0.002257799671592786,
+        "low": -0.08116949615954368,
+        "high": 0.08422177522329409
+      },
+      "mixed_accuracy": {
+        "mean": 0.052558782849239316,
+        "low": -0.06452014122933722,
+        "high": 0.18312777533792024
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.12863070539419091,
+        "low": 0.018415991848840796,
+        "high": 0.2401028138528138
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": -0.025522462486966657,
+        "low": -0.041181657848324484,
+        "high": -0.02393197795496645
+      },
+      "mixed_accuracy": {
+        "mean": -0.11948853615520294,
+        "low": -0.173202614379085,
+        "high": -0.056513409961685836
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.042328042328042326,
+        "low": 0.004789272030651344,
+        "high": 0.07434640522875817
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.053667993061932484,
+        "low": -0.14420196833547283,
+        "high": 0.1955128205128205
+      },
+      "mixed_accuracy": {
+        "mean": -0.04751567776169807,
+        "low": -0.3181818181818182,
+        "high": 0.09649122807017545
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.05643994211287984,
+        "low": -0.1826156299840511,
+        "high": 0.20540935672514618
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.03298006959822841,
+        "low": -0.05963718820861674,
+        "high": 0.10181159420289855
+      },
+      "mixed_accuracy": {
+        "mean": -0.029368575624082238,
+        "low": -0.08095238095238094,
+        "high": 0.03476482617586918
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.0011013215859031478,
+        "low": -0.1202380952380952,
+        "high": 0.18507157464212684
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": -0.054940211877796075,
+        "low": -0.18389610389610392,
+        "high": -0.006977565801095209
+      },
+      "mixed_accuracy": {
+        "mean": -0.06555981268624955,
+        "low": -0.13745704467353956,
+        "high": -0.0017094017094017033
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.019582801191996513,
+        "low": -0.09793814432989689,
+        "high": 0.06923076923076925
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": -0.012012768817204367,
+        "low": -0.14479166666666668,
+        "high": 0.0818452380952381
+      },
+      "mixed_accuracy": {
+        "mean": -0.016158818097876226,
+        "low": -0.1057971014492754,
+        "high": 0.03100775193798455
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.09464450600184665,
+        "low": -0.2739130434782609,
+        "high": 0.03846153846153851
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.06319848241164583,
+        "low": -0.13081798375916023,
+        "high": 0.07034492629168455
+      },
+      "mixed_accuracy": {
+        "mean": -0.17906118143459904,
+        "low": -0.21351766513056836,
+        "high": -0.11507936507936511
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.01318565400843874,
+        "low": -0.0420634920634921,
+        "high": 0.04552845528455285
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.014791172541153697,
+        "low": -0.021814758082283944,
+        "high": 0.04843915645930574
+      },
+      "mixed_accuracy": {
+        "mean": -0.0791166753608068,
+        "low": -0.13238581953972067,
+        "high": -0.023993131651542723
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.01808381151104166,
+        "low": -0.047525933717950206,
+        "high": 0.08657973061191279
+      }
+    },
+    "endpoint/dino_dual_minus_vae_dual/clipped": {
+      "AUROC": {
+        "mean": 0.001756160153106756,
+        "low": -0.07286033167566397,
+        "high": 0.06703321787401863
+      },
+      "mixed_accuracy": {
+        "mean": -0.07959479015918947,
+        "low": -0.1717864499675074,
+        "high": -0.004989500521942366
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.007477086348287698,
+        "low": -0.07506908459652359,
+        "high": 0.07447021764604117
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/full": {
+      "AUROC": {
+        "mean": 0.011454203935838736,
+        "low": -0.009488199238759343,
+        "high": 0.03530722434412457
+      },
+      "mixed_accuracy": {
+        "mean": -0.017429524098211524,
+        "low": -0.04951730867503002,
+        "high": 0.020374358915380017
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.003384864100232421,
+        "low": -0.024235852316697847,
+        "high": 0.03394928909499231
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/fixed_near": {
+      "AUROC": {
+        "mean": -0.009164010431758851,
+        "low": -0.045391982577843354,
+        "high": 0.04016974714710987
+      },
+      "mixed_accuracy": {
+        "mean": -0.03872752420470271,
+        "low": -0.11612984685565332,
+        "high": 0.04723447000178809
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.027662517289073207,
+        "low": -0.0818331374853114,
+        "high": 0.03362031611092767
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.03603971168230646,
+        "low": 0.010317460317460336,
+        "high": 0.059951365506921074
+      },
+      "mixed_accuracy": {
+        "mean": -0.024250440917107596,
+        "low": -0.12908496732026142,
+        "high": 0.09865900383141767
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.007936507936507908,
+        "low": -0.06454248366013073,
+        "high": 0.05842911877394633
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": -0.0045403530252015045,
+        "low": -0.022355769230769245,
+        "high": 0.011627906976744207
+      },
+      "mixed_accuracy": {
+        "mean": -0.04245055475156778,
+        "low": -0.11417322834645673,
+        "high": 0.007177033492822986
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.04751567776169796,
+        "low": -0.08005249343832022,
+        "high": -0.0058479532163742505
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": -0.03159601391964573,
+        "low": -0.06413043478260871,
+        "high": -0.006306306306306335
+      },
+      "mixed_accuracy": {
+        "mean": -0.05763582966226144,
+        "low": -0.08609271523178812,
+        "high": -0.02249488752556239
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.04038179148311316,
+        "low": -0.0613496932515338,
+        "high": -0.025000000000000022
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.05878195213624038,
+        "low": 0.017753047164811853,
+        "high": 0.08406926406926407
+      },
+      "mixed_accuracy": {
+        "mean": -0.024265644955300147,
+        "low": -0.04639175257731959,
+        "high": -0.00423011844331637
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.01936994465730102,
+        "low": -0.03006872852233679,
+        "high": 0.04145516074450084
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.007342069892473213,
+        "low": -0.03439153439153442,
+        "high": 0.11508951406649615
+      },
+      "mixed_accuracy": {
+        "mean": -0.016158818097876226,
+        "low": -0.08831908831908834,
+        "high": 0.025839793281653717
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.09602954755309329,
+        "low": -0.031339031339031355,
+        "high": 0.20434782608695654
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.016010969524516527,
+        "low": 0.003956327056369983,
+        "high": 0.05317884729649432
+      },
+      "mixed_accuracy": {
+        "mean": 0.050632911392405,
+        "low": -0.035714285714285664,
+        "high": 0.1804878048780488
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.024525316455696222,
+        "low": -0.031490015360983135,
+        "high": 0.1048780487804878
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.004972651909582071,
+        "low": -0.01920443287033845,
+        "high": 0.0358378592068152
+      },
+      "mixed_accuracy": {
+        "mean": -0.019822639540949316,
+        "low": -0.06186961974246501,
+        "high": 0.03680850960944209
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.00878108155103452,
+        "low": -0.031281499556344274,
+        "high": 0.05562587360577906
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_dual/clipped": {
+      "AUROC": {
+        "mean": 0.0345795002283551,
+        "low": -0.014709936137304817,
+        "high": 0.0887898029556648
+      },
+      "mixed_accuracy": {
+        "mean": -0.01410998552821996,
+        "low": -0.04514883742995559,
+        "high": 0.020654850069273277
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.004100337674867394,
+        "low": -0.031183772328186494,
+        "high": 0.01689380595135673
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/full": {
+      "AUROC": {
+        "mean": 0.02339205361673291,
+        "low": 0.01290629129085325,
+        "high": 0.03341473127110278
+      },
+      "mixed_accuracy": {
+        "mean": -0.009750429423057483,
+        "low": -0.03463515020333207,
+        "high": 0.015146322948242636
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.012882691724765083,
+        "low": -0.04766375743577241,
+        "high": 0.019952425490802287
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/fixed_near": {
+      "AUROC": {
+        "mean": -0.00177484787018245,
+        "low": -0.029614194843066585,
+        "high": 0.019857886728272402
+      },
+      "mixed_accuracy": {
+        "mean": -0.011756569847856224,
+        "low": -0.07038869824796339,
+        "high": 0.05042128405146915
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.004149377593361203,
+        "low": -0.07897831070944639,
+        "high": 0.08980201640877146
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.00951992384060929,
+        "low": -0.02865961199294535,
+        "high": 0.06603067714178827
+      },
+      "mixed_accuracy": {
+        "mean": -0.043209876543209846,
+        "low": -0.10784313725490195,
+        "high": 0.03256704980842914
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.051587301587301626,
+        "low": -0.17320261437908493,
+        "high": 0.09099616858237547
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": -0.002244668911335568,
+        "low": -0.014378501660964845,
+        "high": 0.029407051282051306
+      },
+      "mixed_accuracy": {
+        "mean": -0.0354558610709117,
+        "low": -0.08464566929133856,
+        "high": -0.005582137161084522
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.008924264351181876,
+        "low": -0.06889763779527558,
+        "high": 0.06505847953216372
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.04912738584836018,
+        "low": 0.03079710144927535,
+        "high": 0.08674388674388674
+      },
+      "mixed_accuracy": {
+        "mean": 0.03854625550660784,
+        "low": -0.013095238095238085,
+        "high": 0.09202453987730062
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.022026431718061623,
+        "low": -0.057142857142857155,
+        "high": 0.08384458077709611
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.036588002461374725,
+        "low": 0.020163471801845283,
+        "high": 0.06510822510822512
+      },
+      "mixed_accuracy": {
+        "mean": -0.007875691783737926,
+        "low": -0.03214890016920472,
+        "high": 0.03076923076923077
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.0031928480204342913,
+        "low": -0.018900343642611655,
+        "high": 0.05299145299145299
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": -0.003461021505376305,
+        "low": -0.020667989417989457,
+        "high": 0.04333617504973003
+      },
+      "mixed_accuracy": {
+        "mean": 0.011080332409972304,
+        "low": -0.10541310541310545,
+        "high": 0.09565217391304348
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.03000923361034169,
+        "low": -0.0584045584045584,
+        "high": 0.1144927536231884
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.02450616520268878,
+        "low": 0.00406020994256288,
+        "high": 0.034033613445378176
+      },
+      "mixed_accuracy": {
+        "mean": -0.010548523206751037,
+        "low": -0.03840245775729647,
+        "high": 0.0341463414634147
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.06355485232067504,
+        "low": -0.09139784946236566,
+        "high": -0.016260162601626032
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/unclipped": {
+      "AUROC": {
+        "mean": 0.009945303819164142,
+        "low": -0.004462054458744638,
+        "high": 0.02787421040783511
+      },
+      "mixed_accuracy": {
+        "mean": -0.005912015301686613,
+        "low": -0.04258606407120881,
+        "high": 0.03289589814394072
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.009911319770474769,
+        "low": -0.05296630654280017,
+        "high": 0.03652684889059093
+      }
+    },
+    "endpoint/dino_task_local_minus_dino_current_local/clipped": {
+      "AUROC": {
+        "mean": 0.07095321980818153,
+        "low": 0.023396404866153193,
+        "high": 0.11581740098433892
+      },
+      "mixed_accuracy": {
+        "mean": -0.015074770863482745,
+        "low": -0.0394076465181424,
+        "high": 0.010888273523779506
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": -0.01700434153400865,
+        "low": -0.05482776924225936,
+        "high": 0.014260886172650913
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/full": {
+      "AUROC": {
+        "mean": 0.23532093325889536,
+        "low": 0.2006043953311632,
+        "high": 0.2763157844246361
+      },
+      "mixed_accuracy": {
+        "mean": 0.2374962109730222,
+        "low": 0.17244921845313327,
+        "high": 0.306867141715399
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.25916944528645036,
+        "low": 0.2025028516755789,
+        "high": 0.3185203214733353
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/fixed_near": {
+      "AUROC": {
+        "mean": 0.13299888921085667,
+        "low": 0.04433527477003386,
+        "high": 0.23562313458143327
+      },
+      "mixed_accuracy": {
+        "mean": 0.18118948824343006,
+        "low": 0.059358609530186346,
+        "high": 0.29615740740740737
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.16943291839557395,
+        "low": 0.06314036098310291,
+        "high": 0.2797868781623294
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_the_plate": {
+      "AUROC": {
+        "mean": 0.25787660365383724,
+        "low": 0.22250280583613916,
+        "high": 0.27283950617283953
+      },
+      "mixed_accuracy": {
+        "mean": 0.3201058201058201,
+        "low": 0.30065359477124187,
+        "high": 0.342911877394636
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.33950617283950624,
+        "low": 0.33620689655172403,
+        "high": 0.34232026143790845
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_the_stove": {
+      "AUROC": {
+        "mean": 0.24191409039893874,
+        "low": 0.07572115384615385,
+        "high": 0.42575952075310225
+      },
+      "mixed_accuracy": {
+        "mean": 0.19874577906415825,
+        "low": -0.049868766404199495,
+        "high": 0.5039872408293461
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.22575976845151957,
+        "low": 0.03674540682414695,
+        "high": 0.47926634768740034
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_bowl_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.24476695138669202,
+        "low": 0.19693877551020408,
+        "high": 0.3083655083655083
+      },
+      "mixed_accuracy": {
+        "mean": 0.22246696035242286,
+        "low": 0.15011037527593815,
+        "high": 0.37857142857142856
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2422907488986784,
+        "low": 0.09304703476482612,
+        "high": 0.425
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_cream_cheese_in_the_bowl": {
+      "AUROC": {
+        "mean": 0.30009645927921635,
+        "low": 0.2030559971736442,
+        "high": 0.4296103896103896
+      },
+      "mixed_accuracy": {
+        "mean": 0.2473392933163049,
+        "low": 0.1794871794871795,
+        "high": 0.4278350515463918
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2901234567901234,
+        "low": 0.23519458544839256,
+        "high": 0.43298969072164945
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_wine_bottle_on_the_rack": {
+      "AUROC": {
+        "mean": 0.19904233870967747,
+        "low": 0.15283446712018137,
+        "high": 0.32142857142857145
+      },
+      "mixed_accuracy": {
+        "mean": 0.278393351800554,
+        "low": 0.19658119658119658,
+        "high": 0.3901808785529715
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2857802400738689,
+        "low": 0.188034188034188,
+        "high": 0.3753623188405797
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/task/put_the_wine_bottle_on_top_of_the_cabinet": {
+      "AUROC": {
+        "mean": 0.17194523485504554,
+        "low": 0.1567599067599068,
+        "high": 0.29391958803723506
+      },
+      "mixed_accuracy": {
+        "mean": 0.20569620253164556,
+        "low": 0.04920634920634922,
+        "high": 0.29032258064516125
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.20622362869198319,
+        "low": 0.11984126984126982,
+        "high": 0.28861788617886175
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/unclipped": {
+      "AUROC": {
+        "mean": 0.2668247868308149,
+        "low": 0.22279323933783926,
+        "high": 0.3187410415475455
+      },
+      "mixed_accuracy": {
+        "mean": 0.2370022604764389,
+        "low": 0.1753167849130177,
+        "high": 0.3014891113214312
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.2735176491045035,
+        "low": 0.22473005553507164,
+        "high": 0.3301394443004292
+      }
+    },
+    "endpoint/dino_real_dual_minus_dino_dual/clipped": {
+      "AUROC": {
+        "mean": 0.1443531023683695,
+        "low": 0.029352895952022846,
+        "high": 0.27249098491099
+      },
+      "mixed_accuracy": {
+        "mean": 0.23818137964302943,
+        "low": 0.1530596053617428,
+        "high": 0.33284002179722605
+      },
+      "independent_value_mixed_accuracy": {
+        "mean": 0.23926676314520012,
+        "low": 0.1520369124880007,
+        "high": 0.3201939794144921
+      }
+    }
+  },
+  "probability_numerics": {
+    "vae_dual/195/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "vae_dual/196/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "vae_dual/197/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_dual/195/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_dual/196/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_dual/197/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_task_local/195/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_task_local/196/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_task_local/197/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_current_local/195/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_current_local/196/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_current_local/197/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_real_dual/195/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_real_dual/196/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_real_dual/197/best": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "vae_dual/195/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "vae_dual/196/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "vae_dual/197/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_dual/195/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_dual/196/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_dual/197/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_task_local/195/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_task_local/196/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_task_local/197/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_current_local/195/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_current_local/196/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_current_local/197/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_real_dual/195/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_real_dual/196/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    },
+    "dino_real_dual/197/endpoint": {
+      "probability_vs_logit_AUROC_difference": 0.0,
+      "saturated_probabilities": 0
+    }
+  },
+  "seconds": 20.26600000000326,
+  "study_metric_functions_imported": false,
+  "test_opened": false
+}

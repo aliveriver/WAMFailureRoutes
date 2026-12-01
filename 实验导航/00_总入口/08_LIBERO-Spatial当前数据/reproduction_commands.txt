@@ -1,0 +1,5 @@
+# Read-only inventory
+/srv/wam/user/.local/bin/uv run --offline --no-project --python /srv/wam/user/LIBERO-plus/.venv/bin/python python -B /srv/wam/code/WAMFailureRoutes/libero_spatial_stage.py catalog --root /srv/wam/data/WAMFailureRoutes --out /srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/catalog
+# Rendering smoke
+MAGICK_HOME=/srv/wam/user/LIBERO-plus/.deployment/sysroot/usr LD_LIBRARY_PATH=/srv/wam/user/LIBERO-plus/.deployment/sysroot/usr/lib/x86_64-linux-gnu:/srv/wam/user/LIBERO-plus/.deployment/sysroot/usr/lib CUDA_VISIBLE_DEVICES=3 MUJOCO_EGL_DEVICE_ID=3 MUJOCO_GL=egl PYOPENGL_PLATFORM=egl /srv/wam/user/LIBERO-plus/.venv/bin/python /srv/wam/user/LIBERO-plus/check_simulation.py --gpu 3 --steps 2 --output /srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/previews/simulation_smoke
+# Collection intentionally disabled because execution authorization is false.

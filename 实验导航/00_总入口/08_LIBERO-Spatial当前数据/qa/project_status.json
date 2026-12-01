@@ -1,0 +1,122 @@
+{
+  "status": "PILOT_BLOCKED",
+  "reason": "Pilot collection completed, engineering checks passed, pilot qualification gate failed",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "49fcd7a3fba6d939f994ff00b64089b3c878bb74d90770e403dd16318157a530",
+    "collection_sha256": "cb8c5a400aa1270f3db72001851a71bd6ab304b2cda36a5457047947d32e6339",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "pilot_groups_declared": 20,
+  "pilot_groups_observed": 20,
+  "missing_pilot_groups": [],
+  "candidates": 536,
+  "candidate_successes": 527,
+  "candidate_failures": 9,
+  "complete_states": 134,
+  "pairs": 804,
+  "mixed_states": 4,
+  "mixed_pairs": 13,
+  "mixed_groups": 3,
+  "mixed_group_ids": [
+    "group_2a3633043a7f6423e55f00a2",
+    "group_3ed0f893579ca9a9c08431e6",
+    "group_c5d13a3697fdd6fb8f83521d"
+  ],
+  "state_patterns": {
+    "(True, True, True, True)": 129,
+    "(False, True, True, True)": 3,
+    "(False, False, True, True)": 1,
+    "(False, False, False, False)": 1
+  },
+  "tasks": {
+    "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+      "candidates": 44,
+      "complete_states": 11,
+      "mixed_states": 1,
+      "mixed_pairs": 3,
+      "groups": 2,
+      "mixed_groups": 1
+    },
+    "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+      "candidates": 52,
+      "complete_states": 13,
+      "mixed_states": 0,
+      "mixed_pairs": 0,
+      "groups": 2,
+      "mixed_groups": 0
+    },
+    "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+      "candidates": 68,
+      "complete_states": 17,
+      "mixed_states": 1,
+      "mixed_pairs": 3,
+      "groups": 2,
+      "mixed_groups": 1
+    },
+    "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+      "candidates": 56,
+      "complete_states": 14,
+      "mixed_states": 0,
+      "mixed_pairs": 0,
+      "groups": 2,
+      "mixed_groups": 0
+    },
+    "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+      "candidates": 52,
+      "complete_states": 13,
+      "mixed_states": 0,
+      "mixed_pairs": 0,
+      "groups": 2,
+      "mixed_groups": 0
+    },
+    "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+      "candidates": 52,
+      "complete_states": 13,
+      "mixed_states": 0,
+      "mixed_pairs": 0,
+      "groups": 2,
+      "mixed_groups": 0
+    },
+    "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+      "candidates": 40,
+      "complete_states": 10,
+      "mixed_states": 0,
+      "mixed_pairs": 0,
+      "groups": 2,
+      "mixed_groups": 0
+    },
+    "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+      "candidates": 52,
+      "complete_states": 13,
+      "mixed_states": 2,
+      "mixed_pairs": 7,
+      "groups": 2,
+      "mixed_groups": 1
+    },
+    "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+      "candidates": 60,
+      "complete_states": 15,
+      "mixed_states": 0,
+      "mixed_pairs": 0,
+      "groups": 2,
+      "mixed_groups": 0
+    },
+    "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+      "candidates": 60,
+      "complete_states": 15,
+      "mixed_states": 0,
+      "mixed_pairs": 0,
+      "groups": 2,
+      "mixed_groups": 0
+    }
+  },
+  "raw_hdf5_count": 536,
+  "retained_bytes": 6419879954,
+  "schema_variants": 10,
+  "schema_example": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/raw/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate/fit/group_c5d13a3697fdd6fb8f83521d/state_cbd4edf62bf43876295dbaaa25eb973d/candidate_0060c3db72f516de88653a148b267a5a.hdf5",
+  "schema_reader_correction": "protocol/schema_corrected_for_committed_data.json",
+  "schema_actual_audit": "qa/schema_actual_audit.json"
+}

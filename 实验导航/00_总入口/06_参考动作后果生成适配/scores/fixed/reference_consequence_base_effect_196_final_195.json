@@ -1,0 +1,14 @@
+{
+  "frozen_readout_sha256": "4f22f68e0b579bb2a4decc5f364eb1b76b95979b2058d98be8ef411da172ec2e",
+  "constraints": {
+    "swap_max_abs": 0.0,
+    "identical_max_abs": 0.0,
+    "checked_pairs": 64,
+    "selection": "first_64_pair_IDs"
+  },
+  "reload": {
+    "candidates": 16,
+    "pairs": 16,
+    "maximum_error": 0
+  }
+}

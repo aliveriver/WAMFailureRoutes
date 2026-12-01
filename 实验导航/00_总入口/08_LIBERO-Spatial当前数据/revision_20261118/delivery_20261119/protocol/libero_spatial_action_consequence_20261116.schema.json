@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "record_type": "candidate_branch",
+  "identity": {
+    "metadata_attribute": "metadata",
+    "required": [
+      "protocol_sha256",
+      "execution_sha256",
+      "collection_sha256",
+      "candidate_id",
+      "state_id",
+      "task",
+      "bddl_sha256",
+      "xml_sha256",
+      "source_file_sha256",
+      "attempt_id",
+      "data_sha256"
+    ]
+  },
+  "source": {
+    "manifest": "manifests/sources.json",
+    "required_metadata": [
+      "source_demo",
+      "source_demo_id",
+      "source_group",
+      "partition",
+      "source_path",
+      "bddl_path",
+      "initial_state_sha256",
+      "actual_branch_state_sha256"
+    ],
+    "partition_field": "partition",
+    "source_group_rule": "task + xml_sha256 + initial_state_sha256"
+  },
+  "model_input": {
+    "primary_image": {
+      "path": "model_input/primary_image",
+      "shape": "[224,224,3]",
+      "dtype": "uint8",
+      "time": "branch start t"
+    },
+    "wrist_image": {
+      "path": "model_input/wrist_image",
+      "shape": "[224,224,3]",
+      "dtype": "uint8",
+      "time": "branch start t"
+    },
+    "proprio": {
+      "path": "model_input/proprio",
+      "shape": "[10]",
+      "dtype": "float64",
+      "time": "branch start t"
+    },
+    "model_actions": {
+      "path": "model_input/actions",
+      "shape": "[16,7]",
+      "dtype": "float32",
+      "time": "proposed block"
+    }
+  },
+  "actions": {
+    "raw_actions": {
+      "path": "actions/raw_actions",
+      "shape": "[16,7]",
+      "dtype": "float64",
+      "units": "native policy action coordinates"
+    },
+    "executed_actions": {
+      "path": "actions/executed_actions",
+      "shape": "[16,7]",
+      "dtype": "float64",
+      "units": "simulator control coordinates after clipping"
+    },
+    "model_actions": {
+      "path": "actions/model_actions",
+      "shape": "[16,7]",
+      "dtype": "float32",
+      "units": "normalized model coordinates"
+    },
+    "raw_model_actions": {
+      "path": "actions/raw_model_actions",
+      "shape": "[16,7]",
+      "dtype": "float64",
+      "units": "pre-execution model output"
+    },
+    "full_executed": {
+      "path": "actions/full_executed",
+      "shape": "[N,7]",
+      "dtype": "float64",
+      "time": "branch t through t+N"
+    },
+    "prefix": {
+      "path": "actions/prefix",
+      "shape": "[decision_step,7]",
+      "dtype": "float64",
+      "time": "episode steps before branch"
+    }
+  },
+  "truth": {
+    "sim_state": {
+      "path": "truth/sim_state",
+      "shape": "[N+1,92]",
+      "dtype": "float64",
+      "time": "state at branch t through after each action"
+    },
+    "controller_json": {
+      "path": "truth/controller_json",
+      "shape": "[N+1]",
+      "dtype": "utf-8 string",
+      "time": "same as sim_state"
+    },
+    "success": {
+      "path": "truth/success",
+      "shape": "[N]",
+      "dtype": "bool",
+      "time": "after each executed action"
+    },
+    "done": {
+      "path": "truth/done",
+      "shape": "[N]",
+      "dtype": "bool",
+      "time": "after each executed action"
+    },
+    "returned_done": {
+      "path": "truth/returned_done",
+      "shape": "[N]",
+      "dtype": "bool",
+      "time": "raw simulator return"
+    },
+    "image_steps": {
+      "path": "truth/image_steps",
+      "shape": "[M]",
+      "dtype": "int64",
+      "time": "indices into truth arrays"
+    },
+    "primary_image": {
+      "path": "truth/primary_image",
+      "shape": "[M,224,224,3]",
+      "dtype": "uint8",
+      "time": "image_steps"
+    },
+    "wrist_image": {
+      "path": "truth/wrist_image",
+      "shape": "[M,224,224,3]",
+      "dtype": "uint8",
+      "time": "image_steps"
+    },
+    "proprio": {
+      "path": "truth/proprio",
+      "shape": "[N+1,10]",
+      "dtype": "float64",
+      "time": "all branch states"
+    },
+    "object_pose": {
+      "path": "truth/object_pose",
+      "shape": "[N+1,7]",
+      "dtype": "float64",
+      "units": "world position and quaternion"
+    },
+    "finger_contacts": {
+      "path": "truth/finger_contacts",
+      "shape": "[N+1,2]",
+      "dtype": "bool",
+      "meaning": "per-finger contact with target object"
+    },
+    "t_plus_16": {
+      "path": "truth/t_plus_16/*",
+      "time": "exact branch start t+16, omitted when true termination prevents it",
+      "padding": "none"
+    }
+  },
+  "integrity": {
+    "atomic_commit": true,
+    "external_sha256_manifest": true,
+    "no_terminal_padding": true,
+    "candidate_slots": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "action_block": [
+      16,
+      7
+    ],
+    "decision_steps": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      80,
+      96,
+      112,
+      128,
+      144,
+      160,
+      176,
+      192
+    ],
+    "episode_limit": 220
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "scope": "engineering regression using historical model, excluded from new-model effects",
+  "pairs": 280,
+  "queries": 406,
+  "source_mean_pair_L1": 0.02773272847756781,
+  "source_mean_cosine": 0.33347139117618585,
+  "global_error_decomposition_verified": true,
+  "decomposition_scope": "Fixed historical RGB mask only; no key-object or background segmentation claim"
+}

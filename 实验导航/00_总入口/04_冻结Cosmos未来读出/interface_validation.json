@@ -1,0 +1,384 @@
+{
+  "status": "passed",
+  "pairs": [
+    {
+      "pair_id": "001434741b9750bf4f6e9b3054e7de57789e0a942b3e5ec56ecdfa6be7695517",
+      "first": {
+        "candidate_id": "8edefc19a978ef466371c55384ae2af73185850181cb6888b8f41adbe90d614d",
+        "state_id": "e2460f419cf4c75d5f5824a3cbff81ef35982fd373739cc0efe4e0c5fd23c200",
+        "observation_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_plate/episodes/demo_5_nominal_s0.0.hdf5",
+        "action_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_plate/episodes/demo_5_nominal_s0.0.hdf5",
+        "t": 38,
+        "target_t": 54,
+        "action_slot": 4,
+        "action_shape": [
+          16,
+          7
+        ],
+        "action_dtype": "float64",
+        "injection_dtype": "torch.float32",
+        "denoise": [
+          {
+            "condition_slot_max_error": 0.0,
+            "mask_min": 1.0,
+            "use_video_condition": true,
+            "sigma_conditional": 0.0,
+            "future_condition_mask_max": 0.0
+          }
+        ],
+        "net": [
+          {
+            "actual_net_slot_max_error": 0.0,
+            "dtype": "torch.bfloat16"
+          }
+        ],
+        "net_condition_divisor_sigma_data": 1.0,
+        "generation": [
+          {
+            "previous_latent_max_error": 0.0,
+            "skip_vae": true
+          }
+        ],
+        "future_seconds": 0.34886443299183156,
+        "initial_policy_and_observation_seconds": 0.6575050550018204,
+        "total_query_seconds": 1.0074173100001644,
+        "clipped_fraction": 0.0,
+        "clip_max": 0.0,
+        "normalized_to_injection_max_error": 2.781550090258378e-08,
+        "rgb_shape": [
+          2,
+          224,
+          224,
+          3
+        ],
+        "rgb_dtype": "uint8",
+        "camera_order": [
+          "primary",
+          "wrist"
+        ]
+      },
+      "second": {
+        "candidate_id": "e4347b257786eb4bacfdb523c3df85a032c32859cb994df7a3e6add846411414",
+        "state_id": "e2460f419cf4c75d5f5824a3cbff81ef35982fd373739cc0efe4e0c5fd23c200",
+        "observation_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_plate/episodes/demo_5_nominal_s0.0.hdf5",
+        "action_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_plate/episodes/demo_5_premature_release_s0.8.hdf5",
+        "t": 38,
+        "target_t": 54,
+        "action_slot": 4,
+        "action_shape": [
+          16,
+          7
+        ],
+        "action_dtype": "float64",
+        "injection_dtype": "torch.float32",
+        "denoise": [
+          {
+            "condition_slot_max_error": 0.0,
+            "mask_min": 1.0,
+            "use_video_condition": true,
+            "sigma_conditional": 0.0,
+            "future_condition_mask_max": 0.0
+          }
+        ],
+        "net": [
+          {
+            "actual_net_slot_max_error": 0.0,
+            "dtype": "torch.bfloat16"
+          }
+        ],
+        "net_condition_divisor_sigma_data": 1.0,
+        "generation": [
+          {
+            "previous_latent_max_error": 0.0,
+            "skip_vae": true
+          }
+        ],
+        "future_seconds": 0.2745350470067933,
+        "initial_policy_and_observation_seconds": 0.4165266740019433,
+        "total_query_seconds": 0.6920367230050033,
+        "clipped_fraction": 0.0,
+        "clip_max": 0.0,
+        "normalized_to_injection_max_error": 2.781550090258378e-08,
+        "rgb_shape": [
+          2,
+          224,
+          224,
+          3
+        ],
+        "rgb_dtype": "uint8",
+        "camera_order": [
+          "primary",
+          "wrist"
+        ]
+      },
+      "repeat": {
+        "candidate_id": "8edefc19a978ef466371c55384ae2af73185850181cb6888b8f41adbe90d614d",
+        "state_id": "e2460f419cf4c75d5f5824a3cbff81ef35982fd373739cc0efe4e0c5fd23c200",
+        "observation_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_plate/episodes/demo_5_nominal_s0.0.hdf5",
+        "action_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_plate/episodes/demo_5_nominal_s0.0.hdf5",
+        "t": 38,
+        "target_t": 54,
+        "action_slot": 4,
+        "action_shape": [
+          16,
+          7
+        ],
+        "action_dtype": "float64",
+        "injection_dtype": "torch.float32",
+        "denoise": [
+          {
+            "condition_slot_max_error": 0.0,
+            "mask_min": 1.0,
+            "use_video_condition": true,
+            "sigma_conditional": 0.0,
+            "future_condition_mask_max": 0.0
+          }
+        ],
+        "net": [
+          {
+            "actual_net_slot_max_error": 0.0,
+            "dtype": "torch.bfloat16"
+          }
+        ],
+        "net_condition_divisor_sigma_data": 1.0,
+        "generation": [
+          {
+            "previous_latent_max_error": 0.0,
+            "skip_vae": true
+          }
+        ],
+        "future_seconds": 0.2749614130007103,
+        "initial_policy_and_observation_seconds": 0.4286311550094979,
+        "total_query_seconds": 0.7046121669991408,
+        "clipped_fraction": 0.0,
+        "clip_max": 0.0,
+        "normalized_to_injection_max_error": 2.781550090258378e-08,
+        "rgb_shape": [
+          2,
+          224,
+          224,
+          3
+        ],
+        "rgb_dtype": "uint8",
+        "camera_order": [
+          "primary",
+          "wrist"
+        ]
+      },
+      "rgb_candidate_mean_abs": 4.358684098639456,
+      "rgb_repeat_max_abs": 0.0,
+      "injected_conditions_identical": false,
+      "model_inputs_identical": false
+    },
+    {
+      "pair_id": "002030e24d8e5920bc3413e7c38304d57db6dfc8a672a951c0b9ab51786a2c1b",
+      "first": {
+        "candidate_id": "1cf29f267583e1d41061b43cb3bbc7e6d10e7ccf3c4e64ffcbbda40648eb6589",
+        "state_id": "c3dfa738f0bb7f3625cfba848d80d114317e3ec34e97757d858b161da830a928",
+        "observation_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_stove/episodes/demo_2_nominal_s0.0.hdf5",
+        "action_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_stove/episodes/demo_2_insufficient_grip_s0.2.hdf5",
+        "t": 29,
+        "target_t": 45,
+        "action_slot": 4,
+        "action_shape": [
+          16,
+          7
+        ],
+        "action_dtype": "float64",
+        "injection_dtype": "torch.float32",
+        "denoise": [
+          {
+            "condition_slot_max_error": 0.0,
+            "mask_min": 1.0,
+            "use_video_condition": true,
+            "sigma_conditional": 0.0,
+            "future_condition_mask_max": 0.0
+          }
+        ],
+        "net": [
+          {
+            "actual_net_slot_max_error": 0.0,
+            "dtype": "torch.bfloat16"
+          }
+        ],
+        "net_condition_divisor_sigma_data": 1.0,
+        "generation": [
+          {
+            "previous_latent_max_error": 0.0,
+            "skip_vae": true
+          }
+        ],
+        "future_seconds": 0.27552651200676337,
+        "initial_policy_and_observation_seconds": 0.41527117301302496,
+        "total_query_seconds": 0.6918186000111746,
+        "clipped_fraction": 0.0,
+        "clip_max": 0.0,
+        "normalized_to_injection_max_error": 2.781550090258378e-08,
+        "rgb_shape": [
+          2,
+          224,
+          224,
+          3
+        ],
+        "rgb_dtype": "uint8",
+        "camera_order": [
+          "primary",
+          "wrist"
+        ]
+      },
+      "second": {
+        "candidate_id": "9fc0172c58fec2c57c2743621307e6b020926673354fd507b7aa73bb0f7a4a2d",
+        "state_id": "c3dfa738f0bb7f3625cfba848d80d114317e3ec34e97757d858b161da830a928",
+        "observation_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_stove/episodes/demo_2_nominal_s0.0.hdf5",
+        "action_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_stove/episodes/demo_2_approach_overshoot_s0.6.hdf5",
+        "t": 29,
+        "target_t": 45,
+        "action_slot": 4,
+        "action_shape": [
+          16,
+          7
+        ],
+        "action_dtype": "float64",
+        "injection_dtype": "torch.float32",
+        "denoise": [
+          {
+            "condition_slot_max_error": 0.0,
+            "mask_min": 1.0,
+            "use_video_condition": true,
+            "sigma_conditional": 0.0,
+            "future_condition_mask_max": 0.0
+          }
+        ],
+        "net": [
+          {
+            "actual_net_slot_max_error": 0.0,
+            "dtype": "torch.bfloat16"
+          }
+        ],
+        "net_condition_divisor_sigma_data": 1.0,
+        "generation": [
+          {
+            "previous_latent_max_error": 0.0,
+            "skip_vae": true
+          }
+        ],
+        "future_seconds": 0.27468876000784803,
+        "initial_policy_and_observation_seconds": 0.41623038800025824,
+        "total_query_seconds": 0.6918805929890368,
+        "clipped_fraction": 0.21428571428571427,
+        "clip_max": 1.1394922892252604,
+        "normalized_to_injection_max_error": 2.781550090258378e-08,
+        "rgb_shape": [
+          2,
+          224,
+          224,
+          3
+        ],
+        "rgb_dtype": "uint8",
+        "camera_order": [
+          "primary",
+          "wrist"
+        ]
+      },
+      "repeat": {
+        "candidate_id": "1cf29f267583e1d41061b43cb3bbc7e6d10e7ccf3c4e64ffcbbda40648eb6589",
+        "state_id": "c3dfa738f0bb7f3625cfba848d80d114317e3ec34e97757d858b161da830a928",
+        "observation_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_stove/episodes/demo_2_nominal_s0.0.hdf5",
+        "action_path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/data/multitask/full/put_the_bowl_on_the_stove/episodes/demo_2_insufficient_grip_s0.2.hdf5",
+        "t": 29,
+        "target_t": 45,
+        "action_slot": 4,
+        "action_shape": [
+          16,
+          7
+        ],
+        "action_dtype": "float64",
+        "injection_dtype": "torch.float32",
+        "denoise": [
+          {
+            "condition_slot_max_error": 0.0,
+            "mask_min": 1.0,
+            "use_video_condition": true,
+            "sigma_conditional": 0.0,
+            "future_condition_mask_max": 0.0
+          }
+        ],
+        "net": [
+          {
+            "actual_net_slot_max_error": 0.0,
+            "dtype": "torch.bfloat16"
+          }
+        ],
+        "net_condition_divisor_sigma_data": 1.0,
+        "generation": [
+          {
+            "previous_latent_max_error": 0.0,
+            "skip_vae": true
+          }
+        ],
+        "future_seconds": 0.2744647449871991,
+        "initial_policy_and_observation_seconds": 0.41416541498620063,
+        "total_query_seconds": 0.6895772189891431,
+        "clipped_fraction": 0.0,
+        "clip_max": 0.0,
+        "normalized_to_injection_max_error": 2.781550090258378e-08,
+        "rgb_shape": [
+          2,
+          224,
+          224,
+          3
+        ],
+        "rgb_dtype": "uint8",
+        "camera_order": [
+          "primary",
+          "wrist"
+        ]
+      },
+      "rgb_candidate_mean_abs": 2.2161391900510203,
+      "rgb_repeat_max_abs": 0.0,
+      "injected_conditions_identical": false,
+      "model_inputs_identical": false
+    }
+  ],
+  "seed": 195,
+  "CUDA_VISIBLE_DEVICES": "0",
+  "torch_version": "2.7.0+cu128",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "peak_allocated_bytes": 8144570368,
+  "peak_reserved_bytes": 8275361792,
+  "frozen_parameters": {
+    "policy": 1956413440,
+    "rgb_tokenizer": 126892531
+  },
+  "trainable_parameters": 0,
+  "freeze_checks": {
+    "changed_parameter_versions": {},
+    "parameter_names_changed": false,
+    "trainable_parameters": [],
+    "training_modules": [],
+    "buffer_names_changed": false,
+    "changed_buffers": [],
+    "parameters_with_gradients": []
+  },
+  "eval_setup": "explicit_base_Module_train_false_for_upstream_disabled_train_embedders",
+  "actual_condition_tolerance": 0,
+  "normalization": "minmax_to_minus1_plus1_then_recorded_clipping",
+  "horizon": 16,
+  "target": "observation[t+16]",
+  "ground_truth_future_in_conditions": false,
+  "weights_sha256": "8818528d8c9150cda0ddf8c711b0f221b21dac8ac379bd26d5690235954d33e2",
+  "tokenizer_sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+  "normalization_sha256": "5b119a98ad7824507ddff3c6c7507ca244261ee416dcfa623876702160c580d3",
+  "repo_commit": "e145abde1d0f00c458aee785217c1c4656ad6dc5",
+  "legacy_repo_commit": "882c96f45ea05f1b1838239531c89a83557648ea",
+  "upstream_commit": "18a2accadf4e7a3531e56754102af5a24d2316da",
+  "implementation_sha256": "2cd8b4aebce28e76e9c2bf3d3b6900e05e90c3f60a5c2d7187f8c488a62c66de",
+  "official_interface_files_sha256": {
+    "/srv/wam/code/CureWM/third_party/cosmos-policy/cosmos_policy/experiments/robot/cosmos_utils.py": "a95c74f33f519f4c0ce048c3ba2694989d3a7c431bf0f324a274413cde4c0b47",
+    "/srv/wam/code/CureWM/third_party/cosmos-policy/cosmos_policy/models/policy_video2world_model.py": "4f5314fdea8f3f05d210f99923ca07e3c05fe9e0756b71f77b201f4b52e460eb",
+    "/srv/wam/code/CureWM/third_party/cosmos-policy/cosmos_policy/models/policy_text2world_model.py": "d2d6af812e2241fa0d3d8c68620447bd0f23d236412ada9bad5c849df5b848f5",
+    "/srv/wam/code/CureWM/third_party/cosmos-policy/cosmos_policy/datasets/libero_dataset.py": "cbebd356916de3f7fc6bc084a6f719b6a8a58a9ef496f7f104ae5980f5f177e8"
+  },
+  "freeze": "all_requires_grad_false_eval_inference_mode_parameter_versions_and_buffers_unchanged_no_gradients",
+  "interpretation": "Correct_injection_does_not_imply_action_sensitive_RGB_or_correct_physics"
+}

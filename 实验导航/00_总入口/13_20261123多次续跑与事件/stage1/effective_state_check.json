@@ -1,0 +1,22 @@
+{
+ "success": {
+  "grids": 8,
+  "effective": 4
+ },
+ "E_contact": {
+  "grids": 8,
+  "effective": 0
+ },
+ "E_lift": {
+  "grids": 8,
+  "effective": 2
+ },
+ "E_hold": {
+  "grids": 8,
+  "effective": 7
+ },
+ "E_drop": {
+  "grids": 8,
+  "effective": 0
+ }
+}

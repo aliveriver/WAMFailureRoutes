@@ -1,0 +1,501 @@
+{
+  "status": "pass",
+  "created_at": "2026-11-19T14:55:11.868260+00:00",
+  "data_integrity": "pass",
+  "development_gate": "fail",
+  "counts": {
+    "pilot": {
+      "candidates": 536,
+      "successes": 527,
+      "failures": 9,
+      "states": 134,
+      "all_success_states": 129,
+      "all_failure_states": 1,
+      "pairs": 804,
+      "mixed_states": 4,
+      "mixed_pairs": 13,
+      "mixed_sources": 3,
+      "mixed_tasks": 3,
+      "sources_with_states": 20,
+      "declared_sources": 20
+    },
+    "added": {
+      "candidates": 1712,
+      "successes": 1558,
+      "failures": 154,
+      "states": 428,
+      "all_success_states": 372,
+      "all_failure_states": 30,
+      "pairs": 2568,
+      "mixed_states": 26,
+      "mixed_pairs": 80,
+      "mixed_sources": 17,
+      "mixed_tasks": 7,
+      "sources_with_states": 60,
+      "declared_sources": 60
+    },
+    "total": {
+      "candidates": 2248,
+      "successes": 2085,
+      "failures": 163,
+      "states": 562,
+      "all_success_states": 501,
+      "all_failure_states": 31,
+      "pairs": 3372,
+      "mixed_states": 30,
+      "mixed_pairs": 93,
+      "mixed_sources": 20,
+      "mixed_tasks": 7,
+      "sources_with_states": 80,
+      "declared_sources": 80
+    }
+  },
+  "partitions": {
+    "fit": {
+      "candidates": 1108,
+      "successes": 1046,
+      "failures": 62,
+      "states": 277,
+      "all_success_states": 254,
+      "all_failure_states": 12,
+      "pairs": 1662,
+      "mixed_states": 11,
+      "mixed_pairs": 34,
+      "mixed_sources": 8,
+      "mixed_tasks": 5,
+      "sources_with_states": 40,
+      "declared_sources": 40
+    },
+    "validation": {
+      "candidates": 276,
+      "successes": 272,
+      "failures": 4,
+      "states": 69,
+      "all_success_states": 65,
+      "all_failure_states": 0,
+      "pairs": 414,
+      "mixed_states": 4,
+      "mixed_pairs": 12,
+      "mixed_sources": 3,
+      "mixed_tasks": 3,
+      "sources_with_states": 10,
+      "declared_sources": 10
+    },
+    "calibration": {
+      "candidates": 300,
+      "successes": 247,
+      "failures": 53,
+      "states": 75,
+      "all_success_states": 57,
+      "all_failure_states": 10,
+      "pairs": 450,
+      "mixed_states": 8,
+      "mixed_pairs": 25,
+      "mixed_sources": 4,
+      "mixed_tasks": 4,
+      "sources_with_states": 10,
+      "declared_sources": 10
+    },
+    "development": {
+      "candidates": 564,
+      "successes": 520,
+      "failures": 44,
+      "states": 141,
+      "all_success_states": 125,
+      "all_failure_states": 9,
+      "pairs": 846,
+      "mixed_states": 7,
+      "mixed_pairs": 22,
+      "mixed_sources": 5,
+      "mixed_tasks": 5,
+      "sources_with_states": 20,
+      "declared_sources": 20
+    }
+  },
+  "by_task": {
+    "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 176,
+        "successes": 168,
+        "failures": 8,
+        "states": 44,
+        "all_success_states": 36,
+        "all_failure_states": 0,
+        "pairs": 264,
+        "mixed_states": 8,
+        "mixed_pairs": 24,
+        "mixed_sources": 4,
+        "mixed_tasks": 1,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 40,
+        "successes": 38,
+        "failures": 2,
+        "states": 10,
+        "all_success_states": 8,
+        "all_failure_states": 0,
+        "pairs": 60,
+        "mixed_states": 2,
+        "mixed_pairs": 6,
+        "mixed_sources": 1,
+        "mixed_tasks": 1,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 208,
+        "successes": 208,
+        "failures": 0,
+        "states": 52,
+        "all_success_states": 52,
+        "all_failure_states": 0,
+        "pairs": 312,
+        "mixed_states": 0,
+        "mixed_pairs": 0,
+        "mixed_sources": 0,
+        "mixed_tasks": 0,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 48,
+        "successes": 48,
+        "failures": 0,
+        "states": 12,
+        "all_success_states": 12,
+        "all_failure_states": 0,
+        "pairs": 72,
+        "mixed_states": 0,
+        "mixed_pairs": 0,
+        "mixed_sources": 0,
+        "mixed_tasks": 0,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 280,
+        "successes": 275,
+        "failures": 5,
+        "states": 70,
+        "all_success_states": 65,
+        "all_failure_states": 0,
+        "pairs": 420,
+        "mixed_states": 5,
+        "mixed_pairs": 15,
+        "mixed_sources": 5,
+        "mixed_tasks": 1,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 76,
+        "successes": 75,
+        "failures": 1,
+        "states": 19,
+        "all_success_states": 18,
+        "all_failure_states": 0,
+        "pairs": 114,
+        "mixed_states": 1,
+        "mixed_pairs": 3,
+        "mixed_sources": 1,
+        "mixed_tasks": 1,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 232,
+        "successes": 232,
+        "failures": 0,
+        "states": 58,
+        "all_success_states": 58,
+        "all_failure_states": 0,
+        "pairs": 348,
+        "mixed_states": 0,
+        "mixed_pairs": 0,
+        "mixed_sources": 0,
+        "mixed_tasks": 0,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 56,
+        "successes": 56,
+        "failures": 0,
+        "states": 14,
+        "all_success_states": 14,
+        "all_failure_states": 0,
+        "pairs": 84,
+        "mixed_states": 0,
+        "mixed_pairs": 0,
+        "mixed_sources": 0,
+        "mixed_tasks": 0,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 232,
+        "successes": 186,
+        "failures": 46,
+        "states": 58,
+        "all_success_states": 46,
+        "all_failure_states": 10,
+        "pairs": 348,
+        "mixed_states": 2,
+        "mixed_pairs": 6,
+        "mixed_sources": 1,
+        "mixed_tasks": 1,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 48,
+        "successes": 48,
+        "failures": 0,
+        "states": 12,
+        "all_success_states": 12,
+        "all_failure_states": 0,
+        "pairs": 72,
+        "mixed_states": 0,
+        "mixed_pairs": 0,
+        "mixed_sources": 0,
+        "mixed_tasks": 0,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 228,
+        "successes": 226,
+        "failures": 2,
+        "states": 57,
+        "all_success_states": 55,
+        "all_failure_states": 0,
+        "pairs": 342,
+        "mixed_states": 2,
+        "mixed_pairs": 6,
+        "mixed_sources": 2,
+        "mixed_tasks": 1,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 60,
+        "successes": 59,
+        "failures": 1,
+        "states": 15,
+        "all_success_states": 14,
+        "all_failure_states": 0,
+        "pairs": 90,
+        "mixed_states": 1,
+        "mixed_pairs": 3,
+        "mixed_sources": 1,
+        "mixed_tasks": 1,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 172,
+        "successes": 172,
+        "failures": 0,
+        "states": 43,
+        "all_success_states": 43,
+        "all_failure_states": 0,
+        "pairs": 258,
+        "mixed_states": 0,
+        "mixed_pairs": 0,
+        "mixed_sources": 0,
+        "mixed_tasks": 0,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 44,
+        "successes": 44,
+        "failures": 0,
+        "states": 11,
+        "all_success_states": 11,
+        "all_failure_states": 0,
+        "pairs": 66,
+        "mixed_states": 0,
+        "mixed_pairs": 0,
+        "mixed_sources": 0,
+        "mixed_tasks": 0,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 192,
+        "successes": 179,
+        "failures": 13,
+        "states": 48,
+        "all_success_states": 39,
+        "all_failure_states": 1,
+        "pairs": 288,
+        "mixed_states": 8,
+        "mixed_pairs": 25,
+        "mixed_sources": 5,
+        "mixed_tasks": 1,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 48,
+        "successes": 46,
+        "failures": 2,
+        "states": 12,
+        "all_success_states": 10,
+        "all_failure_states": 0,
+        "pairs": 72,
+        "mixed_states": 2,
+        "mixed_pairs": 6,
+        "mixed_sources": 1,
+        "mixed_tasks": 1,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 288,
+        "successes": 201,
+        "failures": 87,
+        "states": 72,
+        "all_success_states": 48,
+        "all_failure_states": 20,
+        "pairs": 432,
+        "mixed_states": 4,
+        "mixed_pairs": 13,
+        "mixed_sources": 2,
+        "mixed_tasks": 1,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 84,
+        "successes": 48,
+        "failures": 36,
+        "states": 21,
+        "all_success_states": 12,
+        "all_failure_states": 9,
+        "pairs": 126,
+        "mixed_states": 0,
+        "mixed_pairs": 0,
+        "mixed_sources": 0,
+        "mixed_tasks": 0,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    },
+    "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+      "all": {
+        "candidates": 240,
+        "successes": 238,
+        "failures": 2,
+        "states": 60,
+        "all_success_states": 59,
+        "all_failure_states": 0,
+        "pairs": 360,
+        "mixed_states": 1,
+        "mixed_pairs": 4,
+        "mixed_sources": 1,
+        "mixed_tasks": 1,
+        "sources_with_states": 8,
+        "declared_sources": 8
+      },
+      "development": {
+        "candidates": 60,
+        "successes": 58,
+        "failures": 2,
+        "states": 15,
+        "all_success_states": 14,
+        "all_failure_states": 0,
+        "pairs": 90,
+        "mixed_states": 1,
+        "mixed_pairs": 4,
+        "mixed_sources": 1,
+        "mixed_tasks": 1,
+        "sources_with_states": 2,
+        "declared_sources": 2
+      }
+    }
+  },
+  "formal_source_dispositions": 80,
+  "new_source_dispositions": 60,
+  "transaction_states": 428,
+  "published_staging_records": 1712,
+  "unpublished_staging_records": 0,
+  "orphan_raw_files": 0,
+  "unpublished_transactions": 0,
+  "actual_frozen_queries_verified": 24260,
+  "restoration_comparisons_verified": 960,
+  "test_candidate_files_opened": 0,
+  "unassigned_sources_collected": 0,
+  "pilot_recollected": 0,
+  "runtime_code": {
+    "commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+    "tracked_patch_sha256": "24064d6928f5ec217c2799bb7d999fa95014932cea4ac75cf13b361cc55697a3",
+    "files": {
+      "controlled_audit.py": "8fe022e467c3bf9b1867f6486d4a9aa29429012a139e2d885d4c257624d32d6f",
+      "controlled_common.py": "b2ee63adfc19668c76cd9af37c0a36dfba2f17390f85f9efe143087391ca52fa",
+      "controlled_consequence.py": "d2b6d26b2e7e92f40df9b552ed14cb271536038cd57255160a6985f5883e2eb4",
+      "controlled_contracts.py": "8dd2bbaca3ac4570ed649f3d441177fef39d4eb7e4c2867aa1a374ba06073afe",
+      "controlled_cpu_audit.py": "da56436eed4c05ea19ac3f5348b3b5f67c5acd52433531b6a0636cdf0cf8f5cc",
+      "controlled_features.py": "bcde606491a15ec2fa77727dafa52ffb9b75caccd12d99d97fe21804e21034fc",
+      "controlled_image_diagnostic.py": "d0603e4c9f2be07be5920789f01a1911393559817bfe4c120ac6ac98fefcf4ed",
+      "controlled_independent.py": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+      "controlled_inventory.py": "db3bb49adcc595eace8d1de72d461354828f956be126a6fb9bc36f5c58ad563b",
+      "controlled_metadata_audit.py": "140c59b09ffffbd716c9554364b41a3449b68f35dc844e30bf84995dffc6b083",
+      "controlled_model.py": "c137dd68baead99af8623737c5c34dcd569f535ff117ed29472fd5fa0dddc8d1",
+      "controlled_preview.py": "39d16a1022d19c6163c30886066c74e84de2d2ff6b201590c60a44a737f80453",
+      "controlled_restore.py": "63a4c60e8b1b844c7187e63943e444ad6ba813424a17e800ca7498cee430b192",
+      "controlled_runtime.py": "a375bc34692310b66ff856d8e3472a72319df822cf2bb549b9189ed9f0823772",
+      "controlled_schema_audit.py": "0349571e7abbd582befdff60f93a783b2ceae587935b3ef4f45d72ad6decba5b",
+      "spatial_revision.py": "29132d9d5545dea6d0e25c3d7a07d30129a9fc34e5ea8967aac90a3c194bf794"
+    },
+    "collection_sha256": "d6e77e4c07348f200bc5f78811feaa4c8f4225b4b18e648130bd15b6b5d70179"
+  },
+  "audit_code": {
+    "path": "/srv/wam/code/WAMFailureRoutes/spatial_finalize.py",
+    "sha256": "20e26c0ef76266e00137bb3525ea798db2ea03e3e0a070f81906a8650b9bd15f",
+    "bytes": 31140
+  },
+  "independent_recount_code": {
+    "path": "/srv/wam/code/WAMFailureRoutes/controlled_independent.py",
+    "sha256": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+    "bytes": 7540
+  },
+  "inputs": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/collection_summary.json",
+      "sha256": "bb862b1ac04dc20a67bf2dcea92d819ae0966564806ea21ef4049a9685f8bb96",
+      "bytes": 2670354
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/collect.execution.json",
+      "sha256": "1cd5446f7bc77709f70fa7cc2f1e62c79d47508a3984142b48385fe0633ebb2a",
+      "bytes": 71413
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/restoration_summary.json",
+      "sha256": "eef8781d9bac9891a4d2ca0401197dc9a17afee823ae92037d8f35da1909f0f2",
+      "bytes": 373427
+    }
+  ],
+  "raw_commit_manifest_sha256": "29d6babb0db390ea8b7ac9579ae0f6d102883f2990209aa5be0412acd766aade",
+  "errors": []
+}

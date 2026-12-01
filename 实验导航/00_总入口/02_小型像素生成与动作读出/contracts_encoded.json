@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": {
+    "V_action_invariant": true,
+    "V_future_gradient": true,
+    "R_action_invariant": true,
+    "R_future_gradient": true,
+    "D_identical": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "status": "completed",
+  "removed": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/outputs/train_smoke_cure_pretrained/cosmos_policy/curewm_pilot/pilot_cure/checkpoints/iter_000000002/optim/__1_0.distcp",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "completed_two_step_smoke_no_restore_planned_current_scope_frozen_readouts"
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/outputs/train_smoke_cure_pretrained/cosmos_policy/curewm_pilot/pilot_cure/checkpoints/iter_000000002/optim/.metadata",
+      "bytes": 1622030,
+      "sha256": "663d55972ed98efc81add98b44dcfbf19cad953aa591005aa3968a391c1af60d",
+      "reason": "completed_two_step_smoke_no_restore_planned_current_scope_frozen_readouts"
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/outputs/train_smoke_cure_pretrained/cosmos_policy/curewm_pilot/pilot_cure/checkpoints/iter_000000002/optim/__0_0.distcp",
+      "bytes": 7832984503,
+      "sha256": "fe0e906b4e3a77f44a7750707ca28bff22c8cd98efc20e3664a5602212041870",
+      "reason": "completed_two_step_smoke_no_restore_planned_current_scope_frozen_readouts"
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/outputs/train_smoke_control_pretrained/cosmos_policy/curewm_pilot/pilot_control/checkpoints/iter_000000002/optim/__1_0.distcp",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "completed_two_step_smoke_no_restore_planned_current_scope_frozen_readouts"
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/outputs/train_smoke_control_pretrained/cosmos_policy/curewm_pilot/pilot_control/checkpoints/iter_000000002/optim/.metadata",
+      "bytes": 1622036,
+      "sha256": "add54cdec519fcc2648687dcb4d7acdf1db208f67fe1eec6a6ccca2bb2cfac66",
+      "reason": "completed_two_step_smoke_no_restore_planned_current_scope_frozen_readouts"
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/outputs/train_smoke_control_pretrained/cosmos_policy/curewm_pilot/pilot_control/checkpoints/iter_000000002/optim/__0_0.distcp",
+      "bytes": 7832984503,
+      "sha256": "4a986ba2fcd25b0d74f4310198b2677331faaaf9d2e1c5db96251d5ef7d31fa7",
+      "reason": "completed_two_step_smoke_no_restore_planned_current_scope_frozen_readouts"
+    }
+  ],
+  "released_bytes": 15669213072,
+  "retained_exports": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/models/pilot/cure_step2.pt",
+      "sha256": "f69652c579119a5b4cea4f321ae70f812ef867f9c5333cd2fc1a5acb998d7879",
+      "scope": "single-task pipeline validation; not a paper-scale comparison",
+      "steps": 2
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/legacy_curewm/models/pilot/control_step2.pt",
+      "sha256": "06bb2a713215afb4daa15a2941a66c32b6a73dc1866346e48f968a672c68b11a",
+      "scope": "single-task pipeline validation; not a paper-scale comparison",
+      "steps": 2
+    }
+  ],
+  "retained": "model_DCP_weights_configs_logs_original_manifests_all_raw_data",
+  "recovery_boundary": "old_two_step_optimizer_resume_intentionally_removed",
+  "formal_CureWM_repair_checkpoint": "not_present_only_two_step_smoke_exports"
+}

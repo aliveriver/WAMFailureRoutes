@@ -1,0 +1,131 @@
+{
+  "status": "pass",
+  "time": "2026-11-18T12:16:53.882638+00:00",
+  "known_sample": {
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/known_failure.json",
+    "sha256": "3d90d96891f0140d34b15f52b990d5e4d14029cf6c1e84e30eea517c24e8c031",
+    "bytes": 375827
+  },
+  "independent_control_comparisons": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/group_0b8e1bfcef83a563b21e4b62_0.json",
+      "sha256": "0d8fffb79f85c43521eb0cc33b94f5a8fec6b33a88f228c773f46fd617b199b0",
+      "bytes": 374668
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/group_0b8e1bfcef83a563b21e4b62_1.json",
+      "sha256": "78bef1c27fa293cd73de37e4af4a6c0cf3dccbfce39389feb1f7711b4a8fc720",
+      "bytes": 374668
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/group_0b8e1bfcef83a563b21e4b62_2.json",
+      "sha256": "42e20d765881635aba20ac308646a4ff03c9f62164653db2df69de9aa12d5252",
+      "bytes": 374668
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/group_0b8e1bfcef83a563b21e4b62_3.json",
+      "sha256": "073924c0a46c2d3f75065af39becdcd6dc6db66985a2cd2545917747be3bec14",
+      "bytes": 374668
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/group_22837909a4e6748a3bcc4b2d_0.json",
+      "sha256": "f76df0358db85f93f332e25f74752667d70aed03ae98fb2efdaf9f9c26698d24",
+      "bytes": 374697
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/group_22837909a4e6748a3bcc4b2d_1.json",
+      "sha256": "6ac8d56f4578aedea72b1d4ac48f59754391838c56a63b7ed1c2a0f5fa0b7e91",
+      "bytes": 374697
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/group_22837909a4e6748a3bcc4b2d_2.json",
+      "sha256": "22b4cea97d4e65a0468ab6c61a88e6b5bda802413071069830d71acd21913fa4",
+      "bytes": 374697
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/validation/group_22837909a4e6748a3bcc4b2d_3.json",
+      "sha256": "76fa77110bc7797db6e8a04d67fc787e34e721852d9f96667b9431fca93a6de0",
+      "bytes": 374697
+    }
+  ],
+  "independent_control_count": 8,
+  "controls": [
+    {
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_demo": "demo_12",
+      "source_demo_id": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate/demo_12",
+      "source_path": "/srv/wam/user/LIBERO-plus/liberoplus/datasets/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5",
+      "source_file_sha256": "4d503d447028f437211880bea4ee1a7f6732113ea8560181fcca163251864794",
+      "bddl_path": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "5293e759381b477e126beaf83d738542bbd4d93f522a3eead1066e612bad4a8c",
+      "xml_sha256": "0f346ba55bfc857f33dbee58cc58100b7802c280f9912e5c5c482c31f4eab103",
+      "initial_state_sha256": "fe5ea82729b6162fbcfd873729f1af9c2d2059e19cd71cc36379c521be6215fc",
+      "initial_state_shape": [
+        92
+      ],
+      "initial_state_dtype": "float64",
+      "state_shape": [
+        126,
+        92
+      ],
+      "state_dtype": "float64",
+      "actions_shape": [
+        126,
+        7
+      ],
+      "actions_dtype": "float64",
+      "model_file_bytes": 99547,
+      "episode_steps": 126,
+      "source_group_key": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate/0f346ba55bfc857f33dbee58cc58100b7802c280f9912e5c5c482c31f4eab103/fe5ea82729b6162fbcfd873729f1af9c2d2059e19cd71cc36379c521be6215fc",
+      "source_group": "group_0b8e1bfcef83a563b21e4b62",
+      "partition": "fit",
+      "pilot": false,
+      "demo": "demo_12",
+      "split": "fit"
+    },
+    {
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_demo": "demo_20",
+      "source_demo_id": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate/demo_20",
+      "source_path": "/srv/wam/user/LIBERO-plus/liberoplus/datasets/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_demo.hdf5",
+      "source_file_sha256": "0c053db7317e584632549bddb963bee8a237661b4bd29f0581a245f715e8eb72",
+      "bddl_path": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "3d4ccf070c3d9883ae0676f2d888588f98c696ddad71b7694f47c379fc99ef36",
+      "xml_sha256": "13e21d8908545367a0ab51b534caa2f3bdf9172d9f354aeb1216298d3a992d9b",
+      "initial_state_sha256": "9f16035e00cdcd65fbed8e015c2b574686d80e6b23576be8cbb83f1b583365ba",
+      "initial_state_shape": [
+        92
+      ],
+      "initial_state_dtype": "float64",
+      "state_shape": [
+        96,
+        92
+      ],
+      "state_dtype": "float64",
+      "actions_shape": [
+        96,
+        7
+      ],
+      "actions_dtype": "float64",
+      "model_file_bytes": 99549,
+      "episode_steps": 96,
+      "source_group_key": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate/13e21d8908545367a0ab51b534caa2f3bdf9172d9f354aeb1216298d3a992d9b/9f16035e00cdcd65fbed8e015c2b574686d80e6b23576be8cbb83f1b583365ba",
+      "source_group": "group_22837909a4e6748a3bcc4b2d",
+      "partition": "calibration",
+      "pilot": false,
+      "demo": "demo_20",
+      "split": "calibration"
+    }
+  ],
+  "known_sample_used_as_independent": false,
+  "frozen_model_sensitivity_required": false,
+  "reason": "All actual model input, history and t+16 frames were identical in validation. Known difference is confined to diagnostic intermediate frame 41. Fixed-control replay does not test re-generated actions.",
+  "identity": {
+    "protocol_sha256": "06c2182f9ade6280330c45134bfed433d261f3ddb580caf920a12ed519d72fec",
+    "execution_sha256": "8f770da2b73aae4521d09224a44d8198e2e83c2a5e6e91d59fd801ecdc09f697",
+    "collection_sha256": "b7c91f5dbf0d61a0eb7a462ac6cfe63387b39d91f19718c6b61e5923784ef704",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  }
+}

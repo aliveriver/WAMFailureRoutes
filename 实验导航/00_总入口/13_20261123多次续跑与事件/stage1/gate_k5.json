@@ -1,0 +1,206 @@
+{
+ "G1": {
+  "point": 0.09999999999999999,
+  "lo": 0.01666666666666667,
+  "hi": 0.2,
+  "pass": true
+ },
+ "G2": {
+  "pass": false,
+  "passed_events": [],
+  "main_event": null
+ },
+ "events": {
+  "E_contact": {
+   "states_total": 30,
+   "states_used": 30,
+   "excluded": 0,
+   "base_rate": 1.0,
+   "rho": null,
+   "rho_success_paired": 0.39999999999999997,
+   "delta_rho": null,
+   "delta_rho_within": null,
+   "within_states": 0,
+   "holm": null,
+   "bootstrap": null,
+   "included": false,
+   "precondition_count_ok": true,
+   "precondition_base_ok": false,
+   "not_included_reason": "(b) base rate outside [0.02, 0.98]",
+   "reason": {
+    "primary": "变异不足，未检验",
+    "primary_index": 1,
+    "notes": []
+   },
+   "q_hat": 0.09333333333333338,
+   "q_upper": 0.13846378510386936
+  },
+  "E_lift": {
+   "states_total": 30,
+   "states_used": 30,
+   "excluded": 0,
+   "base_rate": 0.8898809523809523,
+   "rho": 0.5,
+   "rho_success_paired": 0.39999999999999997,
+   "delta_rho": -0.10000000000000003,
+   "delta_rho_within": 0.0,
+   "within_states": 2,
+   "holm": {
+    "lo": -0.5921052631578946,
+    "hi": 0.22500000000000003,
+    "alpha": 0.016666666666666666
+   },
+   "bootstrap": {
+    "point_median": -0.0716112531969309,
+    "lo95": -0.5357142857142856,
+    "hi95": 0.16250000000000003,
+    "p_le_zero": 0.6723940435280642,
+    "n_valid": 1746
+   },
+   "included": true,
+   "precondition_count_ok": true,
+   "precondition_base_ok": true,
+   "holm_stepdown": "fail",
+   "reason": {
+    "primary": "不确定：功效不足以区分无差异与 0.10 的差异",
+    "primary_index": 6,
+    "notes": []
+   },
+   "q_hat": 0.09333333333333338,
+   "q_upper": 0.13846378510386936
+  },
+  "E_hold": {
+   "states_total": 30,
+   "states_used": 30,
+   "excluded": 0,
+   "base_rate": 41.76190476190476,
+   "rho": 0.5572563456694439,
+   "rho_success_paired": 0.39999999999999997,
+   "delta_rho": -0.15725634566944396,
+   "delta_rho_within": -0.13136467022890017,
+   "within_states": 5,
+   "holm": {
+    "lo": -0.55712823279155,
+    "hi": 0.20536586607288304,
+    "alpha": 0.025
+   },
+   "bootstrap": {
+    "point_median": -0.1363358863358864,
+    "lo95": -0.5238735492172468,
+    "hi95": 0.18106402986260578,
+    "p_le_zero": 0.7000503271263211,
+    "n_valid": 1987
+   },
+   "included": true,
+   "precondition_count_ok": true,
+   "precondition_base_ok": true,
+   "holm_stepdown": "not_tested_blocked_earlier",
+   "reason": {
+    "primary": "不确定：功效不足以区分无差异与 0.10 的差异",
+    "primary_index": 6,
+    "notes": []
+   },
+   "q_hat": 0.09333333333333338,
+   "q_upper": 0.13846378510386936
+  },
+  "E_drop": {
+   "states_total": 30,
+   "states_used": 30,
+   "excluded": 0,
+   "base_rate": 0.020833333333333332,
+   "base_rate_joint_lift": 0.020833333333333332,
+   "rho": 1.0,
+   "rho_success_paired": 0.39999999999999997,
+   "delta_rho": -0.6000000000000001,
+   "delta_rho_within": -0.2500000000000001,
+   "within_states": 1,
+   "holm": {
+    "lo": -0.875,
+    "hi": -0.16666666666666663,
+    "alpha": 0.05
+   },
+   "bootstrap": {
+    "point_median": -0.590909090909091,
+    "lo95": -0.875,
+    "hi95": -0.16666666666666663,
+    "p_le_zero": 0.9965772960638904,
+    "n_valid": 1753
+   },
+   "included": true,
+   "precondition_count_ok": true,
+   "precondition_base_ok": true,
+   "holm_stepdown": "not_tested_blocked_earlier",
+   "reason": {
+    "primary": "事件比成败更容易被续跑重抽",
+    "primary_index": 7,
+    "notes": []
+   },
+   "q_hat": 0.09333333333333338,
+   "q_upper": 0.13846378510386936
+  }
+ },
+ "rho_success_M": 0.39999999999999997,
+ "exclusion_counts": {
+  "E_contact": 0,
+  "E_lift": 0,
+  "E_hold": 0,
+  "E_drop": 0
+ },
+ "design": {
+  "runs": 866,
+  "skipped": [],
+  "repeats": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "states": 70,
+  "columns_used": 5,
+  "columns_seen": 6,
+  "states_missing_used_column": 0
+ },
+ "holm_order": [
+  "E_lift",
+  "E_hold",
+  "E_drop"
+ ],
+ "holm_stepdown": [
+  {
+   "label": "E_lift",
+   "own_interval_would_pass": false,
+   "status": "fail",
+   "alpha": 0.016666666666666666
+  },
+  {
+   "label": "E_hold",
+   "own_interval_would_pass": false,
+   "status": "not_tested_blocked_earlier",
+   "alpha": 0.025
+  },
+  {
+   "label": "E_drop",
+   "own_interval_would_pass": false,
+   "status": "not_tested_blocked_earlier",
+   "alpha": 0.05
+  }
+ ],
+ "third_branch": {
+  "applies": false,
+  "rho_success": 0.39999999999999997,
+  "rho_values": [
+   0.39999999999999997,
+   0.5,
+   0.5572563456694439,
+   1.0
+  ],
+  "events_without_variation": [
+   "E_contact"
+  ],
+  "note": "requires M-layer rho_success and every tested event rho to be < 0.5; events with no variation are excluded, not counted as below 0.5",
+  "statement": null
+ },
+ "stage2_trigger": false
+}

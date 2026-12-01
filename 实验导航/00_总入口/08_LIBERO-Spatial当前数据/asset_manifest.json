@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "simulation_git": {
+    "path": "/srv/wam/user/LIBERO-plus/.git/HEAD",
+    "exists": true,
+    "bytes": 21,
+    "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80"
+  },
+  "requirements": {
+    "path": "/srv/wam/user/LIBERO-plus/.deployment/requirements-frozen.txt",
+    "exists": true,
+    "bytes": 1346,
+    "sha256": "058fc57b7047da50934b67a6d5c87e3f574a5b5892703ceed9bb595e1701757f"
+  },
+  "spatial_bddl_dir": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/bddl_files/libero_spatial",
+  "spatial_bddl_count": 2030,
+  "spatial_init_dir": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/init_files/libero_spatial",
+  "spatial_init_count": 10,
+  "assets_dir": "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/assets",
+  "asset_file_count": 448799,
+  "note": "full asset hash manifest deferred until source inventory and installation data source are unblocked"
+}

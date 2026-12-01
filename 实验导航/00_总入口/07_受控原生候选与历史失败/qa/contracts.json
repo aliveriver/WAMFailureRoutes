@@ -1,0 +1,156 @@
+{
+  "time": "2026-11-15T11:32:08.832967+00:00",
+  "status": "pass",
+  "checks": [
+    {
+      "name": "imports_are_lazy",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "help_is_cpu_only",
+      "pass": true,
+      "detail": "entrypoint help exposes collection stages"
+    },
+    {
+      "name": "four_fixed_seeds",
+      "pass": true,
+      "detail": [
+        2267680264,
+        3676886126,
+        2266332971,
+        2411534624
+      ]
+    },
+    {
+      "name": "continuation_seed_candidate_independent",
+      "pass": true,
+      "detail": "continuation seed signature has no candidate slot"
+    },
+    {
+      "name": "normalization",
+      "pass": true,
+      "detail": "known zero midpoint"
+    },
+    {
+      "name": "clipping_collision_detectable",
+      "pass": true,
+      "detail": "distinct commands collapse under clipping and must fail collection qualification"
+    },
+    {
+      "name": "candidate_id_swap_rejected",
+      "pass": true,
+      "detail": "slot mutation without ID mutation"
+    },
+    {
+      "name": "source_groups_disjoint",
+      "pass": true,
+      "detail": {
+        "groups": 80,
+        "rows": 80
+      }
+    },
+    {
+      "name": "official_horizon",
+      "pass": true,
+      "detail": 300
+    },
+    {
+      "name": "no_training_authorized",
+      "pass": true,
+      "detail": "collection overlay prohibits all optimizer updates"
+    },
+    {
+      "name": "continuation_full_horizon",
+      "pass": true,
+      "detail": "collector requires complete remaining horizon, with true done as the sole early stop"
+    },
+    {
+      "name": "interpreter_model_python",
+      "pass": true,
+      "detail": "{\"python\": \"/srv/wam/code/CureWM/.venv-model/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": false}}\n"
+    },
+    {
+      "name": "interpreter_simulation_python",
+      "pass": true,
+      "detail": "{\"python\": \"/srv/wam/user/LIBERO-plus/.venv/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": true}}\n"
+    },
+    {
+      "name": "interpreter_existing_cpu_python",
+      "pass": true,
+      "detail": "{\"python\": \"/srv/wam/code/WAMFailureRoutes/.venv/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": false}}\n"
+    }
+  ],
+  "dependencies": {
+    "model_python": {
+      "command": [
+        "/srv/wam/user/.local/bin/uv",
+        "run",
+        "--offline",
+        "--no-project",
+        "--python",
+        "/srv/wam/code/CureWM/.venv-model/bin/python",
+        "python",
+        "-B",
+        "-c",
+        "import importlib.util,json,sys; print(json.dumps({'python':sys.executable,'packages':{x:bool(importlib.util.find_spec(x)) for x in ['numpy','h5py','torch','PIL','imageio','liberoplus']}}))"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"python\": \"/srv/wam/code/CureWM/.venv-model/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": false}}\n",
+      "stderr": ""
+    },
+    "simulation_python": {
+      "command": [
+        "/srv/wam/user/.local/bin/uv",
+        "run",
+        "--offline",
+        "--no-project",
+        "--python",
+        "/srv/wam/user/LIBERO-plus/.venv/bin/python",
+        "python",
+        "-B",
+        "-c",
+        "import importlib.util,json,sys; print(json.dumps({'python':sys.executable,'packages':{x:bool(importlib.util.find_spec(x)) for x in ['numpy','h5py','torch','PIL','imageio','liberoplus']}}))"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"python\": \"/srv/wam/user/LIBERO-plus/.venv/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": true}}\n",
+      "stderr": ""
+    },
+    "existing_cpu_python": {
+      "command": [
+        "/srv/wam/user/.local/bin/uv",
+        "run",
+        "--offline",
+        "--no-project",
+        "--python",
+        "/srv/wam/code/WAMFailureRoutes/.venv/bin/python",
+        "python",
+        "-B",
+        "-c",
+        "import importlib.util,json,sys; print(json.dumps({'python':sys.executable,'packages':{x:bool(importlib.util.find_spec(x)) for x in ['numpy','h5py','torch','PIL','imageio','liberoplus']}}))"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"python\": \"/srv/wam/code/WAMFailureRoutes/.venv/bin/python\", \"packages\": {\"numpy\": true, \"h5py\": true, \"torch\": true, \"PIL\": true, \"imageio\": true, \"liberoplus\": false}}\n",
+      "stderr": ""
+    }
+  },
+  "code": {
+    "commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+    "tracked_patch_sha256": "24064d6928f5ec217c2799bb7d999fa95014932cea4ac75cf13b361cc55697a3",
+    "files": {
+      "controlled_audit.py": "a6a9086dfcde722ffe09491d902c29338783ed9cc23f2ce54a183cb0f548dccc",
+      "controlled_common.py": "264c41f790d646967fa8c218ead177888ddefe2c81a762d13527e27ea8d24a8e",
+      "controlled_consequence.py": "872834a4ee0e69ab100e311b1a03fe34daf3b495bbc8160694a0ae74d5d07548",
+      "controlled_contracts.py": "784de553d4373ee2443fa1f223d136a85c84dc331975ee35f6a473ece59f5729",
+      "controlled_features.py": "9365cac1f47931a581fb9186249d391619a6c7d5b73aba4d70364e59c4a0242f",
+      "controlled_independent.py": "5939e0cc2798251bd1111b8eda2bc63813786f1d3b2624c38d769398daac75f5",
+      "controlled_inventory.py": "db3bb49adcc595eace8d1de72d461354828f956be126a6fb9bc36f5c58ad563b",
+      "controlled_model.py": "c137dd68baead99af8623737c5c34dcd569f535ff117ed29472fd5fa0dddc8d1",
+      "controlled_preview.py": "39d16a1022d19c6163c30886066c74e84de2d2ff6b201590c60a44a737f80453",
+      "controlled_restore.py": "f3a5f09ff940115766643704123d45366417f80036f1dfcdbfe438d8dd406d35",
+      "controlled_runtime.py": "25f0ffaf5332885d8d30d2cde942d950abe9adaf95ad530fbeeb88d8111cbc6e"
+    },
+    "collection_sha256": "72ebb09a4048901571ad5f53b7665faaf65342100917cfab8ae617c2ebbb760e"
+  },
+  "scope": "CPU contracts only. Runtime restoration, images and policy interfaces require measured GPU evidence."
+}

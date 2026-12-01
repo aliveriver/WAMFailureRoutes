@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "status": "PILOT_BLOCKED",
+  "reason": "Pilot collection completed, engineering checks passed, pilot qualification gate failed",
+  "tasks": 10,
+  "declared_groups": 80,
+  "pilot_groups_declared": 20,
+  "pilot_groups_observed": 20,
+  "missing_pilot_groups": [],
+  "source_groups_collected": 20,
+  "valid_states": 134,
+  "candidate_branches": 536,
+  "mixed_states": 4,
+  "mixed_pairs": 13,
+  "mixed_source_groups": 3,
+  "candidate_successes": 527,
+  "candidate_failures": 9,
+  "raw_hdf5_count": 536,
+  "retained_bytes": 6419879954,
+  "full_collection_locked": true
+}

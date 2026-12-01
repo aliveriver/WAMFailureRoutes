@@ -1,0 +1,17 @@
+{
+  "authorization_source": "goal_spatial_directory_first_cpu_diagnosis_20261120.md § GPU、存储、Git 与安全规则; 用户本轮明确授权",
+  "capacity_gate": "current_project_root_plus_next_batch_worst_case_temp_peak <= 256 GiB",
+  "effective_at": "2026-11-19T16:59:46.347003+00:00",
+  "filesystem": "/home/Data3",
+  "free_space_reserve_gib": 30,
+  "host": "admin1-X12DPi-N-T-6",
+  "old_policy_hash": "9797b814f78b7cbbf9c350e4b64db02933ec73d9129a869c564a94c2375b8918",
+  "old_policy_path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/storage_policy.json",
+  "previous_policy_gib": 128,
+  "previous_policy_is_historical": true,
+  "project_root": "/srv/wam/data/WAMFailureRoutes",
+  "retained_project_limit_bytes": 274877906944,
+  "retained_project_limit_gib": 256,
+  "revision": "storage_policy_revision_20261120",
+  "scope": "服务器项目根 current_disk_bytes; 不含本地镜像，不重复扣 cumulative_written_bytes"
+}

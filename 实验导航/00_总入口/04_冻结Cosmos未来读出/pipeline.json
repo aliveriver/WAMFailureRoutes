@@ -1,0 +1,6 @@
+{
+  "stage": "training_finished_evaluation_not_started",
+  "pid": 1381473,
+  "updated_at": 1794228411.8968608,
+  "training_complete": "/srv/wam/data/WAMFailureRoutes/frozen_consequence_20261109/training_complete.json"
+}

@@ -1,0 +1,34 @@
+{
+  "status": "completed_with_declared_missing_artifacts",
+  "commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+  "source_round_commit": "cf4d07f",
+  "test_lock_sha256": "95da0013e3342a6523eb4a08de81a8261ffb875ffce0cefea2e44386bbc2fbe0",
+  "generator_training_performed": false,
+  "new_RGB_generated": false,
+  "Cosmos_inference_performed": false,
+  "DINO_features_reconstructed": false,
+  "CPU_parameter_fits_only": true,
+  "source_files_unchanged": true,
+  "independent_recompute": "passed",
+  "missing": [
+    "2a adapted generator DINO action regression",
+    "4 adapted generator norm ratio and amplitude-direction decomposition"
+  ],
+  "files_sha256": {
+    "crossfit_logistic_predictions.npz": "42315698d22159766a9de2bc164a62016f60bf96380914913c0ff830898aedc7",
+    "ridge_crossfit_real_future.npz": "255068d90dbe5936313207e747f805b0b84582f46e0b52b0492da56f480705a8",
+    "report.md": "a5ad071096bc296cefb5d58aff24133fb0eff7f954baf8433c9991dabf3e96b7",
+    "inventory.json": "6d7796f8e6c3476147f9369779c635e176dfc0eb581f983291d84336c420a92d",
+    "ridge_crossfit_frozen_Cosmos.npz": "4966cc9a21d1ce78ef3bb864ef53c86c9ab26f2926c481007fbf5cf7a374f601",
+    "audit.json": "e24e612939acc6f11c968e155140beef5d090c246bd9c29617d391303349a981",
+    "independent_recompute.json": "be2c1354624dae7aaea1082e1a6f45dc4f952bc3fd2163951d2bd194339f2b9c"
+  },
+  "package_versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.5.2",
+    "h5py": "3.15.1",
+    "torch": "2.7.0+cu128",
+    "threadpoolctl": "3.6.0"
+  }
+}

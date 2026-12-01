@@ -1,0 +1,137 @@
+{
+  "results.json": {
+    "byte_equal": false,
+    "old_sha256": "0ddcff24adcc873f1624b087894d4506af601fc00ba6e35410e278a79fbbda9b",
+    "new_sha256": "d44e3369302aa2fdb117f9f84c00823db90902c0330a1eadc728e2bfe47a35c1",
+    "changed_top_level_keys": [
+      "F",
+      "M",
+      "S",
+      "info",
+      "overall"
+    ]
+  },
+  "gate.json": {
+    "byte_equal": false,
+    "old_sha256": "abefccf25531922dfe741d251aafbe8aed6532fa1110ba89ef5f197252f0b9d7",
+    "new_sha256": "a77c4d33db44962c59498a054a7b25b59f19304e35e4a98efdd133f83a63a03e",
+    "changed_top_level_keys": [
+      "G2",
+      "coverage",
+      "events",
+      "exclusion_counts",
+      "final",
+      "partial",
+      "stage2_trigger",
+      "third_branch"
+    ],
+    "same_G1": true,
+    "same_rho_success_M": true,
+    "event_changes": {
+      "E_contact": {
+        "grid_states": {
+          "old": 30,
+          "exploration": 8
+        },
+        "states_used": {
+          "old": 30,
+          "exploration": 8
+        },
+        "base_rate": {
+          "old": 0.9985632183908046,
+          "exploration": 1.0
+        },
+        "effective_states": {
+          "old": 0,
+          "exploration": 0
+        },
+        "rho": {
+          "old": null,
+          "exploration": null
+        },
+        "included": {
+          "old": false,
+          "exploration": false
+        }
+      },
+      "E_lift": {
+        "grid_states": {
+          "old": 30,
+          "exploration": 8
+        },
+        "states_used": {
+          "old": 30,
+          "exploration": 8
+        },
+        "base_rate": {
+          "old": 0.8807471264367817,
+          "exploration": 0.8828125
+        },
+        "effective_states": {
+          "old": 3,
+          "exploration": 3
+        },
+        "rho": {
+          "old": 0.7142857142857143,
+          "exploration": null
+        },
+        "included": {
+          "old": false,
+          "exploration": false
+        }
+      },
+      "E_hold": {
+        "grid_states": {
+          "old": 30,
+          "exploration": 8
+        },
+        "states_used": {
+          "old": 30,
+          "exploration": 8
+        },
+        "base_rate": {
+          "old": 40.88793103448276,
+          "exploration": 1.0
+        },
+        "effective_states": {
+          "old": 7,
+          "exploration": 7
+        },
+        "rho": {
+          "old": 0.5279960220412713,
+          "exploration": null
+        },
+        "included": {
+          "old": false,
+          "exploration": false
+        }
+      },
+      "E_drop": {
+        "grid_states": {
+          "old": 30,
+          "exploration": 8
+        },
+        "states_used": {
+          "old": 30,
+          "exploration": 8
+        },
+        "base_rate": {
+          "old": 0.020114942528735632,
+          "exploration": 0.01171875
+        },
+        "effective_states": {
+          "old": 0,
+          "exploration": 0
+        },
+        "rho": {
+          "old": 1.0,
+          "exploration": null
+        },
+        "included": {
+          "old": false,
+          "exploration": false
+        }
+      }
+    }
+  }
+}

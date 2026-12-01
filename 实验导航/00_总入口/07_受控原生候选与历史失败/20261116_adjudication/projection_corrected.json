@@ -1,0 +1,49 @@
+{
+  "development_budget_groups": 20,
+  "observations": {
+    "available_branch_points": 42,
+    "candidate_partitions": {
+      "fit": 168
+    },
+    "candidates": 168,
+    "excluded_branch_points": 22,
+    "failures": 10,
+    "groups": 16,
+    "mixed_groups": 1,
+    "mixed_pairs": 6,
+    "mixed_states": 2,
+    "prefix_files": 16,
+    "state_patterns": {
+      "all_failure": 1,
+      "all_success": 39,
+      "mixed": 2
+    },
+    "states": 42,
+    "successes": 158
+  },
+  "per_task": {
+    "put_the_bowl_on_the_plate": {
+      "observed_fit_pilot_groups": 8,
+      "development_budget_groups": 10,
+      "conditional_expected_mixed_groups": 1.25,
+      "conditional_expected_mixed_states": 2.5
+    },
+    "put_the_cream_cheese_in_the_bowl": {
+      "observed_fit_pilot_groups": 8,
+      "development_budget_groups": 10,
+      "conditional_expected_mixed_groups": 0.0,
+      "conditional_expected_mixed_states": 0.0
+    }
+  },
+  "conditional_expected_mixed_groups": 1.25,
+  "conditional_expected_mixed_states": 2.5,
+  "formula": "sum over tasks: development groups * observed fit-pilot outcome count / observed fit-pilot groups",
+  "scope": "Conditional linear extrapolation of the old sampling protocol; no probability claim, no model for the new protocol.",
+  "new_protocol_yield": null,
+  "actual_acceptance_probability": null,
+  "old_duplicate_rule_aliases": [
+    "current_native_fixed_branch_observation",
+    "prefix_already_successful_false_only",
+    "existing_task_proportion"
+  ]
+}

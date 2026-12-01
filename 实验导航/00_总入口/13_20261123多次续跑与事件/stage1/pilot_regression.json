@@ -1,0 +1,26 @@
+{
+ "pilot_states": 8,
+ "rows": {
+  "success": {
+   "published": 0.56,
+   "recomputed": 0.56,
+   "states_used": 8,
+   "states_expected": 8
+  },
+  "E_lift": {
+   "published": 0.8,
+   "recomputed": 0.8000000000000002,
+   "states_used": 8,
+   "states_expected": 8
+  },
+  "E_hold": {
+   "published": 0.735,
+   "recomputed": 0.7352281531623375,
+   "states_used": 8,
+   "states_expected": 8
+  }
+ },
+ "O1": 0.11458333333333334,
+ "OL": 0.0625,
+ "max_abs_gap": 0.0002281531623374855
+}

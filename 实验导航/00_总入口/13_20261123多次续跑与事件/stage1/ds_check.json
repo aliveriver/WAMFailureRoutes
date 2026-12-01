@@ -1,0 +1,10 @@
+{
+ "states_scored": 70,
+ "states_missing_blocks": 492,
+ "median_D_s": 0.00797328191823813,
+ "p90_D_s": 0.019431785250981853,
+ "max_D_s": 0.2553044768791738,
+ "share_below_5pct": 0.9285714285714286,
+ "share_below_1pct": 0.6857142857142857,
+ "note": "D_s is the within-state mean pairwise normalised RMS between the four recorded 16x7 blocks; section 2.1 reports median 0.33% and 530/562 below 5%"
+}

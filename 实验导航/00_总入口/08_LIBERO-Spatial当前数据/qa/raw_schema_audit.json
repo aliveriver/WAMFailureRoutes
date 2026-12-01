@@ -1,0 +1,75 @@
+{
+  "status": "pass",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "49fcd7a3fba6d939f994ff00b64089b3c878bb74d90770e403dd16318157a530",
+    "collection_sha256": "cb8c5a400aa1270f3db72001851a71bd6ab304b2cda36a5457047947d32e6339",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "files_checked": 536,
+  "schema_variants": 1,
+  "schema_variant_counts": {
+    "single_observed_layout": 536
+  },
+  "representative": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/raw/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate/fit/group_342060aea5fa0c9f8b24a58d/state_6e8d36b04277abed2ec69b3d638d54ef/candidate_0dd5645902d168f99575669622da2313.hdf5",
+  "actual_dimensions": {
+    "model_input/proprio": {
+      "shapes": {
+        "[9]": 536
+      },
+      "dtypes": {
+        "float64": 536
+      }
+    },
+    "truth/proprio": {
+      "shapes": {
+        "[141, 9]": 68,
+        "[189, 9]": 80,
+        "[157, 9]": 80,
+        "[205, 9]": 80,
+        "[221, 9]": 80,
+        "[173, 9]": 80,
+        "[125, 9]": 48,
+        "[93, 9]": 4,
+        "[109, 9]": 16
+      },
+      "dtypes": {
+        "float64": 536
+      }
+    },
+    "truth/t_plus_16/proprio": {
+      "shapes": {
+        "[9]": 536
+      },
+      "dtypes": {
+        "float64": 536
+      }
+    }
+  },
+  "frozen_schema_mismatch": [
+    {
+      "path": "model_input/proprio",
+      "old_shape": "[10]",
+      "actual_shape": "[9]"
+    },
+    {
+      "path": "truth/proprio",
+      "old_shape": "[N+1,10]",
+      "actual_shape": "[N+1,9]"
+    },
+    {
+      "path": "truth/t_plus_16/proprio",
+      "old_shape": "implicit",
+      "actual_shape": "[9]"
+    }
+  ],
+  "corrected_schema": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/protocol/schema_corrected_for_committed_data.json",
+  "checked_by": "independent h5py enumeration after collection",
+  "checks": [
+    "all commit targets and hashes checked by controlled_independent.py",
+    "all files contain required action/truth/model_input datasets",
+    "all files pass temporal, t+16, dual-camera, action, label and start-state checks in independent_recount.json"
+  ]
+}

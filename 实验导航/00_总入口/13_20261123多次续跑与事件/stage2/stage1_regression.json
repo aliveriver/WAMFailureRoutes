@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "candidate_count": 4,
+  "runs": 2240,
+  "temporary_directory": "/tmp/headroom-stage1-kc4-5nedr39z",
+  "wall_seconds": 54.009859922807664,
+  "files": {
+    "results.json": {
+      "reference_sha256": "18194edd6ef5febfc090d5cc8d1c5c552cacbb08177703f43025b858ab67c7c2",
+      "recomputed_sha256": "18194edd6ef5febfc090d5cc8d1c5c552cacbb08177703f43025b858ab67c7c2",
+      "reference_unmodified": true,
+      "byte_equal": true
+    },
+    "gate.json": {
+      "reference_sha256": "8d9bb230206f4dc0a0f2c91a5ca6ff669c762c2498cf7d846cf74886c1eac96e",
+      "recomputed_sha256": "8d9bb230206f4dc0a0f2c91a5ca6ff669c762c2498cf7d846cf74886c1eac96e",
+      "reference_unmodified": true,
+      "byte_equal": true
+    },
+    "report.md": {
+      "reference_sha256": "e0f90ecbd07767435fe53a3afd7aa6a58037552eb4d53fe6548afeefe640bc43",
+      "recomputed_sha256": "e0f90ecbd07767435fe53a3afd7aa6a58037552eb4d53fe6548afeefe640bc43",
+      "reference_unmodified": true,
+      "byte_equal": true
+    }
+  },
+  "scripts_sha256": {
+    "analysis.py": "3c257317098d5ac609e3838490eb2b4823a37658079c5445d0e2f7629c3fef58",
+    "run_analysis.py": "f600ac3d9ef8b684e06ce0211b49ffde72dd40988f5ec69dce4d3bcd19647f12",
+    "gate.py": "e48c7a44767584e3700c92c514d97e977c8b5fdea1e087b9b596ead740ec7fba",
+    "make_report.py": "d3d43e47be6e89ebf992e4afcc3b5c5949da66d3c0a099880c17f826cf1d0601",
+    "missing_cells.py": "40b04fb3c3cff572e944fbdd6c6c577ea39d5d2b9b5649937ff11e044c2b8ef8",
+    "validate_stage1_complete.py": "42d73690eb1146ede1fd7c07840eb70fd39f3c94e303342db97481915f847d5c"
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "A_final": false,
+  "B_final": true,
+  "rows": {
+    "覆盖": [
+      {
+        "M": {
+          "complete_states": 8,
+          "expected_states": 30,
+          "missing_by_repetition": {
+            "1": 88,
+            "2": 88,
+            "3": 88,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          }
+        },
+        "F": {
+          "complete_states": 4,
+          "expected_states": 8,
+          "missing_by_repetition": {
+            "1": 16,
+            "2": 16,
+            "3": 16,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          }
+        },
+        "S": {
+          "complete_states": 8,
+          "expected_states": 32,
+          "missing_by_repetition": {
+            "1": 96,
+            "2": 96,
+            "3": 96,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          }
+        }
+      },
+      {
+        "M": {
+          "complete_states": 30,
+          "expected_states": 30,
+          "missing_by_repetition": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          }
+        },
+        "F": {
+          "complete_states": 8,
+          "expected_states": 8,
+          "missing_by_repetition": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          }
+        },
+        "S": {
+          "complete_states": 32,
+          "expected_states": 32,
+          "missing_by_repetition": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          }
+        }
+      }
+    ],
+    "G1 点估计、区间和通过": [
+      {
+        "point": 0.08723958333333334,
+        "lo": 0.002604166666666664,
+        "hi": 0.17708333333333331,
+        "pass": true
+      },
+      {
+        "point": 0.08368055555555556,
+        "lo": 0.025837962962962976,
+        "hi": 0.13993444683908046,
+        "pass": true
+      }
+    ],
+    "G1 最大两个贡献者占比": [
+      0.7611940298507464,
+      0.13692946058091285
+    ],
+    "M 成功 ρ": [
+      0.4714285714285715,
+      0.5585172844648064
+    ],
+    "G2": [
+      {
+        "pass": null,
+        "passed_events": [],
+        "main_event": null,
+        "tested": false
+      },
+      {
+        "pass": false,
+        "passed_events": [],
+        "main_event": null,
+        "tested": true
+      }
+    ],
+    "E_contact": [
+      {
+        "grid_states": null,
+        "states_used": 8,
+        "effective_states": 0,
+        "base_rate": 0.9985632183908046,
+        "rho": null,
+        "delta_rho": null,
+        "delta_rho_within": null,
+        "included": false,
+        "not_included_reason": "变异不足，未检验",
+        "holm_stepdown": null,
+        "reason": {
+          "primary": "变异不足，未检验",
+          "primary_index": 1,
+          "notes": []
+        }
+      },
+      {
+        "grid_states": 30,
+        "states_used": 30,
+        "effective_states": 0,
+        "base_rate": 0.9989583333333333,
+        "rho": 1.0,
+        "delta_rho": -0.4414827155351936,
+        "delta_rho_within": -0.19999999999999993,
+        "included": false,
+        "not_included_reason": "(a)/(c) only 0 effective states (MS_c > MS_r) and 30 with a complete grid; both floors are 10",
+        "holm_stepdown": null,
+        "reason": {
+          "primary": "变异不足，未检验",
+          "primary_index": 1,
+          "notes": []
+        },
+        "state_ids_source": "gate.json:events.E_contact.state_ids"
+      }
+    ],
+    "E_lift": [
+      {
+        "grid_states": null,
+        "states_used": 8,
+        "effective_states": 3,
+        "base_rate": 0.8807471264367817,
+        "rho": 0.7142857142857143,
+        "delta_rho": -0.24285714285714283,
+        "delta_rho_within": -0.13677811550151975,
+        "included": false,
+        "not_included_reason": "变异不足，未检验",
+        "holm_stepdown": null,
+        "reason": {
+          "primary": "变异不足，未检验",
+          "primary_index": 1,
+          "notes": []
+        }
+      },
+      {
+        "grid_states": 30,
+        "states_used": 30,
+        "effective_states": 7,
+        "base_rate": 0.884375,
+        "rho": 0.5740259740259741,
+        "delta_rho": -0.015508689561167688,
+        "delta_rho_within": -0.030995106035889067,
+        "included": false,
+        "not_included_reason": "(a)/(c) only 7 effective states (MS_c > MS_r) and 30 with a complete grid; both floors are 10",
+        "holm_stepdown": null,
+        "reason": {
+          "primary": "变异不足，未检验",
+          "primary_index": 1,
+          "notes": []
+        },
+        "state_ids_source": "gate.json:events.E_lift.state_ids"
+      }
+    ],
+    "E_hold": [
+      {
+        "grid_states": null,
+        "states_used": 8,
+        "effective_states": 7,
+        "base_rate": 40.88793103448276,
+        "rho": 0.5279960220412713,
+        "delta_rho": -0.0565674506126998,
+        "delta_rho_within": -0.1545127129591023,
+        "included": false,
+        "not_included_reason": "变异不足，未检验",
+        "holm_stepdown": null,
+        "reason": {
+          "primary": "变异不足，未检验",
+          "primary_index": 1,
+          "notes": []
+        }
+      },
+      {
+        "grid_states": 30,
+        "states_used": 30,
+        "effective_states": 23,
+        "base_rate": 0.9989583333333333,
+        "rho": 0.592915161667452,
+        "delta_rho": -0.03439787720264553,
+        "delta_rho_within": -0.04201912575715466,
+        "included": true,
+        "not_included_reason": null,
+        "holm_stepdown": "fail",
+        "reason": {
+          "primary": "事件的候选差异与成败一样会被续跑重抽（差异小于 0.10）",
+          "primary_index": 8,
+          "notes": []
+        },
+        "state_ids_source": "gate.json:events.E_hold.state_ids"
+      }
+    ],
+    "E_drop": [
+      {
+        "grid_states": null,
+        "states_used": 8,
+        "effective_states": 0,
+        "base_rate": 0.020114942528735632,
+        "rho": 1.0,
+        "delta_rho": -0.5285714285714285,
+        "delta_rho_within": -0.05357142857142856,
+        "included": false,
+        "not_included_reason": "变异不足，未检验",
+        "holm_stepdown": null,
+        "reason": {
+          "primary": "变异不足，未检验",
+          "primary_index": 1,
+          "notes": []
+        }
+      },
+      {
+        "grid_states": 30,
+        "states_used": 30,
+        "effective_states": 1,
+        "base_rate": 0.019791666666666666,
+        "rho": 0.8017492711370263,
+        "delta_rho": -0.2432319866722199,
+        "delta_rho_within": -0.11324026705974156,
+        "included": false,
+        "not_included_reason": "(a)/(c) only 1 effective states (MS_c > MS_r) and 30 with a complete grid; both floors are 10",
+        "holm_stepdown": null,
+        "reason": {
+          "primary": "变异不足，未检验",
+          "primary_index": 1,
+          "notes": []
+        },
+        "state_ids_source": "gate.json:events.E_drop.state_ids"
+      }
+    ],
+    "M 置换": [
+      {
+        "states": 8,
+        "repeats": 2000,
+        "sigma2_c_mean": -5.505952380952415e-05,
+        "z_vs_zero": -0.4845518167149442,
+        "pass": true,
+        "rho_null_median": 1.0,
+        "note": "null scale for rho; the observed rho is read against this, not gated by it",
+        "z_observed_vs_null": null
+      },
+      {
+        "states": 10,
+        "state_ids": [
+          "state_66975859a1227f97838d796aab84d541",
+          "state_34315f3ed4f40291fcfecfd8a699d041",
+          "state_0453b6347c59bb94eb3e69b60132f848",
+          "state_a7809109b42375c9e62757d179e513b1",
+          "state_8425f1b552c02d7b74f26f8b3df41c08",
+          "state_5f853f68c3f972623c5359157e22b18a",
+          "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+          "state_1d145190d9bc05d922eb3cabf742fca2",
+          "state_0574e83678f65144002ba242798287c9",
+          "state_658d110db7d46447d1b7d7f8e794a285"
+        ],
+        "repeats": 2000,
+        "sigma2_c_mean": 0.0001196428571428568,
+        "sigma2_c_sd": 0.004871218700477062,
+        "observed_sigma2_c": 0.04851190476190476,
+        "z_vs_zero": 1.0984091581333584,
+        "z_observed_vs_null": 9.934323396324336,
+        "z_formulas": {
+          "z_vs_zero": "mean(null)/(sd(null)/sqrt(B))",
+          "z_observed_vs_null": "(observed-mean(null))/sd(null)"
+        },
+        "pass": true,
+        "rho_null_median": 1.0,
+        "rho_null_lo": 0.9019607843137254,
+        "rho_null_hi": 1.0,
+        "rho_null_n": 2000,
+        "note": "null scale for rho; the observed rho is read against this, not gated by it"
+      }
+    ],
+    "M 分桶有效状态数": [
+      {
+        "ds0": {
+          "success": 1
+        },
+        "ds16": {
+          "success": 1
+        },
+        "ds32_64": {
+          "success": 2
+        }
+      },
+      {
+        "ds0": {
+          "success": 4,
+          "E_contact": 0,
+          "E_lift": 3,
+          "E_hold": 9,
+          "E_drop": 0
+        },
+        "ds16": {
+          "success": 4,
+          "E_contact": 0,
+          "E_lift": 1,
+          "E_hold": 6,
+          "E_drop": 0
+        },
+        "ds32_64": {
+          "success": 6,
+          "E_contact": 0,
+          "E_lift": 3,
+          "E_hold": 8,
+          "E_drop": 1
+        }
+      }
+    ],
+    "M O¹ / O^L": [
+      [
+        0.125,
+        0.08723958333333334
+      ],
+      [
+        0.1614583333333334,
+        0.08368055555555556
+      ]
+    ],
+    "F 分桶有效状态数": [
+      {
+        "ds0_48": {
+          "success": 0
+        },
+        "ds64_112": {
+          "success": 0
+        },
+        "ds128_192": {
+          "success": 0
+        }
+      },
+      {
+        "ds0_48": {
+          "success": 0,
+          "E_contact": 0,
+          "E_lift": 0,
+          "E_hold": 0,
+          "E_drop": 0
+        },
+        "ds64_112": {
+          "success": 0,
+          "E_contact": 0,
+          "E_lift": 0,
+          "E_hold": 0,
+          "E_drop": 0
+        },
+        "ds128_192": {
+          "success": 0,
+          "E_contact": 0,
+          "E_lift": 0,
+          "E_hold": 0,
+          "E_drop": 0
+        }
+      }
+    ],
+    "F O¹ / O^L": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "S 分桶有效状态数": [
+      {
+        "ds0_48": {
+          "success": 0
+        },
+        "ds64_112": {
+          "success": 0
+        },
+        "ds128_192": {
+          "success": 0
+        }
+      },
+      {
+        "ds0_48": {
+          "success": 0,
+          "E_contact": 0,
+          "E_lift": 0,
+          "E_hold": 10,
+          "E_drop": 0
+        },
+        "ds64_112": {
+          "success": 0,
+          "E_contact": 0,
+          "E_lift": 0,
+          "E_hold": 10,
+          "E_drop": 0
+        },
+        "ds128_192": {
+          "success": 0,
+          "E_contact": 0,
+          "E_lift": 0,
+          "E_hold": 0,
+          "E_drop": 0
+        }
+      }
+    ],
+    "S O¹ / O^L": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "M q̂ / p̂_b / ê_g / ê_b（共同完整网格）": [
+      {
+        "states_used": 8,
+        "p_b": 0.7159090909090909,
+        "q": 0.11309523809523814,
+        "e_g_E_contact": 1.0,
+        "e_b_E_contact": 1.0,
+        "e_g_E_lift": 0.9107142857142857,
+        "e_b_E_lift": 0.8295454545454546,
+        "e_g_E_hold": 41.95238095238095,
+        "e_b_E_hold": 44.43181818181818,
+        "e_g_E_drop": 0.011904761904761904,
+        "e_b_E_drop": 0.011363636363636364
+      },
+      {
+        "states_used": 30,
+        "p_b": 0.592948717948718,
+        "q": 0.11111111111111116,
+        "e_g_E_contact": 0.9984567901234568,
+        "e_b_E_contact": 1.0,
+        "e_g_E_lift": 0.9320987654320988,
+        "e_b_E_lift": 0.7852564102564102,
+        "e_g_E_hold": 42.60339506172839,
+        "e_b_E_hold": 36.60576923076923,
+        "e_g_E_drop": 0.010802469135802469,
+        "e_b_E_drop": 0.038461538461538464
+      }
+    ],
+    "第三解释分支": [
+      {
+        "applies": false,
+        "rho_success": 0.4714285714285715,
+        "rho_values": [
+          0.4714285714285715,
+          0.7142857142857143,
+          0.5279960220412713,
+          1.0
+        ],
+        "events_without_variation": [
+          "E_contact"
+        ],
+        "note": "requires M-layer rho_success and every tested event rho to be < 0.5; events with no variation are excluded, not counted as below 0.5",
+        "statement": null,
+        "scope": "（结论限定于 M 层：M 层是按 r=0 有失败筛出的，不能推广到全体状态）"
+      },
+      {
+        "applies": false,
+        "rho_success": 0.5585172844648064,
+        "rho_values": [
+          0.5585172844648064,
+          1.0,
+          0.5740259740259741,
+          0.592915161667452,
+          0.8017492711370263
+        ],
+        "events_without_variation": [],
+        "note": "the formal decision requires numeric M-layer rho_success and numeric rho for every event, all < 0.5",
+        "statement": null,
+        "scope": "（结论限定于 M 层：M 层是按 r=0 有失败筛出的，不能推广到全体状态）"
+      }
+    ],
+    "第 2 段触发": [
+      null,
+      false
+    ],
+    "资源": [
+      {
+        "HDF5": 1640,
+        "directory_bytes": 9637413688
+      },
+      {
+        "HDF5": 2240,
+        "new_runs": 600,
+        "gpu_hours": 3.288971242563049,
+        "cumulative_gpu_hours": 3.301887144166394,
+        "gpu_start": "2026-11-25T15:26:17.186127+08:00",
+        "gpu_end": "2026-11-25T18:43:37.552158+08:00",
+        "gpu_used_uuid": "GPU-b07593c7-6544-2868-0f2a-1d1da62d655a",
+        "wall_seconds": 11840.296473226976,
+        "added_run_bytes": 3663872803,
+        "directory_growth_bytes": 3688209018,
+        "preflight": "stage1/repair_checkpoint.json:gpu_preflight",
+        "sampled_seed_checks": 3,
+        "errors": 0
+      }
+    ]
+  }
+}

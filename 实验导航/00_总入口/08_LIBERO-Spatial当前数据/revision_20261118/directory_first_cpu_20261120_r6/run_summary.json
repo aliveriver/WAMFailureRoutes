@@ -1,0 +1,8 @@
+{
+  "local_mirror_pending": false,
+  "local_mirror_verification": "由本地 sync_verification.json 在服务器输出同步后完成；服务器本身不保存本地镜像副本。",
+  "physical_moves": 0,
+  "server_growth_bytes": 3024272,
+  "server_output": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory_first_cpu_20261120_r6",
+  "time": "2026-11-19T17:00:09.566941+00:00"
+}

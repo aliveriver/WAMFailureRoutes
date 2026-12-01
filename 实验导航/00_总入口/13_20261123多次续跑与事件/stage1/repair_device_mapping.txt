@@ -1,0 +1,12 @@
+2026-11-25T12:49:48+08:00
+index, name, uuid, pci.bus_id, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%]
+0, NVIDIA GeForce RTX 4090, GPU-a55d433d-a09a-7d56-4234-78cbe810e553, 00000000:17:00.0, 23028 MiB, 1 MiB, 22556 MiB, 0 %
+1, NVIDIA GeForce RTX 4090, GPU-ff82cbb5-b8f4-ed70-88b5-18fbf67016b1, 00000000:31:00.0, 23028 MiB, 3878 MiB, 18679 MiB, 0 %
+2, NVIDIA GeForce RTX 4090, GPU-1015daa5-64f9-e6c0-7154-2d06eef53dd9, 00000000:98:00.0, 23028 MiB, 1 MiB, 22556 MiB, 0 %
+3, NVIDIA GeForce RTX 4090, GPU-b07593c7-6544-2868-0f2a-1d1da62d655a, 00000000:B1:00.0, 23028 MiB, 1 MiB, 22556 MiB, 0 %
+PROCESSES
+gpu_uuid, pid, process_name, used_gpu_memory [MiB]
+GPU-ff82cbb5-b8f4-ed70-88b5-18fbf67016b1, 1618529, /home/Data3/linjiayi/stu/EActPerception/envs/onejev/bin/python, 3866 MiB
+ENV
+CUDA_VISIBLE_DEVICES=1
+MUJOCO_EGL_DEVICE_ID=1

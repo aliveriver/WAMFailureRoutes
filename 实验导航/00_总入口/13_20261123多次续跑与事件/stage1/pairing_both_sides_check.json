@@ -1,0 +1,11 @@
+{
+ "kept": 4,
+ "total": 6,
+ "success_full": 0.3230769230769231,
+ "success_paired": 0.24,
+ "event_rho": 0.24,
+ "delta_paired": 0.0,
+ "delta_full": 0.0830769230769231,
+ "rho_delta_uses_paired": true,
+ "pass": true
+}

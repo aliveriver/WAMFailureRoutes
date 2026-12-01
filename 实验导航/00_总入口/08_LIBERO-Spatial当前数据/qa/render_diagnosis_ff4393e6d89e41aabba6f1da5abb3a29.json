@@ -1,0 +1,50 @@
+{
+  "context_switch_reports": [
+    {
+      "repeat": 0,
+      "before": 110169288562769,
+      "unbound_equal": {
+        "primary_image": true,
+        "wrist_image": true,
+        "proprio": true
+      },
+      "after": 110169109845137,
+      "bound_equal": {
+        "primary_image": true,
+        "wrist_image": true,
+        "proprio": true
+      }
+    },
+    {
+      "repeat": 1,
+      "before": 110169202847249,
+      "unbound_equal": {
+        "primary_image": true,
+        "wrist_image": true,
+        "proprio": true
+      },
+      "after": 110169258217777,
+      "bound_equal": {
+        "primary_image": true,
+        "wrist_image": true,
+        "proprio": true
+      }
+    },
+    {
+      "repeat": 2,
+      "before": 110169412350081,
+      "unbound_equal": {
+        "primary_image": true,
+        "wrist_image": true,
+        "proprio": true
+      },
+      "after": 110169142395825,
+      "bound_equal": {
+        "primary_image": true,
+        "wrist_image": true,
+        "proprio": true
+      }
+    }
+  ],
+  "time": "2026-11-17T08:36:36.551605+00:00"
+}

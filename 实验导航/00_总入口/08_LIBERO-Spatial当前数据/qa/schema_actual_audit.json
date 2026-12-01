@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "scope": "all committed pilot HDF5 files",
+  "files_checked": 536,
+  "schema_path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/protocol/schema_corrected_for_committed_data.json",
+  "schema_sha256": "e69fea0e8cf45e87990cfc8613a826181b873427ad540787659f79c0df52aaec",
+  "layout_variants": 10,
+  "required_dimensions": {
+    "model_input/proprio": {
+      "shapes": {
+        "[9]": 536
+      },
+      "dtypes": {
+        "float64": 536
+      }
+    },
+    "truth/proprio": {
+      "shapes": {
+        "[141, 9]": 68,
+        "[189, 9]": 80,
+        "[157, 9]": 80,
+        "[205, 9]": 80,
+        "[221, 9]": 80,
+        "[173, 9]": 80,
+        "[125, 9]": 48,
+        "[93, 9]": 4,
+        "[109, 9]": 16
+      },
+      "dtypes": {
+        "float64": 536
+      }
+    },
+    "truth/t_plus_16/proprio": {
+      "shapes": {
+        "[9]": 536
+      },
+      "dtypes": {
+        "float64": 536
+      }
+    }
+  }
+}

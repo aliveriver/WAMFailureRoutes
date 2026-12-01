@@ -1,0 +1,168 @@
+{
+  "primary": {
+    "fit": {
+      "pairs": 6846,
+      "groups": 16,
+      "states": 152,
+      "candidates": 1325,
+      "mixed_pairs": 3056,
+      "tasks": 6,
+      "group_ids": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ]
+    },
+    "validation": {
+      "pairs": 3552,
+      "groups": 7,
+      "states": 68,
+      "candidates": 616,
+      "mixed_pairs": 1588,
+      "tasks": 6,
+      "group_ids": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ]
+    },
+    "eval": {
+      "pairs": 7108,
+      "groups": 17,
+      "states": 168,
+      "candidates": 1425,
+      "mixed_pairs": 3299,
+      "tasks": 6,
+      "group_ids": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_3",
+        "libero_goal/put_the_bowl_on_the_plate/demo_6",
+        "libero_goal/put_the_bowl_on_the_stove/demo_0",
+        "libero_goal/put_the_bowl_on_the_stove/demo_3",
+        "libero_goal/put_the_bowl_on_the_stove/demo_6",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_0",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_3",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_6",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_0",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_3",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_6",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_0",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_3",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_6",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_0",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_3",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_6"
+      ]
+    },
+    "qualification": {
+      "train_groups": true,
+      "eval_groups": true,
+      "train_states": true,
+      "eval_states": true,
+      "train_mixed_pairs": true,
+      "eval_mixed_pairs": true,
+      "train_tasks": true,
+      "eval_tasks": true
+    },
+    "status": "qualified"
+  },
+  "wrist_tilt_holdout": {
+    "fit": {
+      "pairs": 5146,
+      "groups": 16,
+      "states": 148,
+      "candidates": 1061,
+      "mixed_pairs": 2351,
+      "tasks": 6,
+      "group_ids": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_1",
+        "libero_goal/put_the_bowl_on_the_plate/demo_2",
+        "libero_goal/put_the_bowl_on_the_plate/demo_5",
+        "libero_goal/put_the_bowl_on_the_stove/demo_1",
+        "libero_goal/put_the_bowl_on_the_stove/demo_2",
+        "libero_goal/put_the_bowl_on_the_stove/demo_5",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+      ]
+    },
+    "validation": {
+      "pairs": 2511,
+      "groups": 7,
+      "states": 67,
+      "candidates": 490,
+      "mixed_pairs": 1095,
+      "tasks": 6,
+      "group_ids": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_8",
+        "libero_goal/put_the_bowl_on_the_stove/demo_8",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+      ]
+    },
+    "eval": {
+      "pairs": 1729,
+      "groups": 17,
+      "states": 54,
+      "candidates": 549,
+      "mixed_pairs": 856,
+      "tasks": 6,
+      "group_ids": [
+        "libero_goal/put_the_bowl_on_the_plate/demo_3",
+        "libero_goal/put_the_bowl_on_the_plate/demo_6",
+        "libero_goal/put_the_bowl_on_the_stove/demo_0",
+        "libero_goal/put_the_bowl_on_the_stove/demo_3",
+        "libero_goal/put_the_bowl_on_the_stove/demo_6",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_0",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_3",
+        "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_6",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_0",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_3",
+        "libero_goal/put_the_cream_cheese_in_the_bowl/demo_6",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_0",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_3",
+        "libero_goal/put_the_wine_bottle_on_the_rack/demo_6",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_0",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_3",
+        "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_6"
+      ]
+    },
+    "qualification": {
+      "train_groups": true,
+      "eval_groups": true,
+      "train_states": true,
+      "eval_states": true,
+      "train_mixed_pairs": true,
+      "eval_mixed_pairs": true,
+      "train_tasks": true,
+      "eval_tasks": true
+    },
+    "status": "qualified"
+  }
+}

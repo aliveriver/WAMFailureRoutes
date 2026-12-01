@@ -1,0 +1,116 @@
+{
+ "columns": 8,
+ "chosen": {
+  "M": 30,
+  "F": 8,
+  "S": 32
+ },
+ "results": {
+  "M": {
+   "states": 30,
+   "pooled": {
+    "sigma2_c": 0.06468253968253967,
+    "sigma2_r": 0.09434523809523808,
+    "rho": 0.5932626325639425,
+    "states": 30
+   },
+   "budget": {
+    "a1": {
+     "gain": 0.06830357142857145,
+     "states_used": 30
+    },
+    "a2": {
+     "gain": 0.10142195767195769,
+     "states_used": 30
+    },
+    "a4": {
+     "gain": 0.12446428571428568,
+     "states_used": 30
+    },
+    "a7": {
+     "gain": 0.1361111111111111,
+     "states_used": 30
+    }
+   },
+   "split_half": {
+    "r": 0.724053741327553,
+    "spearman_brown": 0.8399433543991712,
+    "states_used": 30,
+    "partitions_per_state": 35
+   },
+   "buckets_ok": true,
+   "buckets_error": null
+  },
+  "F": {
+   "states": 8,
+   "pooled": {
+    "sigma2_c": 0.0,
+    "sigma2_r": 0.047061011904761904,
+    "rho": 1.0,
+    "states": 8
+   },
+   "budget": {
+    "a1": {
+     "gain": -0.004464285714285714,
+     "states_used": 8
+    },
+    "a2": {
+     "gain": -0.008370535714285712,
+     "states_used": 8
+    },
+    "a4": {
+     "gain": -0.014508928571428572,
+     "states_used": 8
+    },
+    "a7": {
+     "gain": -0.01953125,
+     "states_used": 8
+    }
+   },
+   "split_half": {
+    "r": -0.45534180126147955,
+    "spearman_brown": -1.6720277132193877,
+    "states_used": 2,
+    "partitions_per_state": 140
+   },
+   "buckets_ok": true,
+   "buckets_error": null
+  },
+  "S": {
+   "states": 32,
+   "pooled": {
+    "sigma2_c": 0.0,
+    "sigma2_r": 0.05031622023809523,
+    "rho": 1.0,
+    "states": 32
+   },
+   "budget": {
+    "a1": {
+     "gain": -0.0016276041666666626,
+     "states_used": 32
+    },
+    "a2": {
+     "gain": -0.0032707093253967878,
+     "states_used": 32
+    },
+    "a4": {
+     "gain": -0.006677827380952386,
+     "states_used": 32
+    },
+    "a7": {
+     "gain": -0.012369791666666675,
+     "states_used": 32
+    }
+   },
+   "split_half": {
+    "r": -0.21197933429290045,
+    "spearman_brown": -0.5380045055104972,
+    "states_used": 16,
+    "partitions_per_state": 70
+   },
+   "buckets_ok": true,
+   "buckets_error": null
+  }
+ },
+ "note": "synthetic labels at the frozen configuration; this checks that the pipeline runs at K=8, not that the real rho has any value"
+}

@@ -1,0 +1,36 @@
+{
+  "time": "2026-11-15T08:47:18.285016+00:00",
+  "experiment_themes": 14,
+  "sources": {
+    "put_the_bowl_on_the_plate": {
+      "candidate_demos": 40,
+      "eligible_demos": 40,
+      "independent_initial_groups": 40,
+      "split_groups": {
+        "fit": 20,
+        "validation": 5,
+        "calibration": 5,
+        "development": 10
+      },
+      "actual_branch_state_union": "pending_actual_collection"
+    },
+    "put_the_cream_cheese_in_the_bowl": {
+      "candidate_demos": 40,
+      "eligible_demos": 40,
+      "independent_initial_groups": 40,
+      "split_groups": {
+        "fit": 20,
+        "validation": 5,
+        "calibration": 5,
+        "development": 10
+      },
+      "actual_branch_state_union": "pending_actual_collection"
+    }
+  },
+  "horizon_verified": true,
+  "metrics": 29,
+  "unresolved": [
+    "DINO distance aggregation across CLS/patch/cameras is not specified by source plan; must resolve before pilot gate.",
+    "Number and state selection of same-action noise repeats are not specified by source plan; must resolve before consequence gate."
+  ]
+}

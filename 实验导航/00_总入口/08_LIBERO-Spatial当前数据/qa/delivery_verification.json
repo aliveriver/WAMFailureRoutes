@@ -1,0 +1,100 @@
+{
+  "status": "PILOT_BLOCKED",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "49fcd7a3fba6d939f994ff00b64089b3c878bb74d90770e403dd16318157a530",
+    "collection_sha256": "cb8c5a400aa1270f3db72001851a71bd6ab304b2cda36a5457047947d32e6339",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "server_root": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116",
+  "raw_hdf5_count": 536,
+  "retained_bytes": 6419879954,
+  "resource_summary": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/resource_summary.json",
+  "pilot_gate": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/pilot_gate.json",
+  "full_collection_started": false,
+  "full_processes": [],
+  "resource_summary_refreshed": true,
+  "qa_files": [
+    "qa/acceptance_results.json",
+    "qa/metadata_audit.json",
+    "qa/pilot_failure_report.json",
+    "qa/full_collection_lock.json",
+    "qa/evidence_map.json",
+    "qa/resource_summary.json"
+  ],
+  "full_stage_fail_closed_contract": {
+    "name": "full_stage_fail_closed",
+    "pass": true,
+    "detail": "full collection requires execution authorization and a matching passed pilot gate"
+  },
+  "code_hashes": {
+    "controlled_runtime.py": "ef42cd8b054bdf4ccfc9f8631c40ecb820fa1b23b3de24bd42f77ca59f7d9e7d",
+    "controlled_contracts.py": "ba99a3097c9f2f18aea78f81ce4b30cbd202b20efa96530689ef124879c7e1f9",
+    "controlled_audit.py": "779f06fbd6c65273f02610ead5cd83e72053abcbdf2aaef0e5ca2b3c0f966c7a",
+    "controlled_independent.py": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+    "controlled_metadata_audit.py": "140c59b09ffffbd716c9554364b41a3449b68f35dc844e30bf84995dffc6b083"
+  },
+  "schema_audit_code": "/srv/wam/code/WAMFailureRoutes/controlled_schema_audit.py",
+  "schema_actual_audit": {
+    "status": "pass",
+    "files_checked": 536,
+    "layout_variants": 10,
+    "schema_sha256": "e69fea0e8cf45e87990cfc8613a826181b873427ad540787659f79c0df52aaec",
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/schema_actual_audit.json"
+  },
+  "schema_corrected_reader": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/protocol/schema_corrected_for_committed_data.json",
+  "verification_time": "2026-11-16T12:55:16.037083+00:00",
+  "final_recount": {
+    "command": "python -B controlled_independent.py --root <data-root> --episode-limit 220 --verify-existing",
+    "status": "pass",
+    "counts": {
+      "candidates": 536,
+      "complete_states": 134,
+      "pairs": 804,
+      "mixed_pairs": 13,
+      "mixed_groups": 3
+    },
+    "raw_manifest_sha256": "5eb5ab7a9ddf33946ba641d9c33ee920b6215b32c2844f14be6403318eb00667",
+    "script_sha256": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1"
+  },
+  "bundle": {
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/delivery/libero_spatial_action_consequence_20261116_delivery.tar.gz",
+    "sidecar_sha256": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/delivery/libero_spatial_action_consequence_20261116_delivery.tar.gz.sha256",
+    "raw_excluded": true,
+    "excluded_roots": [
+      "raw",
+      "cache",
+      "features",
+      "tmp"
+    ],
+    "server_and_local_hash_checked_after_sync": true,
+    "hash_check_scope": "The final bundle hash is recorded in the adjacent .sha256 sidecar and checked against the local copy after synchronization."
+  },
+  "full_stage_fail_closed_runtime": {
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/full_stage_fail_closed_runtime.json",
+    "sha256": "13fc3ed38634109eea51379ef6f1df0df8f4c912d3f67c8a2bfb84b2ba4f4768",
+    "bytes": 1878
+  },
+  "tmp_inventory": {
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/tmp_inventory.json",
+    "sha256": "36f4105e3ec5e537b9cfab7bcab3b15e4467fa6171cbe37d14a0f495e4050193",
+    "bytes": 598
+  },
+  "tmp_inventory_summary": {
+    "schema_version": 1,
+    "status": "retained_pending_recreatability_audit",
+    "root": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/tmp",
+    "files": 15230,
+    "bytes": 2698386136,
+    "gib": 2.5130679234862328,
+    "classes": [
+      "attempts",
+      "model_queries"
+    ],
+    "cleanup_policy": "No deletion. Retain until explicit usage, reproducibility and re-creatability audit passes.",
+    "reason": "Model query intermediates remain part of the pilot execution trace and are not included in the local delivery bundle.",
+    "time": "2026-11-16T12:54:26.064734+00:00"
+  }
+}

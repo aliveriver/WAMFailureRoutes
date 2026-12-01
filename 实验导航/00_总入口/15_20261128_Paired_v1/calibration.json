@@ -1,0 +1,16 @@
+{
+  "calibration_id": "stage2-measured-per-axis",
+  "channels": {
+    "x": 0,
+    "y": 1,
+    "z": 2
+  },
+  "measured_m_per_unit_step": {
+    "x": 0.010269712016075292,
+    "y": 0.012173519433719446,
+    "z": 0.011494086087548205
+  },
+  "sha256": "f7a248c51639a4208da78a0159fbb4d3327926c3595693a1e5d91f24433d5360",
+  "source": "dfa06c112b46a305df7b2bdeae8b2bcb740ba931c2214de51f9171b1224adadd",
+  "target_cm": 5.0
+}

@@ -1,0 +1,29 @@
+{
+  "status": "ready",
+  "model_revision": "f038b5aeb88c97b78c942785fc704a12e831e136",
+  "base_revision": "b8fff7315c768468a5333511427288870b2e9635",
+  "example_revision": "554a8c6e342d209630fc2847096ddda2e48b569e",
+  "new_allocation_bytes": 14885024790,
+  "files": {
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/temporary_text_assets.json": "165ed7cfcd82cd8942caf405ab5da85932feb01846fb2129843499e84ca64d58",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/prompt.pt": "66f57c46478807ed75a7a48d9609e9674f34e7a4acf7293d743cbda3c6bc6077",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/scenario.json": "141ed0f5c456601cba6538edfdb72420163dd6114200d59adff8f7a333b35cb5",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/examples/scenarios.json": "c51937f713f41a6ac352b7b44eadbcc56c61c5a3d4c2148fca58181781d32549",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/examples/beat_block_hammer/cam_high.png": "35b8e7c5ab7223e96d6ea0eaf9f47475e6552f2f5da5068d643f7890e27b498c",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/examples/beat_block_hammer/cam_right_wrist.png": "051746c08b43c4ce29303b41e6acb4d2addec7e53275e44785c3f80af7a76a0f",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/examples/beat_block_hammer/cam_left_wrist.png": "ee6a7637f8c3c9303b69d9ffb8ef56c5cecea950b6f46a30a8c0ea6c73e13d70",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/base/model_index.json": "6a72faeb564b0e894aea8fc4ef27241106eb739e8584e869b61589a65473add7",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/base/vae/config.json": "d996c340fe9a7df5d7371f76a7d8d6956f6c98256080074d8434fa5eeac11360",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/base/vae/diffusion_pytorch_model.safetensors": "62cd18f19438e35b32ac63020e2852f566e9b02f46b6cdbd87972a356e3c6f4b",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/base/scheduler/scheduler_config.json": "571a3eed68bcd943a61b9fea8efa9e141472216ada59f928c8b5128ce24b32e0",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/base/tokenizer/special_tokens_map.json": "456b58fd240a06c743a7c2cf8008bec501240d68ebd1fc4018ea569505fea270",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/base/tokenizer/tokenizer.json": "20a46ac256746594ed7e1e3ef733b83fbc5a6f0922aa7480eda961743de080ef",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/base/tokenizer/tokenizer_config.json": "1d8d2a216bf8e70ac15b7ddcea566c4dd0433c024b39a58ca5e4c66bd78defbd",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/base/tokenizer/spiece.model": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/checkpoint/norm_stats_delta.json": "582121a8923e3111607571d622c3100f9005f6df52ec2ca3131b2a55da54c408",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/checkpoint/transformer/diffusion_pytorch_model.bin": "3c27a3a707cf81acafbd8ce658b509bb8ef0ebbbdef279e544bec3ffdd88437b",
+    "/srv/wam/legacy-data/WAMFailureRoutes/fact/checkpoint/transformer/config.json": "85152d8ad29cca045f0b94ddf33600c0352ef058f80cce3db4f6ad44c85451a8"
+  },
+  "temporary_text_weights_removed_after_prompt_cache": true,
+  "only_failure_cotrained_checkpoint": true
+}

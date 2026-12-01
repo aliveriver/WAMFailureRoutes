@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "CPU_structural_check_only_not_real_data_smoke": true,
+  "parameter_counts": {
+    "current_single_future_transformer": 1193601,
+    "current_dual_future_transformer": 1194113,
+    "current_matched_dual_future_difference": 1201218,
+    "current_dual_action_transformer": 1197185
+  },
+  "max_parameter_ratio": 1.0063815295060912,
+  "checks": {
+    "current_single_future_transformer": {
+      "v1_other_candidate_change": 0.0,
+      "v2_other_candidate_change": 0.0,
+      "independent_api_difference": 0.0,
+      "swap_residual": 0.0,
+      "identical_residual": 0.0,
+      "all_parameter_tensors_have_finite_nonzero_gradients": true,
+      "common_initialization": "exact",
+      "same_outcome_rank_loss": 0,
+      "matching_camera_isolation": "not_applicable"
+    },
+    "current_dual_future_transformer": {
+      "v1_other_candidate_change": 0.0,
+      "v2_other_candidate_change": 0.0,
+      "independent_api_difference": 0.0,
+      "swap_residual": 0.0,
+      "identical_residual": 0.0,
+      "all_parameter_tensors_have_finite_nonzero_gradients": true,
+      "common_initialization": "exact",
+      "same_outcome_rank_loss": 0,
+      "matching_camera_isolation": "not_applicable"
+    },
+    "current_matched_dual_future_difference": {
+      "v1_other_candidate_change": 0.0,
+      "v2_other_candidate_change": 0.0,
+      "independent_api_difference": 0.0,
+      "swap_residual": 0.0,
+      "identical_residual": 0.0,
+      "all_parameter_tensors_have_finite_nonzero_gradients": true,
+      "common_initialization": "exact",
+      "same_outcome_rank_loss": 0,
+      "matching_camera_isolation": "exact"
+    },
+    "current_dual_action_transformer": {
+      "v1_other_candidate_change": 0.0,
+      "v2_other_candidate_change": 0.0,
+      "independent_api_difference": 0.0,
+      "swap_residual": 0.0,
+      "identical_residual": 0.0,
+      "all_parameter_tensors_have_finite_nonzero_gradients": true,
+      "common_initialization": "exact",
+      "same_outcome_rank_loss": 0,
+      "matching_camera_isolation": "not_applicable"
+    }
+  },
+  "code_sha256": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+  "seed": 195
+}

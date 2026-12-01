@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/srv/wam/code/WAMFailureRoutes/.venv/bin/python",
+    "-B",
+    "/srv/wam/code/WAMFailureRoutes/controlled_independent.py",
+    "--root",
+    "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116",
+    "--episode-limit",
+    "220"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"candidates\": 536, \"complete_states\": 134, \"pairs\": 804, \"mixed_pairs\": 13, \"mixed_groups\": 3}\n",
+  "stderr": "",
+  "time": "2026-11-17T15:23:23.352749+00:00"
+}

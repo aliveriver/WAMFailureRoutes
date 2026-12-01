@@ -1,0 +1,35 @@
+{
+  "status": "complete",
+  "generator_seed": 195,
+  "generator_step": 8000,
+  "checkpoint_sha256": "9415917dcdd9c131ebc4c07174fe891abc40756955814339085c8f9be3a6e8ba",
+  "manifest_sha256": "3710046fff99c3b0dc09ef256119c562b3844d3ba7453f7eea328efd576c4c35",
+  "files": {
+    "/srv/wam/legacy-data/WAMFailureRoutes/rgb_195_step8000/current.npy": "10e0210de9955c14ebd451bd29d892a49a348c94ba7e817487e39b743656feb9",
+    "/srv/wam/legacy-data/WAMFailureRoutes/rgb_195_step8000/real.npy": "0903a8857920ee59604bed32a0a69dc419a99267e8afa159b98256b5a839872a",
+    "/srv/wam/legacy-data/WAMFailureRoutes/rgb_195_step8000/predicted.npy": "c18058becb81d0402abe541e047be250c2f27d83acbcfbfd289f91b0ef949019"
+  },
+  "conditions_sha256": "48c4898feda9d592e0ac84df228c36d1dc32f04fb82c43d0a6bdcd5ccd68352d",
+  "queries": 957,
+  "prediction_seconds": 6.524289489000239,
+  "milliseconds_per_query": 6.817439382445391,
+  "peak_allocated": 136490496,
+  "peak_reserved": 157286400,
+  "rgb_cache": "uint8 rounded decoded RGB, re-encoded independently by each scorer",
+  "specified_action_normalized_L1_reverse_sensitivity_first_batch": 0.044884856790304184,
+  "representative_indices": [
+    36,
+    35,
+    265,
+    268,
+    340,
+    339,
+    564,
+    563,
+    746,
+    748,
+    907,
+    908
+  ],
+  "representative_layout": "current primary,wrist | predicted primary,wrist | real primary,wrist"
+}

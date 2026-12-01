@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "evaluation_sha256": "34d27b40f1aae86cf076fd03fa6721ffe512ff475150434bed354dadc43841ba",
+  "report_sha256": "7df248538989fd1880518ce572eaad7a3e5e3b4bda79f9ef8fedbea2c1d8cf2a",
+  "figure_sha256": "bee36f24002bc6000ed04e971243bc3758bd691f92c43c8e43c46cbc64e47cf4",
+  "code_sha256": "179d7d0161d7ac76f8e899065ffae7c3cec5991c59c00ef3ebf068ae10b4bba0",
+  "allowed_ablation_triggered": false,
+  "test_opened": false,
+  "visual_QA": "six_panels_inspected_no_clipping_readable_axes_and_seed_points",
+  "code_and_artifact_sync_verified": true
+}

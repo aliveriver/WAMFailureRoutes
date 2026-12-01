@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "status": "verified_simulation_installation_data_source_blocked",
+  "simulation_root": "/srv/wam/user/LIBERO-plus",
+  "simulation_git_commit": "ce59d7eb5b5d5ac20b922f4c11769b0da870113d",
+  "repository_status": "pre-existing untracked deployment and asset files preserved",
+  "python": "/srv/wam/user/LIBERO-plus/.venv/bin/python",
+  "python_version": "Python 3.10.12",
+  "environment_variables": {
+    "MAGICK_HOME": "/srv/wam/user/LIBERO-plus/.deployment/sysroot/usr",
+    "LD_LIBRARY_PATH": "/srv/wam/user/LIBERO-plus/.deployment/sysroot/usr/lib/x86_64-linux-gnu:/srv/wam/user/LIBERO-plus/.deployment/sysroot/usr/lib",
+    "CUDA_VISIBLE_DEVICES": "3",
+    "MUJOCO_EGL_DEVICE_ID": "3",
+    "MUJOCO_GL": "egl",
+    "PYOPENGL_PLATFORM": "egl"
+  },
+  "packages": {
+    "numpy": "1.23.5",
+    "torch": "2.5.1+cpu",
+    "mujoco": "2.3.7",
+    "robosuite": "1.4.0",
+    "bddl": "1.0.1",
+    "h5py": "3.11.0",
+    "opencv-python": "4.6.0.66",
+    "Pillow": "10.4.0",
+    "wand": "0.6.13",
+    "imageio": "2.37.0",
+    "imageio-ffmpeg": "0.6.0",
+    "pyopengl": "3.1.10",
+    "gym": "0.25.2",
+    "huggingface-hub": "0.29.3"
+  },
+  "cosmos_horizon": {
+    "value": 220,
+    "source": "/srv/wam/code/CureWM/third_party/cosmos-policy/cosmos_policy/experiments/robot/libero/run_libero_eval.py:173",
+    "source_sha256": "4a103710d9057e484b415da46d5b40c054abeb736e751ac80ad5a879c5b4ac10"
+  },
+  "official_dataset_url": {
+    "requested": "https://utexas.box.com/shared/static/04k94hyizn4huhbv5sz4ev9p2h1p6s7f.zip",
+    "status": "HTTP 404",
+    "downloaded": false
+  },
+  "hf_probe": {
+    "repository": "yifengzhu-hf/LIBERO-datasets",
+    "status": "network timeout from server",
+    "downloaded": false
+  },
+  "smoke": {
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/previews/simulation_smoke/result.json",
+    "exists": true,
+    "bytes": 1068,
+    "sha256": "0487e26cb05826b8d02e4c88f52b0ba56a49b64d40e42e5cb1f3763a378b8e90"
+  },
+  "runtime_contract_smoke": {
+    "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/runtime_contract_smoke.json",
+    "exists": true,
+    "bytes": 2064,
+    "sha256": "0aa4ec97222f53e2d3d5a593159460bd451f224b9db657e2e60381a253008cd2"
+  }
+}

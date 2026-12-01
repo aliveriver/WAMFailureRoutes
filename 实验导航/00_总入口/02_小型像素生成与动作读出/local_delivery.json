@@ -1,0 +1,39 @@
+{
+  "commit": "f08bb659789fcd1921c1cbe72791fea6e3d19aae",
+  "files": {
+    "model_inference.pt": "ca7b32a399f973857f21462d04662fb2c1bb0b7e248dca67a1fa704008fc4360",
+    "example_input.npz": "45a77faa18a51270df250874fb1dac228f597ad84636b81acb0f37b657e10386"
+  },
+  "report_sha256": "0eea17fd61af3fd56ebccbe4983910f483bccb6e1e4cbb8a3c0efa6e8736e590",
+  "blog_sha256": "0eea17fd61af3fd56ebccbe4983910f483bccb6e1e4cbb8a3c0efa6e8736e590",
+  "inference": {
+    "device": "CPU",
+    "checkpoint_step": 8000,
+    "specified_action_unchanged": true,
+    "future_shape": [
+      1,
+      2,
+      3,
+      224,
+      224
+    ],
+    "proposal_shape": [
+      1,
+      16,
+      7
+    ],
+    "normalized_action_sign_change_rgb_mean_abs": 0.0532398596405983,
+    "three_interface_calls_seconds": 1.437999999965541,
+    "input_convention": "current uint8 RGB; train-normalized proprio/actions; fixed cached task language"
+  },
+  "python": "3.11.17 (main, Oct 14 2026, 01:04:22) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.15.0+cpu",
+  "numpy": "1.26.4",
+  "project_bytes": 681646481,
+  "external_uv_cache_allowance_bytes": 2147483648,
+  "external_cache_note": "conservative additional allowance for compressed/unpacked local CPU torch, NumPy and dependency caches; project environment counted separately",
+  "free_bytes": {
+    "C:/": 242657361920,
+    "F:/": 1428414201856
+  }
+}

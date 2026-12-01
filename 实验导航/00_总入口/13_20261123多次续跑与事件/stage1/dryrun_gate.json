@@ -1,0 +1,182 @@
+{
+ "G1": {
+  "point": 0.08723958333333334,
+  "lo": 0.002604166666666664,
+  "hi": 0.17708333333333331,
+  "pass": true
+ },
+ "G2": {
+  "pass": false,
+  "passed_events": [],
+  "main_event": null
+ },
+ "events": {
+  "E_contact": {
+   "states_total": 30,
+   "states_used": 30,
+   "excluded": 0,
+   "base_rate": 0.9985632183908046,
+   "rho": null,
+   "rho_success_paired": 0.4714285714285715,
+   "delta_rho": null,
+   "delta_rho_within": null,
+   "within_states": 0,
+   "holm": null,
+   "bootstrap": null,
+   "included": false,
+   "precondition_count_ok": false,
+   "precondition_base_ok": false,
+   "effective_states": 0,
+   "grid_states": 30,
+   "not_included_reason": "(a)/(c) only 0 effective states (MS_c > MS_r) and 30 with a complete grid; both floors are 10",
+   "reason": {
+    "primary": "变异不足，未检验",
+    "primary_index": 1,
+    "notes": []
+   },
+   "q_hat": 0.1217948717948718,
+   "q_upper": 0.1545444112198029,
+   "necessity_holds": true
+  },
+  "E_lift": {
+   "states_total": 30,
+   "states_used": 30,
+   "excluded": 0,
+   "base_rate": 0.8807471264367817,
+   "rho": 0.7142857142857143,
+   "rho_success_paired": 0.4714285714285715,
+   "delta_rho": -0.24285714285714283,
+   "delta_rho_within": -0.13677811550151975,
+   "within_states": 3,
+   "holm": null,
+   "bootstrap": null,
+   "included": false,
+   "precondition_count_ok": false,
+   "precondition_base_ok": true,
+   "effective_states": 3,
+   "grid_states": 30,
+   "not_included_reason": "(a)/(c) only 3 effective states (MS_c > MS_r) and 30 with a complete grid; both floors are 10",
+   "reason": {
+    "primary": "变异不足，未检验",
+    "primary_index": 1,
+    "notes": []
+   },
+   "q_hat": 0.1217948717948718,
+   "q_upper": 0.1545444112198029,
+   "necessity_holds": true
+  },
+  "E_hold": {
+   "states_total": 30,
+   "states_used": 30,
+   "excluded": 0,
+   "base_rate": 40.88793103448276,
+   "rho": 0.5279960220412713,
+   "rho_success_paired": 0.4714285714285715,
+   "delta_rho": -0.0565674506126998,
+   "delta_rho_within": -0.1545127129591023,
+   "within_states": 5,
+   "holm": null,
+   "bootstrap": null,
+   "included": false,
+   "precondition_count_ok": false,
+   "precondition_base_ok": true,
+   "effective_states": 7,
+   "grid_states": 30,
+   "not_included_reason": "(a)/(c) only 7 effective states (MS_c > MS_r) and 30 with a complete grid; both floors are 10",
+   "reason": {
+    "primary": "变异不足，未检验",
+    "primary_index": 1,
+    "notes": []
+   },
+   "q_hat": 0.1217948717948718,
+   "q_upper": 0.1545444112198029,
+   "necessity_holds": null
+  },
+  "E_drop": {
+   "states_total": 30,
+   "states_used": 30,
+   "excluded": 0,
+   "base_rate": 0.020114942528735632,
+   "base_rate_joint_lift": 0.020114942528735632,
+   "rho": 1.0,
+   "rho_success_paired": 0.4714285714285715,
+   "delta_rho": -0.5285714285714285,
+   "delta_rho_within": -0.05357142857142856,
+   "within_states": 2,
+   "holm": null,
+   "bootstrap": null,
+   "included": false,
+   "precondition_count_ok": false,
+   "precondition_base_ok": true,
+   "effective_states": 0,
+   "grid_states": 30,
+   "not_included_reason": "(a)/(c) only 0 effective states (MS_c > MS_r) and 30 with a complete grid; both floors are 10",
+   "reason": {
+    "primary": "变异不足，未检验",
+    "primary_index": 1,
+    "notes": []
+   },
+   "q_hat": 0.1217948717948718,
+   "q_upper": 0.1545444112198029,
+   "necessity_holds": null
+  }
+ },
+ "rho_success_M": 0.4714285714285715,
+ "exclusion_counts": {
+  "E_contact": 0,
+  "E_lift": 0,
+  "E_hold": 0,
+  "E_drop": 0
+ },
+ "design": {
+  "runs": 1640,
+  "skipped": [],
+  "repeats": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "states": 70,
+  "columns_used": 8,
+  "columns_seen": 8,
+  "states_missing_used_column": 0
+ },
+ "holm_order": [],
+ "holm_stepdown": [],
+ "third_branch": {
+  "applies": false,
+  "rho_success": 0.4714285714285715,
+  "rho_values": [
+   0.4714285714285715,
+   0.7142857142857143,
+   0.5279960220412713,
+   1.0
+  ],
+  "events_without_variation": [
+   "E_contact"
+  ],
+  "note": "requires M-layer rho_success and every tested event rho to be < 0.5; events with no variation are excluded, not counted as below 0.5",
+  "statement": null,
+  "scope": "（结论限定于 M 层：M 层是按 r=0 有失败筛出的，不能推广到全体状态）"
+ },
+ "necessity_premise": {
+  "E_contact": {
+   "candidates": 32,
+   "violations": 0,
+   "worst_gap": 0.0,
+   "holds": true
+  },
+  "E_lift": {
+   "candidates": 32,
+   "violations": 0,
+   "worst_gap": 0.0,
+   "holds": true
+  }
+ },
+ "stage2_trigger": false
+}

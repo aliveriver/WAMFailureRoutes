@@ -1,0 +1,249 @@
+{
+  "status": "completed",
+  "updated_at": "2026-11-12T07:18:29.684909+08:00",
+  "protocol_sha256": "f715916f83068917b978ef889f872626e889fe8f614f79460ca0a21a0fd0bbd2",
+  "implementation_commit": "d980e5ae700d6fbd73436f518bb1e0bf88d70f86",
+  "formal_generator_runs_completed": 12,
+  "formal_generator_runs_required": 12,
+  "generator_training": [
+    {
+      "name": "ordinary_action_base",
+      "seed": 195,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base/195/best.pt",
+          "sha256": "83235d558e3bb1e9f6e25ca2717580b2f7a41cc02aaee21f3438f767e71b80fb"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base/195/final.pt",
+          "sha256": "3bb30de4b271661be8361864abc0959d36118fb1c52c8a58eb088c28975ed60c"
+        }
+      }
+    },
+    {
+      "name": "ordinary_action_base",
+      "seed": 196,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base/196/best.pt",
+          "sha256": "4f241269570218b66c04003698da9637edec8599d4ea417751904f53a6d1296a"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base/196/final.pt",
+          "sha256": "0256ed6d00bd89569b71ae252aeb103829366dd37eef1e911831ab4d385cdf60"
+        }
+      }
+    },
+    {
+      "name": "ordinary_action_base",
+      "seed": 197,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base/197/best.pt",
+          "sha256": "0cbb19abc264c8b986dfcb0a48c8cbc6e7a94b4a5ea097e8988ade1f36eca5ae"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base/197/final.pt",
+          "sha256": "bff358d306c3ed579458c9aa7df86ce5939c600bca046801025990a43cf53305"
+        }
+      }
+    },
+    {
+      "name": "ordinary_action_base_effect",
+      "seed": 195,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base_effect/195/best.pt",
+          "sha256": "4025ac2865d6ba13cb88a4fe8532940b8c29d13c0532b170c30092a9f3d379fc"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base_effect/195/final.pt",
+          "sha256": "8f285fe4486a8a57dad7092225bf94eab2d24b822f986f17052e3fd2a74a17e1"
+        }
+      }
+    },
+    {
+      "name": "ordinary_action_base_effect",
+      "seed": 196,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base_effect/196/best.pt",
+          "sha256": "d57a1bccce072b703e5bfc8b7e78852e6559f7623a277542b383ace132788016"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base_effect/196/final.pt",
+          "sha256": "e3485117afc0cc80c55f56231d696d75913eaeb83d14fe0bcec4710ef39b547c"
+        }
+      }
+    },
+    {
+      "name": "ordinary_action_base_effect",
+      "seed": 197,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base_effect/197/best.pt",
+          "sha256": "4fc6b9ebeebb55c6bf88f84dc44e612be3df0cac6fe4413e36a7e11b62f0dea1"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/ordinary_action_base_effect/197/final.pt",
+          "sha256": "4c911b63c634a4cad36dba0ef648bfcc710231a8133d9e671a7c84c2f953426e"
+        }
+      }
+    },
+    {
+      "name": "reference_consequence_base",
+      "seed": 195,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base/195/best.pt",
+          "sha256": "e2353bbaf204de8ba043db3dcd1871d8a3637c7e403700ae1a5fd82d7a0338e6"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base/195/final.pt",
+          "sha256": "27a1c432a9732c9adbe1b9afd74c4b76fe445116ca36cb0e5d743ba477abd2c1"
+        }
+      }
+    },
+    {
+      "name": "reference_consequence_base",
+      "seed": 196,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base/196/best.pt",
+          "sha256": "9146ce9707eb1a0fce29555da10f227094a338bb28517c12e4a4cdffad0a45f0"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base/196/final.pt",
+          "sha256": "663b308acbdd63ffb9329bd54ff78b71ff1ed684dd9295d8d2a32c12431b320c"
+        }
+      }
+    },
+    {
+      "name": "reference_consequence_base",
+      "seed": 197,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base/197/best.pt",
+          "sha256": "a54f5451c8cd051be01db2112640cf49e5da95efa3f0bda41b0653923720d496"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base/197/final.pt",
+          "sha256": "8417bc9760fe4214a9f29a91c8d2e40c459932537bf2d2ed20a3ad6ab5ad95e3"
+        }
+      }
+    },
+    {
+      "name": "reference_consequence_base_effect",
+      "seed": 195,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base_effect/195/best.pt",
+          "sha256": "7a11099aacb2aa5e1c2bae43b9f2bb2fc8e64a5ee23df329db679d7af2323fca"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base_effect/195/final.pt",
+          "sha256": "4efbe2cb24a57e7df2d920b0a5f49b5e21a816635a3cf4d83c3ee2d0cc59d9ad"
+        }
+      }
+    },
+    {
+      "name": "reference_consequence_base_effect",
+      "seed": 196,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base_effect/196/best.pt",
+          "sha256": "fcdbb7d4562278810301a9e9ef877a4707afd72ec2f2fc7a07a6b3dcf40ea1de"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base_effect/196/final.pt",
+          "sha256": "2e55827122c3f1252b061fa1c462d18bd3d78d1061c289ca6b9cfbcdb9997d82"
+        }
+      }
+    },
+    {
+      "name": "reference_consequence_base_effect",
+      "seed": 197,
+      "status": "completed",
+      "recorded_updates": 2000,
+      "planned_updates": 2000,
+      "checkpoints": {
+        "best": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base_effect/197/best.pt",
+          "sha256": "dd9e1b29d5c071cad0fe2c3bf31fc7716099b4ebc2a72400b12904cb113a3444"
+        },
+        "final": {
+          "path": "/srv/wam/data/WAMFailureRoutes/action_consequence_generation_20261110/runs/reference_consequence_base_effect/197/final.pt",
+          "sha256": "12b89691bb2f29f78d2891e4e7cb569debfd48ec91062459d1f05ca2f8bff2cd"
+        }
+      }
+    }
+  ],
+  "matched_readout_runs_completed": 39,
+  "matched_readout_runs_required": 39,
+  "smoke": "passed",
+  "baseline_equivalence": "passed",
+  "evaluation_fit_probe": "passed",
+  "intervention_gradient_probe": "passed",
+  "training_acceptance": "passed",
+  "offline_evaluation": "passed",
+  "independent_main_recompute": "passed",
+  "closed_loop": {
+    "status": "not_executed_gate_not_triggered",
+    "gate": {
+      "triggered": false,
+      "checks": {
+        "full_gain_at_least_two_points": true,
+        "full_CI_lower_positive": true,
+        "at_least_two_seeds_positive": true,
+        "fixed_near_nonnegative": true,
+        "DINO_pair_error_decreases": false,
+        "no_reliable_matched_reversal": true
+      },
+      "generator_seed_differences": {
+        "195": 0.07855915934121449,
+        "196": 0.09321006365565321,
+        "197": -0.0005557239567546279
+      }
+    },
+    "episodes": 0
+  },
+  "actual_storage_bytes": 24191740587,
+  "environment_packages": 190,
+  "formal_test_opened": false,
+  "splits_changed": false,
+  "extra_data_collected": false,
+  "missing": []
+}

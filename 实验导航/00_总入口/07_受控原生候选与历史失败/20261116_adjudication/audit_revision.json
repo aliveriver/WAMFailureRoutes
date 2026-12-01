@@ -1,0 +1,372 @@
+{
+  "date_local": "2026-11-16",
+  "verdict": "Old pilot failed its prespecified data qualification gates; no evidence supports current cross-source action-selection benefit.",
+  "counts": {
+    "available_branch_points": 42,
+    "candidate_partitions": {
+      "fit": 168
+    },
+    "candidates": 168,
+    "excluded_branch_points": 22,
+    "failures": 10,
+    "groups": 16,
+    "mixed_groups": 1,
+    "mixed_pairs": 6,
+    "mixed_states": 2,
+    "prefix_files": 16,
+    "state_patterns": {
+      "all_failure": 1,
+      "all_success": 39,
+      "mixed": 2
+    },
+    "states": 42,
+    "successes": 158
+  },
+  "checks": {
+    "branch_start_matches_prefix": 168,
+    "controller_json_parse_and_length": 168,
+    "prefix_action_content_equal": 168,
+    "success_and_first_success_recomputed": 168
+  },
+  "development_observed_candidates": 0,
+  "old_pilot_gate": {
+    "mixed_pairs": {
+      "observed": 6,
+      "required": 50
+    },
+    "mixed_groups": {
+      "observed": 1,
+      "required": 8
+    }
+  },
+  "metadata_candidate_split": {
+    "balanced_accuracy": 0.96875,
+    "n": 34,
+    "failures": 2,
+    "any_demo_leakage": true,
+    "any_group_leakage": true
+  },
+  "metadata_interpretation": "Candidate classification with overlapping groups; demo-only scores tie the four same-state candidates and do not establish action ranking or transfer.",
+  "dino": {
+    "all_dino_mixed_states_same_group": true,
+    "dino_above_q99": 2,
+    "dino_candidate_count": 168,
+    "dino_complete_states": 42,
+    "dino_consequence_difference": 1.0,
+    "dino_consequence_difference_denominator": 2,
+    "dino_mixed_states": 2,
+    "mixed_groups_from_raw": [
+      "group_3bc71489c9f41e56be161e0d"
+    ],
+    "mixed_states_from_raw": 2,
+    "repeat_noise_encoded_observations": 84,
+    "repeat_noise_q99": 0.0,
+    "repeat_noise_q99_method": "numpy.quantile(distances, 0.99, method='linear') as implemented in controlled_features.py",
+    "repeat_noise_repeats_per_state": 2,
+    "repeat_noise_sample_states": 42,
+    "small_sample_description": "descriptive only because the denominator is two mixed states and one association group"
+  },
+  "old_duplicate_count_files": {
+    "same_sha256": true,
+    "interpretation": "Duplicate serialization of one computation; not independent replication."
+  },
+  "old_hash_checks": [
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\action_geometry.csv",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\audit_report.md",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\audit_summary.json",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\counts_by_candidate_slot.csv",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\counts_by_decision_step.csv",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\counts_by_demo.csv",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\counts_by_group.csv",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\counts_by_seed.csv",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\counts_by_task.csv",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\evidence_map_corrected.json",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\independent_counts.json",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\independent_recount_corrected.json",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\metadata_baselines.json",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\reproduction_commands.txt",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\run_manifest.json",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\schema.json",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\source_independence.json",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\timing_and_termination.csv",
+      "matches": true
+    },
+    {
+      "set": "old_audit",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115_cpu_audit\\yield_projection.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\inventory\\experiments_inventory.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\inventory\\experiments_inventory.md",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\protocol\\acceptance_metrics.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\protocol\\assets.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\protocol\\code_identity.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\manifests\\historical_associations.jsonl",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\manifests\\source_exclusions.jsonl",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\manifests\\sources.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\manifests\\states.jsonl",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\manifests\\candidates.jsonl",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\manifests\\pairs.jsonl",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\manifests\\index_hashes.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\collection_identity.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\independent_execution.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\model_interface.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\contracts.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\restoration.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\timing_probe.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\independent_recount.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\recovery_audit.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\restore_io_probe.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\independent_restoration_files.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\dino_feature_audit.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\repeat_noise.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\acceptance_results.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\pilot_gate.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\stage_evidence.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\resource_summary.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\qa\\inventory_result.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\logs\\root_created.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\logs\\termination_semantics_correction.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\logs\\owned_fullhorizon_correction_termination.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\logs\\code_sync_revision05.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\logs\\contracts_revision05.log",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\logs\\attempts.jsonl",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\logs\\resource_ledger.jsonl",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\previews\\selection.json",
+      "matches": true
+    },
+    {
+      "set": "original_delivery",
+      "file": "LOCAL_WORKSPACE\\outputs\\controlled_action_consequence_20261115\\previews\\index.html",
+      "matches": true
+    }
+  ],
+  "hash_check_summary": {
+    "old_audit": {
+      "checked": 19,
+      "matched": 19
+    },
+    "original_delivery": {
+      "checked": 38,
+      "matched": 38
+    }
+  },
+  "old_report_hash_transcription": "The prior conversation's mistyped digest was not supplied; no independent claim about that transcription is made.",
+  "revision_scope": "This directory supersedes the old audit's source binding, counts, field semantics, projection and interpretations. Original files and production audit scripts remain unchanged."
+}

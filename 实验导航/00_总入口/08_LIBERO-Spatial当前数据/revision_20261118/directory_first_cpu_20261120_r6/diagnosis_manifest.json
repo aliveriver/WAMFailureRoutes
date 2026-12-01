@@ -1,0 +1,53 @@
+{
+  "cpu_only": true,
+  "files": {
+    "cpu_diagnosis_report.md": {
+      "bytes": 1291,
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory_first_cpu_20261120_r6/cpu_diagnosis_report.md",
+      "sha256": "6cf813978afb00cf6de99878cc052f55050da76fb5211a1dd91788f5b1f95ff3"
+    },
+    "development_state_table.json": {
+      "bytes": 2971228,
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory_first_cpu_20261120_r6/development_state_table.json",
+      "sha256": "abcc91f59fbe72bd4fa552b19ee97eb301ff99bbf7b930d9bac7702530a3a66e"
+    },
+    "development_task_summary.json": {
+      "bytes": 5404,
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory_first_cpu_20261120_r6/development_task_summary.json",
+      "sha256": "8ae9c9cb2486de77f7761ab92f0707e4abae2a08d466d918935200de0baf848a"
+    },
+    "short_term_vs_final_label_audit.json": {
+      "bytes": 510,
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory_first_cpu_20261120_r6/short_term_vs_final_label_audit.json",
+      "sha256": "a9b1a4e8efe8525584a5be4e12cedbffd8854207a328bf64f1eda2f38fede0ff"
+    },
+    "shortcut_audit.json": {
+      "bytes": 8625,
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/directory_first_cpu_20261120_r6/shortcut_audit.json",
+      "sha256": "3bfc8b43446a14c7d7ea31842a24e4a979d94a341d90ddc9572dcba46040533c"
+    }
+  },
+  "gpu_started": false,
+  "host": "admin1-X12DPi-N-T-6",
+  "sampling_started": false,
+  "source_files": [
+    {
+      "bytes": 4865358,
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/candidates.json",
+      "sha256": "7265e49a74a0678b5ab9dda4d93f8306f5a7991e37e0a8b2930288a31fe94b32"
+    },
+    {
+      "bytes": 329797,
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/final_audit/states.json",
+      "sha256": "75a1f4de80fbcff240a11e653384f39ddc80f348823f9d381c947002aaaabebc"
+    },
+    {
+      "bytes": 553,
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/collection_identity.json",
+      "sha256": "6c351e21b28646990a1408d4758dc2d22f407d780c7d958148372a43fe29a277"
+    }
+  ],
+  "test_opened": 0,
+  "time": "2026-11-19T16:59:46.347003+00:00",
+  "training_started": false
+}

@@ -1,0 +1,26 @@
+{
+ "success": {
+  "mean": 0.8333333333333334,
+  "share_one": 0.8333333333333334,
+  "zero_spread_states": 3,
+  "states": 8
+ },
+ "E_lift": {
+  "mean": 0.8854166666666666,
+  "share_one": 0.8854166666666666,
+  "zero_spread_states": 5,
+  "states": 8
+ },
+ "E_hold": {
+  "mean": 43.046875,
+  "share_one": 0.0,
+  "zero_spread_states": 1,
+  "states": 8
+ },
+ "E_drop": {
+  "mean": 0.015625,
+  "share_one": 0.015625,
+  "zero_spread_states": 6,
+  "states": 8
+ }
+}

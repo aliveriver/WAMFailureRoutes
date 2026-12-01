@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "device": "3",
+  "fit_pair": "001434741b9750bf4f6e9b3054e7de57789e0a942b3e5ec56ecdfa6be7695517",
+  "results": {
+    "ordinary": {
+      "base_loss": 0.1425713375210762,
+      "effect_loss": 0.10757482796907425,
+      "effect_weight": 0.1,
+      "base_gradient_norm": 0.03618618845939636,
+      "weighted_effect_gradient_norm": 0.0005094897351227701,
+      "unweighted_effect_gradient_norm": 0.005094897351227701,
+      "finite": true,
+      "weights_unchanged_lr_zero": true
+    },
+    "difference": {
+      "base_loss": 0.1425713375210762,
+      "effect_loss": 0.10757482796907425,
+      "effect_weight": 0.1,
+      "base_gradient_norm": 0.017983345314860344,
+      "weighted_effect_gradient_norm": 0.00025291190831921995,
+      "unweighted_effect_gradient_norm": 0.0025291190831921995,
+      "finite": true,
+      "weights_unchanged_lr_zero": true
+    }
+  },
+  "eval_used": false,
+  "frozen": {
+    "parameters_unchanged": true,
+    "gradients_absent": true,
+    "parameter_count": 2083305971
+  }
+}

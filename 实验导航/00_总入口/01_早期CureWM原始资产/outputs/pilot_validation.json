@@ -1,0 +1,153 @@
+{
+  "passed": true,
+  "episodes": 62,
+  "successes": 37,
+  "failures": 25,
+  "sources_by_split": {
+    "train": [
+      "libero_goal/put_the_bowl_on_the_plate/demo_1"
+    ],
+    "evaluation": [
+      "libero_goal/put_the_bowl_on_the_plate/demo_3"
+    ]
+  },
+  "maximum_prefix_state_difference": 0.0,
+  "training_family_gates": {
+    "approach_overshoot": {
+      "strict_monotonic": true,
+      "severities": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "failure_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "carry_slip": {
+      "strict_monotonic": true,
+      "severities": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "failure_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact_oscillation": {
+      "strict_monotonic": false,
+      "severities": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "failure_rates": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ]
+    },
+    "insufficient_grip": {
+      "strict_monotonic": true,
+      "severities": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "failure_rates": [
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "premature_release": {
+      "strict_monotonic": true,
+      "severities": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "failure_rates": [
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "wrist_tilt": {
+      "strict_monotonic": true,
+      "severities": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "failure_rates": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "accepted_training_cases": [
+    "demo_1_nominal_s0.0",
+    "demo_1_insufficient_grip_s0.2",
+    "demo_1_insufficient_grip_s0.4",
+    "demo_1_insufficient_grip_s0.6",
+    "demo_1_insufficient_grip_s0.8",
+    "demo_1_insufficient_grip_s1.0",
+    "demo_1_premature_release_s0.2",
+    "demo_1_premature_release_s0.4",
+    "demo_1_premature_release_s0.6",
+    "demo_1_premature_release_s0.8",
+    "demo_1_premature_release_s1.0",
+    "demo_1_carry_slip_s0.2",
+    "demo_1_carry_slip_s0.4",
+    "demo_1_carry_slip_s0.6",
+    "demo_1_carry_slip_s0.8",
+    "demo_1_carry_slip_s1.0",
+    "demo_1_wrist_tilt_s0.2",
+    "demo_1_wrist_tilt_s0.4",
+    "demo_1_wrist_tilt_s0.6",
+    "demo_1_wrist_tilt_s0.8",
+    "demo_1_wrist_tilt_s1.0",
+    "demo_1_approach_overshoot_s0.2",
+    "demo_1_approach_overshoot_s0.4",
+    "demo_1_approach_overshoot_s0.6",
+    "demo_1_approach_overshoot_s0.8",
+    "demo_1_approach_overshoot_s1.0"
+  ],
+  "training_record_count": 26,
+  "notes": [
+    "Only source-disjoint evaluation is admitted.",
+    "Gate estimates use one training source and do not establish generality.",
+    "Success demonstrations remain demonstration replays, not policy success claims."
+  ]
+}

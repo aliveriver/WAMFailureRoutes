@@ -1,0 +1,8 @@
+{
+ "states": 8,
+ "cells": 96,
+ "median_hold_success": 48.0,
+ "median_hold_failure": 20.0,
+ "n_failed_lifted": 5,
+ "median_hold_failed_lifted": 41.0
+}

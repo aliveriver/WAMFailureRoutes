@@ -1,0 +1,12 @@
+{
+ "runs": 40,
+ "checked": 40,
+ "failures": [],
+ "counts": {
+  "E_contact": 40,
+  "E_lift": 39,
+  "E_drop": 0,
+  "E_hold_positive": 40
+ },
+ "in_block_drift": []
+}

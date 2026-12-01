@@ -1,6 +1,6 @@
 .venv*/
 __pycache__/
-outputs/
+/outputs/
 .cache/
 .ruff_cache/
 .pytest_cache/

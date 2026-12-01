@@ -1,0 +1,90 @@
+{
+ "measured": {
+  "median_seconds_per_run": 23.830477833747864,
+  "median_bytes_per_run": 5659473.0,
+  "mean_steps_in_pilot": 150.4,
+  "seconds_per_step": 0.15844732602225972,
+  "bytes_per_step": 37629.47473404255,
+  "pilot_run_count": 240
+ },
+ "caps": {
+  "gpu_hours": 60.0,
+  "storage_gib": 256.0
+ },
+ "ladder": [
+  {
+   "name": "default",
+   "n_M": 30,
+   "n_F": 8,
+   "n_S": 32,
+   "K": 8,
+   "states": 70,
+   "runs": 2240,
+   "gpu_hours": 17.115128051755555,
+   "gib": 13.627808599713001,
+   "within_hours": true,
+   "within_storage": true
+  },
+  {
+   "name": "F8->4",
+   "n_M": 30,
+   "n_F": 4,
+   "n_S": 32,
+   "K": 8,
+   "states": 66,
+   "runs": 2112,
+   "gpu_hours": 16.46162085820597,
+   "gib": 13.107457777604143,
+   "within_hours": true,
+   "within_storage": true
+  },
+  {
+   "name": "S32->16",
+   "n_M": 30,
+   "n_F": 4,
+   "n_S": 16,
+   "K": 8,
+   "states": 50,
+   "runs": 1600,
+   "gpu_hours": 12.608181889344614,
+   "gib": 10.039182240341573,
+   "within_hours": true,
+   "within_storage": true
+  },
+  {
+   "name": "S16->8",
+   "n_M": 30,
+   "n_F": 4,
+   "n_S": 8,
+   "K": 8,
+   "states": 42,
+   "runs": 1344,
+   "gpu_hours": 10.557521385447636,
+   "gib": 8.406357246827572,
+   "within_hours": true,
+   "within_storage": true
+  },
+  {
+   "name": "K8->6",
+   "n_M": 30,
+   "n_F": 4,
+   "n_S": 8,
+   "K": 6,
+   "states": 42,
+   "runs": 1008,
+   "gpu_hours": 7.918141039085726,
+   "gib": 6.304767935120679,
+   "within_hours": true,
+   "within_storage": true
+  }
+ ],
+ "chosen": "default",
+ "chosen_config": {
+  "n_M": 30,
+  "n_F": 8,
+  "n_S": 32,
+  "K": 8,
+  "gpu_hours": 17.115128051755555,
+  "gib": 13.627808599713001
+ }
+}

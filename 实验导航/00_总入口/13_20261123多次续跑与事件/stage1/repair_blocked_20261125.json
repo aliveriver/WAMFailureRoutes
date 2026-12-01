@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-25",
+  "status": "blocked",
+  "reason": "self-owned repair process stuck in shared-storage D-state initialization",
+  "pid": 1665414,
+  "started_at": "2026-11-25T13:08:13+08:00",
+  "stopped_at": "2026-11-25T13:19:11+08:00",
+  "planned_missing_cells": 600,
+  "complete_hdf5_before_stop": 1640,
+  "partial_hdf5_before_stop": 0,
+  "checkpoint_written": false,
+  "repair_log_bytes": 0,
+  "gpu_index": 1,
+  "gpu_uuid": "GPU-ff82cbb5-b8f4-ed70-88b5-18fbf67016b1",
+  "cuda_visible_devices": "1",
+  "mujoco_egl_device_id": "1",
+  "gpu_free_mib_at_launch": 18679,
+  "gpu_used_mib_at_launch": 3878,
+  "other_processes_modified": false,
+  "formal_full_grid_chain_run": false
+}

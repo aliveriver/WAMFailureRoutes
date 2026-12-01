@@ -1,0 +1,1966 @@
+{
+  "r": 4,
+  "results": [
+    {
+      "state_id": "state_0045d32c467256da93ce62dd33409940",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_6d765e0e88a9c4a85d343184a8c20079_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0045d32c467256da93ce62dd33409940/r4/candidate_6d765e0e88a9c4a85d343184a8c20079_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0045d32c467256da93ce62dd33409940",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_d97ec68a482dfb84d32962fce71a964f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0045d32c467256da93ce62dd33409940/r4/candidate_d97ec68a482dfb84d32962fce71a964f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0045d32c467256da93ce62dd33409940",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_67c84bcf96fad081445cdfee7fd9a39c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0045d32c467256da93ce62dd33409940/r4/candidate_67c84bcf96fad081445cdfee7fd9a39c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0045d32c467256da93ce62dd33409940",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_6cf79421a4f10fec0e94f367099b5b20_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0045d32c467256da93ce62dd33409940/r4/candidate_6cf79421a4f10fec0e94f367099b5b20_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0143600e7c4a25fe1b032229547b4d4f",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_3986ee6ee3d0c6bac7b7b885d9eed2c1_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0143600e7c4a25fe1b032229547b4d4f/r4/candidate_3986ee6ee3d0c6bac7b7b885d9eed2c1_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0143600e7c4a25fe1b032229547b4d4f",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_e7e45702c4342e274fa22764db692275_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0143600e7c4a25fe1b032229547b4d4f/r4/candidate_e7e45702c4342e274fa22764db692275_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0143600e7c4a25fe1b032229547b4d4f",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_beb22c14b0b2748a94a8ce4431cec1f0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0143600e7c4a25fe1b032229547b4d4f/r4/candidate_beb22c14b0b2748a94a8ce4431cec1f0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0143600e7c4a25fe1b032229547b4d4f",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_29e07783f03b6b23991a5df0f6832b2b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0143600e7c4a25fe1b032229547b4d4f/r4/candidate_29e07783f03b6b23991a5df0f6832b2b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_030c8e9a5f05ca0e9b30ff8498051a89",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_2d48576c5ba7e8ad7dbf0364b4699142_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_030c8e9a5f05ca0e9b30ff8498051a89/r4/candidate_2d48576c5ba7e8ad7dbf0364b4699142_rep4.hdf5"
+    },
+    {
+      "state_id": "state_030c8e9a5f05ca0e9b30ff8498051a89",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_2792efddc3d6396e94f26b96b33d1eca_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_030c8e9a5f05ca0e9b30ff8498051a89/r4/candidate_2792efddc3d6396e94f26b96b33d1eca_rep4.hdf5"
+    },
+    {
+      "state_id": "state_030c8e9a5f05ca0e9b30ff8498051a89",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_e8e99f3ce0ed448e44e1d610b34f6f0b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_030c8e9a5f05ca0e9b30ff8498051a89/r4/candidate_e8e99f3ce0ed448e44e1d610b34f6f0b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_030c8e9a5f05ca0e9b30ff8498051a89",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_ce624b4eb9b8244b3fcb93a74d82b3aa_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_030c8e9a5f05ca0e9b30ff8498051a89/r4/candidate_ce624b4eb9b8244b3fcb93a74d82b3aa_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0453b6347c59bb94eb3e69b60132f848",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_a6d61dcd8593d2b8f489b6c7fea76bf1_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0453b6347c59bb94eb3e69b60132f848/r4/candidate_a6d61dcd8593d2b8f489b6c7fea76bf1_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0453b6347c59bb94eb3e69b60132f848",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_f38a2ad2a44c787cc891d1de98c44c81_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0453b6347c59bb94eb3e69b60132f848/r4/candidate_f38a2ad2a44c787cc891d1de98c44c81_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0453b6347c59bb94eb3e69b60132f848",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_3d04c46bbf5922a301c91a728ff2b916_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0453b6347c59bb94eb3e69b60132f848/r4/candidate_3d04c46bbf5922a301c91a728ff2b916_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0453b6347c59bb94eb3e69b60132f848",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_7ede545f06edc78cda6fa67d4dd93545_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0453b6347c59bb94eb3e69b60132f848/r4/candidate_7ede545f06edc78cda6fa67d4dd93545_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0574e83678f65144002ba242798287c9",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_c7a3ca74819ef477468830296973b3d0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0574e83678f65144002ba242798287c9/r4/candidate_c7a3ca74819ef477468830296973b3d0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0574e83678f65144002ba242798287c9",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_1ac99776c50fcf6a20940879a8ccf670_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0574e83678f65144002ba242798287c9/r4/candidate_1ac99776c50fcf6a20940879a8ccf670_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0574e83678f65144002ba242798287c9",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_5570d1e542eaee21b5a4d119900efb72_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0574e83678f65144002ba242798287c9/r4/candidate_5570d1e542eaee21b5a4d119900efb72_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0574e83678f65144002ba242798287c9",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_cff73551394548f863392b4d7bfe81e4_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0574e83678f65144002ba242798287c9/r4/candidate_cff73551394548f863392b4d7bfe81e4_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0589ba92d77de4644687c540e83ec126",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_e39c8026fa4b646a79a05872dcc0f435_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0589ba92d77de4644687c540e83ec126/r4/candidate_e39c8026fa4b646a79a05872dcc0f435_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0589ba92d77de4644687c540e83ec126",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_6a39b3989e891e6fc0f7d1bb583c7033_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0589ba92d77de4644687c540e83ec126/r4/candidate_6a39b3989e891e6fc0f7d1bb583c7033_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0589ba92d77de4644687c540e83ec126",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_3e731c064f2b06a6b8a86e16c032b0cd_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0589ba92d77de4644687c540e83ec126/r4/candidate_3e731c064f2b06a6b8a86e16c032b0cd_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0589ba92d77de4644687c540e83ec126",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_4c4dedd63f0318d200df9953f619e721_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0589ba92d77de4644687c540e83ec126/r4/candidate_4c4dedd63f0318d200df9953f619e721_rep4.hdf5"
+    },
+    {
+      "state_id": "state_07051c8a5e660e4f62e45bd716033712",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_791f747d922d7544f8aa76bc95f8f2e3_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_07051c8a5e660e4f62e45bd716033712/r4/candidate_791f747d922d7544f8aa76bc95f8f2e3_rep4.hdf5"
+    },
+    {
+      "state_id": "state_07051c8a5e660e4f62e45bd716033712",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_04ca10063ce7a0a68ac8c06999c77629_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_07051c8a5e660e4f62e45bd716033712/r4/candidate_04ca10063ce7a0a68ac8c06999c77629_rep4.hdf5"
+    },
+    {
+      "state_id": "state_07051c8a5e660e4f62e45bd716033712",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_68ac6b682e0ba83ad5553aca6033a2e9_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_07051c8a5e660e4f62e45bd716033712/r4/candidate_68ac6b682e0ba83ad5553aca6033a2e9_rep4.hdf5"
+    },
+    {
+      "state_id": "state_07051c8a5e660e4f62e45bd716033712",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_c73309d1e52ef88ffd5ffe00930baa5b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_07051c8a5e660e4f62e45bd716033712/r4/candidate_c73309d1e52ef88ffd5ffe00930baa5b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_083782b57fcb0532f836c5d7d3364173",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_210085120ea02916b48fa4c179db056d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_083782b57fcb0532f836c5d7d3364173/r4/candidate_210085120ea02916b48fa4c179db056d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_083782b57fcb0532f836c5d7d3364173",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_4aaa23b6e68f7f440c0384e614438b30_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_083782b57fcb0532f836c5d7d3364173/r4/candidate_4aaa23b6e68f7f440c0384e614438b30_rep4.hdf5"
+    },
+    {
+      "state_id": "state_083782b57fcb0532f836c5d7d3364173",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_0a28205cb31b00ea5d46027b5c57562b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_083782b57fcb0532f836c5d7d3364173/r4/candidate_0a28205cb31b00ea5d46027b5c57562b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_083782b57fcb0532f836c5d7d3364173",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_22200842c80d9818e5a3cfb305a06bb6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_083782b57fcb0532f836c5d7d3364173/r4/candidate_22200842c80d9818e5a3cfb305a06bb6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0ca0332034c97347f1b12016ac4208e3",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_62a60c7097c5fde9a6e2ce83c4a1e29e_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ca0332034c97347f1b12016ac4208e3/r4/candidate_62a60c7097c5fde9a6e2ce83c4a1e29e_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0ca0332034c97347f1b12016ac4208e3",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_e6d2a6d198b277d6a9cd63c7fc3bb920_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ca0332034c97347f1b12016ac4208e3/r4/candidate_e6d2a6d198b277d6a9cd63c7fc3bb920_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0ca0332034c97347f1b12016ac4208e3",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_34179ab3267b970bdd2dd084b2f6e488_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ca0332034c97347f1b12016ac4208e3/r4/candidate_34179ab3267b970bdd2dd084b2f6e488_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0ca0332034c97347f1b12016ac4208e3",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_da04020efa814b8c7c085fda5b494336_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ca0332034c97347f1b12016ac4208e3/r4/candidate_da04020efa814b8c7c085fda5b494336_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_953ade263e5d69fc2f557f585b3cd2ba_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r4/candidate_953ade263e5d69fc2f557f585b3cd2ba_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_a61868a2b46adfcb8ca0f398a73ca767_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r4/candidate_a61868a2b46adfcb8ca0f398a73ca767_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_a8108fac6035ccddb375231dabdca677_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r4/candidate_a8108fac6035ccddb375231dabdca677_rep4.hdf5"
+    },
+    {
+      "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_39e1108c35c37729ddf133d1d205dce7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_0ff3b0737833da32b2d4c6c227b3c57a/r4/candidate_39e1108c35c37729ddf133d1d205dce7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_13108b122b371920c63079b5944a3bfb",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_d9647c0344c51420d9953f9a75eeeb0b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_13108b122b371920c63079b5944a3bfb/r4/candidate_d9647c0344c51420d9953f9a75eeeb0b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_13108b122b371920c63079b5944a3bfb",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_89d234f45d4c494e5eb48358608e772f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_13108b122b371920c63079b5944a3bfb/r4/candidate_89d234f45d4c494e5eb48358608e772f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_13108b122b371920c63079b5944a3bfb",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_5cee8450d49cd81a1b72f06b719a8309_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_13108b122b371920c63079b5944a3bfb/r4/candidate_5cee8450d49cd81a1b72f06b719a8309_rep4.hdf5"
+    },
+    {
+      "state_id": "state_13108b122b371920c63079b5944a3bfb",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_fc76d2240d8fc91b411a37a1b1274bcc_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_13108b122b371920c63079b5944a3bfb/r4/candidate_fc76d2240d8fc91b411a37a1b1274bcc_rep4.hdf5"
+    },
+    {
+      "state_id": "state_180055b4b1d445340f837e152bca1e2c",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_85ef4f8737bcd42d001c7cf6d52d77b1_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_180055b4b1d445340f837e152bca1e2c/r4/candidate_85ef4f8737bcd42d001c7cf6d52d77b1_rep4.hdf5"
+    },
+    {
+      "state_id": "state_180055b4b1d445340f837e152bca1e2c",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_67dc99826ec9d785811e708dca7f5dfb_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_180055b4b1d445340f837e152bca1e2c/r4/candidate_67dc99826ec9d785811e708dca7f5dfb_rep4.hdf5"
+    },
+    {
+      "state_id": "state_180055b4b1d445340f837e152bca1e2c",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_84eb64bda13e231058f9371a9366eb7f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_180055b4b1d445340f837e152bca1e2c/r4/candidate_84eb64bda13e231058f9371a9366eb7f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_180055b4b1d445340f837e152bca1e2c",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_f4fb621b05d9ed71f3b02d482f42d7a6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_180055b4b1d445340f837e152bca1e2c/r4/candidate_f4fb621b05d9ed71f3b02d482f42d7a6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_1d145190d9bc05d922eb3cabf742fca2",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_62042e922a9f5dcb8ada8d3c8067d8d0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_1d145190d9bc05d922eb3cabf742fca2/r4/candidate_62042e922a9f5dcb8ada8d3c8067d8d0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_1d145190d9bc05d922eb3cabf742fca2",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_3bb319826dc4a5ed20c6d9bdb3b2c77f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_1d145190d9bc05d922eb3cabf742fca2/r4/candidate_3bb319826dc4a5ed20c6d9bdb3b2c77f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_1d145190d9bc05d922eb3cabf742fca2",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_fe1aaa05e7c439939e6dddb5a2704514_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_1d145190d9bc05d922eb3cabf742fca2/r4/candidate_fe1aaa05e7c439939e6dddb5a2704514_rep4.hdf5"
+    },
+    {
+      "state_id": "state_1d145190d9bc05d922eb3cabf742fca2",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_1d9337d4a91dcf805c63c6cb5afd4ff1_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_1d145190d9bc05d922eb3cabf742fca2/r4/candidate_1d9337d4a91dcf805c63c6cb5afd4ff1_rep4.hdf5"
+    },
+    {
+      "state_id": "state_24a8c40b6974495ee25e8d42e91d14f9",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_d8bdbcf1e611b06ab3678442c8ab5b36_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_24a8c40b6974495ee25e8d42e91d14f9/r4/candidate_d8bdbcf1e611b06ab3678442c8ab5b36_rep4.hdf5"
+    },
+    {
+      "state_id": "state_24a8c40b6974495ee25e8d42e91d14f9",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_6e158499011edc315599fc499dc56596_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_24a8c40b6974495ee25e8d42e91d14f9/r4/candidate_6e158499011edc315599fc499dc56596_rep4.hdf5"
+    },
+    {
+      "state_id": "state_24a8c40b6974495ee25e8d42e91d14f9",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_a4ca0a191a77b8e265499bfeb647c9b5_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_24a8c40b6974495ee25e8d42e91d14f9/r4/candidate_a4ca0a191a77b8e265499bfeb647c9b5_rep4.hdf5"
+    },
+    {
+      "state_id": "state_24a8c40b6974495ee25e8d42e91d14f9",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_5ddd8dc344177facdbba534b3d362473_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_24a8c40b6974495ee25e8d42e91d14f9/r4/candidate_5ddd8dc344177facdbba534b3d362473_rep4.hdf5"
+    },
+    {
+      "state_id": "state_2556bcd2a68e2128cac3a8a92ddc9295",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_d09d083f82a4415252a4beac8c4c791a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_2556bcd2a68e2128cac3a8a92ddc9295/r4/candidate_d09d083f82a4415252a4beac8c4c791a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_2556bcd2a68e2128cac3a8a92ddc9295",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_c0669a4f5290fb151a249ccc26445024_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_2556bcd2a68e2128cac3a8a92ddc9295/r4/candidate_c0669a4f5290fb151a249ccc26445024_rep4.hdf5"
+    },
+    {
+      "state_id": "state_2556bcd2a68e2128cac3a8a92ddc9295",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_d06b6875c134e5ce4fcde5e2f3db5ddc_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_2556bcd2a68e2128cac3a8a92ddc9295/r4/candidate_d06b6875c134e5ce4fcde5e2f3db5ddc_rep4.hdf5"
+    },
+    {
+      "state_id": "state_2556bcd2a68e2128cac3a8a92ddc9295",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_bef51a187e7766565ed96941209bf915_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_2556bcd2a68e2128cac3a8a92ddc9295/r4/candidate_bef51a187e7766565ed96941209bf915_rep4.hdf5"
+    },
+    {
+      "state_id": "state_2da9b39d7a35439c2718ac6b6a80bd0f",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_26a63a967b6c8ecd5479c518aa62a312_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_2da9b39d7a35439c2718ac6b6a80bd0f/r4/candidate_26a63a967b6c8ecd5479c518aa62a312_rep4.hdf5"
+    },
+    {
+      "state_id": "state_2da9b39d7a35439c2718ac6b6a80bd0f",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_3d5a3e5f68e8a8302d40835f95ec7dd6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_2da9b39d7a35439c2718ac6b6a80bd0f/r4/candidate_3d5a3e5f68e8a8302d40835f95ec7dd6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_2da9b39d7a35439c2718ac6b6a80bd0f",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_74af6c1e6249ac914f65d5b5baf1b8e3_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_2da9b39d7a35439c2718ac6b6a80bd0f/r4/candidate_74af6c1e6249ac914f65d5b5baf1b8e3_rep4.hdf5"
+    },
+    {
+      "state_id": "state_2da9b39d7a35439c2718ac6b6a80bd0f",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_107188d0cf427789962f050f153eaef8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_2da9b39d7a35439c2718ac6b6a80bd0f/r4/candidate_107188d0cf427789962f050f153eaef8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_34315f3ed4f40291fcfecfd8a699d041",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_d113caf883fc14532b9e41f1812cc2a8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_34315f3ed4f40291fcfecfd8a699d041/r4/candidate_d113caf883fc14532b9e41f1812cc2a8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_34315f3ed4f40291fcfecfd8a699d041",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_604d550ea9f766728361290f3fa53979_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_34315f3ed4f40291fcfecfd8a699d041/r4/candidate_604d550ea9f766728361290f3fa53979_rep4.hdf5"
+    },
+    {
+      "state_id": "state_34315f3ed4f40291fcfecfd8a699d041",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_a9065557e307ff818a7c0c134220a1b2_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_34315f3ed4f40291fcfecfd8a699d041/r4/candidate_a9065557e307ff818a7c0c134220a1b2_rep4.hdf5"
+    },
+    {
+      "state_id": "state_34315f3ed4f40291fcfecfd8a699d041",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_34979e5ae894c9484dbd0f9069a4328b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_34315f3ed4f40291fcfecfd8a699d041/r4/candidate_34979e5ae894c9484dbd0f9069a4328b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_357e1c5220d2de0a0c6efce154407ac8",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_05e209f0ddb0c5e9de5afd785051e2f5_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_357e1c5220d2de0a0c6efce154407ac8/r4/candidate_05e209f0ddb0c5e9de5afd785051e2f5_rep4.hdf5"
+    },
+    {
+      "state_id": "state_357e1c5220d2de0a0c6efce154407ac8",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_1a4c0f6f9eb4defdd30b5682f9ca27b8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_357e1c5220d2de0a0c6efce154407ac8/r4/candidate_1a4c0f6f9eb4defdd30b5682f9ca27b8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_357e1c5220d2de0a0c6efce154407ac8",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_fe4dc30ebc457047e49c4635f94a2ce8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_357e1c5220d2de0a0c6efce154407ac8/r4/candidate_fe4dc30ebc457047e49c4635f94a2ce8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_357e1c5220d2de0a0c6efce154407ac8",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_ac2214d6d6dd4118483eb044b56288e5_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_357e1c5220d2de0a0c6efce154407ac8/r4/candidate_ac2214d6d6dd4118483eb044b56288e5_rep4.hdf5"
+    },
+    {
+      "state_id": "state_39a3475048a62968c8a131535d287a89",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_7c6ed1fbd7fce762ff48f9cf679f3b6f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_39a3475048a62968c8a131535d287a89/r4/candidate_7c6ed1fbd7fce762ff48f9cf679f3b6f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_39a3475048a62968c8a131535d287a89",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_ced2dfdfefb3e6309f48f04927071b2c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_39a3475048a62968c8a131535d287a89/r4/candidate_ced2dfdfefb3e6309f48f04927071b2c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_39a3475048a62968c8a131535d287a89",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_82bad46f793736199885f8174368619f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_39a3475048a62968c8a131535d287a89/r4/candidate_82bad46f793736199885f8174368619f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_39a3475048a62968c8a131535d287a89",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_b2b429238c5f58c65609f6e7f0d9dbcc_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_39a3475048a62968c8a131535d287a89/r4/candidate_b2b429238c5f58c65609f6e7f0d9dbcc_rep4.hdf5"
+    },
+    {
+      "state_id": "state_4c6d6cc72a7e44e8befff01e6ed0d161",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_e72cc3a053e5156d6b2f49090d1aa54a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_4c6d6cc72a7e44e8befff01e6ed0d161/r4/candidate_e72cc3a053e5156d6b2f49090d1aa54a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_4c6d6cc72a7e44e8befff01e6ed0d161",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_80b4f02abdf35adf2475a6c8deb742a6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_4c6d6cc72a7e44e8befff01e6ed0d161/r4/candidate_80b4f02abdf35adf2475a6c8deb742a6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_4c6d6cc72a7e44e8befff01e6ed0d161",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_7f49d9bd37a7cad432572d4be63d7fb5_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_4c6d6cc72a7e44e8befff01e6ed0d161/r4/candidate_7f49d9bd37a7cad432572d4be63d7fb5_rep4.hdf5"
+    },
+    {
+      "state_id": "state_4c6d6cc72a7e44e8befff01e6ed0d161",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_ab51f779ec4159943117138948ce6f34_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_4c6d6cc72a7e44e8befff01e6ed0d161/r4/candidate_ab51f779ec4159943117138948ce6f34_rep4.hdf5"
+    },
+    {
+      "state_id": "state_4f5929f70ad83fbc8cd0287672094346",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_506b2d5edc13b9d0c3cfb6040e607829_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_4f5929f70ad83fbc8cd0287672094346/r4/candidate_506b2d5edc13b9d0c3cfb6040e607829_rep4.hdf5"
+    },
+    {
+      "state_id": "state_4f5929f70ad83fbc8cd0287672094346",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_4450a807221475308ee7635e226e1782_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_4f5929f70ad83fbc8cd0287672094346/r4/candidate_4450a807221475308ee7635e226e1782_rep4.hdf5"
+    },
+    {
+      "state_id": "state_4f5929f70ad83fbc8cd0287672094346",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_bfb2f9b7ae64ef498c72dc0e5a603999_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_4f5929f70ad83fbc8cd0287672094346/r4/candidate_bfb2f9b7ae64ef498c72dc0e5a603999_rep4.hdf5"
+    },
+    {
+      "state_id": "state_4f5929f70ad83fbc8cd0287672094346",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_ea0cd8283de3c5f1e2178cdd994d9ede_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_4f5929f70ad83fbc8cd0287672094346/r4/candidate_ea0cd8283de3c5f1e2178cdd994d9ede_rep4.hdf5"
+    },
+    {
+      "state_id": "state_52d659fa85f3dbb51280f71be3be4634",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_068c5b2e5b750b933cbc21b59fb2abc6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_52d659fa85f3dbb51280f71be3be4634/r4/candidate_068c5b2e5b750b933cbc21b59fb2abc6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_52d659fa85f3dbb51280f71be3be4634",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_2d8abf1209d99b636a55e5d502a8429b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_52d659fa85f3dbb51280f71be3be4634/r4/candidate_2d8abf1209d99b636a55e5d502a8429b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_52d659fa85f3dbb51280f71be3be4634",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_40b915c021a4ef1ecba54986906914b8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_52d659fa85f3dbb51280f71be3be4634/r4/candidate_40b915c021a4ef1ecba54986906914b8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_52d659fa85f3dbb51280f71be3be4634",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_464db59b495ed02478f81ccbab213457_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_52d659fa85f3dbb51280f71be3be4634/r4/candidate_464db59b495ed02478f81ccbab213457_rep4.hdf5"
+    },
+    {
+      "state_id": "state_52ef05572231cd1b2f135157824cf972",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_d45dd57e34cdb1dc82f7994f968ca973_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_52ef05572231cd1b2f135157824cf972/r4/candidate_d45dd57e34cdb1dc82f7994f968ca973_rep4.hdf5"
+    },
+    {
+      "state_id": "state_52ef05572231cd1b2f135157824cf972",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_5ebf7c892ade1654cfa2f028176196be_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_52ef05572231cd1b2f135157824cf972/r4/candidate_5ebf7c892ade1654cfa2f028176196be_rep4.hdf5"
+    },
+    {
+      "state_id": "state_52ef05572231cd1b2f135157824cf972",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_7c72dea3147bdcb3c62514ff8f3511c8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_52ef05572231cd1b2f135157824cf972/r4/candidate_7c72dea3147bdcb3c62514ff8f3511c8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_52ef05572231cd1b2f135157824cf972",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_73babc30aae2a595b1fe1ddcb49254b7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_52ef05572231cd1b2f135157824cf972/r4/candidate_73babc30aae2a595b1fe1ddcb49254b7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_57e34c35d87fbaf07c7f7de30bfdd728",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_01386f4e842b83a3d2245f9deed43059_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_57e34c35d87fbaf07c7f7de30bfdd728/r4/candidate_01386f4e842b83a3d2245f9deed43059_rep4.hdf5"
+    },
+    {
+      "state_id": "state_57e34c35d87fbaf07c7f7de30bfdd728",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_6bbfa367cf134999f052ab1e84333038_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_57e34c35d87fbaf07c7f7de30bfdd728/r4/candidate_6bbfa367cf134999f052ab1e84333038_rep4.hdf5"
+    },
+    {
+      "state_id": "state_57e34c35d87fbaf07c7f7de30bfdd728",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_d2d0f3afccff757ac89b4a6ae4bc6da9_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_57e34c35d87fbaf07c7f7de30bfdd728/r4/candidate_d2d0f3afccff757ac89b4a6ae4bc6da9_rep4.hdf5"
+    },
+    {
+      "state_id": "state_57e34c35d87fbaf07c7f7de30bfdd728",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_5870ce715570a4e7778b006d6af40d91_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_57e34c35d87fbaf07c7f7de30bfdd728/r4/candidate_5870ce715570a4e7778b006d6af40d91_rep4.hdf5"
+    },
+    {
+      "state_id": "state_5a1b0e849f72e79d5309639faf192e25",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_08847b3adfeaf19a76c3b4a54a61a339_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_5a1b0e849f72e79d5309639faf192e25/r4/candidate_08847b3adfeaf19a76c3b4a54a61a339_rep4.hdf5"
+    },
+    {
+      "state_id": "state_5a1b0e849f72e79d5309639faf192e25",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_a0bff7ebc46dcae1c2a9342eb45c4bdd_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_5a1b0e849f72e79d5309639faf192e25/r4/candidate_a0bff7ebc46dcae1c2a9342eb45c4bdd_rep4.hdf5"
+    },
+    {
+      "state_id": "state_5a1b0e849f72e79d5309639faf192e25",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_872e1a9d1e72d5b286cc5c266a606780_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_5a1b0e849f72e79d5309639faf192e25/r4/candidate_872e1a9d1e72d5b286cc5c266a606780_rep4.hdf5"
+    },
+    {
+      "state_id": "state_5a1b0e849f72e79d5309639faf192e25",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_4150af7f7df7747d0a95fae6bf1b207b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_5a1b0e849f72e79d5309639faf192e25/r4/candidate_4150af7f7df7747d0a95fae6bf1b207b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_5f853f68c3f972623c5359157e22b18a",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_f522bc886b5a4921f49730f3f28f1631_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_5f853f68c3f972623c5359157e22b18a/r4/candidate_f522bc886b5a4921f49730f3f28f1631_rep4.hdf5"
+    },
+    {
+      "state_id": "state_5f853f68c3f972623c5359157e22b18a",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_da614a0edadeba25d03906cb4cf4450e_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_5f853f68c3f972623c5359157e22b18a/r4/candidate_da614a0edadeba25d03906cb4cf4450e_rep4.hdf5"
+    },
+    {
+      "state_id": "state_5f853f68c3f972623c5359157e22b18a",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_c8ecab2752a2a4ac7f87daacb88a2b8c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_5f853f68c3f972623c5359157e22b18a/r4/candidate_c8ecab2752a2a4ac7f87daacb88a2b8c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_5f853f68c3f972623c5359157e22b18a",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_7ab0b124a2c181ae981195b5fccb8d2c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_5f853f68c3f972623c5359157e22b18a/r4/candidate_7ab0b124a2c181ae981195b5fccb8d2c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6410d0fb797918ca46d10166641f3eec",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_e02c1879251c043209a14548cbf11612_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6410d0fb797918ca46d10166641f3eec/r4/candidate_e02c1879251c043209a14548cbf11612_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6410d0fb797918ca46d10166641f3eec",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_669fb3b3155f5f873cc0ba81c9ea8fc6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6410d0fb797918ca46d10166641f3eec/r4/candidate_669fb3b3155f5f873cc0ba81c9ea8fc6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6410d0fb797918ca46d10166641f3eec",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_13c35fb1016d555f196310b8de8d92d8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6410d0fb797918ca46d10166641f3eec/r4/candidate_13c35fb1016d555f196310b8de8d92d8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6410d0fb797918ca46d10166641f3eec",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_69fbfebe6ce84f0e831751e5cc237839_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6410d0fb797918ca46d10166641f3eec/r4/candidate_69fbfebe6ce84f0e831751e5cc237839_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6432c32eb45dff4113195978698cdcb6",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_e098d53f712b4843ffdfdcf65a9b2886_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6432c32eb45dff4113195978698cdcb6/r4/candidate_e098d53f712b4843ffdfdcf65a9b2886_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6432c32eb45dff4113195978698cdcb6",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_93f89eacc175da5cdbf0146de3379b78_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6432c32eb45dff4113195978698cdcb6/r4/candidate_93f89eacc175da5cdbf0146de3379b78_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6432c32eb45dff4113195978698cdcb6",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_6c22e2a036f0382b12565ead59de3b7a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6432c32eb45dff4113195978698cdcb6/r4/candidate_6c22e2a036f0382b12565ead59de3b7a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6432c32eb45dff4113195978698cdcb6",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_3839bd163a112fa01be62a499a67143d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6432c32eb45dff4113195978698cdcb6/r4/candidate_3839bd163a112fa01be62a499a67143d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_658d110db7d46447d1b7d7f8e794a285",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_cbd71117df5ddd0b209bdbf878f9a9de_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_658d110db7d46447d1b7d7f8e794a285/r4/candidate_cbd71117df5ddd0b209bdbf878f9a9de_rep4.hdf5"
+    },
+    {
+      "state_id": "state_658d110db7d46447d1b7d7f8e794a285",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_eed276f32be1f1960853ef350fb6d55d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_658d110db7d46447d1b7d7f8e794a285/r4/candidate_eed276f32be1f1960853ef350fb6d55d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_658d110db7d46447d1b7d7f8e794a285",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_65efa9339b936238dfea981462c3b035_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_658d110db7d46447d1b7d7f8e794a285/r4/candidate_65efa9339b936238dfea981462c3b035_rep4.hdf5"
+    },
+    {
+      "state_id": "state_658d110db7d46447d1b7d7f8e794a285",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_9c1cd4d15cbec5b507b81803745da5e7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_658d110db7d46447d1b7d7f8e794a285/r4/candidate_9c1cd4d15cbec5b507b81803745da5e7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_66975859a1227f97838d796aab84d541",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_8a38e032dfafe6548429aa08528520a1_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_66975859a1227f97838d796aab84d541/r4/candidate_8a38e032dfafe6548429aa08528520a1_rep4.hdf5"
+    },
+    {
+      "state_id": "state_66975859a1227f97838d796aab84d541",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_b9de21c17bd6c18a01c8b3101df36568_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_66975859a1227f97838d796aab84d541/r4/candidate_b9de21c17bd6c18a01c8b3101df36568_rep4.hdf5"
+    },
+    {
+      "state_id": "state_66975859a1227f97838d796aab84d541",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_8aacf35bad1ffe55231f6944157dd678_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_66975859a1227f97838d796aab84d541/r4/candidate_8aacf35bad1ffe55231f6944157dd678_rep4.hdf5"
+    },
+    {
+      "state_id": "state_66975859a1227f97838d796aab84d541",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_e3ce44816f09fa889ef2eb533acf3696_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_66975859a1227f97838d796aab84d541/r4/candidate_e3ce44816f09fa889ef2eb533acf3696_rep4.hdf5"
+    },
+    {
+      "state_id": "state_69fe99380f8579f7f923bb1bdca07bb7",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_394c1d4c5e20ae9aebae4d14b88a6ee4_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_69fe99380f8579f7f923bb1bdca07bb7/r4/candidate_394c1d4c5e20ae9aebae4d14b88a6ee4_rep4.hdf5"
+    },
+    {
+      "state_id": "state_69fe99380f8579f7f923bb1bdca07bb7",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_6cb5dd9287bbfbb214dfe16cb53a6914_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_69fe99380f8579f7f923bb1bdca07bb7/r4/candidate_6cb5dd9287bbfbb214dfe16cb53a6914_rep4.hdf5"
+    },
+    {
+      "state_id": "state_69fe99380f8579f7f923bb1bdca07bb7",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_5c06b88397f1152b55e8fd9a165ee1e7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_69fe99380f8579f7f923bb1bdca07bb7/r4/candidate_5c06b88397f1152b55e8fd9a165ee1e7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_69fe99380f8579f7f923bb1bdca07bb7",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_f8c18ab85bae1e71afa363a904d71fec_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_69fe99380f8579f7f923bb1bdca07bb7/r4/candidate_f8c18ab85bae1e71afa363a904d71fec_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6c4621301597a7881524e82980b730a7",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_4cdad5d551a2364f149facdae7305173_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6c4621301597a7881524e82980b730a7/r4/candidate_4cdad5d551a2364f149facdae7305173_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6c4621301597a7881524e82980b730a7",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_ba987b11ea519c28abcbb8016671a263_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6c4621301597a7881524e82980b730a7/r4/candidate_ba987b11ea519c28abcbb8016671a263_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6c4621301597a7881524e82980b730a7",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_3ba75c106f0bd8d6267e4ad71624bbc0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6c4621301597a7881524e82980b730a7/r4/candidate_3ba75c106f0bd8d6267e4ad71624bbc0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6c4621301597a7881524e82980b730a7",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_a0846bf74d4ee503f8485ac30e2ff7c4_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6c4621301597a7881524e82980b730a7/r4/candidate_a0846bf74d4ee503f8485ac30e2ff7c4_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6d094a997d912aac3fffe9451a4abe72",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_02012935b8cedb68b7fd41023a414abb_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6d094a997d912aac3fffe9451a4abe72/r4/candidate_02012935b8cedb68b7fd41023a414abb_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6d094a997d912aac3fffe9451a4abe72",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_ffee193f80b05081202e9682d9c9c046_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6d094a997d912aac3fffe9451a4abe72/r4/candidate_ffee193f80b05081202e9682d9c9c046_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6d094a997d912aac3fffe9451a4abe72",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_b157f9f4e9d37f29e7ca05fe4a0e2a96_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6d094a997d912aac3fffe9451a4abe72/r4/candidate_b157f9f4e9d37f29e7ca05fe4a0e2a96_rep4.hdf5"
+    },
+    {
+      "state_id": "state_6d094a997d912aac3fffe9451a4abe72",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_c54039aef00222e6d10848a35e96d1a6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_6d094a997d912aac3fffe9451a4abe72/r4/candidate_c54039aef00222e6d10848a35e96d1a6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_706191be475477be624f118394160826",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_c7811eef40ffeb643abf87d1262e9425_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_706191be475477be624f118394160826/r4/candidate_c7811eef40ffeb643abf87d1262e9425_rep4.hdf5"
+    },
+    {
+      "state_id": "state_706191be475477be624f118394160826",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_01f86c464d46b02ea97d9a0df6eca6d7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_706191be475477be624f118394160826/r4/candidate_01f86c464d46b02ea97d9a0df6eca6d7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_706191be475477be624f118394160826",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_bc911684d0b2709f0da7220955f6ff45_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_706191be475477be624f118394160826/r4/candidate_bc911684d0b2709f0da7220955f6ff45_rep4.hdf5"
+    },
+    {
+      "state_id": "state_706191be475477be624f118394160826",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_7a1fb23bf00aa2498bac16e9958a16eb_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_706191be475477be624f118394160826/r4/candidate_7a1fb23bf00aa2498bac16e9958a16eb_rep4.hdf5"
+    },
+    {
+      "state_id": "state_73c45ca35a112515eaefb9c86728c20d",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_f071e4de35225c086fc67a61cce9b8cc_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_73c45ca35a112515eaefb9c86728c20d/r4/candidate_f071e4de35225c086fc67a61cce9b8cc_rep4.hdf5"
+    },
+    {
+      "state_id": "state_73c45ca35a112515eaefb9c86728c20d",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_cc2d6acbe7e03221dbd8829a4ebbf5ce_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_73c45ca35a112515eaefb9c86728c20d/r4/candidate_cc2d6acbe7e03221dbd8829a4ebbf5ce_rep4.hdf5"
+    },
+    {
+      "state_id": "state_73c45ca35a112515eaefb9c86728c20d",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_f080ce3c4308c2d8ef06da504a8022ff_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_73c45ca35a112515eaefb9c86728c20d/r4/candidate_f080ce3c4308c2d8ef06da504a8022ff_rep4.hdf5"
+    },
+    {
+      "state_id": "state_73c45ca35a112515eaefb9c86728c20d",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_e8378ec67c4d4ef7587b84ab5ac6d980_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_73c45ca35a112515eaefb9c86728c20d/r4/candidate_e8378ec67c4d4ef7587b84ab5ac6d980_rep4.hdf5"
+    },
+    {
+      "state_id": "state_76ca43a20daf62ee8ace06978d0723dd",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_450d3f1a0b6c7f1857ea2f2995994342_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_76ca43a20daf62ee8ace06978d0723dd/r4/candidate_450d3f1a0b6c7f1857ea2f2995994342_rep4.hdf5"
+    },
+    {
+      "state_id": "state_76ca43a20daf62ee8ace06978d0723dd",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_56e6a63280edf629d7da0877a039613a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_76ca43a20daf62ee8ace06978d0723dd/r4/candidate_56e6a63280edf629d7da0877a039613a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_76ca43a20daf62ee8ace06978d0723dd",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_571baa3befc54ca6772deaf95f4f14fd_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_76ca43a20daf62ee8ace06978d0723dd/r4/candidate_571baa3befc54ca6772deaf95f4f14fd_rep4.hdf5"
+    },
+    {
+      "state_id": "state_76ca43a20daf62ee8ace06978d0723dd",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_b872cc3cba79b026dde65342d99e951c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_76ca43a20daf62ee8ace06978d0723dd/r4/candidate_b872cc3cba79b026dde65342d99e951c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_7813553c009e5960b2d100cbeb826261",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_b69d06e1e48d5f0a4899480911de7e2a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_7813553c009e5960b2d100cbeb826261/r4/candidate_b69d06e1e48d5f0a4899480911de7e2a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_7813553c009e5960b2d100cbeb826261",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_64a1c4b2c6e7cff03bb4fc1ed47cdf0c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_7813553c009e5960b2d100cbeb826261/r4/candidate_64a1c4b2c6e7cff03bb4fc1ed47cdf0c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_7813553c009e5960b2d100cbeb826261",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_011686ed2b20e1508208d608b94d083a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_7813553c009e5960b2d100cbeb826261/r4/candidate_011686ed2b20e1508208d608b94d083a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_7813553c009e5960b2d100cbeb826261",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_0757719288d1977a1103c00c206808d6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_7813553c009e5960b2d100cbeb826261/r4/candidate_0757719288d1977a1103c00c206808d6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_82cfb45982161a429357840216a84998",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_210e125e9ed8527356c9511f4054ee0d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_82cfb45982161a429357840216a84998/r4/candidate_210e125e9ed8527356c9511f4054ee0d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_82cfb45982161a429357840216a84998",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_9819e77f8e9dda19433726d9ea375ed2_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_82cfb45982161a429357840216a84998/r4/candidate_9819e77f8e9dda19433726d9ea375ed2_rep4.hdf5"
+    },
+    {
+      "state_id": "state_82cfb45982161a429357840216a84998",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_6559b9326c58df5310432fa3f44ea311_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_82cfb45982161a429357840216a84998/r4/candidate_6559b9326c58df5310432fa3f44ea311_rep4.hdf5"
+    },
+    {
+      "state_id": "state_82cfb45982161a429357840216a84998",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_c704075ceded4d03d5830097832e00c7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_82cfb45982161a429357840216a84998/r4/candidate_c704075ceded4d03d5830097832e00c7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_8425f1b552c02d7b74f26f8b3df41c08",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_2dfa2d184ac3ddcf625aff2ea8f0ebaa_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_8425f1b552c02d7b74f26f8b3df41c08/r4/candidate_2dfa2d184ac3ddcf625aff2ea8f0ebaa_rep4.hdf5"
+    },
+    {
+      "state_id": "state_8425f1b552c02d7b74f26f8b3df41c08",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_e74bfdaa1d316d56f207d5a0315857fe_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_8425f1b552c02d7b74f26f8b3df41c08/r4/candidate_e74bfdaa1d316d56f207d5a0315857fe_rep4.hdf5"
+    },
+    {
+      "state_id": "state_8425f1b552c02d7b74f26f8b3df41c08",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_7a1afc793d143546b5a3cfed9a117c74_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_8425f1b552c02d7b74f26f8b3df41c08/r4/candidate_7a1afc793d143546b5a3cfed9a117c74_rep4.hdf5"
+    },
+    {
+      "state_id": "state_8425f1b552c02d7b74f26f8b3df41c08",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_a6b569a9ae1414d0ebb7a9e6cc926ea2_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_8425f1b552c02d7b74f26f8b3df41c08/r4/candidate_a6b569a9ae1414d0ebb7a9e6cc926ea2_rep4.hdf5"
+    },
+    {
+      "state_id": "state_84e4aeed49ec51b46acef293a8f9fb77",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_bf4cefae9f74fc4d65d625a654694250_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_84e4aeed49ec51b46acef293a8f9fb77/r4/candidate_bf4cefae9f74fc4d65d625a654694250_rep4.hdf5"
+    },
+    {
+      "state_id": "state_84e4aeed49ec51b46acef293a8f9fb77",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_c6ef0b25caeea7b5f96f2dc2912e6f6f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_84e4aeed49ec51b46acef293a8f9fb77/r4/candidate_c6ef0b25caeea7b5f96f2dc2912e6f6f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_84e4aeed49ec51b46acef293a8f9fb77",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_7f5b92b535d727d5382cc14e48cdbcce_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_84e4aeed49ec51b46acef293a8f9fb77/r4/candidate_7f5b92b535d727d5382cc14e48cdbcce_rep4.hdf5"
+    },
+    {
+      "state_id": "state_84e4aeed49ec51b46acef293a8f9fb77",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_1a1bbf338e4465794d090a172ce40861_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_84e4aeed49ec51b46acef293a8f9fb77/r4/candidate_1a1bbf338e4465794d090a172ce40861_rep4.hdf5"
+    },
+    {
+      "state_id": "state_8a2a4e5b0b2e4faefb4152611006b451",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_65fb151c3fe91b78a06b948ad5d7f85f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_8a2a4e5b0b2e4faefb4152611006b451/r4/candidate_65fb151c3fe91b78a06b948ad5d7f85f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_8a2a4e5b0b2e4faefb4152611006b451",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_de81eafcd14196cc0e690b8e2aa45aae_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_8a2a4e5b0b2e4faefb4152611006b451/r4/candidate_de81eafcd14196cc0e690b8e2aa45aae_rep4.hdf5"
+    },
+    {
+      "state_id": "state_8a2a4e5b0b2e4faefb4152611006b451",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_96d4fc9b365811db6037db745b5de34d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_8a2a4e5b0b2e4faefb4152611006b451/r4/candidate_96d4fc9b365811db6037db745b5de34d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_8a2a4e5b0b2e4faefb4152611006b451",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_3b4af894d317f0c5b1686722ef1194de_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_8a2a4e5b0b2e4faefb4152611006b451/r4/candidate_3b4af894d317f0c5b1686722ef1194de_rep4.hdf5"
+    },
+    {
+      "state_id": "state_98b48d17e209a6f3d1023ebf103fe7e1",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_e6120527c1fe7aa4f57c05de4c30a039_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_98b48d17e209a6f3d1023ebf103fe7e1/r4/candidate_e6120527c1fe7aa4f57c05de4c30a039_rep4.hdf5"
+    },
+    {
+      "state_id": "state_98b48d17e209a6f3d1023ebf103fe7e1",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_a2e32d88f88d7dd54e98d633c987b9b6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_98b48d17e209a6f3d1023ebf103fe7e1/r4/candidate_a2e32d88f88d7dd54e98d633c987b9b6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_98b48d17e209a6f3d1023ebf103fe7e1",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_c2dd2e837a4094092f00920a0a5d577d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_98b48d17e209a6f3d1023ebf103fe7e1/r4/candidate_c2dd2e837a4094092f00920a0a5d577d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_98b48d17e209a6f3d1023ebf103fe7e1",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_fa7749559aedf2b61b1909d1b9d93ad3_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_98b48d17e209a6f3d1023ebf103fe7e1/r4/candidate_fa7749559aedf2b61b1909d1b9d93ad3_rep4.hdf5"
+    },
+    {
+      "state_id": "state_9d7e90a300c682f80e5659d52cf2f7a3",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_7389dfe63990951ab316a9cc9503e3f4_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_9d7e90a300c682f80e5659d52cf2f7a3/r4/candidate_7389dfe63990951ab316a9cc9503e3f4_rep4.hdf5"
+    },
+    {
+      "state_id": "state_9d7e90a300c682f80e5659d52cf2f7a3",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_ed80e27c9d8e3442ed6c203c89e3b5d2_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_9d7e90a300c682f80e5659d52cf2f7a3/r4/candidate_ed80e27c9d8e3442ed6c203c89e3b5d2_rep4.hdf5"
+    },
+    {
+      "state_id": "state_9d7e90a300c682f80e5659d52cf2f7a3",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_9d523e92519e241408979aa06c378cf7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_9d7e90a300c682f80e5659d52cf2f7a3/r4/candidate_9d523e92519e241408979aa06c378cf7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_9d7e90a300c682f80e5659d52cf2f7a3",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_6afc15fc5153d49c6dfc3d8dc581e834_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_9d7e90a300c682f80e5659d52cf2f7a3/r4/candidate_6afc15fc5153d49c6dfc3d8dc581e834_rep4.hdf5"
+    },
+    {
+      "state_id": "state_9ef7fac4d787303b6effc2c410b169b3",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_9468e87aadc26c3fced40e2f9a6ae04b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_9ef7fac4d787303b6effc2c410b169b3/r4/candidate_9468e87aadc26c3fced40e2f9a6ae04b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_9ef7fac4d787303b6effc2c410b169b3",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_a402ee94e5f06e0b744cae576f8254e5_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_9ef7fac4d787303b6effc2c410b169b3/r4/candidate_a402ee94e5f06e0b744cae576f8254e5_rep4.hdf5"
+    },
+    {
+      "state_id": "state_9ef7fac4d787303b6effc2c410b169b3",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_9faf1e739d60ea65f259f1870010740d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_9ef7fac4d787303b6effc2c410b169b3/r4/candidate_9faf1e739d60ea65f259f1870010740d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_9ef7fac4d787303b6effc2c410b169b3",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_07a99d293ee6ddb43b5a4be22a5d70d2_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_9ef7fac4d787303b6effc2c410b169b3/r4/candidate_07a99d293ee6ddb43b5a4be22a5d70d2_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a0d8e3ff172d709b72619f35d2850280",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_d3c62c604bca5b856ae7d6434aaf012a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a0d8e3ff172d709b72619f35d2850280/r4/candidate_d3c62c604bca5b856ae7d6434aaf012a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a0d8e3ff172d709b72619f35d2850280",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_b70a1aa9d7e80e5a82c626c1033fe674_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a0d8e3ff172d709b72619f35d2850280/r4/candidate_b70a1aa9d7e80e5a82c626c1033fe674_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a0d8e3ff172d709b72619f35d2850280",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_e370a29efa7e20aebdbc51ec3e1d7527_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a0d8e3ff172d709b72619f35d2850280/r4/candidate_e370a29efa7e20aebdbc51ec3e1d7527_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a0d8e3ff172d709b72619f35d2850280",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_be0caf3ced89915cee7dba6d1a08567c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a0d8e3ff172d709b72619f35d2850280/r4/candidate_be0caf3ced89915cee7dba6d1a08567c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a6e254f10349e72d7353cc206c6c3b01",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_cbbcf724f0cb59bfa5140057be0aee4b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a6e254f10349e72d7353cc206c6c3b01/r4/candidate_cbbcf724f0cb59bfa5140057be0aee4b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a6e254f10349e72d7353cc206c6c3b01",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_6f14c0258f486f0aceeb80254ff4add9_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a6e254f10349e72d7353cc206c6c3b01/r4/candidate_6f14c0258f486f0aceeb80254ff4add9_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a6e254f10349e72d7353cc206c6c3b01",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_a65b20433af3a6ef7132b91d4177592d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a6e254f10349e72d7353cc206c6c3b01/r4/candidate_a65b20433af3a6ef7132b91d4177592d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a6e254f10349e72d7353cc206c6c3b01",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_78b11d22f25d5f644a9f6c522558f0d3_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a6e254f10349e72d7353cc206c6c3b01/r4/candidate_78b11d22f25d5f644a9f6c522558f0d3_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a76b058eb761c490d24ef1e5c10b9839",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_6553864d2c199249cb171919aa46d7b4_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a76b058eb761c490d24ef1e5c10b9839/r4/candidate_6553864d2c199249cb171919aa46d7b4_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a76b058eb761c490d24ef1e5c10b9839",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_b77f84dcd3771e5cdb9d9236f9a71cb0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a76b058eb761c490d24ef1e5c10b9839/r4/candidate_b77f84dcd3771e5cdb9d9236f9a71cb0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a76b058eb761c490d24ef1e5c10b9839",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_18f572c3b98863d2c42575831ee2949d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a76b058eb761c490d24ef1e5c10b9839/r4/candidate_18f572c3b98863d2c42575831ee2949d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a76b058eb761c490d24ef1e5c10b9839",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_84fce4c6b595c24b3e8f6cf79cf3f56e_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a76b058eb761c490d24ef1e5c10b9839/r4/candidate_84fce4c6b595c24b3e8f6cf79cf3f56e_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a7809109b42375c9e62757d179e513b1",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_28bf5ea14fc7f30417d51ba4be376711_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a7809109b42375c9e62757d179e513b1/r4/candidate_28bf5ea14fc7f30417d51ba4be376711_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a7809109b42375c9e62757d179e513b1",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_032da10bcb70c2f7bbd43e64b4b9e3b6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a7809109b42375c9e62757d179e513b1/r4/candidate_032da10bcb70c2f7bbd43e64b4b9e3b6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a7809109b42375c9e62757d179e513b1",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_a9fedcd3f66cbc2641954fdf377db068_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a7809109b42375c9e62757d179e513b1/r4/candidate_a9fedcd3f66cbc2641954fdf377db068_rep4.hdf5"
+    },
+    {
+      "state_id": "state_a7809109b42375c9e62757d179e513b1",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_e5a6934f42fd7bee2b15bfbcfc1d183f_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_a7809109b42375c9e62757d179e513b1/r4/candidate_e5a6934f42fd7bee2b15bfbcfc1d183f_rep4.hdf5"
+    },
+    {
+      "state_id": "state_aa920ca307ade4ffb79787079d306f69",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_60c14b789c3347af78c29a5b6926d309_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_aa920ca307ade4ffb79787079d306f69/r4/candidate_60c14b789c3347af78c29a5b6926d309_rep4.hdf5"
+    },
+    {
+      "state_id": "state_aa920ca307ade4ffb79787079d306f69",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_92541288fdd3b65dfdec733edadc7542_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_aa920ca307ade4ffb79787079d306f69/r4/candidate_92541288fdd3b65dfdec733edadc7542_rep4.hdf5"
+    },
+    {
+      "state_id": "state_aa920ca307ade4ffb79787079d306f69",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_99c15124a1d4605b86c3a697b6716b85_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_aa920ca307ade4ffb79787079d306f69/r4/candidate_99c15124a1d4605b86c3a697b6716b85_rep4.hdf5"
+    },
+    {
+      "state_id": "state_aa920ca307ade4ffb79787079d306f69",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_454fc740eb30c216a0265ac72c95fd5a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_aa920ca307ade4ffb79787079d306f69/r4/candidate_454fc740eb30c216a0265ac72c95fd5a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_aace6dadf158329e40460db981fece12",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_3532e9218fbe578b2d753cea7a97e623_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_aace6dadf158329e40460db981fece12/r4/candidate_3532e9218fbe578b2d753cea7a97e623_rep4.hdf5"
+    },
+    {
+      "state_id": "state_aace6dadf158329e40460db981fece12",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_3a95e80232c5e9f58173cbe7c5d60915_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_aace6dadf158329e40460db981fece12/r4/candidate_3a95e80232c5e9f58173cbe7c5d60915_rep4.hdf5"
+    },
+    {
+      "state_id": "state_aace6dadf158329e40460db981fece12",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_62db04d3771dd5bb9fdfb017594cf78e_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_aace6dadf158329e40460db981fece12/r4/candidate_62db04d3771dd5bb9fdfb017594cf78e_rep4.hdf5"
+    },
+    {
+      "state_id": "state_aace6dadf158329e40460db981fece12",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_6cf8a4cd0d7174dc22a2e65ded203564_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_aace6dadf158329e40460db981fece12/r4/candidate_6cf8a4cd0d7174dc22a2e65ded203564_rep4.hdf5"
+    },
+    {
+      "state_id": "state_b41915550aba554600245cc1eb83f21a",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_0363a5149025e4d4ae9963d1071d6f3c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_b41915550aba554600245cc1eb83f21a/r4/candidate_0363a5149025e4d4ae9963d1071d6f3c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_b41915550aba554600245cc1eb83f21a",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_b66b4ab4a9370e1d5f9e1012089fc36c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_b41915550aba554600245cc1eb83f21a/r4/candidate_b66b4ab4a9370e1d5f9e1012089fc36c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_b41915550aba554600245cc1eb83f21a",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_fb2c5e8cc14bc7715702dbc42723d702_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_b41915550aba554600245cc1eb83f21a/r4/candidate_fb2c5e8cc14bc7715702dbc42723d702_rep4.hdf5"
+    },
+    {
+      "state_id": "state_b41915550aba554600245cc1eb83f21a",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_97500795a196b53af93a5eae75fe4d60_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_b41915550aba554600245cc1eb83f21a/r4/candidate_97500795a196b53af93a5eae75fe4d60_rep4.hdf5"
+    },
+    {
+      "state_id": "state_b855e1aeb4b75093e0a74b54496e223a",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_7414a43ac2bfd817b17edd067aafd3ae_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_b855e1aeb4b75093e0a74b54496e223a/r4/candidate_7414a43ac2bfd817b17edd067aafd3ae_rep4.hdf5"
+    },
+    {
+      "state_id": "state_b855e1aeb4b75093e0a74b54496e223a",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_b35d39134c87cbff50de91047dea0a98_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_b855e1aeb4b75093e0a74b54496e223a/r4/candidate_b35d39134c87cbff50de91047dea0a98_rep4.hdf5"
+    },
+    {
+      "state_id": "state_b855e1aeb4b75093e0a74b54496e223a",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_1292d5b7e9f37d04e564ce1ea436d802_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_b855e1aeb4b75093e0a74b54496e223a/r4/candidate_1292d5b7e9f37d04e564ce1ea436d802_rep4.hdf5"
+    },
+    {
+      "state_id": "state_b855e1aeb4b75093e0a74b54496e223a",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_dcf146816d2eed3e9fc6b3670f7c2c53_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_b855e1aeb4b75093e0a74b54496e223a/r4/candidate_dcf146816d2eed3e9fc6b3670f7c2c53_rep4.hdf5"
+    },
+    {
+      "state_id": "state_bac255caa1589cf96bb012033950bf96",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_da1806869ec572519ae808d02e7137c7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_bac255caa1589cf96bb012033950bf96/r4/candidate_da1806869ec572519ae808d02e7137c7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_bac255caa1589cf96bb012033950bf96",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_162e85f2bb5ae59adac36adfe06791b4_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_bac255caa1589cf96bb012033950bf96/r4/candidate_162e85f2bb5ae59adac36adfe06791b4_rep4.hdf5"
+    },
+    {
+      "state_id": "state_bac255caa1589cf96bb012033950bf96",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_92061b132e69dc03509c949759ee28c1_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_bac255caa1589cf96bb012033950bf96/r4/candidate_92061b132e69dc03509c949759ee28c1_rep4.hdf5"
+    },
+    {
+      "state_id": "state_bac255caa1589cf96bb012033950bf96",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_01e463163275b6a2986a61174529cbda_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_bac255caa1589cf96bb012033950bf96/r4/candidate_01e463163275b6a2986a61174529cbda_rep4.hdf5"
+    },
+    {
+      "state_id": "state_bdff7124b2f229541288d731733b756e",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_9cc57d2cd5893d61c4cc50de1ba5fdfa_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_bdff7124b2f229541288d731733b756e/r4/candidate_9cc57d2cd5893d61c4cc50de1ba5fdfa_rep4.hdf5"
+    },
+    {
+      "state_id": "state_bdff7124b2f229541288d731733b756e",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_5324ae054894603ac1bd558733dbbbb2_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_bdff7124b2f229541288d731733b756e/r4/candidate_5324ae054894603ac1bd558733dbbbb2_rep4.hdf5"
+    },
+    {
+      "state_id": "state_bdff7124b2f229541288d731733b756e",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_c5859679eeeed6d47bc08ebc5c6facdc_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_bdff7124b2f229541288d731733b756e/r4/candidate_c5859679eeeed6d47bc08ebc5c6facdc_rep4.hdf5"
+    },
+    {
+      "state_id": "state_bdff7124b2f229541288d731733b756e",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_380b2969a6177313e43a046c29630981_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_bdff7124b2f229541288d731733b756e/r4/candidate_380b2969a6177313e43a046c29630981_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ca0da09ea5510b186c7f3a85dfcfb569",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_943e33cb5e0440e02c54ab525ec7cabd_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ca0da09ea5510b186c7f3a85dfcfb569/r4/candidate_943e33cb5e0440e02c54ab525ec7cabd_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ca0da09ea5510b186c7f3a85dfcfb569",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_98a0f478da7e06cc62c684f2363b3fc3_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ca0da09ea5510b186c7f3a85dfcfb569/r4/candidate_98a0f478da7e06cc62c684f2363b3fc3_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ca0da09ea5510b186c7f3a85dfcfb569",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_ae8ebda0d651decdc9cc1fa22af95726_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ca0da09ea5510b186c7f3a85dfcfb569/r4/candidate_ae8ebda0d651decdc9cc1fa22af95726_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ca0da09ea5510b186c7f3a85dfcfb569",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_527b401642d20e047b902bac596bbea0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ca0da09ea5510b186c7f3a85dfcfb569/r4/candidate_527b401642d20e047b902bac596bbea0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_cc678c92153aa502d753f43f9bbacea4",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_e7ac25f557722cd66161c33f16c37b54_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_cc678c92153aa502d753f43f9bbacea4/r4/candidate_e7ac25f557722cd66161c33f16c37b54_rep4.hdf5"
+    },
+    {
+      "state_id": "state_cc678c92153aa502d753f43f9bbacea4",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_e44f5d9d1d83030f09c41acc8723f7be_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_cc678c92153aa502d753f43f9bbacea4/r4/candidate_e44f5d9d1d83030f09c41acc8723f7be_rep4.hdf5"
+    },
+    {
+      "state_id": "state_cc678c92153aa502d753f43f9bbacea4",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_fd1d468717cb6b88ae8c050d18b43073_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_cc678c92153aa502d753f43f9bbacea4/r4/candidate_fd1d468717cb6b88ae8c050d18b43073_rep4.hdf5"
+    },
+    {
+      "state_id": "state_cc678c92153aa502d753f43f9bbacea4",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_193b791aebb36ea008d6609265563115_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_cc678c92153aa502d753f43f9bbacea4/r4/candidate_193b791aebb36ea008d6609265563115_rep4.hdf5"
+    },
+    {
+      "state_id": "state_d0ba2a12ac08d4c5899f877c8df05add",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_fa3641bbd72f3da0c41bdb9addf9e7ac_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_d0ba2a12ac08d4c5899f877c8df05add/r4/candidate_fa3641bbd72f3da0c41bdb9addf9e7ac_rep4.hdf5"
+    },
+    {
+      "state_id": "state_d0ba2a12ac08d4c5899f877c8df05add",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_b5b335dfe04872b06f50f12aaaae08ca_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_d0ba2a12ac08d4c5899f877c8df05add/r4/candidate_b5b335dfe04872b06f50f12aaaae08ca_rep4.hdf5"
+    },
+    {
+      "state_id": "state_d0ba2a12ac08d4c5899f877c8df05add",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_f0d714573bf128833dc98128a04d4206_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_d0ba2a12ac08d4c5899f877c8df05add/r4/candidate_f0d714573bf128833dc98128a04d4206_rep4.hdf5"
+    },
+    {
+      "state_id": "state_d0ba2a12ac08d4c5899f877c8df05add",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_c20d722a6e1ab833285331a998a1bd69_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_d0ba2a12ac08d4c5899f877c8df05add/r4/candidate_c20d722a6e1ab833285331a998a1bd69_rep4.hdf5"
+    },
+    {
+      "state_id": "state_d6e5ea5dcb496c1f5613a68677afacc6",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_2dc072895dad930e7ae0bfc215684969_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_d6e5ea5dcb496c1f5613a68677afacc6/r4/candidate_2dc072895dad930e7ae0bfc215684969_rep4.hdf5"
+    },
+    {
+      "state_id": "state_d6e5ea5dcb496c1f5613a68677afacc6",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_a9a1fa526c1e0495fad220a6e32eeead_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_d6e5ea5dcb496c1f5613a68677afacc6/r4/candidate_a9a1fa526c1e0495fad220a6e32eeead_rep4.hdf5"
+    },
+    {
+      "state_id": "state_d6e5ea5dcb496c1f5613a68677afacc6",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_f5c123ba1f0038c929d6235eff3dac60_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_d6e5ea5dcb496c1f5613a68677afacc6/r4/candidate_f5c123ba1f0038c929d6235eff3dac60_rep4.hdf5"
+    },
+    {
+      "state_id": "state_d6e5ea5dcb496c1f5613a68677afacc6",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_82866a27df4ebe6d7ce9ff93291ba333_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_d6e5ea5dcb496c1f5613a68677afacc6/r4/candidate_82866a27df4ebe6d7ce9ff93291ba333_rep4.hdf5"
+    },
+    {
+      "state_id": "state_dd29511a1bff94b058aa80ebfe0fade7",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_d9c08591f08419db5f3d6c0d7fb3a794_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_dd29511a1bff94b058aa80ebfe0fade7/r4/candidate_d9c08591f08419db5f3d6c0d7fb3a794_rep4.hdf5"
+    },
+    {
+      "state_id": "state_dd29511a1bff94b058aa80ebfe0fade7",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_abc15585f74c71b75082e5e719b30840_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_dd29511a1bff94b058aa80ebfe0fade7/r4/candidate_abc15585f74c71b75082e5e719b30840_rep4.hdf5"
+    },
+    {
+      "state_id": "state_dd29511a1bff94b058aa80ebfe0fade7",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_35d9c7f71a1268f0045d7d30fbabe54c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_dd29511a1bff94b058aa80ebfe0fade7/r4/candidate_35d9c7f71a1268f0045d7d30fbabe54c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_dd29511a1bff94b058aa80ebfe0fade7",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_89d34906878e99acd1da32d464ccb659_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_dd29511a1bff94b058aa80ebfe0fade7/r4/candidate_89d34906878e99acd1da32d464ccb659_rep4.hdf5"
+    },
+    {
+      "state_id": "state_dea0297f26fdf41745fb429e76632812",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_088035815e0045ed60b1f07c2715ced2_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_dea0297f26fdf41745fb429e76632812/r4/candidate_088035815e0045ed60b1f07c2715ced2_rep4.hdf5"
+    },
+    {
+      "state_id": "state_dea0297f26fdf41745fb429e76632812",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_004bc6fbeae143b4aaaa908bd1730dcc_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_dea0297f26fdf41745fb429e76632812/r4/candidate_004bc6fbeae143b4aaaa908bd1730dcc_rep4.hdf5"
+    },
+    {
+      "state_id": "state_dea0297f26fdf41745fb429e76632812",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_fe45fc095ab7cf777b5add4a74cfddd3_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_dea0297f26fdf41745fb429e76632812/r4/candidate_fe45fc095ab7cf777b5add4a74cfddd3_rep4.hdf5"
+    },
+    {
+      "state_id": "state_dea0297f26fdf41745fb429e76632812",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_8378e6d73790df724ba9dc4ff417ca84_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_dea0297f26fdf41745fb429e76632812/r4/candidate_8378e6d73790df724ba9dc4ff417ca84_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e2aa551f0ca3dcc1eca64b166cd43611",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_73236e86f526a85f6df8c0cc6067b318_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e2aa551f0ca3dcc1eca64b166cd43611/r4/candidate_73236e86f526a85f6df8c0cc6067b318_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e2aa551f0ca3dcc1eca64b166cd43611",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_5b3c2866e18acf54734e3709c08d21b0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e2aa551f0ca3dcc1eca64b166cd43611/r4/candidate_5b3c2866e18acf54734e3709c08d21b0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e2aa551f0ca3dcc1eca64b166cd43611",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_390c4ebebf56cdffd847e8bf63394614_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e2aa551f0ca3dcc1eca64b166cd43611/r4/candidate_390c4ebebf56cdffd847e8bf63394614_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e2aa551f0ca3dcc1eca64b166cd43611",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_04e8c74e67c47681033130c00855bb32_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e2aa551f0ca3dcc1eca64b166cd43611/r4/candidate_04e8c74e67c47681033130c00855bb32_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e316848c9b92f8b3376f21472695c9ee",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_ec2d36f0c7c5593d42d0f5f24c22ded8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e316848c9b92f8b3376f21472695c9ee/r4/candidate_ec2d36f0c7c5593d42d0f5f24c22ded8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e316848c9b92f8b3376f21472695c9ee",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_738057d4969295428a99739e07b2aa0a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e316848c9b92f8b3376f21472695c9ee/r4/candidate_738057d4969295428a99739e07b2aa0a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e316848c9b92f8b3376f21472695c9ee",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_e76d7a4c8367d85b7685c2cfc819dd90_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e316848c9b92f8b3376f21472695c9ee/r4/candidate_e76d7a4c8367d85b7685c2cfc819dd90_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e316848c9b92f8b3376f21472695c9ee",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_4343b3d732a5e07154417dc639a29cbf_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e316848c9b92f8b3376f21472695c9ee/r4/candidate_4343b3d732a5e07154417dc639a29cbf_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e55b2cf13a54271641de613a3eec4147",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_2d4fd3dd26da7a77ad8af86a1fc1810e_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e55b2cf13a54271641de613a3eec4147/r4/candidate_2d4fd3dd26da7a77ad8af86a1fc1810e_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e55b2cf13a54271641de613a3eec4147",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_e53dca2077e0d2f6d5d8ca49f3545807_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e55b2cf13a54271641de613a3eec4147/r4/candidate_e53dca2077e0d2f6d5d8ca49f3545807_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e55b2cf13a54271641de613a3eec4147",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_62c46fba3e14c1833c3e7ff081951429_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e55b2cf13a54271641de613a3eec4147/r4/candidate_62c46fba3e14c1833c3e7ff081951429_rep4.hdf5"
+    },
+    {
+      "state_id": "state_e55b2cf13a54271641de613a3eec4147",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_f4ed4f2462d19893cc090c4e8b38f670_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_e55b2cf13a54271641de613a3eec4147/r4/candidate_f4ed4f2462d19893cc090c4e8b38f670_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ec307b834ec3c4d085dc003e3af02544",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_9361b32de476eade24906e639b7d2135_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ec307b834ec3c4d085dc003e3af02544/r4/candidate_9361b32de476eade24906e639b7d2135_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ec307b834ec3c4d085dc003e3af02544",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_fd49230b6b8f5959c24ea1e964e7c688_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ec307b834ec3c4d085dc003e3af02544/r4/candidate_fd49230b6b8f5959c24ea1e964e7c688_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ec307b834ec3c4d085dc003e3af02544",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_14f93bf11f831848bc766de47158d425_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ec307b834ec3c4d085dc003e3af02544/r4/candidate_14f93bf11f831848bc766de47158d425_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ec307b834ec3c4d085dc003e3af02544",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_fbcf4339cc0cb05d05a5984649a9d66d_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ec307b834ec3c4d085dc003e3af02544/r4/candidate_fbcf4339cc0cb05d05a5984649a9d66d_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ed8e55c8892e5e30bb96b7397cf9ed1e",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_59256370f8b30274d9726271c18cf177_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ed8e55c8892e5e30bb96b7397cf9ed1e/r4/candidate_59256370f8b30274d9726271c18cf177_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ed8e55c8892e5e30bb96b7397cf9ed1e",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_bd1aff78601e74c92777dcf49cde6395_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ed8e55c8892e5e30bb96b7397cf9ed1e/r4/candidate_bd1aff78601e74c92777dcf49cde6395_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ed8e55c8892e5e30bb96b7397cf9ed1e",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_2a10560fa7ba671e3145c239adb9d743_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ed8e55c8892e5e30bb96b7397cf9ed1e/r4/candidate_2a10560fa7ba671e3145c239adb9d743_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ed8e55c8892e5e30bb96b7397cf9ed1e",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_197033ab2993a4151bb03e4e4d735e5a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ed8e55c8892e5e30bb96b7397cf9ed1e/r4/candidate_197033ab2993a4151bb03e4e4d735e5a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ef2feb644123586d79e718372c6a7ac3",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_d4912caf1772c9a5c9c2025ccaaf56a0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ef2feb644123586d79e718372c6a7ac3/r4/candidate_d4912caf1772c9a5c9c2025ccaaf56a0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ef2feb644123586d79e718372c6a7ac3",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_b06792013235cdc973442f9f8275a24a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ef2feb644123586d79e718372c6a7ac3/r4/candidate_b06792013235cdc973442f9f8275a24a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ef2feb644123586d79e718372c6a7ac3",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_f49d8a4abc3667c1dfec6cb69c9e252e_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ef2feb644123586d79e718372c6a7ac3/r4/candidate_f49d8a4abc3667c1dfec6cb69c9e252e_rep4.hdf5"
+    },
+    {
+      "state_id": "state_ef2feb644123586d79e718372c6a7ac3",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_0a33cd09f23740874b2e9bd712fc2275_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_ef2feb644123586d79e718372c6a7ac3/r4/candidate_0a33cd09f23740874b2e9bd712fc2275_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r4/candidate_81495bc5844a5e46b56dbdb0c5317ebb_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_f5b6890447f34f436669d8338e1d43d6_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r4/candidate_f5b6890447f34f436669d8338e1d43d6_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_d269d0fe3e82d5a60d1480cf1b052674_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r4/candidate_d269d0fe3e82d5a60d1480cf1b052674_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_6078ede62547a390e452e391cded55c8_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f12b07a5c2e04f8eb8b903e3621b5bf9/r4/candidate_6078ede62547a390e452e391cded55c8_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f565df29cc13a9b31c304d9183f64e34",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_43249c95cf5ec0d553031d45bad1b9e3_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f565df29cc13a9b31c304d9183f64e34/r4/candidate_43249c95cf5ec0d553031d45bad1b9e3_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f565df29cc13a9b31c304d9183f64e34",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_71280cbd17b50f3dd68a78604e4a103c_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f565df29cc13a9b31c304d9183f64e34/r4/candidate_71280cbd17b50f3dd68a78604e4a103c_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f565df29cc13a9b31c304d9183f64e34",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_5c07f424c3c4f541f22e83a667ed12ac_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f565df29cc13a9b31c304d9183f64e34/r4/candidate_5c07f424c3c4f541f22e83a667ed12ac_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f565df29cc13a9b31c304d9183f64e34",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_f203e0066985be8c533705f7f70a26f7_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f565df29cc13a9b31c304d9183f64e34/r4/candidate_f203e0066985be8c533705f7f70a26f7_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_c12f68960e56886ca7612dc8c214c35a_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f9fbf7ec2a73683e5c661ba4e5f8e62d/r4/candidate_c12f68960e56886ca7612dc8c214c35a_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_75667031c14164f29aa37b67664e0c86_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f9fbf7ec2a73683e5c661ba4e5f8e62d/r4/candidate_75667031c14164f29aa37b67664e0c86_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_55b4ce92f110e0a13d2cad87cc1a2902_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f9fbf7ec2a73683e5c661ba4e5f8e62d/r4/candidate_55b4ce92f110e0a13d2cad87cc1a2902_rep4.hdf5"
+    },
+    {
+      "state_id": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_73c1514193e6929dfad2ce3de5e1b80e_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_f9fbf7ec2a73683e5c661ba4e5f8e62d/r4/candidate_73c1514193e6929dfad2ce3de5e1b80e_rep4.hdf5"
+    },
+    {
+      "state_id": "state_fa80bdbc295814146edc2e8f0cca19f3",
+      "slot": 0,
+      "skipped": true,
+      "repeat_id": "candidate_0046804d957288064a469e3200f6216e_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_fa80bdbc295814146edc2e8f0cca19f3/r4/candidate_0046804d957288064a469e3200f6216e_rep4.hdf5"
+    },
+    {
+      "state_id": "state_fa80bdbc295814146edc2e8f0cca19f3",
+      "slot": 1,
+      "skipped": true,
+      "repeat_id": "candidate_32a895e44d256ece8ebc0dbf159cfeb0_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_fa80bdbc295814146edc2e8f0cca19f3/r4/candidate_32a895e44d256ece8ebc0dbf159cfeb0_rep4.hdf5"
+    },
+    {
+      "state_id": "state_fa80bdbc295814146edc2e8f0cca19f3",
+      "slot": 2,
+      "skipped": true,
+      "repeat_id": "candidate_bed52343bbbca398bc10b2ad991b3f1b_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_fa80bdbc295814146edc2e8f0cca19f3/r4/candidate_bed52343bbbca398bc10b2ad991b3f1b_rep4.hdf5"
+    },
+    {
+      "state_id": "state_fa80bdbc295814146edc2e8f0cca19f3",
+      "slot": 3,
+      "skipped": true,
+      "repeat_id": "candidate_39b76c3cde94ff05c1116aee1c99c7da_rep4",
+      "path": "/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/runs/state_fa80bdbc295814146edc2e8f0cca19f3/r4/candidate_39b76c3cde94ff05c1116aee1c99c7da_rep4.hdf5"
+    }
+  ],
+  "storage_cap_gib": 256.0
+}

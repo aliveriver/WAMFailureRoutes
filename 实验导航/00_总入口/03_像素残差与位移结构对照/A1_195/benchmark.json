@@ -1,0 +1,10 @@
+{
+  "forward_backward_ms_per_effective16": 194.30329659953713,
+  "forward_backward_windows_per_second": 82.34548913998259,
+  "peak_allocated": 335336960,
+  "scope": "Common GPU-resident train batch, micro4 x accumulation4, forward/backward/clip; no optimizer update or checkpoint modification",
+  "action_ms_batch1": 3.6402300000190735,
+  "future_rgb_ms_batch1": 3.363545300089754,
+  "gpu": "_CudaDeviceProperties(name='NVIDIA GeForce RTX 4090', major=8, minor=9, total_memory=22556MB, multi_processor_count=128, uuid=a55d433d-a09a-7d56-4234-78cbe810e553, L2_cache_size=72MB)",
+  "cuda_visible_devices": "0"
+}

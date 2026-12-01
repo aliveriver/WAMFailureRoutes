@@ -1,0 +1,12 @@
+{
+  "identity": {
+    "generation_protocol.yaml": "f715916f83068917b978ef889f872626e889fe8f614f79460ca0a21a0fd0bbd2",
+    "generation_models.py": "1fda4ebf64056c9b99a2786fa9dbaaca0834a8285b68d13a6df2ab148083a779",
+    "generation_runtime.py": "5405a61557e81248ba321696d5df3000ace0476aa4ad97af18ba04ef76ba19da",
+    "generation_train.py": "b92b4fe244c08984dddf6cfade5fd56e5491d67341ab74ac6ec010a8f4ac3e9f"
+  },
+  "smoke_status": "passed",
+  "baseline_equivalence": "passed",
+  "eval_seen": false,
+  "engineering_revision": "restore_backend_after_upstream_loader"
+}

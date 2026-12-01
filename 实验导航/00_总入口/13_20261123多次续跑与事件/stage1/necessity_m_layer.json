@@ -1,0 +1,64 @@
+{
+ "rows": [
+  {
+   "layer": "M",
+   "event": "E_contact",
+   "candidates": 120,
+   "e_c_lt_p_c": 0,
+   "e_g": 1.0,
+   "e_b": 1.0,
+   "p_b": 0.6344086021505376,
+   "q": 0.07978723404255317
+  },
+  {
+   "layer": "M",
+   "event": "E_lift",
+   "candidates": 120,
+   "e_c_lt_p_c": 0,
+   "e_g": 0.9361702127659575,
+   "e_b": 0.7956989247311828,
+   "p_b": 0.6344086021505376,
+   "q": 0.07978723404255317
+  },
+  {
+   "layer": "F",
+   "event": "E_contact",
+   "candidates": 32,
+   "e_c_lt_p_c": 0,
+   "e_g": null,
+   "e_b": 0.0,
+   "p_b": 0.0,
+   "q": null
+  },
+  {
+   "layer": "F",
+   "event": "E_lift",
+   "candidates": 32,
+   "e_c_lt_p_c": 0,
+   "e_g": null,
+   "e_b": 0.0,
+   "p_b": 0.0,
+   "q": null
+  },
+  {
+   "layer": "S",
+   "event": "E_contact",
+   "candidates": 128,
+   "e_c_lt_p_c": 2,
+   "e_g": 0.9925373134328358,
+   "e_b": null,
+   "p_b": null,
+   "q": null
+  },
+  {
+   "layer": "S",
+   "event": "E_lift",
+   "candidates": 128,
+   "e_c_lt_p_c": 4,
+   "e_g": 0.9850746268656716,
+   "e_b": null,
+   "p_b": null,
+   "q": null
+  }
+ ]
+}

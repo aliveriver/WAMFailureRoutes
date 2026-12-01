@@ -1,0 +1,31 @@
+{
+  "commands": [
+    "uv run --offline --no-project python -m py_compile controlled_cpu_audit.py",
+    "CONTROLLED_AUDIT_SERVER_COMMIT=d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056 /srv/wam/user/.local/bin/uv run --offline --no-project python controlled_cpu_audit.py --repo /srv/wam/code/WAMFailureRoutes --data-root /srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115 --output-dir /srv/wam/data/WAMFailureRoutes/audits/controlled_action_consequence_20261115_cpu",
+    "CONTROLLED_AUDIT_SERVER_COMMIT=d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056 /srv/wam/user/.local/bin/uv run --offline --no-project python controlled_cpu_audit.py --repo /srv/wam/code/WAMFailureRoutes --data-root /srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115 --output-dir /srv/wam/data/WAMFailureRoutes/audits/controlled_action_consequence_20261115_cpu"
+  ],
+  "data_root": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115",
+  "determinism": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 195,
+    "no_wall_clock_fields": true
+  },
+  "download": false,
+  "gpu": false,
+  "historical_data_modified": false,
+  "input_file_counts": {
+    "manifest_candidates": 168,
+    "raw_hdf5": 168
+  },
+  "offline": true,
+  "output_dir": "/srv/wam/data/WAMFailureRoutes/audits/controlled_action_consequence_20261115_cpu",
+  "protocol_modified": false,
+  "raw_hdf5_modified": false,
+  "repo": "/srv/wam/code/WAMFailureRoutes",
+  "sampling": false,
+  "script": "/srv/wam/code/WAMFailureRoutes/controlled_cpu_audit.py",
+  "script_sha256": "da56436eed4c05ea19ac3f5348b3b5f67c5acd52433531b6a0636cdf0cf8f5cc",
+  "server_commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+  "training": false,
+  "uv_command": "CONTROLLED_AUDIT_SERVER_COMMIT=d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056 /srv/wam/user/.local/bin/uv run --offline --no-project python controlled_cpu_audit.py --repo /srv/wam/code/WAMFailureRoutes --data-root /srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115 --output-dir /srv/wam/data/WAMFailureRoutes/audits/controlled_action_consequence_20261115_cpu"
+}

@@ -1,0 +1,642 @@
+{
+  "final": true,
+  "pass": true,
+  "references": {
+    "missing_cells.json:missing_cells": {
+      "value": 600,
+      "display": "600"
+    },
+    "repair_complete_grid.json:unique_cells": {
+      "value": 2240,
+      "display": "2240"
+    },
+    "repair_complete_grid.json:expected_cells": {
+      "value": 2240,
+      "display": "2240"
+    },
+    "missing_cells.json:layers.M.complete_states": {
+      "value": 8,
+      "display": "8"
+    },
+    "missing_cells.json:layers.M.expected_states": {
+      "value": 30,
+      "display": "30"
+    },
+    "repair_complete_grid.json:layers.M.complete_states": {
+      "value": 30,
+      "display": "30"
+    },
+    "repair_complete_grid.json:layers.M.expected_states": {
+      "value": 30,
+      "display": "30"
+    },
+    "missing_cells.json:layers.F.complete_states": {
+      "value": 4,
+      "display": "4"
+    },
+    "missing_cells.json:layers.F.expected_states": {
+      "value": 8,
+      "display": "8"
+    },
+    "repair_complete_grid.json:layers.F.complete_states": {
+      "value": 8,
+      "display": "8"
+    },
+    "repair_complete_grid.json:layers.F.expected_states": {
+      "value": 8,
+      "display": "8"
+    },
+    "missing_cells.json:layers.S.complete_states": {
+      "value": 8,
+      "display": "8"
+    },
+    "missing_cells.json:layers.S.expected_states": {
+      "value": 32,
+      "display": "32"
+    },
+    "repair_complete_grid.json:layers.S.complete_states": {
+      "value": 32,
+      "display": "32"
+    },
+    "repair_complete_grid.json:layers.S.expected_states": {
+      "value": 32,
+      "display": "32"
+    },
+    "../RESOURCE_LEDGER.json:repair.new_runs": {
+      "value": 600,
+      "display": "600"
+    },
+    "../RESOURCE_LEDGER.json:repair.gpu_hours": {
+      "value": 3.288971242563049,
+      "display": "3.289"
+    },
+    "../RESOURCE_LEDGER.json:repair.cumulative_gpu_hours": {
+      "value": 3.301887144166394,
+      "display": "3.302"
+    },
+    "../RESOURCE_LEDGER.json:repair.directory_growth_bytes": {
+      "value": 3688209018,
+      "display": "3688209018"
+    },
+    "../RESOURCE_LEDGER.json:repair.errors": {
+      "value": 0,
+      "display": "0"
+    },
+    "../stage0/baseline.json:single_column_gain": {
+      "value": 0.017348754448398562,
+      "display": "1.735%"
+    },
+    "../stage0/baseline.json:n_states": {
+      "value": 562,
+      "display": "562"
+    },
+    "results.json:M.headroom.O1": {
+      "value": 0.1614583333333334,
+      "display": "16.146%"
+    },
+    "results.json:M.headroom.OL": {
+      "value": 0.08368055555555556,
+      "display": "8.368%"
+    },
+    "results.json:M.headroom.RL": {
+      "value": 0.5182795698924729,
+      "display": "51.828%"
+    },
+    "results.json:M.headroom.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.headroom.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:F.headroom.O1": {
+      "value": 0.0,
+      "display": "0.000%"
+    },
+    "results.json:F.headroom.OL": {
+      "value": 0.0,
+      "display": "0.000%"
+    },
+    "results.json:F.headroom.RL": {
+      "value": null,
+      "display": "无法估计"
+    },
+    "results.json:F.headroom.states_used": {
+      "value": 8,
+      "display": "8"
+    },
+    "results.json:F.headroom.states_expected": {
+      "value": 8,
+      "display": "8"
+    },
+    "results.json:S.headroom.O1": {
+      "value": 0.0,
+      "display": "0.000%"
+    },
+    "results.json:S.headroom.OL": {
+      "value": 0.0,
+      "display": "0.000%"
+    },
+    "results.json:S.headroom.RL": {
+      "value": null,
+      "display": "无法估计"
+    },
+    "results.json:S.headroom.states_used": {
+      "value": 32,
+      "display": "32"
+    },
+    "results.json:S.headroom.states_expected": {
+      "value": 32,
+      "display": "32"
+    },
+    "results.json:overall.headroom.O1": {
+      "value": 0.008618772241992883,
+      "display": "0.862%"
+    },
+    "results.json:overall.headroom.OL": {
+      "value": 0.004466933570581259,
+      "display": "0.447%"
+    },
+    "results.json:overall.headroom.RL": {
+      "value": 0.5182795698924733,
+      "display": "51.828%"
+    },
+    "results.json:overall.headroom.states_used": {
+      "value": 70,
+      "display": "70"
+    },
+    "results.json:overall.headroom.states_expected": {
+      "value": 70,
+      "display": "70"
+    },
+    "gate.json:G1.point": {
+      "value": 0.08368055555555556,
+      "display": "8.368%"
+    },
+    "gate.json:G1.lo": {
+      "value": 0.025837962962962976,
+      "display": "2.584%"
+    },
+    "gate.json:G1.hi": {
+      "value": 0.13993444683908046,
+      "display": "13.993%"
+    },
+    "results.json:M.headroom_sensitivity.top2_share": {
+      "value": 0.13692946058091285,
+      "display": "13.693%"
+    },
+    "gate.json:rho_success_M": {
+      "value": 0.5585172844648064,
+      "display": "55.852%"
+    },
+    "repair_comparison.json:rows.M 成功 ρ.0": {
+      "value": 0.4714285714285715,
+      "display": "47.143%"
+    },
+    "results.json:M.r0_breakdown_paired.p_b": {
+      "value": 0.592948717948718,
+      "display": "59.295%"
+    },
+    "results.json:M.r0_breakdown_paired.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "gate.json:events.E_contact.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "gate.json:events.E_contact.effective_states": {
+      "value": 0,
+      "display": "0"
+    },
+    "gate.json:events.E_contact.base_rate": {
+      "value": 0.9989583333333333,
+      "display": "99.896%"
+    },
+    "gate.json:events.E_contact.rho": {
+      "value": 1.0,
+      "display": "100.000%"
+    },
+    "gate.json:events.E_contact.delta_rho": {
+      "value": -0.4414827155351936,
+      "display": "-44.148%"
+    },
+    "gate.json:events.E_contact.delta_rho_within": {
+      "value": -0.19999999999999993,
+      "display": "-20.000%"
+    },
+    "gate.json:events.E_contact.reason.primary": {
+      "value": "变异不足，未检验",
+      "display": "变异不足，未检验"
+    },
+    "gate.json:events.E_lift.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "gate.json:events.E_lift.effective_states": {
+      "value": 7,
+      "display": "7"
+    },
+    "gate.json:events.E_lift.base_rate": {
+      "value": 0.884375,
+      "display": "88.438%"
+    },
+    "gate.json:events.E_lift.rho": {
+      "value": 0.5740259740259741,
+      "display": "57.403%"
+    },
+    "gate.json:events.E_lift.delta_rho": {
+      "value": -0.015508689561167688,
+      "display": "-1.551%"
+    },
+    "gate.json:events.E_lift.delta_rho_within": {
+      "value": -0.030995106035889067,
+      "display": "-3.100%"
+    },
+    "gate.json:events.E_lift.reason.primary": {
+      "value": "变异不足，未检验",
+      "display": "变异不足，未检验"
+    },
+    "gate.json:events.E_hold.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "gate.json:events.E_hold.effective_states": {
+      "value": 23,
+      "display": "23"
+    },
+    "gate.json:events.E_hold.base_rate": {
+      "value": 0.9989583333333333,
+      "display": "99.896%"
+    },
+    "gate.json:events.E_hold.rho": {
+      "value": 0.592915161667452,
+      "display": "59.292%"
+    },
+    "gate.json:events.E_hold.delta_rho": {
+      "value": -0.03439787720264553,
+      "display": "-3.440%"
+    },
+    "gate.json:events.E_hold.delta_rho_within": {
+      "value": -0.04201912575715466,
+      "display": "-4.202%"
+    },
+    "gate.json:events.E_hold.reason.primary": {
+      "value": "事件的候选差异与成败一样会被续跑重抽（差异小于 0.10）",
+      "display": "事件的候选差异与成败一样会被续跑重抽（差异小于 0.10）"
+    },
+    "gate.json:events.E_drop.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "gate.json:events.E_drop.effective_states": {
+      "value": 1,
+      "display": "1"
+    },
+    "gate.json:events.E_drop.base_rate": {
+      "value": 0.019791666666666666,
+      "display": "1.979%"
+    },
+    "gate.json:events.E_drop.rho": {
+      "value": 0.8017492711370263,
+      "display": "80.175%"
+    },
+    "gate.json:events.E_drop.delta_rho": {
+      "value": -0.2432319866722199,
+      "display": "-24.323%"
+    },
+    "gate.json:events.E_drop.delta_rho_within": {
+      "value": -0.11324026705974156,
+      "display": "-11.324%"
+    },
+    "gate.json:events.E_drop.reason.primary": {
+      "value": "变异不足，未检验",
+      "display": "变异不足，未检验"
+    },
+    "results.json:M.paired_rank_intervals.n_boot": {
+      "value": 2000,
+      "display": "2000"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_contact.holm_interval.lo": {
+      "value": 0.26321885631830744,
+      "display": "0.2632"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_contact.holm_interval.hi": {
+      "value": 0.26321885631830744,
+      "display": "0.2632"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_contact.states_used": {
+      "value": 1,
+      "display": "1"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_contact.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_contact.point": {
+      "value": 0.26321885631830744,
+      "display": "0.2632"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_lift.holm_interval.lo": {
+      "value": -0.33786035128114067,
+      "display": "-0.3379"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_lift.holm_interval.hi": {
+      "value": 0.008224607422548585,
+      "display": "0.0082"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_lift.states_used": {
+      "value": 10,
+      "display": "10"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_lift.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_lift.point": {
+      "value": -0.1042699118939864,
+      "display": "-0.1043"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_hold.holm_interval.lo": {
+      "value": -0.6037482340503565,
+      "display": "-0.6037"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_hold.holm_interval.hi": {
+      "value": -0.09118963735574635,
+      "display": "-0.0912"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_hold.states_used": {
+      "value": 19,
+      "display": "19"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_hold.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_hold.point": {
+      "value": -0.33605767807411346,
+      "display": "-0.3361"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_drop.holm_interval.lo": {
+      "value": -0.9808662708602047,
+      "display": "-0.9809"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_drop.holm_interval.hi": {
+      "value": -0.4756005612821677,
+      "display": "-0.4756"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_drop.states_used": {
+      "value": 5,
+      "display": "5"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_drop.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.paired_rank_intervals.spearman.E_drop.point": {
+      "value": -0.6980567866948741,
+      "display": "-0.6981"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_contact.holm_interval.lo": {
+      "value": -0.057319488963848975,
+      "display": "-0.0573"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_contact.holm_interval.hi": {
+      "value": -0.057319488963848975,
+      "display": "-0.0573"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_contact.states_used": {
+      "value": 1,
+      "display": "1"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_contact.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_contact.point": {
+      "value": -0.057319488963848975,
+      "display": "-0.0573"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_lift.holm_interval.lo": {
+      "value": -0.26866610752372827,
+      "display": "-0.2687"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_lift.holm_interval.hi": {
+      "value": 0.001761555190219033,
+      "display": "0.0018"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_lift.states_used": {
+      "value": 10,
+      "display": "10"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_lift.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_lift.point": {
+      "value": -0.08020348233931919,
+      "display": "-0.0802"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_hold.holm_interval.lo": {
+      "value": -0.37653644020728827,
+      "display": "-0.3765"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_hold.holm_interval.hi": {
+      "value": 0.048302949937063425,
+      "display": "0.0483"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_hold.states_used": {
+      "value": 19,
+      "display": "19"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_hold.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_hold.point": {
+      "value": -0.16040658431794821,
+      "display": "-0.1604"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_drop.holm_interval.lo": {
+      "value": -0.8317127724676318,
+      "display": "-0.8317"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_drop.holm_interval.hi": {
+      "value": -0.3528988643833369,
+      "display": "-0.3529"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_drop.states_used": {
+      "value": 5,
+      "display": "5"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_drop.states_expected": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.paired_rank_intervals.kendall.E_drop.point": {
+      "value": -0.5632873738403791,
+      "display": "-0.5633"
+    },
+    "results.json:M.delta_selection.E_contact.delta_sel": {
+      "value": -0.06944444444444445,
+      "display": "-6.944%"
+    },
+    "results.json:M.delta_selection.E_contact.available_space": {
+      "value": 0.0708829365079365,
+      "display": "7.088%"
+    },
+    "results.json:M.delta_selection.E_contact.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.inblock_validity.E_contact.states_used": {
+      "value": 5,
+      "display": "5"
+    },
+    "results.json:M.selection_intervals.E_contact.lo": {
+      "value": -0.11648113479262673,
+      "display": "-11.648%"
+    },
+    "results.json:M.selection_intervals.E_contact.hi": {
+      "value": -0.031248449900793656,
+      "display": "-3.125%"
+    },
+    "results.json:M.inblock_validity.E_contact.interval.lo": {
+      "value": -0.8420686862090158,
+      "display": "-0.8421"
+    },
+    "results.json:M.inblock_validity.E_contact.interval.hi": {
+      "value": 0.09565852469524012,
+      "display": "0.0957"
+    },
+    "results.json:M.inblock_validity.E_contact.rho_rank": {
+      "value": -0.43656982589977356,
+      "display": "-0.4366"
+    },
+    "results.json:M.inblock_validity.E_contact.evaluable": {
+      "value": false,
+      "display": "否"
+    },
+    "results.json:M.delta_selection.E_lift.delta_sel": {
+      "value": -0.04384920634920635,
+      "display": "-4.385%"
+    },
+    "results.json:M.delta_selection.E_lift.available_space": {
+      "value": 0.0708829365079365,
+      "display": "7.088%"
+    },
+    "results.json:M.delta_selection.E_lift.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.inblock_validity.E_lift.states_used": {
+      "value": 1,
+      "display": "1"
+    },
+    "results.json:M.selection_intervals.E_lift.lo": {
+      "value": -0.07560690780761693,
+      "display": "-7.561%"
+    },
+    "results.json:M.selection_intervals.E_lift.hi": {
+      "value": -0.014181005084325411,
+      "display": "-1.418%"
+    },
+    "results.json:M.inblock_validity.E_lift.interval.lo": {
+      "value": 1.0,
+      "display": "1.0000"
+    },
+    "results.json:M.inblock_validity.E_lift.interval.hi": {
+      "value": 1.0,
+      "display": "1.0000"
+    },
+    "results.json:M.inblock_validity.E_lift.rho_rank": {
+      "value": 1.0,
+      "display": "1.0000"
+    },
+    "results.json:M.inblock_validity.E_lift.evaluable": {
+      "value": false,
+      "display": "否"
+    },
+    "results.json:M.delta_selection.E_hold.delta_sel": {
+      "value": -0.038492063492063494,
+      "display": "-3.849%"
+    },
+    "results.json:M.delta_selection.E_hold.available_space": {
+      "value": 0.0708829365079365,
+      "display": "7.088%"
+    },
+    "results.json:M.delta_selection.E_hold.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.inblock_validity.E_hold.states_used": {
+      "value": 5,
+      "display": "5"
+    },
+    "results.json:M.selection_intervals.E_hold.lo": {
+      "value": -0.11657422438672438,
+      "display": "-11.657%"
+    },
+    "results.json:M.selection_intervals.E_hold.hi": {
+      "value": 0.007899305555555552,
+      "display": "0.790%"
+    },
+    "results.json:M.inblock_validity.E_hold.interval.lo": {
+      "value": -0.8420686862090158,
+      "display": "-0.8421"
+    },
+    "results.json:M.inblock_validity.E_hold.interval.hi": {
+      "value": 0.09565852469524012,
+      "display": "0.0957"
+    },
+    "results.json:M.inblock_validity.E_hold.rho_rank": {
+      "value": -0.43656982589977356,
+      "display": "-0.4366"
+    },
+    "results.json:M.inblock_validity.E_hold.evaluable": {
+      "value": false,
+      "display": "否"
+    },
+    "results.json:M.delta_selection.E_drop.delta_sel": {
+      "value": -0.07068452380952381,
+      "display": "-7.068%"
+    },
+    "results.json:M.delta_selection.E_drop.available_space": {
+      "value": 0.0708829365079365,
+      "display": "7.088%"
+    },
+    "results.json:M.delta_selection.E_drop.states_used": {
+      "value": 30,
+      "display": "30"
+    },
+    "results.json:M.inblock_validity.E_drop.states_used": {
+      "value": 0,
+      "display": "0"
+    },
+    "results.json:M.selection_intervals.E_drop.lo": {
+      "value": -0.11748239160033515,
+      "display": "-11.748%"
+    },
+    "results.json:M.selection_intervals.E_drop.hi": {
+      "value": -0.03322652649769589,
+      "display": "-3.323%"
+    },
+    "results.json:M.inblock_validity.E_drop.interval.lo": {
+      "value": null,
+      "display": "无法估计"
+    },
+    "results.json:M.inblock_validity.E_drop.interval.hi": {
+      "value": null,
+      "display": "无法估计"
+    },
+    "results.json:M.inblock_validity.E_drop.rho_rank": {
+      "value": null,
+      "display": "无法估计"
+    },
+    "results.json:M.inblock_validity.E_drop.evaluable": {
+      "value": false,
+      "display": "否"
+    }
+  }
+}

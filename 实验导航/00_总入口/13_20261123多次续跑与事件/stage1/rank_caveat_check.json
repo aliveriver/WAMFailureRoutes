@@ -1,0 +1,14 @@
+{
+ "flipped": {
+  "E_drop": -1
+ },
+ "thin": {
+  "E_contact": 0,
+  "E_lift": 2,
+  "E_hold": 5,
+  "E_drop": 1
+ },
+ "orientation_note": true,
+ "state_note": true,
+ "pass": true
+}

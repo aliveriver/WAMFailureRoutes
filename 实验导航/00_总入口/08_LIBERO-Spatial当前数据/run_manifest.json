@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "run_id": "libero_spatial_action_consequence_20261116_install_audit",
+  "status": "INSTALL_BLOCKED",
+  "protocol_sha256": "708ad40fc35e7af88b296bb99cbae9ed96e43b3388794db742d41f65d0c9183f",
+  "execution_authorized": false,
+  "training": false,
+  "formal_test": "sealed",
+  "raw_records": 0,
+  "candidate_branches": 0,
+  "started_at": "2026-11-16",
+  "stop_reason": "official LIBERO-Spatial demonstrations unavailable and model environment not installed for inference"
+}

@@ -1,0 +1,33 @@
+{
+ "K": 7,
+ "rows": [
+  {
+   "label": "E_contact",
+   "states": 8,
+   "flat_in_all_columns": 8,
+   "flat_in_some_column": 8,
+   "delta_sel": -0.05753968253968254
+  },
+  {
+   "label": "E_lift",
+   "states": 8,
+   "flat_in_all_columns": 5,
+   "flat_in_some_column": 8,
+   "delta_sel": -0.037946428571428575
+  },
+  {
+   "label": "E_hold",
+   "states": 8,
+   "flat_in_all_columns": 1,
+   "flat_in_some_column": 1,
+   "delta_sel": 0.025793650793650785
+  },
+  {
+   "label": "E_drop",
+   "states": 8,
+   "flat_in_all_columns": 6,
+   "flat_in_some_column": 8,
+   "delta_sel": -0.059275793650793655
+  }
+ ]
+}

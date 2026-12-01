@@ -1,0 +1,143 @@
+{
+  "time": "2026-11-17T15:23:27.711237+00:00",
+  "phase": "full",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "e58d12d284c6dbeb4f8787aced100f97957b203e9d64cdf4a3d6f1866be51534",
+    "collection_sha256": "c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "measured": {
+    "candidates": 536,
+    "candidate_successes": 527,
+    "candidate_failures": 9,
+    "complete_states": 134,
+    "pairs": 804,
+    "pair_mixed": 13,
+    "pair_same_outcome": 791,
+    "mixed_pairs": 13,
+    "mixed_groups": 3
+  },
+  "independent_counts_equal": true,
+  "results": [
+    {
+      "metric_id": "engineering_gate",
+      "stage": "pilot_precondition",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "source_isolation",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "restoration",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "input_mapping",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "alignment",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "ids_and_commits",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "labels",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "action_uniqueness",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "pilot_mixed_pairs",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "pilot_mixed_groups",
+      "stage": "pilot",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "consequence_difference",
+      "stage": "diagnostic",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "metadata_structure",
+      "stage": "diagnostic",
+      "value": null,
+      "n": 0,
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "metric_id": "development_gate",
+      "stage": "full",
+      "value": {
+        "mixed_states": 0,
+        "mixed_groups": 0,
+        "tasks_with_mixed_group": 0,
+        "development_groups": 0,
+        "development_states": 0
+      },
+      "n": 0,
+      "status": "fail",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

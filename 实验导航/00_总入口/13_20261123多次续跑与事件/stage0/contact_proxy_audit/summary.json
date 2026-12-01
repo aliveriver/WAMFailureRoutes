@@ -1,0 +1,469 @@
+{
+  "blind": {
+    "candidate_count": 124,
+    "pair_count": 186,
+    "blind_hash": "b9300cf69661e1f2e9902e2ba1ae85e12b7711e928669c81995c2458cb4c2ce0",
+    "outcomes_read_after_blind_seal": true
+  },
+  "strata": {
+    "all_success_counterexample": {
+      "pair_count": 6,
+      "category_counts": {
+        "contact_target_comprehensive_and_proxy": 4,
+        "none": 2
+      },
+      "contact_divergence": 6,
+      "target_or_comprehensive_divergence": 6,
+      "proxy_divergence": 4,
+      "physical_block_confirmed": 0,
+      "physical_boundary": 4,
+      "physical_continuation": 2,
+      "cannot_compare_after": 0,
+      "states": 1,
+      "sources": [
+        "group_df9e56337f4c5115f4a70113"
+      ],
+      "tasks": [
+        "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+      ],
+      "state_equal_mean": {
+        "physical_rate": 1.0,
+        "proxy_rate": 0.6666666666666666,
+        "block_rate": 0.0
+      },
+      "state_rates": [
+        {
+          "state_id": "state_77e17c0bab74b37cb0b802f7af24572d",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.6666666666666666,
+          "block_rate": 0.0
+        }
+      ]
+    },
+    "development_directional_review": {
+      "pair_count": 42,
+      "category_counts": {
+        "contact_target_comprehensive_and_proxy": 25,
+        "target_comprehensive_and_proxy_only": 4,
+        "target_or_comprehensive_only": 8,
+        "none": 5
+      },
+      "contact_divergence": 30,
+      "target_or_comprehensive_divergence": 42,
+      "proxy_divergence": 29,
+      "physical_block_confirmed": 5,
+      "physical_boundary": 0,
+      "physical_continuation": 37,
+      "cannot_compare_after": 0,
+      "states": 7,
+      "sources": [
+        "group_21e3239e4441066f8f6e8f09",
+        "group_2cf48a1ec7ecacc08559ef92",
+        "group_600d4dd1c1c49e7fb6e23426",
+        "group_7c26ce1d0cee4cf9b7c6f2d1",
+        "group_9c4fb219b8652bf1090a8cd6"
+      ],
+      "tasks": [
+        "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+      ],
+      "state_equal_mean": {
+        "physical_rate": 1.0,
+        "proxy_rate": 0.6904761904761905,
+        "block_rate": 0.11904761904761905
+      },
+      "state_rates": [
+        {
+          "state_id": "state_0045d32c467256da93ce62dd33409940",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.8333333333333334,
+          "block_rate": 0.8333333333333334
+        },
+        {
+          "state_id": "state_030c8e9a5f05ca0e9b30ff8498051a89",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.6666666666666666,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_0453b6347c59bb94eb3e69b60132f848",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 1.0,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_66975859a1227f97838d796aab84d541",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_a6e254f10349e72d7353cc206c6c3b01",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_ca0da09ea5510b186c7f3a85dfcfb569",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.8333333333333334,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        }
+      ]
+    },
+    "non_development_discovery": {
+      "pair_count": 138,
+      "category_counts": {
+        "contact_target_comprehensive_and_proxy": 71,
+        "none": 37,
+        "target_or_comprehensive_only": 20,
+        "target_comprehensive_and_proxy_only": 7,
+        "proxy_only": 3
+      },
+      "contact_divergence": 104,
+      "target_or_comprehensive_divergence": 131,
+      "proxy_divergence": 81,
+      "physical_block_confirmed": 5,
+      "physical_boundary": 3,
+      "physical_continuation": 123,
+      "cannot_compare_after": 0,
+      "states": 23,
+      "sources": [
+        "group_2819051359116d495f07e4a5",
+        "group_2a3633043a7f6423e55f00a2",
+        "group_3ed0f893579ca9a9c08431e6",
+        "group_4354bdb3fb5da035efbbf5ba",
+        "group_43feda5997872e92fa9f369c",
+        "group_492725ef069e730bcd2ef357",
+        "group_4d2f6e710e5314155f0edf32",
+        "group_4e8357b5964bb0fd258f389b",
+        "group_6004c664e147b8f727d026c2",
+        "group_69f58a51f3ab70ba66fc0a77",
+        "group_76ecc49e2187190eb296d1d7",
+        "group_7f2fb698d4717c73a406f341",
+        "group_9aec0d6cc1610ed1c303f3d6",
+        "group_a1bb2354fef3bc464ce221ab",
+        "group_c5d13a3697fdd6fb8f83521d"
+      ],
+      "tasks": [
+        "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+      ],
+      "state_equal_mean": {
+        "physical_rate": 0.9492753623188406,
+        "proxy_rate": 0.5869565217391305,
+        "block_rate": 0.036231884057971016
+      },
+      "state_rates": [
+        {
+          "state_id": "state_0574e83678f65144002ba242798287c9",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.6666666666666666,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_0ca0332034c97347f1b12016ac4208e3",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+          "pair_count": 6,
+          "physical_rate": 0.8333333333333334,
+          "proxy_rate": 1.0,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_1d145190d9bc05d922eb3cabf742fca2",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.6666666666666666,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_34315f3ed4f40291fcfecfd8a699d041",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_357e1c5220d2de0a0c6efce154407ac8",
+          "pair_count": 6,
+          "physical_rate": 0.6666666666666666,
+          "proxy_rate": 0.8333333333333334,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_52d659fa85f3dbb51280f71be3be4634",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.0,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_52ef05572231cd1b2f135157824cf972",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_5f853f68c3f972623c5359157e22b18a",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.6666666666666666,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_658d110db7d46447d1b7d7f8e794a285",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.6666666666666666,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_6c4621301597a7881524e82980b730a7",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.8333333333333334,
+          "block_rate": 0.8333333333333334
+        },
+        {
+          "state_id": "state_6d094a997d912aac3fffe9451a4abe72",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_73c45ca35a112515eaefb9c86728c20d",
+          "pair_count": 6,
+          "physical_rate": 0.8333333333333334,
+          "proxy_rate": 0.0,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_76ca43a20daf62ee8ace06978d0723dd",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.6666666666666666,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_8425f1b552c02d7b74f26f8b3df41c08",
+          "pair_count": 6,
+          "physical_rate": 0.6666666666666666,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_84e4aeed49ec51b46acef293a8f9fb77",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.8333333333333334,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_8a2a4e5b0b2e4faefb4152611006b451",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.8333333333333334,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_a7809109b42375c9e62757d179e513b1",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.8333333333333334,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_aa920ca307ade4ffb79787079d306f69",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.6666666666666666,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_b41915550aba554600245cc1eb83f21a",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.0,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_bac255caa1589cf96bb012033950bf96",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_e55b2cf13a54271641de613a3eec4147",
+          "pair_count": 6,
+          "physical_rate": 0.8333333333333334,
+          "proxy_rate": 0.8333333333333334,
+          "block_rate": 0.0
+        },
+        {
+          "state_id": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+          "pair_count": 6,
+          "physical_rate": 1.0,
+          "proxy_rate": 0.5,
+          "block_rate": 0.0
+        }
+      ]
+    }
+  },
+  "primary_comparison": {
+    "mixed_outcome_pairs": 71,
+    "same_outcome_pairs": 67,
+    "mixed_contact_divergence": 71,
+    "same_contact_divergence": 33,
+    "mixed_physical_divergence": 71,
+    "same_physical_divergence": 60,
+    "mixed_proxy_divergence": 62,
+    "same_proxy_divergence": 19,
+    "mixed_block_physical": 3,
+    "same_block_physical": 2,
+    "mixed_proxy_direction_matches_success": 0,
+    "mixed_proxy_direction_denominator": 62
+  },
+  "examples": {
+    "mixed": {
+      "state_id": "state_0574e83678f65144002ba242798287c9",
+      "source_group": "group_3ed0f893579ca9a9c08431e6",
+      "partition": "fit",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "candidate_a": "candidate_4460f754e2d651a9cdc9680aabf2a849",
+      "candidate_b": "candidate_4e8552ab372f37dd95d03b59da58a56d",
+      "common_states": 205,
+      "target_start": 65,
+      "target_confirm": 67,
+      "target_phase": "continuation",
+      "contact_start": 93,
+      "contact_confirm": 95,
+      "contact_phase": "continuation",
+      "eef_start": 59,
+      "eef_confirm": 61,
+      "eef_phase": "continuation",
+      "proxy_start": 80,
+      "proxy_confirm": 82,
+      "proxy_phase": "continuation",
+      "physical_start": 65,
+      "physical_confirm": 67,
+      "physical_phase": "continuation",
+      "target_divergence": true,
+      "contact_divergence": true,
+      "eef_divergence": true,
+      "proxy_divergence": true,
+      "physical_divergence": true,
+      "within_first_16": false,
+      "cannot_compare_after": false,
+      "notes": "Fixed unordered pair; physical metrics sealed before outcome reveal.",
+      "outcome_a": false,
+      "outcome_b": true,
+      "pair_type": "mixed_outcome",
+      "stratum": "non_development_discovery",
+      "category": "contact_target_comprehensive_and_proxy",
+      "counterexample": false,
+      "proxy_success_direction": "not_unique",
+      "proxy_direction_matches_success": null
+    },
+    "same_outcome": {
+      "state_id": "state_0574e83678f65144002ba242798287c9",
+      "source_group": "group_3ed0f893579ca9a9c08431e6",
+      "partition": "fit",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "candidate_a": "candidate_4460f754e2d651a9cdc9680aabf2a849",
+      "candidate_b": "candidate_ddc564545b554af81cff8231e28b1728",
+      "common_states": 205,
+      "target_start": 74,
+      "target_confirm": 76,
+      "target_phase": "continuation",
+      "contact_start": 201,
+      "contact_confirm": 203,
+      "contact_phase": "continuation",
+      "eef_start": 75,
+      "eef_confirm": 77,
+      "eef_phase": "continuation",
+      "proxy_start": null,
+      "proxy_confirm": null,
+      "proxy_phase": "not_observed",
+      "physical_start": 74,
+      "physical_confirm": 76,
+      "physical_phase": "continuation",
+      "target_divergence": true,
+      "contact_divergence": true,
+      "eef_divergence": true,
+      "proxy_divergence": false,
+      "physical_divergence": true,
+      "within_first_16": false,
+      "cannot_compare_after": false,
+      "notes": "Fixed unordered pair; physical metrics sealed before outcome reveal.",
+      "outcome_a": false,
+      "outcome_b": false,
+      "pair_type": "same_outcome_control",
+      "stratum": "non_development_discovery",
+      "category": "none",
+      "counterexample": false,
+      "proxy_success_direction": "not_applicable",
+      "proxy_direction_matches_success": null
+    }
+  },
+  "counterexample": {
+    "pair_count": 6,
+    "physical_divergence": 6,
+    "proxy_divergence": 4,
+    "block_physical": 0
+  },
+  "limitations": [
+    "Pairs are clustered within 31 states and are not independent experiments.",
+    "The 23-state discovery set was selected for mixed outcomes and is not representative of all 562 states.",
+    "robot0_eef_pos is recorded grip_site position; the proxy is not verified grasp/carry truth.",
+    "No model prediction or execution benefit was tested."
+  ],
+  "c_vs_physical_vs_proxy_table": {
+    "mixed_outcome": {
+      "contact_only": 0,
+      "target_or_comprehensive_only": 0,
+      "proxy_only": 0,
+      "contact_and_proxy": 62,
+      "none": 0,
+      "other_overlap": 9
+    },
+    "same_outcome_control": {
+      "contact_only": 0,
+      "target_or_comprehensive_only": 20,
+      "proxy_only": 3,
+      "contact_and_proxy": 9,
+      "none": 4,
+      "other_overlap": 31
+    }
+  }
+}

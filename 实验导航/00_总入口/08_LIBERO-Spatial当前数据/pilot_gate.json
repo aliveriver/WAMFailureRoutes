@@ -1,0 +1,183 @@
+{
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "49fcd7a3fba6d939f994ff00b64089b3c878bb74d90770e403dd16318157a530",
+    "collection_sha256": "cb8c5a400aa1270f3db72001851a71bd6ab304b2cda36a5457047947d32e6339",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "status": "fail",
+  "required_results": [
+    {
+      "metric_id": "source_isolation",
+      "stage": "pilot",
+      "value": true,
+      "n": 536,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "restoration",
+      "stage": "pilot",
+      "value": true,
+      "n": 20,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "input_mapping",
+      "stage": "pilot",
+      "value": true,
+      "n": 536,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "alignment",
+      "stage": "pilot",
+      "value": true,
+      "n": 536,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "ids_and_commits",
+      "stage": "pilot",
+      "value": true,
+      "n": 536,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "labels",
+      "stage": "pilot",
+      "value": true,
+      "n": 536,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "action_uniqueness",
+      "stage": "pilot",
+      "value": 1.0,
+      "n": 134,
+      "status": "pass",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "pilot_mixed_pairs",
+      "stage": "pilot",
+      "value": 13,
+      "n": 804,
+      "status": "fail",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    },
+    {
+      "metric_id": "pilot_mixed_groups",
+      "stage": "pilot",
+      "value": 3,
+      "n": 3,
+      "status": "fail",
+      "evidence": [
+        {
+          "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+          "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+          "bytes": 555751
+        }
+      ]
+    }
+  ],
+  "bound_evidence": [
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/protocol/acceptance_metrics.json",
+      "sha256": "705663e0721e313758000b12972f6b44eaca46374739171241838cf87c15dc6e",
+      "bytes": 4772
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/acceptance_results.json",
+      "sha256": "5c75a90b6c3ed43fa0e37633444d03b030efbc301cd122b4340e3e98f33b480e",
+      "bytes": 450245
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/independent_recount.json",
+      "sha256": "6b6b61fbcb44c3484d33ebf8b6bff3c1ac007dc30a6054913f3ec9bcbf9b3b14",
+      "bytes": 555751
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/index_hashes.json",
+      "sha256": "52b3018f95f9c9cc36fda6574cbda11d0e6f739c886c9577c60d1f9ee8c8976d",
+      "bytes": 733
+    },
+    {
+      "path": "/srv/wam/code/WAMFailureRoutes/controlled_audit.py",
+      "sha256": "779f06fbd6c65273f02610ead5cd83e72053abcbdf2aaef0e5ca2b3c0f966c7a",
+      "bytes": 15013
+    },
+    {
+      "path": "/srv/wam/code/WAMFailureRoutes/controlled_independent.py",
+      "sha256": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+      "bytes": 7540
+    },
+    {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/metadata_audit.json",
+      "sha256": "de582d1d67a8b119361574ff71f66795e7746a1200a92a9ec7e38bb7248b0f4d",
+      "bytes": 394904
+    },
+    {
+      "path": "/srv/wam/code/WAMFailureRoutes/controlled_metadata_audit.py",
+      "sha256": "140c59b09ffffbd716c9554364b41a3449b68f35dc844e30bf84995dffc6b083",
+      "bytes": 11677
+    }
+  ],
+  "raw_manifest_sha256": "5eb5ab7a9ddf33946ba641d9c33ee920b6215b32c2844f14be6403318eb00667",
+  "time": "2026-11-16T12:02:58.577063+00:00"
+}

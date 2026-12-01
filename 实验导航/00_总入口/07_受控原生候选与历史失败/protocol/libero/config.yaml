@@ -1,0 +1,5 @@
+assets: /srv/wam/user/LIBERO-plus/liberoplus/liberoplus/./assets
+bddl_files: /srv/wam/user/LIBERO-plus/liberoplus/liberoplus/./bddl_files
+benchmark_root: /srv/wam/user/LIBERO-plus/liberoplus/liberoplus
+datasets: /srv/wam/user/LIBERO-plus/liberoplus/liberoplus/../datasets
+init_states: /srv/wam/user/LIBERO-plus/liberoplus/liberoplus/./init_files

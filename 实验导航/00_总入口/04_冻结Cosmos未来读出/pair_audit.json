@@ -1,0 +1,218 @@
+{
+  "status": "qualified",
+  "audit_code_sha256": "fc033ac79ba97576a67cc358829c4471d028946fbce7827c36afd32ddc99a7a4",
+  "protocol_sha256": "2ecbcee0f0c1cc5caf9b9f5db1f90cc16d32f069c8badb0abe582dc451f07711",
+  "counts": {
+    "train": {
+      "sources": 23,
+      "association_groups": 23,
+      "independent_states": 220,
+      "unique_trajectories": 712,
+      "canonical_candidate_trajectories": 712,
+      "unique_candidates": 1941,
+      "pairs": 10404,
+      "outcomes": {
+        "mixed": 4644,
+        "failure_failure": 3620,
+        "success_success": 2140
+      },
+      "tasks": 6,
+      "near_pairs": 929,
+      "near_outcomes": {
+        "mixed": 241,
+        "failure_failure": 104,
+        "success_success": 584
+      },
+      "candidate_reuse_histogram": {
+        "15": 174,
+        "11": 288,
+        "6": 154,
+        "8": 36,
+        "12": 122,
+        "10": 130,
+        "7": 149,
+        "2": 114,
+        "1": 50,
+        "20": 84,
+        "21": 40,
+        "18": 20,
+        "16": 214,
+        "13": 48,
+        "5": 90,
+        "3": 26,
+        "9": 45,
+        "14": 80,
+        "4": 53,
+        "19": 3,
+        "23": 21
+      },
+      "task_pairs": {
+        "put_the_bowl_on_the_plate": 2194,
+        "put_the_bowl_on_the_stove": 1728,
+        "put_the_bowl_on_top_of_the_cabinet": 1483,
+        "put_the_cream_cheese_in_the_bowl": 2019,
+        "put_the_wine_bottle_on_the_rack": 1280,
+        "put_the_wine_bottle_on_top_of_the_cabinet": 1700
+      },
+      "candidate_family_coverage": {
+        "insufficient_grip": 210,
+        "premature_release": 432,
+        "contact_oscillation": 320,
+        "nominal": 103,
+        "approach_overshoot": 115,
+        "wrist_tilt": 385,
+        "carry_slip": 430
+      },
+      "candidate_severity_coverage": {
+        "0.6": 372,
+        "0.8": 387,
+        "0": 103,
+        "0.4": 378,
+        "1.0": 373,
+        "0.2": 395
+      },
+      "action_distance_quantiles": [
+        0.0,
+        0.11855158094574421,
+        0.32041739494018423,
+        0.7257253243253821,
+        3.0082358221146914
+      ],
+      "gripper_disagreement_quantiles": [
+        0.0,
+        0.375,
+        1.0
+      ],
+      "qualification": {
+        "sources": true,
+        "association_groups": true,
+        "states": true,
+        "mixed": true,
+        "tasks": true
+      }
+    },
+    "eval": {
+      "sources": 17,
+      "association_groups": 17,
+      "independent_states": 168,
+      "unique_trajectories": 527,
+      "canonical_candidate_trajectories": 527,
+      "unique_candidates": 1425,
+      "pairs": 7108,
+      "outcomes": {
+        "mixed": 3299,
+        "failure_failure": 2468,
+        "success_success": 1341
+      },
+      "tasks": 6,
+      "near_pairs": 634,
+      "near_outcomes": {
+        "mixed": 241,
+        "success_success": 312,
+        "failure_failure": 81
+      },
+      "candidate_reuse_histogram": {
+        "15": 144,
+        "11": 312,
+        "9": 43,
+        "12": 119,
+        "10": 95,
+        "5": 30,
+        "7": 101,
+        "2": 90,
+        "1": 40,
+        "14": 90,
+        "8": 32,
+        "6": 118,
+        "16": 71,
+        "4": 42,
+        "3": 27,
+        "19": 3,
+        "21": 19,
+        "18": 16,
+        "13": 33
+      },
+      "task_pairs": {
+        "put_the_bowl_on_the_plate": 968,
+        "put_the_bowl_on_the_stove": 1368,
+        "put_the_bowl_on_top_of_the_cabinet": 975,
+        "put_the_cream_cheese_in_the_bowl": 1610,
+        "put_the_wine_bottle_on_the_rack": 903,
+        "put_the_wine_bottle_on_top_of_the_cabinet": 1284
+      },
+      "candidate_family_coverage": {
+        "contact_oscillation": 230,
+        "carry_slip": 322,
+        "wrist_tilt": 270,
+        "nominal": 88,
+        "premature_release": 327,
+        "approach_overshoot": 85,
+        "insufficient_grip": 155
+      },
+      "candidate_severity_coverage": {
+        "1.0": 271,
+        "0.6": 275,
+        "0.8": 282,
+        "0.4": 284,
+        "0": 88,
+        "0.2": 300
+      },
+      "action_distance_quantiles": [
+        0.0,
+        0.07495421258294356,
+        0.24561415534732164,
+        0.6814889235561412,
+        2.782523449279612
+      ],
+      "gripper_disagreement_quantiles": [
+        0.0,
+        0.3125,
+        1.0
+      ],
+      "qualification": {
+        "sources": true,
+        "association_groups": true,
+        "states": true,
+        "mixed": true,
+        "tasks": true
+      }
+    }
+  },
+  "conflicting_candidate_labels": 202,
+  "near_threshold": 0.32041739494018423,
+  "train_continuous_action_std": [
+    0.4239985319470978,
+    0.33317057174276277,
+    0.6732074121556819,
+    0.15151069407321222,
+    0.11753806720790258,
+    0.039879040431288156
+  ],
+  "test_hdf5_opened": 0,
+  "test_labels_accessed": false,
+  "sealed_association_metadata_rows": 527,
+  "split_conflict_rule": "union_sources_and_exact_states_eval_priority_test_initial_associations_excluded",
+  "split_moves": [],
+  "missing": [
+    "controller_state_not_serialized",
+    "controller_equivalence_uses_recorded_reset_and_full_prefix_evidence"
+  ],
+  "sim_state_layout": "installed_robosuite_MjSimState_flatten_time_qpos_qvel_na_equals_zero",
+  "normalization_statistics_sha256": "5b119a98ad7824507ddff3c6c7507ca244261ee416dcfa623876702160c580d3",
+  "clipping_policy": "retain_with_recorded_clipping_exclude_model_input_identical_pairs",
+  "controller_equivalence": "identical_reset_seed_initial_asset_and_entire_action_and_sim_state_prefix",
+  "exclusions": {
+    "state_or_history_not_exact": 6017,
+    "controller_execution_prefix_not_exact": 626,
+    "incomplete_fixed_horizon": 93,
+    "same_state_action_conflicting_continuation_labels": 202,
+    "identical_normalized_model_actions": 480
+  },
+  "label_scope": "real_executed_episode_any_success_under_recorded_continuation_not_16step_causality",
+  "equivalence_code_sha256": {
+    "/srv/wam/code/CureWM/scripts/collect_pilot.py": "7e713dbc765f9acec8063de7f9d5a20ee3cfeedf0c399029304382fdf87ad987",
+    "/srv/wam/user/LIBERO-plus/liberoplus/liberoplus/envs/env_wrapper.py": "87699d69f5fe9233ca5c5160dca55390494bc75c3543fc108027be9301b97f4c",
+    "/srv/wam/user/LIBERO-plus/.venv/lib/python3.10/site-packages/robosuite/utils/binding_utils.py": "f5c8aada3bc85d3e66b9c4719c62892f0a32e4ea3489f66cc9abcaa170282c04",
+    "/srv/wam/user/LIBERO-plus/.venv/lib/python3.10/site-packages/robosuite/robots/robot.py": "7a3a98eb75b4e7cb1b822a918d0c693d441356279a8e796cfc02eb1fd5963f23"
+  }
+}

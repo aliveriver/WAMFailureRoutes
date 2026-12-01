@@ -1,0 +1,260 @@
+{
+  "stage": "released",
+  "checkpoint": "released",
+  "episodes": [
+    {
+      "case_id": "demo_0_released",
+      "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_0",
+      "stage": "released",
+      "provenance": "closed_loop_policy",
+      "seed": 195,
+      "task": "put_the_bowl_on_the_plate",
+      "language": "put the bowl on the plate",
+      "max_steps": 300,
+      "initial_settling_steps": 10,
+      "success": true,
+      "steps": 78,
+      "seconds": 5.919678259873763,
+      "queries": [
+        {
+          "t": 10,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 1.05174033716321,
+          "peak_allocated_bytes": 5091539968,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        },
+        {
+          "t": 26,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.5415347300004214,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        },
+        {
+          "t": 42,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.5582894610706717,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        },
+        {
+          "t": 58,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.5507770029362291,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        },
+        {
+          "t": 74,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.5469523388892412,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "demo_3_released",
+      "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_3",
+      "stage": "released",
+      "provenance": "closed_loop_policy",
+      "seed": 195,
+      "task": "put_the_bowl_on_the_plate",
+      "language": "put the bowl on the plate",
+      "max_steps": 300,
+      "initial_settling_steps": 10,
+      "success": true,
+      "steps": 81,
+      "seconds": 4.581047362880781,
+      "queries": [
+        {
+          "t": 10,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.4817339188884944,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        },
+        {
+          "t": 26,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.42048521991819143,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        },
+        {
+          "t": 42,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.419888773933053,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        },
+        {
+          "t": 58,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.4161339970305562,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        },
+        {
+          "t": 74,
+          "output": "/srv/wam/code/CureWM/.cache/bridge/prediction.npz",
+          "seconds": 0.445242112968117,
+          "peak_allocated_bytes": 5100809216,
+          "peak_reserved_bytes": 5542772736,
+          "action_shape": [
+            16,
+            7
+          ],
+          "value": null,
+          "keys": [
+            "actions",
+            "all_camera_images",
+            "data_batch",
+            "generated_latent",
+            "latent_indices",
+            "orig_clean_latent_frames",
+            "proprio",
+            "text_embedding"
+          ]
+        }
+      ]
+    }
+  ],
+  "seed": 195,
+  "max_steps": 300
+}

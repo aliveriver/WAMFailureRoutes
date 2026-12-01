@@ -1,0 +1,41 @@
+{
+ "per_layer": {
+  "M": {
+   "sampled": 30,
+   "start_contact": 0,
+   "start_lifted": 0,
+   "contact_states": [],
+   "lifted_states": []
+  },
+  "F": {
+   "sampled": 8,
+   "start_contact": 0,
+   "start_lifted": 0,
+   "contact_states": [],
+   "lifted_states": []
+  },
+  "S": {
+   "sampled": 32,
+   "start_contact": 18,
+   "start_lifted": 15,
+   "contact_states": [
+    "state_69fe99380f8579f7f923bb1bdca07bb7",
+    "state_ed8e55c8892e5e30bb96b7397cf9ed1e",
+    "state_0143600e7c4a25fe1b032229547b4d4f",
+    "state_24a8c40b6974495ee25e8d42e91d14f9",
+    "state_ef2feb644123586d79e718372c6a7ac3"
+   ],
+   "lifted_states": [
+    "state_69fe99380f8579f7f923bb1bdca07bb7",
+    "state_ed8e55c8892e5e30bb96b7397cf9ed1e",
+    "state_0143600e7c4a25fe1b032229547b4d4f",
+    "state_24a8c40b6974495ee25e8d42e91d14f9",
+    "state_ef2feb644123586d79e718372c6a7ac3"
+   ]
+  }
+ },
+ "totals": {
+  "start_contact": 18,
+  "start_lifted": 15
+ }
+}

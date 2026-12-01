@@ -1,0 +1,77 @@
+{
+ "K": 5,
+ "cell_level": {
+  "n_columns": {
+   "1": {
+    "success": 193,
+    "E_contact": 193,
+    "E_lift": 193,
+    "E_hold": 193,
+    "E_drop": 193
+   },
+   "0": {
+    "success": 95,
+    "E_contact": 95,
+    "E_lift": 95,
+    "E_hold": 95,
+    "E_drop": 95
+   }
+  },
+  "states_used": 30,
+  "require_full_grid": false,
+  "p_b": 0.631578947368421,
+  "q": 0.08290155440414504,
+  "success_g": 0.917098445595855,
+  "success_b": 0.631578947368421,
+  "e_g_E_contact": 1.0,
+  "e_b_E_contact": 1.0,
+  "e_g_E_lift": 0.9326424870466321,
+  "e_b_E_lift": 0.7894736842105263,
+  "e_g_E_hold": 42.69430051813472,
+  "e_b_E_hold": 38.72631578947368,
+  "e_g_E_drop": 0.015544041450777202,
+  "e_b_E_drop": 0.021052631578947368,
+  "success_without_event": {
+   "E_contact": 2,
+   "E_lift": 4
+  }
+ },
+ "grid_complete": {
+  "n_columns": {
+   "1": {
+    "success": 70,
+    "E_contact": 70,
+    "E_lift": 70,
+    "E_hold": 70,
+    "E_drop": 70
+   },
+   "0": {
+    "success": 30,
+    "E_contact": 30,
+    "E_lift": 30,
+    "E_hold": 30,
+    "E_drop": 30
+   }
+  },
+  "states_used": 5,
+  "require_full_grid": true,
+  "p_b": 0.8,
+  "q": 0.02857142857142858,
+  "success_g": 0.9714285714285714,
+  "success_b": 0.8,
+  "e_g_E_contact": 1.0,
+  "e_b_E_contact": 1.0,
+  "e_g_E_lift": 0.9714285714285714,
+  "e_b_E_lift": 1.0,
+  "e_g_E_hold": 34.97142857142857,
+  "e_b_E_hold": 39.03333333333333,
+  "e_g_E_drop": 0.02857142857142857,
+  "e_b_E_drop": 0.03333333333333333,
+  "success_without_event": {
+   "E_contact": 2,
+   "E_lift": 4
+  }
+ },
+ "pooled_states_used": 5,
+ "paired": true
+}

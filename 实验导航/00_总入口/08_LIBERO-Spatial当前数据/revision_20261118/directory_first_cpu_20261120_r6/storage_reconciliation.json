@@ -1,0 +1,17 @@
+{
+  "cumulative_written_bytes": null,
+  "cumulative_written_source": "delivery_20261119 明确记录为未单独测量",
+  "current_disk_bytes": 143565702017,
+  "current_disk_gib": 133.70597922895104,
+  "difference_explanation": "du -sb 是当前项目根实际占用；delivery 的 133.067 GiB 是账本保留峰值；累计写入量没有实测；本地镜像不是服务器根占用。四者分开报告。",
+  "experiment_root_disk_bytes": 44727164411,
+  "filesystem_available_bytes": 10167594332160,
+  "free_space_reserve_bytes": 32212254720,
+  "local_mirror_bytes": null,
+  "local_mirror_source": "本地镜像在本阶段结束后另行统计",
+  "old_128_gib_does_not_stop": true,
+  "peak_retained_bytes": 142879603294.208,
+  "peak_retained_source": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/delivery_20261119/DELIVERY.md",
+  "revision_disk_bytes": 6294334091,
+  "time": "2026-11-19T16:59:46.347003+00:00"
+}

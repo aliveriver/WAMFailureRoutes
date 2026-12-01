@@ -1,0 +1,34 @@
+{
+ "all r=0 cells": {
+  "cells": 2248,
+  "p_drop": 0.00400355871886121,
+  "p_joint": 0.00400355871886121,
+  "p_lift": 0.8558718861209964,
+  "now": "EXCLUDE",
+  "spec": "EXCLUDE"
+ },
+ "M layer (selected)": {
+  "cells": 120,
+  "p_drop": 0.008333333333333333,
+  "p_joint": 0.008333333333333333,
+  "p_lift": 0.85,
+  "now": "EXCLUDE",
+  "spec": "EXCLUDE"
+ },
+ "F layer (selected)": {
+  "cells": 32,
+  "p_drop": 0.0,
+  "p_joint": 0.0,
+  "p_lift": 0.0,
+  "now": "EXCLUDE",
+  "spec": "EXCLUDE"
+ },
+ "S layer (selected)": {
+  "cells": 128,
+  "p_drop": 0.0,
+  "p_joint": 0.0,
+  "p_lift": 0.96875,
+  "now": "EXCLUDE",
+  "spec": "EXCLUDE"
+ }
+}

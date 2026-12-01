@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "checks": {
+    "A0": {
+      "initial_copy_max_error": 0.0,
+      "upstream_gradient_norm_after_updates": 1.6144074379553786e-06
+    },
+    "A1": {
+      "initial_copy_max_error": 0.0,
+      "upstream_gradient_norm_after_updates": 1.6144072105817031e-06
+    },
+    "A0_fast": {
+      "initial_copy_max_error": 0.0,
+      "upstream_gradient_norm_after_updates": 3.228956984457909e-06
+    },
+    "A1_raw": {
+      "initial_copy_max_error": 0.0,
+      "upstream_gradient_norm_after_updates": 3.228953346479102e-06
+    },
+    "B1": {
+      "initial_copy_max_error": 5.960464477539063e-08,
+      "upstream_gradient_norm_after_updates": 9.822297215578146e-07
+    }
+  },
+  "manifest_sha256": "3710046fff99c3b0dc09ef256119c562b3844d3ba7453f7eea328efd576c4c35",
+  "test_locks": {
+    "/srv/wam/code/CureWM/outputs/diagnosis_full/E2/results.test_claim.json": "95da0013e3342a6523eb4a08de81a8261ffb875ffce0cefea2e44386bbc2fbe0"
+  },
+  "test_content_opened": false,
+  "source_counts": {
+    "train": 23,
+    "eval": 17
+  },
+  "fixed_representative_indices": [
+    36,
+    35,
+    265,
+    268,
+    340,
+    339,
+    564,
+    563,
+    746,
+    748,
+    907,
+    908
+  ],
+  "parameters": {
+    "A0": 10135047,
+    "A1": 10135047,
+    "B1": 10332423
+  },
+  "free_bytes": {
+    "/srv/wam/legacy-data/WAMFailureRoutes": 285608931328,
+    "/srv/wam/code/WAMFailureRoutes": 282823483392,
+    "/srv/wam/data/WAMFailureRoutes/pixel_structure_20261108": 15673831305216
+  },
+  "historical_reference": "f08bb65 uses RGB head N(0,.001), incompatible with new zero-head paired baseline",
+  "engineering_scope": "train-only gradient and exact optimizer resume checks use small network; full shared initialization and production warp also checked"
+}

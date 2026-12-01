@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "name": "dino_task_local",
+  "seed": 195,
+  "step": 8000,
+  "best_step": 500,
+  "best_loss": 2.5483566137047164,
+  "identity": {
+    "name": "dino_task_local",
+    "seed": 195,
+    "hashes": {
+      "evidence_protocol.yaml": "ca7415708abd73c296177a8bfa6158c5090e5cf582b222864ee1a558045525ff",
+      "evidence_models.py": "b194d52d223f68ffd71ca8137113d5184430e3d9b6ae233a2fcdca70ae6ab406",
+      "evidence_data.py": "61b10c6f058f7376e96c1d390cbf488d4b91a5b4cec4afcb3ce7160eccbaaf3b",
+      "evidence_train.py": "d84e12149612368f02b7d102e4e8333e9d0aeaf72c0380e32b1cd0ff99d35cd7",
+      "consequence_readouts.py": "65c12290a30d4240089013d5bc0c0dda60c5a3146c28e267e0ed86559ca9c9b0",
+      "consequence_data.py": "80eddc700bdc97baa00f607abe2e1d0a8d971ab521a1ced08343a73bffee70a1"
+    },
+    "cache_sha256": "8d73f2722c940a1153bd601d5b95eaffdcf422a60a7682eeba0e1f678a5a878a",
+    "torch": "2.7.0+cu128",
+    "schedule_sha256": "f5320cea4bafc2666cd611ef5f43ed9abe5b8dfe41b74d458b3433bab0d95a10"
+  },
+  "parameters": 1374849,
+  "code_commit": "4544923cd1dab088a7467d7ac6ea5091826b918b",
+  "seconds": 967.0222821439966,
+  "CUDA_VISIBLE_DEVICES": "0",
+  "peak_allocated_bytes": 208936448,
+  "best_sha256": "1843db54f664ecc16412e8e010f67ce1a1f7214da3c4e8d10990da30c84fb5d8",
+  "latest_sha256": "6df24f4799f4934297fbc3d7c33ef50b98b2c3c6633e80b22f1a496543b693bf",
+  "full_validation_pairs": 3552,
+  "fit_groups": [
+    "libero_goal/put_the_bowl_on_the_plate/demo_1",
+    "libero_goal/put_the_bowl_on_the_plate/demo_2",
+    "libero_goal/put_the_bowl_on_the_plate/demo_5",
+    "libero_goal/put_the_bowl_on_the_stove/demo_1",
+    "libero_goal/put_the_bowl_on_the_stove/demo_2",
+    "libero_goal/put_the_bowl_on_the_stove/demo_5",
+    "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_2",
+    "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_5",
+    "libero_goal/put_the_cream_cheese_in_the_bowl/demo_1",
+    "libero_goal/put_the_cream_cheese_in_the_bowl/demo_2",
+    "libero_goal/put_the_cream_cheese_in_the_bowl/demo_8",
+    "libero_goal/put_the_wine_bottle_on_the_rack/demo_1",
+    "libero_goal/put_the_wine_bottle_on_the_rack/demo_8",
+    "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_1",
+    "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_2",
+    "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_5"
+  ],
+  "validation_groups": [
+    "libero_goal/put_the_bowl_on_the_plate/demo_8",
+    "libero_goal/put_the_bowl_on_the_stove/demo_8",
+    "libero_goal/put_the_bowl_on_top_of_the_cabinet/demo_8",
+    "libero_goal/put_the_cream_cheese_in_the_bowl/demo_5",
+    "libero_goal/put_the_wine_bottle_on_the_rack/demo_2",
+    "libero_goal/put_the_wine_bottle_on_the_rack/demo_5",
+    "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet/demo_8"
+  ],
+  "eval_used_for_selection": false
+}

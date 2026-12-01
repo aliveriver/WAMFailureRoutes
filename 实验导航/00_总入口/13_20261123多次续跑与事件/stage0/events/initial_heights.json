@@ -1,0 +1,568 @@
+{
+ "heights": {
+  "group_052ebc57fbdd35a8928e0d12": 0.9254668691341141,
+  "group_0b8e1bfcef83a563b21e4b62": 1.1263999684762869,
+  "group_0c9c5da9f7bff200c8fb3f53": 0.8984041647082455,
+  "group_0c9f4dc54c23211d6fe90fd9": 0.8984041647082455,
+  "group_1a74fdad527c4aa98c2c7863": 0.8984041647082455,
+  "group_1b55123b354b0ca2f6ad99db": 0.8984041647082455,
+  "group_21e3239e4441066f8f6e8f09": 1.062559968366514,
+  "group_22837909a4e6748a3bcc4b2d": 0.9171329949275855,
+  "group_25c7eea8908808aec195dea2": 0.8988303191878703,
+  "group_2819051359116d495f07e4a5": 0.8984041647082455,
+  "group_2a3633043a7f6423e55f00a2": 1.062559968366514,
+  "group_2c6a41727aac5c8515143cc2": 0.8984041647082455,
+  "group_2cbd1748afbfaaa7bcd7608f": 0.9171329949275855,
+  "group_2cf48a1ec7ecacc08559ef92": 0.8984041647082455,
+  "group_342060aea5fa0c9f8b24a58d": 0.8984041647082455,
+  "group_35f4f990fb3fbf41fa81e411": 0.9171329949275855,
+  "group_3bcfe6248179cfad9dda3a96": 0.8984041647082455,
+  "group_3cef03bf69bde78e15acef2a": 0.8984041647082455,
+  "group_3ed0f893579ca9a9c08431e6": 0.9342427721052083,
+  "group_4164cf7bff265f41678f7bb1": 0.8984041647082455,
+  "group_4354bdb3fb5da035efbbf5ba": 0.8984041647082455,
+  "group_43cb1a679cdf9e782529c9fb": 0.8984041647082455,
+  "group_43feda5997872e92fa9f369c": 0.9342427721052027,
+  "group_4762195fe85a6ad3d960f512": 0.9171329949275855,
+  "group_492725ef069e730bcd2ef357": 0.8984041649812903,
+  "group_4d2f6e710e5314155f0edf32": 0.9254668691341141,
+  "group_4e8357b5964bb0fd258f389b": 1.062559968366514,
+  "group_4f9c7de0fa74009701979bdd": 0.8984041647082455,
+  "group_500807a6d9b813118f9c4fae": 0.9342427721052071,
+  "group_5eaf10fa0fcec10212a48240": 0.8984041647082455,
+  "group_6004c664e147b8f727d026c2": 0.9342427721052121,
+  "group_600d4dd1c1c49e7fb6e23426": 0.8984041647082455,
+  "group_687e6c17cac9b296cc6660c0": 0.8984041647082455,
+  "group_69f58a51f3ab70ba66fc0a77": 1.062559968366514,
+  "group_6db789bac5b9693ecd6614dc": 1.1263999684762869,
+  "group_757fbce55bae04fb461357bc": 0.8984041647445993,
+  "group_76ecc49e2187190eb296d1d7": 0.925466869134114,
+  "group_7a0a3f6abb7510fab1db832f": 0.8984041647082455,
+  "group_7c26ce1d0cee4cf9b7c6f2d1": 0.9342427721052078,
+  "group_7e9a8f1ff18e7092639e1f5e": 0.8984041647082455,
+  "group_7f2fb698d4717c73a406f341": 0.8984041647082455,
+  "group_83908ec77bb6ea04cafca828": 0.9171329949275855,
+  "group_85b2a96b56bb08a6d978d524": 1.1263999684762869,
+  "group_87326a9e15c00d3b6c3f2463": 0.8984041647082455,
+  "group_88030e0a931a158c3009b939": 0.9342427721052082,
+  "group_91eea0ac0480fac13e3d0284": 1.062559968366514,
+  "group_965aa66c47b840eaa29eef21": 0.9254668691341141,
+  "group_97bda09f1a6ae28a1e67f799": 0.8984041647082455,
+  "group_9aec0d6cc1610ed1c303f3d6": 1.0625599683665143,
+  "group_9c4fb219b8652bf1090a8cd6": 1.1263999684762869,
+  "group_9cc64abace827780a6d0dcfc": 0.925466869134114,
+  "group_9e328fcb8fe5211e008f28c9": 1.062559968366514,
+  "group_9ebf87727de41c688353122a": 0.8984041649645251,
+  "group_9eedea6d36a75269c0d4523a": 0.8984041647082455,
+  "group_a1bb2354fef3bc464ce221ab": 0.934242772105218,
+  "group_a245cf0c288410e840f4af7c": 1.1263999684762869,
+  "group_a7b55c1f0fd4a774c63383b2": 0.925466869134114,
+  "group_aa201bda8a25d1a7718dc822": 0.9171329949275855,
+  "group_adf2621a7fd5db8671d8dc6e": 1.1263999684762869,
+  "group_af96f16d28f966a4d183f888": 1.1263999684762869,
+  "group_b168fe93ea000491daa8b929": 0.8984041647082455,
+  "group_b2f4af4bdb5398835f89dcee": 0.9171329949275855,
+  "group_ba27718c5ece7fc25c204b43": 0.9171329949275855,
+  "group_bca90324a093c0b0417ed99a": 0.925466869134114,
+  "group_c5d13a3697fdd6fb8f83521d": 0.8984041647082455,
+  "group_c9202ce2e85ec75661ff5684": 0.9342427721052132,
+  "group_ce48ec6bdd664cecff0cc3df": 0.9254668691341141,
+  "group_d110fcd7af23ef824f999b7b": 0.8984041647082455,
+  "group_d1994dc8c11fc60bb1e453ee": 0.8984041647082455,
+  "group_d7d88b386895e75349d859f5": 0.8984041647082455,
+  "group_df9e56337f4c5115f4a70113": 0.8984041647082455,
+  "group_e0f0eb81b9a36943a91668cd": 0.8984041647082455,
+  "group_e3b01594b08aaf1f43fef98c": 0.8984041647082455,
+  "group_e58f205e34cd4497eae25207": 1.062559968366514,
+  "group_e76c6366bb227fce1f0f8790": 1.1263999684762869,
+  "group_ea658c036d87985130e98924": 0.8984041647082455,
+  "group_ecbd1bc1baef43222f769f7e": 0.8984041647082455,
+  "group_f2fc6e5de7a348c564d1d05b": 0.8984041647082455,
+  "group_f3b2c39cdc2c2d532a3948d2": 0.8984041647082455,
+  "group_fdec4f8629d3673705c92309": 0.8984041647082455
+ },
+ "method": "truth/object_pose[0,2] of one decision_step=0 branch per source group",
+ "n_sources": 80,
+ "sources": {
+  "group_052ebc57fbdd35a8928e0d12": {
+   "candidate_id": "candidate_942850176da4c491a9bfa44184d30ca0",
+   "partition": "fit",
+   "state_id": "state_91c82b02ccdb1263454e6dd658b3dd43",
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  },
+  "group_0b8e1bfcef83a563b21e4b62": {
+   "candidate_id": "candidate_3ceeb8be9a01ea4e08e2263a6fbf1b7c",
+   "partition": "fit",
+   "state_id": "state_cdfcc5908b1122bc7c49bfc2b99f14ff",
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_0c9c5da9f7bff200c8fb3f53": {
+   "candidate_id": "candidate_75de15d5be1eefd5d8e62b91ed7112cd",
+   "partition": "fit",
+   "state_id": "state_d572711cbaa35e68575e34083e748eaa",
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_0c9f4dc54c23211d6fe90fd9": {
+   "candidate_id": "candidate_0e03e51df89c6afacfd543ddd9363063",
+   "partition": "fit",
+   "state_id": "state_38dd8757e0de6cacde039deaeaa168c2",
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  },
+  "group_1a74fdad527c4aa98c2c7863": {
+   "candidate_id": "candidate_4a7870c75edd05f114b0246cccc43864",
+   "partition": "fit",
+   "state_id": "state_a8b55b0363157ed7c717d099a6f391d1",
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+  },
+  "group_1b55123b354b0ca2f6ad99db": {
+   "candidate_id": "candidate_33dcafcaa9f0c125ee0d82cb2859f642",
+   "partition": "validation",
+   "state_id": "state_8559e578ffc7b46287313ec680d7eda2",
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_21e3239e4441066f8f6e8f09": {
+   "candidate_id": "candidate_08dbd00d77dc30506c73b1740d532cd3",
+   "partition": "development",
+   "state_id": "state_46b02a17ab5c7143e2a3a324a120ef0f",
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_22837909a4e6748a3bcc4b2d": {
+   "candidate_id": "candidate_0b2fba33a055735d2bfb449c0552303e",
+   "partition": "calibration",
+   "state_id": "state_c830ec3f5f7ba825465382db095b5e63",
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_25c7eea8908808aec195dea2": {
+   "candidate_id": "candidate_3bc4b79bbf5e7fdec9b6ed7306e4f0f9",
+   "partition": "fit",
+   "state_id": "state_62591e284d958daf23b52c117e89624a",
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+  },
+  "group_2819051359116d495f07e4a5": {
+   "candidate_id": "candidate_749521ac478575fe5d3fee1ad0e0af9a",
+   "partition": "fit",
+   "state_id": "state_bc08c18dc983fc6b2d15cccfb8f7c921",
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_2a3633043a7f6423e55f00a2": {
+   "candidate_id": "candidate_40a63158b3112ad09845e78f808bb5c9",
+   "partition": "fit",
+   "state_id": "state_e55b2cf13a54271641de613a3eec4147",
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_2c6a41727aac5c8515143cc2": {
+   "candidate_id": "candidate_057b95cecc500d25ee76cc832123a827",
+   "partition": "validation",
+   "state_id": "state_35dbd0162b1996f82720dec98018028d",
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  },
+  "group_2cbd1748afbfaaa7bcd7608f": {
+   "candidate_id": "candidate_5293f8734580ca59a4b3ba0b34822b18",
+   "partition": "development",
+   "state_id": "state_c0550304b7df5e8fda07ddcaa7949490",
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_2cf48a1ec7ecacc08559ef92": {
+   "candidate_id": "candidate_454aa2b574f58d5c5bb5f4341eaa4e0b",
+   "partition": "development",
+   "state_id": "state_030c8e9a5f05ca0e9b30ff8498051a89",
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_342060aea5fa0c9f8b24a58d": {
+   "candidate_id": "candidate_15a7da850c7b8fe90213254132a5e413",
+   "partition": "fit",
+   "state_id": "state_e8732b719bd13a7733806af70213ba10",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_35f4f990fb3fbf41fa81e411": {
+   "candidate_id": "candidate_b4097ca8c2014efd395bb612b49b07f2",
+   "partition": "development",
+   "state_id": "state_6340fba3a6ab1a8c969c9fbe755f7638",
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_3bcfe6248179cfad9dda3a96": {
+   "candidate_id": "candidate_00238767dc5cb17e814310719d039f59",
+   "partition": "development",
+   "state_id": "state_5d49f3d247df92b8f5b3739440d2e985",
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_3cef03bf69bde78e15acef2a": {
+   "candidate_id": "candidate_2d050572d007ed064ab94e39f3609de9",
+   "partition": "fit",
+   "state_id": "state_a2166a4ef5023e068a1a02efdb0f5481",
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_3ed0f893579ca9a9c08431e6": {
+   "candidate_id": "candidate_7a834c438b1c504d16eb16da39615874",
+   "partition": "fit",
+   "state_id": "state_429ce24a6639ccae6b9d190b798dd93e",
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_4164cf7bff265f41678f7bb1": {
+   "candidate_id": "candidate_38f33b0a8a8d5266d0d2ce5d32557a83",
+   "partition": "validation",
+   "state_id": "state_32371339e1ae1f810d85b0811bcd04ab",
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+  },
+  "group_4354bdb3fb5da035efbbf5ba": {
+   "candidate_id": "candidate_4c6dbaf2e38146172adffb0dd0e51abd",
+   "partition": "calibration",
+   "state_id": "state_b4647e95362dad1310a5e6b5d38506d8",
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+  },
+  "group_43cb1a679cdf9e782529c9fb": {
+   "candidate_id": "candidate_223f295bfea6879a2dc78be02fc577dd",
+   "partition": "calibration",
+   "state_id": "state_02f35c5ec1fd73a491fd15c4a07d7877",
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_43feda5997872e92fa9f369c": {
+   "candidate_id": "candidate_801839fc14d4799cb576a4421bf347d5",
+   "partition": "fit",
+   "state_id": "state_8a2a4e5b0b2e4faefb4152611006b451",
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_4762195fe85a6ad3d960f512": {
+   "candidate_id": "candidate_50eb6adc15d9fb9c501c05b9e188017d",
+   "partition": "fit",
+   "state_id": "state_1ebc58b7b515c1ef3e7b47305c1fae33",
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_492725ef069e730bcd2ef357": {
+   "candidate_id": "candidate_73fabb217f84f6da595e70b64b57259f",
+   "partition": "calibration",
+   "state_id": "state_52ef05572231cd1b2f135157824cf972",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_4d2f6e710e5314155f0edf32": {
+   "candidate_id": "candidate_891305ceac8c8ea34efa9ba8d6165505",
+   "partition": "fit",
+   "state_id": "state_0ff3b0737833da32b2d4c6c227b3c57a",
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  },
+  "group_4e8357b5964bb0fd258f389b": {
+   "candidate_id": "candidate_41ddfa5864dfb9b6c28c46973b90fb11",
+   "partition": "fit",
+   "state_id": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_4f9c7de0fa74009701979bdd": {
+   "candidate_id": "candidate_04e8c74e67c47681033130c00855bb32",
+   "partition": "calibration",
+   "state_id": "state_e2aa551f0ca3dcc1eca64b166cd43611",
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_500807a6d9b813118f9c4fae": {
+   "candidate_id": "candidate_5541a513ff1cb2a6efb8e587b4ee4f27",
+   "partition": "calibration",
+   "state_id": "state_f9a9a0e4a38b8443505e28bf1f8d2998",
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_5eaf10fa0fcec10212a48240": {
+   "candidate_id": "candidate_1fa58d7a22a4ca462947e0e6877fa30a",
+   "partition": "fit",
+   "state_id": "state_b63922c15edf366ea56a57ba5a909f7b",
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_6004c664e147b8f727d026c2": {
+   "candidate_id": "candidate_00cea75c5496e71b0e97afdd3a85048d",
+   "partition": "validation",
+   "state_id": "state_f2aec1c4bf6cf2efcaa3b5500b730bfa",
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_600d4dd1c1c49e7fb6e23426": {
+   "candidate_id": "candidate_2b179a30f6fdc3c1e2cef931e14d3f67",
+   "partition": "development",
+   "state_id": "state_ca0da09ea5510b186c7f3a85dfcfb569",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_687e6c17cac9b296cc6660c0": {
+   "candidate_id": "candidate_4bb005324b70f705dda4edee9a579d3b",
+   "partition": "development",
+   "state_id": "state_b6c1dc39e78439518d6f30462d4d7f2d",
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  },
+  "group_69f58a51f3ab70ba66fc0a77": {
+   "candidate_id": "candidate_07642b4a6cc53b245f0bee5cd266c20f",
+   "partition": "validation",
+   "state_id": "state_2a9b474e0321825fddaee8250b819187",
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_6db789bac5b9693ecd6614dc": {
+   "candidate_id": "candidate_1aa65dd624fd35934e6654b96a6b4c8c",
+   "partition": "fit",
+   "state_id": "state_ebf3c7cb50ffa53d9bd343027770cc87",
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_757fbce55bae04fb461357bc": {
+   "candidate_id": "candidate_4cab62be2fce4deda7664156ca18fa98",
+   "partition": "fit",
+   "state_id": "state_4f9ad4e1041b6dfc06c1c7a99368be64",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_76ecc49e2187190eb296d1d7": {
+   "candidate_id": "candidate_197c0e5ad24df43e2dc6446d459686e1",
+   "partition": "calibration",
+   "state_id": "state_76ca43a20daf62ee8ace06978d0723dd",
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  },
+  "group_7a0a3f6abb7510fab1db832f": {
+   "candidate_id": "candidate_3671314745bb822db8bbde3a6584756f",
+   "partition": "fit",
+   "state_id": "state_669044b3167a0de4b041a93b597ca2ad",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_7c26ce1d0cee4cf9b7c6f2d1": {
+   "candidate_id": "candidate_19ba0d97058b83058733213920219715",
+   "partition": "development",
+   "state_id": "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_7e9a8f1ff18e7092639e1f5e": {
+   "candidate_id": "candidate_26eb916e812f3b9ff23348b86f235fc0",
+   "partition": "fit",
+   "state_id": "state_09c65238d881b3dd320b7926cfc06a6d",
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  },
+  "group_7f2fb698d4717c73a406f341": {
+   "candidate_id": "candidate_068c5b2e5b750b933cbc21b59fb2abc6",
+   "partition": "validation",
+   "state_id": "state_52d659fa85f3dbb51280f71be3be4634",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_83908ec77bb6ea04cafca828": {
+   "candidate_id": "candidate_4bb02e3657b30fa5f2223d4314cadfce",
+   "partition": "validation",
+   "state_id": "state_73ec483c08bb0c528cde2962b07dc3b7",
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_85b2a96b56bb08a6d978d524": {
+   "candidate_id": "candidate_12f144af277a0a1acf45af441f671dfb",
+   "partition": "fit",
+   "state_id": "state_75d8f1b07cc24356a98319b5f06c0ca8",
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_87326a9e15c00d3b6c3f2463": {
+   "candidate_id": "candidate_0e22b5755fc8a7ae67bd45a176c24878",
+   "partition": "development",
+   "state_id": "state_f5704313853fca13200a9b764e0587cb",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_88030e0a931a158c3009b939": {
+   "candidate_id": "candidate_03a28ce02fe2059aaa7e3d0a7ae3a826",
+   "partition": "development",
+   "state_id": "state_90a3a5f7b1dc48015f274b1f38d455af",
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_91eea0ac0480fac13e3d0284": {
+   "candidate_id": "candidate_249d5c36b6458b8f208b3b8f937ba262",
+   "partition": "fit",
+   "state_id": "state_b26f668ee38691683630f8818aee40b2",
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_965aa66c47b840eaa29eef21": {
+   "candidate_id": "candidate_1354552e92cc05dd3dbdcde8663b1729",
+   "partition": "fit",
+   "state_id": "state_8a10d1be117fa9e09961b5b2634bb912",
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  },
+  "group_97bda09f1a6ae28a1e67f799": {
+   "candidate_id": "candidate_5ecc93a25ef541b3c9300de447a74e31",
+   "partition": "development",
+   "state_id": "state_7edb9dca9aa09cebd99a3d21487c037e",
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_9aec0d6cc1610ed1c303f3d6": {
+   "candidate_id": "candidate_69f4ab2b973e19d46f21d2cc771ac04c",
+   "partition": "calibration",
+   "state_id": "state_84e4aeed49ec51b46acef293a8f9fb77",
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_9c4fb219b8652bf1090a8cd6": {
+   "candidate_id": "candidate_27c341c90a56bff758cc39ecb309cd67",
+   "partition": "development",
+   "state_id": "state_0453b6347c59bb94eb3e69b60132f848",
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_9cc64abace827780a6d0dcfc": {
+   "candidate_id": "candidate_1350b7b05550feecb33415116300b2e2",
+   "partition": "fit",
+   "state_id": "state_448c1216bb96c45512b86fb9d613f601",
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  },
+  "group_9e328fcb8fe5211e008f28c9": {
+   "candidate_id": "candidate_03988eaf54e1f3323dbf8e4134997bfc",
+   "partition": "development",
+   "state_id": "state_50f1ea96e42d7ad9762b8c8e79040f5c",
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_9ebf87727de41c688353122a": {
+   "candidate_id": "candidate_74da9e231a512ce9027a3056106b9d2d",
+   "partition": "development",
+   "state_id": "state_f7370fb9e097926f890de97912ccba11",
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+  },
+  "group_9eedea6d36a75269c0d4523a": {
+   "candidate_id": "candidate_6ec8bebbcb06d1db4b4c300ddaf1ccf4",
+   "partition": "calibration",
+   "state_id": "state_cf9cf16b3c46342072df4098046adc1d",
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  },
+  "group_a1bb2354fef3bc464ce221ab": {
+   "candidate_id": "candidate_1e52a28a44364a825e0ceb74cba530a2",
+   "partition": "fit",
+   "state_id": "state_8f8093a5c55a17c55a78b995e942b04a",
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_a245cf0c288410e840f4af7c": {
+   "candidate_id": "candidate_26c8c2bbebb09d00f2e2997711f4df74",
+   "partition": "validation",
+   "state_id": "state_f3c91ee7915854174ac86248a4f3744d",
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_a7b55c1f0fd4a774c63383b2": {
+   "candidate_id": "candidate_0bc0ab7305664beecdb2fd48dc465861",
+   "partition": "development",
+   "state_id": "state_57cd5cb8a060e9f5281b4d4778a5b00e",
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  },
+  "group_aa201bda8a25d1a7718dc822": {
+   "candidate_id": "candidate_2d8794d888adc098d1f7718b9b55cf28",
+   "partition": "fit",
+   "state_id": "state_6b988ac60a12330bda1bcc61bf15989d",
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_adf2621a7fd5db8671d8dc6e": {
+   "candidate_id": "candidate_17b3a514728bebe24550982970210b90",
+   "partition": "calibration",
+   "state_id": "state_9ad4f4359f4a2b090f3c9a9aeaa87d04",
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_af96f16d28f966a4d183f888": {
+   "candidate_id": "candidate_46caf70a52545cefb9aaf920a747c0b9",
+   "partition": "development",
+   "state_id": "state_950561247f7fe502b01869a2d622a92a",
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_b168fe93ea000491daa8b929": {
+   "candidate_id": "candidate_2aa4ae71a80d41a91b140936345a66fe",
+   "partition": "fit",
+   "state_id": "state_4e80d1b9e6d58b721178896a14f73620",
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_b2f4af4bdb5398835f89dcee": {
+   "candidate_id": "candidate_0f65bcbeaa89ef2be7d9b56d19d8f25c",
+   "partition": "fit",
+   "state_id": "state_6c258abab80c9c3ead1b3a0b8094a773",
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_ba27718c5ece7fc25c204b43": {
+   "candidate_id": "candidate_6dec433029af26833d7cba7413e5c78b",
+   "partition": "fit",
+   "state_id": "state_0e900585ee7d39967df8dbe55003a973",
+   "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_bca90324a093c0b0417ed99a": {
+   "candidate_id": "candidate_1b47de3299388a6a2ba3c0eaa64e1049",
+   "partition": "development",
+   "state_id": "state_0b392445ffe6cbf140c97ba6cfc6cf77",
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  },
+  "group_c5d13a3697fdd6fb8f83521d": {
+   "candidate_id": "candidate_0415b2df4555b547f613a33c38e62da0",
+   "partition": "fit",
+   "state_id": "state_e9b3777e574b1b75bb7f92826692f25e",
+   "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_c9202ce2e85ec75661ff5684": {
+   "candidate_id": "candidate_1c12c0982e60d1a7e464db4df60564ce",
+   "partition": "fit",
+   "state_id": "state_f450a82d6d166d3b8193d5057bd20b8d",
+   "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_ce48ec6bdd664cecff0cc3df": {
+   "candidate_id": "candidate_0675019c95c3d1cf4adc02a4687ea7cc",
+   "partition": "validation",
+   "state_id": "state_78c0851483a76d8845632ce27727db12",
+   "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate"
+  },
+  "group_d110fcd7af23ef824f999b7b": {
+   "candidate_id": "candidate_16955bca0e497a978130da31d1a69e3f",
+   "partition": "fit",
+   "state_id": "state_3c2f3aa058573a7abdd9a33e5f20e112",
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  },
+  "group_d1994dc8c11fc60bb1e453ee": {
+   "candidate_id": "candidate_0e107a0fecf30c9f835180ad49466db1",
+   "partition": "development",
+   "state_id": "state_9e16c74a3888799de6e529abbc290c9c",
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  },
+  "group_d7d88b386895e75349d859f5": {
+   "candidate_id": "candidate_261137b3dc460c3fb98199defd29a808",
+   "partition": "fit",
+   "state_id": "state_82cfb45982161a429357840216a84998",
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+  },
+  "group_df9e56337f4c5115f4a70113": {
+   "candidate_id": "candidate_111670a15c77dcb20f80ddcfdf95bf21",
+   "partition": "development",
+   "state_id": "state_899c6aeacd73b57bb45e989be3572bac",
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+  },
+  "group_e0f0eb81b9a36943a91668cd": {
+   "candidate_id": "candidate_1d01646318ee0bfdf63d2ffcc0293269",
+   "partition": "development",
+   "state_id": "state_886222b805357dea5903b05696f1827b",
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_e3b01594b08aaf1f43fef98c": {
+   "candidate_id": "candidate_2198905db415db996c952f5711a86e2b",
+   "partition": "fit",
+   "state_id": "state_312c394b1735a064cd40fa592ba7184f",
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_e58f205e34cd4497eae25207": {
+   "candidate_id": "candidate_530021c1715bf84d7bbf23b88dd81fb4",
+   "partition": "fit",
+   "state_id": "state_23e53fa8e1f8de5d32143a8695ed97b6",
+   "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_e76c6366bb227fce1f0f8790": {
+   "candidate_id": "candidate_55a688082a0c1f6c72c867456fff5ab3",
+   "partition": "fit",
+   "state_id": "state_690fd915c36f47b9ba0e447ae58959ab",
+   "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+  },
+  "group_ea658c036d87985130e98924": {
+   "candidate_id": "candidate_04ca10063ce7a0a68ac8c06999c77629",
+   "partition": "fit",
+   "state_id": "state_07051c8a5e660e4f62e45bd716033712",
+   "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate"
+  },
+  "group_ecbd1bc1baef43222f769f7e": {
+   "candidate_id": "candidate_18bc0a646d14283e4438c58bc5c918e1",
+   "partition": "fit",
+   "state_id": "state_13a3bfdf4266e6b5123c674fa9b23388",
+   "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate"
+  },
+  "group_f2fc6e5de7a348c564d1d05b": {
+   "candidate_id": "candidate_183f22ca89f2be82748bdd04a16bd6ea",
+   "partition": "fit",
+   "state_id": "state_60aa24b8a1f07458eee7862824bd8e1b",
+   "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate"
+  },
+  "group_f3b2c39cdc2c2d532a3948d2": {
+   "candidate_id": "candidate_58b39e5e50047c789f930d7d65f7ae3b",
+   "partition": "validation",
+   "state_id": "state_6801a17fa8e9db799ef7a59b51a5bca4",
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate"
+  },
+  "group_fdec4f8629d3673705c92309": {
+   "candidate_id": "candidate_27c70959ac19df529bfba3176c5c34e8",
+   "partition": "fit",
+   "state_id": "state_43797d3ea20fb9e0bcf0499afa51e54f",
+   "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/srv/wam/code/WAMFailureRoutes/.venv/bin/python",
+    "-B",
+    "/srv/wam/code/WAMFailureRoutes/controlled_independent.py",
+    "--root",
+    "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"candidates\": 168, \"complete_states\": 42, \"pairs\": 252, \"mixed_pairs\": 6, \"mixed_groups\": 1}\n",
+  "stderr": "",
+  "time": "2026-11-15T13:55:22.352365+00:00"
+}

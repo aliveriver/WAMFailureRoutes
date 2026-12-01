@@ -1,0 +1,45 @@
+{
+  "fields": [
+    {
+      "evidence": "6 rung 共用 checkpoint/history；公开分支文件只有 final_state，缺真实起点 sim_state 复原凭据。",
+      "field": "same_branch_start_and_history",
+      "status": "partial"
+    },
+    {
+      "evidence": "有 final_state/图像，但缺可验证的起点物体位姿、接触和完整控制器内部状态。",
+      "field": "sim_state_object_pose_contacts",
+      "status": "partial"
+    },
+    {
+      "evidence": "历史双路图像可复用；proprio 需按公开文件逐字段确认，不能假定等价于本协议。",
+      "field": "proprio_and_dual_images",
+      "status": "reusable"
+    },
+    {
+      "evidence": "有 anchor、噪声、冻结维度和跨 demo donor；候选分布不是当前原生四候选协议。",
+      "field": "native_candidate_actions",
+      "status": "partial"
+    },
+    {
+      "evidence": "标签是分支点到 demo 结束的 success_any，没有固定 t+16 与统一续策略。",
+      "field": "fixed_t_plus_16_and_unified_continuation",
+      "status": "missing"
+    },
+    {
+      "evidence": "有 demo/task 组织，但 492 个含异结果 demo 不能直接等于 492 个独立真实起点来源。",
+      "field": "independent_source_split",
+      "status": "partial"
+    },
+    {
+      "evidence": "set_state 只恢复 MuJoCo flatten 状态，OSC goal/interpolator 可能残留；需要独立进程、顺序交换验证。",
+      "field": "replay_and_controller_reset",
+      "status": "risk"
+    },
+    {
+      "evidence": "可复用作动作—视觉后果探索；不能在缺起点恢复与短期标签时复算主门控。",
+      "field": "mixed_pairs_and_task_coverage",
+      "status": "exploration_only"
+    }
+  ],
+  "time": "2026-11-19T16:59:46.347003+00:00"
+}

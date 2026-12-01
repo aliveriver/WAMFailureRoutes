@@ -1,0 +1,78 @@
+{
+  "final": true,
+  "decision": "run",
+  "status": "authorized_by_preregistered_gates",
+  "prerequisites": {
+    "D_completed": true,
+    "M_complete": true,
+    "G1_prime_pass": true,
+    "protocol_match": true
+  },
+  "G1_prime": {
+    "point": 0.17575396825396827,
+    "lo": 0.11602507525998915,
+    "hi": 0.23218136160714278,
+    "pass": true,
+    "tested": true
+  },
+  "expected_offset_cells": 1920,
+  "measured_D_cells": 1248,
+  "D_seconds_per_step_p90": 0.1148075392517142,
+  "projected_E_gpu_seconds": 33597.26006507496,
+  "gpu_safety_seconds": 120.0,
+  "accounted_gpu_seconds_before_E": 29965.68265193631,
+  "accounted_gpu_hours_before_E": 8.323800736648975,
+  "remaining_gpu_seconds": 60034.31734806369,
+  "gpu_cap_seconds": 90000,
+  "gpu_projection_pass": true,
+  "storage_projection": {
+    "project": "/srv/wam/data/WAMFailureRoutes",
+    "project_bytes": 170086793216,
+    "free_bytes": 9220666687488,
+    "projected_batch_bytes": 64424509440,
+    "cap_bytes": 274877906944,
+    "required_free_bytes": 32212254720,
+    "pass": true
+  },
+  "storage_pass": true,
+  "history_attempts_included": [
+    {
+      "file": "history_environment_blocked_20261126/checkpoints/C_attempt1.json",
+      "seconds": 30.796008916106075,
+      "status": "blocked"
+    },
+    {
+      "file": "history_environment_blocked_20261126/checkpoints/C_attempt2_shell_blocked.json",
+      "seconds": 33.25689767394215,
+      "status": "blocked"
+    }
+  ],
+  "checkpoint_gpu_seconds": [
+    {
+      "phase": "B",
+      "checkpoint": "B",
+      "seconds": 550.5016553280875
+    },
+    {
+      "phase": "B",
+      "checkpoint": "B",
+      "seconds": 1.406657240120694
+    },
+    {
+      "phase": "C",
+      "checkpoint": "C",
+      "seconds": 3388.374711209908
+    },
+    {
+      "phase": "D",
+      "checkpoint": "D",
+      "seconds": 25840.63985527912
+    },
+    {
+      "phase": "E",
+      "checkpoint": "E",
+      "seconds": 0.70686628902331
+    }
+  ],
+  "note": "F/S is a descriptive weighted extension only; M-layer gates remain unchanged."
+}

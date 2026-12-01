@@ -1,0 +1,58 @@
+{
+  "status": "RESTORATION_BLOCKED",
+  "reason": "first_attempt_restoration_mismatch",
+  "identity": {
+    "protocol_sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+    "execution_sha256": "e58d12d284c6dbeb4f8787aced100f97957b203e9d64cdf4a3d6f1866be51534",
+    "collection_sha256": "c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf",
+    "sources_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "asset_manifest_sha256": "d07d7716903454eea062813882f8de8b1fe978c02180c0825720899b6e1a0337"
+  },
+  "verified_source_groups_before_failure": 11,
+  "comparisons_before_failure": 176,
+  "first_attempt_failures": 1,
+  "retry_diagnostic_only": true,
+  "failure": {
+    "order": "independent_process",
+    "status": "fail",
+    "candidate_id": "candidate_2ec03b611dd80175c2d95f37b551f305",
+    "state_id": "state_0c689e9875cddf47cbd98fcd38535a12",
+    "source_group": "group_600d4dd1c1c49e7fb6e23426",
+    "steps": 220,
+    "first_mismatch": {
+      "relative_step": 7,
+      "fields": [
+        "wrist_image"
+      ],
+      "image_differences": {
+        "wrist_image": {
+          "unequal_channels": 3,
+          "unequal_pixels": 1,
+          "maximum_absolute_difference": 1,
+          "actual_sha256": "295b88ba1f0b3ba546d2a5c10f8185956dab31ed351f4f6370c8a41eb973119d",
+          "expected_sha256": "d634ed923d2105b0f8371ed6ef0848e657d750fa0418d70a6d13711864dc08a0"
+        }
+      }
+    },
+    "evidence": {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/restoration/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_600d4dd1c1c49e7fb6e23426_independent_3.json",
+      "sha256": "ea63ef9193e1d2bb1a229389e13b75eb79d9ddb6037116824aca68abfd480cf9",
+      "bytes": 64062
+    },
+    "original_failure": {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/restoration/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_600d4dd1c1c49e7fb6e23426_independent_3.json",
+      "sha256": "ea63ef9193e1d2bb1a229389e13b75eb79d9ddb6037116824aca68abfd480cf9",
+      "bytes": 64062
+    },
+    "retry_diagnostic": {
+      "path": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/qa/restoration/c80b14c43f0ee6be48c13f0ad26eaa868ddb30886027e556b42ced23f92badbf/group_600d4dd1c1c49e7fb6e23426_independent_3_retry.json",
+      "sha256": "8136b36bfde6431c53ce599ab1b503b6b6639ea2f583679c00864e175c61c079",
+      "bytes": 63640,
+      "status": "pass"
+    }
+  },
+  "formal_collection_started": false,
+  "time": "2026-11-17T15:21:24.855245+00:00",
+  "source_evidence": "qa/restoration_full.json"
+}

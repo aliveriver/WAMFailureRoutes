@@ -1,0 +1,468 @@
+{
+  "artifacts": [
+    {
+      "actual_bytes": 72452,
+      "actual_sha256": "592aea3d5a253b7db8c1750a4902bf493ad0200ef0598eaf7b22dd424e02762f",
+      "exists": true,
+      "expected_bytes": 72452,
+      "expected_sha256": "592aea3d5a253b7db8c1750a4902bf493ad0200ef0598eaf7b22dd424e02762f",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/inventory/experiments_inventory.json",
+      "relative": "inventory/experiments_inventory.json"
+    },
+    {
+      "actual_bytes": 27497,
+      "actual_sha256": "5cf7c031e533d3a5e81415ee3fa2789bcae192e11059ad9aee7f31f9412c2eb9",
+      "exists": true,
+      "expected_bytes": 27497,
+      "expected_sha256": "5cf7c031e533d3a5e81415ee3fa2789bcae192e11059ad9aee7f31f9412c2eb9",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/inventory/experiments_inventory.md",
+      "relative": "inventory/experiments_inventory.md"
+    },
+    {
+      "actual_bytes": 24108,
+      "actual_sha256": "f067313442d69ec781217cd8d5bfdadfc596a5f335874733a4ffe4c9a9335e80",
+      "exists": true,
+      "expected_bytes": 24108,
+      "expected_sha256": "f067313442d69ec781217cd8d5bfdadfc596a5f335874733a4ffe4c9a9335e80",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/protocol/acceptance_metrics.json",
+      "relative": "protocol/acceptance_metrics.json"
+    },
+    {
+      "actual_bytes": 7321,
+      "actual_sha256": "352d32e350c451bb361ec1d3d637e584650ad1bd14092e1c42929f8c6eea1ce7",
+      "exists": true,
+      "expected_bytes": 7321,
+      "expected_sha256": "352d32e350c451bb361ec1d3d637e584650ad1bd14092e1c42929f8c6eea1ce7",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/protocol/assets.json",
+      "relative": "protocol/assets.json"
+    },
+    {
+      "actual_bytes": 751,
+      "actual_sha256": "cf2873c76a7433d9a766d2935d0aec5c383143abdc21c4f37308225edb2d16ea",
+      "exists": true,
+      "expected_bytes": 751,
+      "expected_sha256": "cf2873c76a7433d9a766d2935d0aec5c383143abdc21c4f37308225edb2d16ea",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/protocol/code_identity.json",
+      "relative": "protocol/code_identity.json"
+    },
+    {
+      "actual_bytes": 925456,
+      "actual_sha256": "716bedb3d9cb7fb7a607ad0f76124f48786a7b4454a76e339320aa6827b0c826",
+      "exists": true,
+      "expected_bytes": 925456,
+      "expected_sha256": "716bedb3d9cb7fb7a607ad0f76124f48786a7b4454a76e339320aa6827b0c826",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/historical_associations.jsonl",
+      "relative": "manifests/historical_associations.jsonl"
+    },
+    {
+      "actual_bytes": 0,
+      "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exists": true,
+      "expected_bytes": 0,
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/source_exclusions.jsonl",
+      "relative": "manifests/source_exclusions.jsonl"
+    },
+    {
+      "actual_bytes": 68666,
+      "actual_sha256": "46aceff12ab0688cfc0a6bb7db95491b2c8662881a78bf911d253a0ae5f3bfe9",
+      "exists": true,
+      "expected_bytes": 68666,
+      "expected_sha256": "46aceff12ab0688cfc0a6bb7db95491b2c8662881a78bf911d253a0ae5f3bfe9",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/sources.json",
+      "relative": "manifests/sources.json"
+    },
+    {
+      "actual_bytes": 20816,
+      "actual_sha256": "0aa34305199c54d6c824388022d193259c59813a8beb9b6e0afb7ffcaa19b7a0",
+      "exists": true,
+      "expected_bytes": 20816,
+      "expected_sha256": "0aa34305199c54d6c824388022d193259c59813a8beb9b6e0afb7ffcaa19b7a0",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/states.jsonl",
+      "relative": "manifests/states.jsonl"
+    },
+    {
+      "actual_bytes": 12562470,
+      "actual_sha256": "afd4a3d32acc807fc680b5fecbea3260b2fc37a70ef60036f991fa41e195cc74",
+      "exists": true,
+      "expected_bytes": 12562470,
+      "expected_sha256": "afd4a3d32acc807fc680b5fecbea3260b2fc37a70ef60036f991fa41e195cc74",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/candidates.jsonl",
+      "relative": "manifests/candidates.jsonl"
+    },
+    {
+      "actual_bytes": 81642,
+      "actual_sha256": "74c4fd31040b5956d7600f2a27457af9ffaa4b8e0eedbc7d5b11a3b8db5973b3",
+      "exists": true,
+      "expected_bytes": 81642,
+      "expected_sha256": "74c4fd31040b5956d7600f2a27457af9ffaa4b8e0eedbc7d5b11a3b8db5973b3",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/pairs.jsonl",
+      "relative": "manifests/pairs.jsonl"
+    },
+    {
+      "actual_bytes": 720,
+      "actual_sha256": "522b68a95a99b3015ed17bad6259abd90f9396c01b9dd5402d69fb480859495c",
+      "exists": true,
+      "expected_bytes": 720,
+      "expected_sha256": "522b68a95a99b3015ed17bad6259abd90f9396c01b9dd5402d69fb480859495c",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/manifests/index_hashes.json",
+      "relative": "manifests/index_hashes.json"
+    },
+    {
+      "actual_bytes": 449,
+      "actual_sha256": "2e16a4ac63f48e294d33b617a078ea2d69f0abd629220a681b87fdea7c596cd5",
+      "exists": true,
+      "expected_bytes": 449,
+      "expected_sha256": "2e16a4ac63f48e294d33b617a078ea2d69f0abd629220a681b87fdea7c596cd5",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/collection_identity.json",
+      "relative": "qa/collection_identity.json"
+    },
+    {
+      "actual_bytes": 477,
+      "actual_sha256": "23a940eac219c08bbc3ca1293dc84c985bb906d198d63493309dd65f93bf0ed9",
+      "exists": true,
+      "expected_bytes": 477,
+      "expected_sha256": "23a940eac219c08bbc3ca1293dc84c985bb906d198d63493309dd65f93bf0ed9",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_execution.json",
+      "relative": "qa/independent_execution.json"
+    },
+    {
+      "actual_bytes": 3016,
+      "actual_sha256": "412b5949eec462ba37f0358e9bf3bb4ce1e87d12e0ec404fbb2338f25492d4a6",
+      "exists": true,
+      "expected_bytes": 3016,
+      "expected_sha256": "412b5949eec462ba37f0358e9bf3bb4ce1e87d12e0ec404fbb2338f25492d4a6",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/model_interface.json",
+      "relative": "qa/model_interface.json"
+    },
+    {
+      "actual_bytes": 6240,
+      "actual_sha256": "7e28d4f238d817d92ff4ccc69415518406d28c72832b84466c3bbf7c1a6da55d",
+      "exists": true,
+      "expected_bytes": 6240,
+      "expected_sha256": "7e28d4f238d817d92ff4ccc69415518406d28c72832b84466c3bbf7c1a6da55d",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/contracts.json",
+      "relative": "qa/contracts.json"
+    },
+    {
+      "actual_bytes": 171219,
+      "actual_sha256": "e328b157a1fe0371825d64a7c9e73b3107eab706a3a23bed357f9accf3378437",
+      "exists": true,
+      "expected_bytes": 171219,
+      "expected_sha256": "e328b157a1fe0371825d64a7c9e73b3107eab706a3a23bed357f9accf3378437",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/restoration.json",
+      "relative": "qa/restoration.json"
+    },
+    {
+      "actual_bytes": 611,
+      "actual_sha256": "27a1fcd5338abd98ae9d75b733fb89a61579a7975e89b7b341b6d446f35b8782",
+      "exists": true,
+      "expected_bytes": 611,
+      "expected_sha256": "27a1fcd5338abd98ae9d75b733fb89a61579a7975e89b7b341b6d446f35b8782",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/timing_probe.json",
+      "relative": "qa/timing_probe.json"
+    },
+    {
+      "actual_bytes": 164895,
+      "actual_sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+      "exists": true,
+      "expected_bytes": 164895,
+      "expected_sha256": "523ea967baf251c675c0258d0b97867895764d065163f460492c5b752228c736",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_recount.json",
+      "relative": "qa/independent_recount.json"
+    },
+    {
+      "actual_bytes": 660,
+      "actual_sha256": "53c492b01a036bad888b8f840f9d16584d99f8f5fe4cba28a855c13184b1896e",
+      "exists": true,
+      "expected_bytes": 660,
+      "expected_sha256": "53c492b01a036bad888b8f840f9d16584d99f8f5fe4cba28a855c13184b1896e",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/recovery_audit.json",
+      "relative": "qa/recovery_audit.json"
+    },
+    {
+      "actual_bytes": 508,
+      "actual_sha256": "f08058a00efba26094dfb769b95a72228297d4c9be4be80105d5e6812923ef26",
+      "exists": true,
+      "expected_bytes": 508,
+      "expected_sha256": "f08058a00efba26094dfb769b95a72228297d4c9be4be80105d5e6812923ef26",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/restore_io_probe.json",
+      "relative": "qa/restore_io_probe.json"
+    },
+    {
+      "actual_bytes": 8005,
+      "actual_sha256": "0fe1baa520285cffbe3e766bb4aa21cefbabd1f079c651f16b77350f27ea84d9",
+      "exists": true,
+      "expected_bytes": 8005,
+      "expected_sha256": "0fe1baa520285cffbe3e766bb4aa21cefbabd1f079c651f16b77350f27ea84d9",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/independent_restoration_files.json",
+      "relative": "qa/independent_restoration_files.json"
+    },
+    {
+      "actual_bytes": 21712,
+      "actual_sha256": "6b670dc2cf181aba7cbc5de1c0588b1f3e124ed16f111754dbb579cd881e76cb",
+      "exists": true,
+      "expected_bytes": 21712,
+      "expected_sha256": "6b670dc2cf181aba7cbc5de1c0588b1f3e124ed16f111754dbb579cd881e76cb",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/dino_feature_audit.json",
+      "relative": "qa/dino_feature_audit.json"
+    },
+    {
+      "actual_bytes": 31803,
+      "actual_sha256": "5d3b97790ecd8b8925063a3db7201c131f9b0a1706f50e8c7e06e7b18d4e4584",
+      "exists": true,
+      "expected_bytes": 31803,
+      "expected_sha256": "5d3b97790ecd8b8925063a3db7201c131f9b0a1706f50e8c7e06e7b18d4e4584",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/repeat_noise.json",
+      "relative": "qa/repeat_noise.json"
+    },
+    {
+      "actual_bytes": 8757,
+      "actual_sha256": "38f2fea5e10bbb9c283ef8eb403dc64bb29aa04ea391809e7474a72f907f2d67",
+      "exists": true,
+      "expected_bytes": 8757,
+      "expected_sha256": "38f2fea5e10bbb9c283ef8eb403dc64bb29aa04ea391809e7474a72f907f2d67",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/acceptance_results.json",
+      "relative": "qa/acceptance_results.json"
+    },
+    {
+      "actual_bytes": 7566,
+      "actual_sha256": "581080efb8955100f7afa24a72ac251cc21d06b431e3246708494e6da9ab9ccc",
+      "exists": true,
+      "expected_bytes": 7566,
+      "expected_sha256": "581080efb8955100f7afa24a72ac251cc21d06b431e3246708494e6da9ab9ccc",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/pilot_gate.json",
+      "relative": "qa/pilot_gate.json"
+    },
+    {
+      "actual_bytes": 2646,
+      "actual_sha256": "f2235d4d6603ae3f56888846301eebac3aaa84891adcc74a8c57f0edcb364aad",
+      "exists": true,
+      "expected_bytes": 2646,
+      "expected_sha256": "f2235d4d6603ae3f56888846301eebac3aaa84891adcc74a8c57f0edcb364aad",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/stage_evidence.json",
+      "relative": "qa/stage_evidence.json"
+    },
+    {
+      "actual_bytes": 26603,
+      "actual_sha256": "2e4ca4266bcfe0b3d97c819ea3ef52f99bab51e1d3acf4726677ce6f2f44367e",
+      "exists": true,
+      "expected_bytes": 26603,
+      "expected_sha256": "2e4ca4266bcfe0b3d97c819ea3ef52f99bab51e1d3acf4726677ce6f2f44367e",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/resource_summary.json",
+      "relative": "qa/resource_summary.json"
+    },
+    {
+      "actual_bytes": 1089,
+      "actual_sha256": "a49048738bc2c874dd141650fadc598d46391445d11baac5556f93f8bc6c70f6",
+      "exists": true,
+      "expected_bytes": 1089,
+      "expected_sha256": "a49048738bc2c874dd141650fadc598d46391445d11baac5556f93f8bc6c70f6",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/qa/inventory_result.json",
+      "relative": "qa/inventory_result.json"
+    },
+    {
+      "actual_bytes": 240,
+      "actual_sha256": "00e875a962b9e897bf8f6ad412d62331166b7ac0a922bde015b3d38a2c445275",
+      "exists": true,
+      "expected_bytes": 240,
+      "expected_sha256": "00e875a962b9e897bf8f6ad412d62331166b7ac0a922bde015b3d38a2c445275",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/logs/root_created.json",
+      "relative": "logs/root_created.json"
+    },
+    {
+      "actual_bytes": 1226,
+      "actual_sha256": "c9498d0a32c23e939e8996710dcf32f686ba3798b53e92f6a7c58ef47b7904f7",
+      "exists": true,
+      "expected_bytes": 1226,
+      "expected_sha256": "c9498d0a32c23e939e8996710dcf32f686ba3798b53e92f6a7c58ef47b7904f7",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/logs/termination_semantics_correction.json",
+      "relative": "logs/termination_semantics_correction.json"
+    },
+    {
+      "actual_bytes": 1216,
+      "actual_sha256": "1024c7bea0ac8213e0ba42d9398fdda406ebce0554d07f94a214aa9329ed6fb4",
+      "exists": true,
+      "expected_bytes": 1216,
+      "expected_sha256": "1024c7bea0ac8213e0ba42d9398fdda406ebce0554d07f94a214aa9329ed6fb4",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/logs/owned_fullhorizon_correction_termination.json",
+      "relative": "logs/owned_fullhorizon_correction_termination.json"
+    },
+    {
+      "actual_bytes": 10650,
+      "actual_sha256": "3f43c4b8596467462415aa0dd8a3d9afb231205710adb6975d062c2ac6267654",
+      "exists": true,
+      "expected_bytes": 10650,
+      "expected_sha256": "3f43c4b8596467462415aa0dd8a3d9afb231205710adb6975d062c2ac6267654",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/logs/code_sync_revision05.json",
+      "relative": "logs/code_sync_revision05.json"
+    },
+    {
+      "actual_bytes": 6140,
+      "actual_sha256": "e1b009c677b431826d07a34f44b11c4bb897b06e50c7e60d2b2b5b51f0921dd8",
+      "exists": true,
+      "expected_bytes": 6140,
+      "expected_sha256": "e1b009c677b431826d07a34f44b11c4bb897b06e50c7e60d2b2b5b51f0921dd8",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/logs/contracts_revision05.log",
+      "relative": "logs/contracts_revision05.log"
+    },
+    {
+      "actual_bytes": 517254,
+      "actual_sha256": "60de24c43e185e04f216b51eeadedb68a9c4bca18ba31926e39e318af97c954e",
+      "exists": true,
+      "expected_bytes": 517254,
+      "expected_sha256": "60de24c43e185e04f216b51eeadedb68a9c4bca18ba31926e39e318af97c954e",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/logs/attempts.jsonl",
+      "relative": "logs/attempts.jsonl"
+    },
+    {
+      "actual_bytes": 1354021,
+      "actual_sha256": "ab35f5946be178a82599f80c2453a770e3220be05d1553d194e73041bf7f47ff",
+      "exists": true,
+      "expected_bytes": 1354021,
+      "expected_sha256": "ab35f5946be178a82599f80c2453a770e3220be05d1553d194e73041bf7f47ff",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/logs/resource_ledger.jsonl",
+      "relative": "logs/resource_ledger.jsonl"
+    },
+    {
+      "actual_bytes": 745,
+      "actual_sha256": "a6f5723e6e3f03a72e9f24f161ac743dd71421a34f3d0329fbcb1e77b555ddea",
+      "exists": true,
+      "expected_bytes": 745,
+      "expected_sha256": "a6f5723e6e3f03a72e9f24f161ac743dd71421a34f3d0329fbcb1e77b555ddea",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/previews/selection.json",
+      "relative": "previews/selection.json"
+    },
+    {
+      "actual_bytes": 28078,
+      "actual_sha256": "d46b67ce6148cb5f80008c0d0f5d5ee867fdb5d1b3011cac8df6c2c1e8df4a49",
+      "exists": true,
+      "expected_bytes": 28078,
+      "expected_sha256": "d46b67ce6148cb5f80008c0d0f5d5ee867fdb5d1b3011cac8df6c2c1e8df4a49",
+      "matches": true,
+      "path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/previews/index.html",
+      "relative": "previews/index.html"
+    }
+  ],
+  "checked_artifact_count": 38,
+  "data_locations_path": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115/DATA_LOCATIONS.md",
+  "declared_artifact_count": 38,
+  "generated_key_outputs_excluding_self": {
+    "action_geometry.csv": {
+      "bytes": 184809,
+      "sha256": "ff9e89640a741c2db943d86e02d0fe4e73d9d615ab300d77206e433837dd3342"
+    },
+    "audit_report.md": {
+      "bytes": 4441,
+      "sha256": "2c9c6255a38b66890542e0356f5b22967f13fc773881ac2d5abfc9d6d7dc4b88"
+    },
+    "audit_summary.json": {
+      "bytes": 8435,
+      "sha256": "2ef8bb057c836ecf01f4a4d7da8979b8e2bb1ebdd719740cfb2aad4b1e4fed5c"
+    },
+    "counts_by_candidate_slot.csv": {
+      "bytes": 264,
+      "sha256": "0bedfb65f2144078a857ab99fe507d2713778ac65884c05b2d7a4b48f84d4c7c"
+    },
+    "counts_by_decision_step.csv": {
+      "bytes": 248,
+      "sha256": "94a5845af70a75f68b4679f65edc41ee0ca78e4bd6a490cc1e0cc7d2aafd1fd4"
+    },
+    "counts_by_demo.csv": {
+      "bytes": 1284,
+      "sha256": "dc40d2ad96fc3b42417cdeab4528fcddb493087eab6bdb71cfd93450743ed66e"
+    },
+    "counts_by_group.csv": {
+      "bytes": 986,
+      "sha256": "73fb7ad74b2c931e931474bb38c5ebcb02bbdd79955687416577d700741302e9"
+    },
+    "counts_by_seed.csv": {
+      "bytes": 5495,
+      "sha256": "f0b14e1bbf57ba6161731f07fd00c32ed6ec1631efaddce8566f35b7ebf5d276"
+    },
+    "counts_by_task.csv": {
+      "bytes": 238,
+      "sha256": "f95b0e66f00a976f372125ea972d601b05c76c80cd4f1c4d429256863163b5a2"
+    },
+    "evidence_map_corrected.json": {
+      "bytes": 1946,
+      "sha256": "00d2ad390604c89d327239e10735fffefd9d9ebfea8ed38c068d3967be11bf23"
+    },
+    "independent_counts.json": {
+      "bytes": 3164,
+      "sha256": "037b43c600869fdd35b077b5736295d9e11be1284826574c8d12bf125ba78e8a"
+    },
+    "independent_recount_corrected.json": {
+      "bytes": 3164,
+      "sha256": "037b43c600869fdd35b077b5736295d9e11be1284826574c8d12bf125ba78e8a"
+    },
+    "metadata_baselines.json": {
+      "bytes": 271878,
+      "sha256": "480be57d2b947286dc3600700070279fc8ecf6e00a3aa6ddb1cc6c447428da5c"
+    },
+    "reproduction_commands.txt": {
+      "bytes": 836,
+      "sha256": "b10f95c89f03da483d3a1ae45d953120aa8201ad0cc7af60db38692d40230700"
+    },
+    "run_manifest.json": {
+      "bytes": 2236,
+      "sha256": "d7a16e4915a29c69bc594944e792072b4ddafcc8eb6e7cb4e35b9afaddf7ec9a"
+    },
+    "schema.json": {
+      "bytes": 54545,
+      "sha256": "80232e36758bf642350701fd71f43b3557f97c989488d88f762bcd788bcdbe2c"
+    },
+    "source_independence.json": {
+      "bytes": 7116,
+      "sha256": "079e08253e62770aff3b0cbe891e995c298e8964c5bd46af6c21b59c8231c196"
+    },
+    "timing_and_termination.csv": {
+      "bytes": 44993,
+      "sha256": "2a46813d27b4a06dc67fbcae7570732b5bd1c617ec7ec708254fc3c47a4c6e8b"
+    },
+    "yield_projection.json": {
+      "bytes": 10347,
+      "sha256": "cdb2393db9b3d9aeb60464a1e74cf36cf3ebe111b6ad95c00688628f855f7233"
+    }
+  },
+  "matches": 38,
+  "mismatches": [],
+  "self_hash_excluded": true
+}

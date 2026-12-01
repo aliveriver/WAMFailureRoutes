@@ -1,0 +1,3 @@
+PWD: /srv/wam/code/CureWM
+job_local_path: /srv/wam/code/CureWM/outputs/train_smoke_control_pretrained/cosmos_policy/curewm_pilot/pilot_control
+s3: s3://bucket/cosmos_policy/curewm_pilot/pilot_control/

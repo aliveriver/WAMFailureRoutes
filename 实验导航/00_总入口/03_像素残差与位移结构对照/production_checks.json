@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "device": "CPU",
+  "train_only": true,
+  "image_size": 224,
+  "backbone_width": 256,
+  "generator_seed": 195,
+  "shared_initialization_equal": true,
+  "matched_initial_head_gradients": true,
+  "checks": {
+    "A0": {
+      "initial_max_copy_error": 0.0,
+      "upstream_gradient_norm": 1.6341635273420252e-05,
+      "specified_action_gradient_norm": 1.0073931662191171e-06
+    },
+    "A1": {
+      "initial_max_copy_error": 0.0,
+      "upstream_gradient_norm": 1.6342659364454448e-05,
+      "specified_action_gradient_norm": 1.0072790246340446e-06
+    },
+    "A0_fast": {
+      "initial_max_copy_error": 0.0,
+      "upstream_gradient_norm": 3.8369802496163175e-05,
+      "specified_action_gradient_norm": 2.1510259102797136e-06
+    },
+    "A1_raw": {
+      "initial_max_copy_error": 0.0,
+      "upstream_gradient_norm": 3.837987605948001e-05,
+      "specified_action_gradient_norm": 2.149875399481971e-06
+    },
+    "B1": {
+      "initial_max_copy_error": 1.2114644050598145e-05,
+      "upstream_gradient_norm": 1.4457908037002198e-05,
+      "specified_action_gradient_norm": 1.1202785117347958e-06,
+      "head_gradient_norms": {
+        "rgb_out": 0.003831357229501009,
+        "displacement_out": 0.25546157360076904,
+        "blend_out": 0.0008170235669240355
+      }
+    }
+  },
+  "test_content_opened": false
+}

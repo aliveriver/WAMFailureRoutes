@@ -1,0 +1,122 @@
+{
+  "final": true,
+  "pass": true,
+  "files_scanned": [
+    "stage2/report.md",
+    "stage2/native_vs_offset.md",
+    "stage2/repair_comparison.md",
+    "stage2/交付_第2段结论.md",
+    "stage2/POST_FREEZE_CHANGES.md",
+    "stage2/索引_读我先看这里.md",
+    "stage2/RESOURCE_LEDGER.md",
+    "stage2/research_v2.md",
+    "stage1/STATUS.md",
+    "stage1/索引_读我先看这里.md",
+    "stage1/POST_FREEZE_CHANGES.md",
+    "索引_目录说明.md",
+    "RESOURCE_LEDGER.md"
+  ],
+  "weighted_FS_measured": true,
+  "stale_hits": [],
+  "reviewed_mentions": [
+    {
+      "file": "stage2/report.md",
+      "line": 55,
+      "phrase": "未启动",
+      "context": "outside_authorization",
+      "section": "## 诊断与边界",
+      "subsection": "",
+      "text": "- 这是独立授权的偏移候选探索测量，不改变原生 G1/G2。Stage 3/4 未启动，另行授权后才能继续。"
+    },
+    {
+      "file": "stage2/交付_第2段结论.md",
+      "line": 28,
+      "phrase": "未启动",
+      "context": "outside_authorization",
+      "section": "",
+      "subsection": "",
+      "text": "8. **下一步授权。** Stage 2 不属于原 Goal 自动门控链。预注册进展判据满足（G2′通过）；可考虑另行授权在偏移候选上开展 Stage 3。 本次 Goal 不包含 Stage 3 授权，Stage 3/4 均未启动；执行前预测和闭环收益仍未核实，任何后续阶段须用户另行授权。"
+    },
+    {
+      "file": "stage2/索引_读我先看这里.md",
+      "line": 19,
+      "phrase": "未启动",
+      "context": "outside_authorization",
+      "section": "",
+      "subsection": "",
+      "text": "- 轨迹、权重、缓存和运行目录留服务器。Stage 3/4 未启动。"
+    },
+    {
+      "file": "stage2/research_v2.md",
+      "line": 14,
+      "phrase": "未启动",
+      "context": "outside_authorization",
+      "section": "## 第 2 段偏移候选（探索性，预注册 v2）",
+      "subsection": "### 未验证猜想与边界",
+      "text": "- 探索性信号不验证因果机制、执行前预测或闭环收益；Stage 3/4 未启动，后续须另行授权。"
+    },
+    {
+      "file": "stage1/POST_FREEZE_CHANGES.md",
+      "line": 7,
+      "phrase": "未启动",
+      "context": "historical_section",
+      "section": "## 历史记录（补跑前）",
+      "subsection": "",
+      "text": "> 冻结样本、种子、事件阈值、估计量和门槛未修改。以下是实现修复，不是重新定义测量。补跑未启动，无正式 G1/G2 重判。"
+    },
+    {
+      "file": "stage1/POST_FREEZE_CHANGES.md",
+      "line": 13,
+      "phrase": "未测",
+      "context": "historical_section",
+      "section": "## 历史记录（补跑前）",
+      "subsection": "",
+      "text": "> | 本次修复提交 | `grid_states` 和基率、有效/剩余计数使用经起点排除后的完整网格；`E_hold` 基率取非零比例；Holm 零 p 用 `1/2001` | 探索门控字段不保证逐字节相同：旧版错误计数和基率是明确修复项。完整数据上的变化未测。 |"
+    },
+    {
+      "file": "stage1/POST_FREEZE_CHANGES.md",
+      "line": 14,
+      "phrase": "未运行",
+      "context": "historical_section",
+      "section": "## 历史记录（补跑前）",
+      "subsection": "",
+      "text": "> | 本次修复提交 | 已知答案交集改布尔数组，判据检查 qualifying 全部出现；置换标注两个 z 公式 | 合成检查输出不保证字节相同；真实完整数据置换未运行。 |"
+    },
+    {
+      "file": "stage1/POST_FREEZE_CHANGES.md",
+      "line": 17,
+      "phrase": "未完成",
+      "context": "historical_section",
+      "section": "## 历史记录（补跑前）",
+      "subsection": "",
+      "text": "> 旧报告、门控、交付、诊断、账本和 `superseded_20261124/` 只作历史，不用于第 2 段。旧 1a 存在输入缺失与 r0/r1 前缀差异，不能写为全部通过。同数据探索回归复现旧 G1 和成功重抽率，修正字段和字节比较见 `repair_comparison.md`。未完成正式排序区间的真实数据核对、新轨迹验收和完整网格检查。"
+    },
+    {
+      "file": "stage1/POST_FREEZE_CHANGES.md",
+      "line": 29,
+      "phrase": "未启动",
+      "context": "historical_section",
+      "section": "## 当前核验（Stage 2 前置）",
+      "subsection": "",
+      "text": "- 本文件上方只保留补跑前审计上下文；当前状态不再由历史的‘未启动/未完成’句子表示。"
+    },
+    {
+      "file": "stage1/POST_FREEZE_CHANGES.md",
+      "line": 29,
+      "phrase": "未完成",
+      "context": "historical_section",
+      "section": "## 当前核验（Stage 2 前置）",
+      "subsection": "",
+      "text": "- 本文件上方只保留补跑前审计上下文；当前状态不再由历史的‘未启动/未完成’句子表示。"
+    },
+    {
+      "file": "索引_目录说明.md",
+      "line": 5,
+      "phrase": "未启动",
+      "context": "outside_authorization",
+      "section": "",
+      "subsection": "",
+      "text": "- `stage3/`、`stage4/`：不在本 Goal 授权范围，未启动。"
+    }
+  ]
+}

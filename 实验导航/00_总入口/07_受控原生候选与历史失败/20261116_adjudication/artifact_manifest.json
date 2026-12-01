@@ -1,0 +1,62 @@
+{
+  "verification_runtime": "Remote: PYTHONDONTWRITEBYTECODE=1 /srv/wam/user/.local/bin/uv run --offline --no-project python -",
+  "verification_transport": "Local verify_raw.py supplied to SSH stdin using PowerShell Get-Content -Raw.",
+  "local_revision_runtime": "uv run --offline --no-project python outputs/controlled_action_consequence_20261116_adjudication/build_review.py",
+  "source_script_snapshot": "verify_raw.py",
+  "code_snapshot_scope": "Current inspected local production sources; hashes match server sources. These are not attested historical execution snapshots.",
+  "files": {
+    "audit_revision.json": {
+      "sha256": "2954cf6fd41a1689268c101ea4bba28ee99454e4bc7611d9bea6f009acfac45e",
+      "bytes": 14166
+    },
+    "build_review.py": {
+      "sha256": "d204721f8d62a8d0c62678b2f1816cfd9e4f19bfcf1cf7cda3b87e422b860254",
+      "bytes": 15507
+    },
+    "code_snapshot\\controlled_common.py": {
+      "sha256": "264c41f790d646967fa8c218ead177888ddefe2c81a762d13527e27ea8d24a8e",
+      "bytes": 10888
+    },
+    "code_snapshot\\controlled_cpu_audit.py": {
+      "sha256": "da56436eed4c05ea19ac3f5348b3b5f67c5acd52433531b6a0636cdf0cf8f5cc",
+      "bytes": 65877
+    },
+    "code_snapshot\\controlled_runtime.py": {
+      "sha256": "25f0ffaf5332885d8d30d2cde942d950abe9adaf95ad530fbeeb88d8111cbc6e",
+      "bytes": 26118
+    },
+    "code_snapshot\\parent_protocol.json": {
+      "sha256": "a7d56268684dfc0e414d9f6cb8fdc964671fc3ef8496f634bb19cddb7e5b5ea8",
+      "bytes": 11964
+    },
+    "collection_decision.json": {
+      "sha256": "3a389979b2746bbb8d84ec492b7b1447a9953525caeecfc79098f3b559887515",
+      "bytes": 12296
+    },
+    "counts_by_candidate_slot.csv": {
+      "sha256": "eb67a08acd0c90a2823e43e1f7ad98e9f9bf92fe62800b2695a2323e605357c9",
+      "bytes": 90
+    },
+    "decision.md": {
+      "sha256": "5c488fa846232dc232511db1355d1d1d9b371cb381f8261fe40aca2dbfe2e8c7",
+      "bytes": 9182
+    },
+    "field_semantics.json": {
+      "sha256": "158c81ceb11de5dde8efe2156a5c0b389d2d3719f889f1baf4add47188433c64",
+      "bytes": 1317
+    },
+    "projection_corrected.json": {
+      "sha256": "b112594c456a5b6a043fc56253ac7f5e1e5b7e6ae05ae1b90ecb6329854390a5",
+      "bytes": 1545
+    },
+    "raw_verification.json": {
+      "sha256": "9cd88d3d6fa67b5a676f04c024839104566d8cd2db1560dbe9695d25630eed62",
+      "bytes": 181025
+    },
+    "verify_raw.py": {
+      "sha256": "00e1c9117919e708025a2184f4bfd959c8379b1db1bd42797552234045ebc1fc",
+      "bytes": 7640
+    }
+  },
+  "manifest_self_excluded": true
+}

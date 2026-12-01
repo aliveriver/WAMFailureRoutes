@@ -1,0 +1,16 @@
+{
+  "required_verification_before_direct_use": [
+    "提供 checkpoint 起点 sim_state/物体位姿/接触/proprio/controller state",
+    "补固定 16 步标签与统一续策略",
+    "独立进程和顺序交换整段恢复验证",
+    "按真实起点建立 source-level split",
+    "在同一构造单元格内保留成功/失败对照"
+  ],
+  "risks": [
+    "整段 success_any 不能贴到前 16 步",
+    "rung 强度与结果单调形成元数据捷径",
+    "跨 demo donor 可能破坏同状态解释",
+    "控制器状态与恢复顺序未证实",
+    "demo 与 branch point 不能直接当独立来源"
+  ]
+}

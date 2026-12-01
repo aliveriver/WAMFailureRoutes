@@ -1,0 +1,27 @@
+{
+ "success": {
+  "rho_rank": 0.7886751345948129,
+  "tau_b": 0.47360679774997894,
+  "states_used": 2
+ },
+ "E_contact": {
+  "rho_rank": null,
+  "tau_b": null,
+  "states_used": 0
+ },
+ "E_lift": {
+  "rho_rank": 0.5773502691896257,
+  "tau_b": 0.4472135954999579,
+  "states_used": 1
+ },
+ "E_hold": {
+  "rho_rank": 0.46870269151683014,
+  "tau_b": 0.40104937755254316,
+  "states_used": 5
+ },
+ "E_drop": {
+  "rho_rank": null,
+  "tau_b": null,
+  "states_used": 0
+ }
+}

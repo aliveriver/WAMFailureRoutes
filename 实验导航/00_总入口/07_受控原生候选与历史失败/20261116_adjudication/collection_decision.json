@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "date_local": "2026-11-16",
+  "status": "decision_only_not_execution_authorization",
+  "execution_authorized": false,
+  "document": "decision.md",
+  "parent_protocol": "LOCAL_WORKSPACE\\plans\\controlled_action_consequence_20261115.json",
+  "parent_protocol_sha256": "a7d56268684dfc0e414d9f6cb8fdc964671fc3ef8496f634bb19cddb7e5b5ea8",
+  "research_goal": "Accurately predict different short-term action consequences at the same state, then improve action selection and executed task success.",
+  "benchmark_decision": "Keep the existing two tasks and benchmark for one bounded new pilot.",
+  "selection_decision": "Cover every eligible 16-control-step policy decision time, without candidate-outcome screening.",
+  "tasks": [
+    "put_the_bowl_on_the_plate",
+    "put_the_cream_cheese_in_the_bowl"
+  ],
+  "source_manifest_sha256": "46aceff12ab0688cfc0a6bb7db95491b2c8662881a78bf911d253a0ae5f3bfe9",
+  "total_initial_association_groups": 80,
+  "groups_per_task": {
+    "fit": 20,
+    "validation": 5,
+    "calibration": 5,
+    "development": 10
+  },
+  "independence": "Preserve source-demo and initial-state unions; apply actual-branch-state unions and fail on cross-partition collisions. Do not replace exhausted groups or count time windows as independent sources.",
+  "new_pilot": {
+    "groups": 16,
+    "per_task": 8,
+    "partition": "fit",
+    "sources": [
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "source_group": "group_6ab49668eacd4d2185179c00",
+        "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_20",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "source_group": "group_e6794e07ca5ea829e6e6d58f",
+        "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_19",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "source_group": "group_35a72898ef6d90986d73718a",
+        "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_11",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "source_group": "group_87c5039ab83a80569e4fb973",
+        "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_15",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "source_group": "group_1390bc39126057db3010b431",
+        "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_27",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "source_group": "group_92cce75a1e1eebe75257ff50",
+        "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_17",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "source_group": "group_aa661f69350889327a984b1b",
+        "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_49",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "source_group": "group_36bdb2240a40bc773f4fe575",
+        "source_demo_id": "libero_goal/put_the_bowl_on_the_plate/demo_31",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_cream_cheese_in_the_bowl",
+        "source_group": "group_dacfec289a9c95f02aebf0ad",
+        "source_demo_id": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_27",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_cream_cheese_in_the_bowl",
+        "source_group": "group_a30fea963ca08d4b206d02df",
+        "source_demo_id": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_13",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_cream_cheese_in_the_bowl",
+        "source_group": "group_a3af1fa4fb162ceb804076ea",
+        "source_demo_id": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_35",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_cream_cheese_in_the_bowl",
+        "source_group": "group_13c6aac102592fe1741385d4",
+        "source_demo_id": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_48",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_cream_cheese_in_the_bowl",
+        "source_group": "group_fe68e5e9f63c89930023deee",
+        "source_demo_id": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_41",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_cream_cheese_in_the_bowl",
+        "source_group": "group_43089f5727aa9596343ebac1",
+        "source_demo_id": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_37",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_cream_cheese_in_the_bowl",
+        "source_group": "group_e33359e60be9f4a352248204",
+        "source_demo_id": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_23",
+        "split": "fit"
+      },
+      {
+        "task": "put_the_cream_cheese_in_the_bowl",
+        "source_group": "group_7ba8cd3b4e26899e23e8c6e5",
+        "source_demo_id": "libero_goal/put_the_cream_cheese_in_the_bowl/demo_20",
+        "split": "fit"
+      }
+    ],
+    "old_pilot_sources_excluded": [
+      "group_3bc71489c9f41e56be161e0d",
+      "group_4afb09085b5b2796cf1bf392",
+      "group_5555995fdaaa5ed9b52b3b04",
+      "group_7890038059850cc256e85d96",
+      "group_8fcbccce9b78725c9c3237bf",
+      "group_996a6c5ea7b71777e0c2d498",
+      "group_99c04eaf5922fc611928a8de",
+      "group_9ced5933dd40b7204cca45c7",
+      "group_a49c84bbf1b546b18daca8df",
+      "group_ac45c1353f6adf43403cd83a",
+      "group_bdbb6c8513ee80757453759f",
+      "group_ccc022d1b55d4830a70221ee",
+      "group_db391c1ac1a3c625756195b3",
+      "group_e623440a5c3e73df297fe5b9",
+      "group_fd277e70c6907924aaf6e942",
+      "group_fe43f6728ce2276fcc73d241"
+    ],
+    "selection": "sha256('20261116|dense_native_pilot|' + source_group), first 8 uncollected fit groups per task"
+  },
+  "collection": {
+    "prefix": "Same frozen default policy from source initial XML/state; same settling and prefix policy seed as parent protocol.",
+    "branch_steps": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      80,
+      96,
+      112,
+      128,
+      144,
+      160,
+      176,
+      192,
+      208,
+      224,
+      240,
+      256,
+      272
+    ],
+    "eligibility": "At time t, no success or true termination has occurred through t; t+16 <= 300. Decide using current/past information only.",
+    "candidate_set": "Exactly 4 frozen native policy samples per eligible state; retain all four including all-success and all-failure sets.",
+    "candidate_seeds": "sha256(protocol_seed,source_group,decision_step,candidate_slot)",
+    "partition_and_proposal_seed": 20261115,
+    "action_horizon": 16,
+    "episode_step_limit": 300,
+    "continuation": "same_frozen_default_policy_replanning_every_16_steps",
+    "continuation_seed_rule": "source_group_and_branch_step_and_absolute_decision_step_without_candidate_index",
+    "short_term_target": "exact t+16",
+    "label": "any_check_success_after_branch_until_shared_episode_limit",
+    "designed_perturbations": false,
+    "future_label_screening": false,
+    "maximum_states_per_group": 18,
+    "maximum_states_new_pilot": 288,
+    "maximum_candidates_new_pilot": 1152,
+    "maximum_states_development": 360,
+    "maximum_candidates_development": 1440,
+    "maximum_states_full": 1440,
+    "maximum_candidates_full": 5760,
+    "yield_forecast": null,
+    "old_data_reuse": "Only in fit after explicit contract equivalence and hash verification; never in the new pilot. Keep old identities and old pilot failure."
+  },
+  "qualification": {
+    "unique_four_action_state_fraction_minimum": 0.8,
+    "mixed_state_difference_above_repeat_noise_fraction_minimum": 0.8,
+    "repeat_noise_quantile": 0.99,
+    "pilot_mixed_pairs_minimum": 50,
+    "pilot_independent_groups_minimum": 8,
+    "development_independent_groups_minimum": 20,
+    "development_mixed_states_minimum": 40,
+    "development_groups_with_mixed_states_minimum": 16,
+    "development_groups_with_mixed_states_per_task_minimum": 8,
+    "metadata_pair_accuracy_range": [
+      0.45,
+      0.55
+    ],
+    "metadata_chance_sufficient": false,
+    "real_future_preference_accuracy_ci_lower_gt": 0.5,
+    "oracle_combination_selection_gain_minimum": 0.03,
+    "oracle_combination_selection_gain_ci_lower_gt": 0.0,
+    "thresholds_are": "prespecified_investment_gates_not_empirical_findings"
+  },
+  "qualification_interpretation": "All numeric gates retained as prespecified investment gates. They are not a power calculation or a guarantee of statistical precision.",
+  "evaluation": {
+    "population": "Unsuccessful states along the frozen policy's prefixes at eligible decision times; closed-loop distribution shift requires later validation.",
+    "weighting": "equal_tasks_then_equal_groups_then_equal_states",
+    "independent_unit": "source association group within task",
+    "separate_endpoints": [
+      "candidate success classification",
+      "same-state four-action ranking",
+      "selected-action terminal success"
+    ],
+    "oracle_headroom": "Report weighted oracle-success minus default-first-candidate success descriptively. After the direct-action baseline is frozen, compute the oracle upper bound relative to that baseline; only the matching comparator can establish that the parent's 0.03 oracle-over-direct gain gate is unattainable.",
+    "future_evidence": "Real-future oracle first; DINO separation alone is descriptive and cannot establish selection benefit."
+  },
+  "stopping": [
+    "Any source-isolation, identity, restoration, action/input uniqueness or label-integrity failure pauses collection for correction.",
+    "Assess the new pilot once after all 16 predeclared groups are complete; fewer than 50 mixed pairs or fewer than 8 mixed source groups stops expansion.",
+    "Passing the pilot only allows consideration of full collection under a later execution instruction; it does not imply development acceptance.",
+    "Full development requires 20 groups, at least 40 mixed states, at least 16 mixed groups total and at least 8 per task, plus the unchanged engineering gates.",
+    "If the complete development dataset fails, stop model-training investment on this protocol; do not lower thresholds or select replacement groups by outcomes.",
+    "Resource exhaustion before a complete stage is recorded as incomplete, not as a statistical failure or success; do not reset budgets or borrow other stages' GPU hours.",
+    "No automatic additional pilot, benchmark replacement, sampling, training, downloading or formal-test access."
+  ],
+  "resources": {
+    "data_root_planned": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261116_dense_native",
+    "gpu_hour_caps_cumulative_with_old_run": {
+      "restore_and_pilot": 8,
+      "full_collection": 32
+    },
+    "last_saved_budget_snapshot": {
+      "restore_and_pilot": {
+        "cap_hours": 8,
+        "used_hours": 4.138938730623987,
+        "reserved_hours": 0.0,
+        "remaining_hours": 3.8610612693760133
+      },
+      "full_collection": {
+        "cap_hours": 32,
+        "used_hours": 0.0,
+        "reserved_hours": 0.0,
+        "remaining_hours": 32.0
+      }
+    },
+    "snapshot_time": "2026-11-15T13:55:26.803395+00:00",
+    "refresh_live_ledger_before_any_authorized_run": true,
+    "storage_cap_GiB_old_and_new_combined": 128,
+    "free_space_reserve_GiB": 30,
+    "uv_required": true,
+    "pre_gpu": "Check nvidia-smi, set CUDA_VISIBLE_DEVICES explicitly and avoid occupied devices/processes."
+  },
+  "implementation_before_future_execution": [
+    "Bind audit source mapping by actual candidate prefix path, file hash and content; preserve frozen historical identity.",
+    "Use this protocol's partition budgets, group/state weights and unique selection rules.",
+    "Update prefix coverage and the stage launcher for dense decision times; bind new code, protocol and execution identities explicitly.",
+    "Freeze exact executed source snapshots, dependency versions, uncommitted patches and hashes; validate all new manifests before simulation."
+  ]
+}

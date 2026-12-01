@@ -1,0 +1,64 @@
+{
+ "K": 7,
+ "rows": [
+  {
+   "state": "state_66975859a1227f97838d796aab84d541",
+   "k": 3,
+   "o1": 0.03571428571428571,
+   "ol": 0.0,
+   "reading": "separates but does NOT generalise"
+  },
+  {
+   "state": "state_34315f3ed4f40291fcfecfd8a699d041",
+   "k": 3,
+   "o1": 0.0,
+   "ol": 0.0,
+   "reading": "no separation at all"
+  },
+  {
+   "state": "state_0453b6347c59bb94eb3e69b60132f848",
+   "k": 2,
+   "o1": 0.03571428571428571,
+   "ol": 0.0,
+   "reading": "separates but does NOT generalise"
+  },
+  {
+   "state": "state_a7809109b42375c9e62757d179e513b1",
+   "k": 3,
+   "o1": 0.0,
+   "ol": 0.0,
+   "reading": "no separation at all"
+  },
+  {
+   "state": "state_8425f1b552c02d7b74f26f8b3df41c08",
+   "k": 1,
+   "o1": 0.32142857142857145,
+   "ol": 0.25,
+   "reading": "separates and generalises"
+  },
+  {
+   "state": "state_5f853f68c3f972623c5359157e22b18a",
+   "k": 3,
+   "o1": 0.17857142857142858,
+   "ol": 0.03571428571428571,
+   "reading": "separates and generalises"
+  },
+  {
+   "state": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+   "k": 3,
+   "o1": 0.14285714285714285,
+   "ol": 0.14285714285714285,
+   "reading": "separates and generalises"
+  },
+  {
+   "state": "state_1d145190d9bc05d922eb3cabf742fca2",
+   "k": 3,
+   "o1": 0.25,
+   "ol": 0.25,
+   "reading": "separates and generalises"
+  }
+ ],
+ "zero_ol": 4,
+ "o1_zero_too": 2,
+ "separates_no_generalise": 2
+}

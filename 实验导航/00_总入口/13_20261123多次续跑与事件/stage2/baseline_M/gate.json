@@ -1,0 +1,392 @@
+{
+  "final": true,
+  "partial": false,
+  "coverage": "M 30/30",
+  "events": {
+    "E_contact": {
+      "states_total": 30,
+      "states_used": 30,
+      "excluded": 0,
+      "base_rate": 0.9398809523809524,
+      "rho": 0.1853425385023898,
+      "rho_success_paired": 0.34805550127027546,
+      "delta_rho": 0.16271296276788566,
+      "delta_rho_within": 0.044565255855387356,
+      "within_states": 10,
+      "holm": {
+        "lo": 0.059660327149527764,
+        "hi": 0.2785842971076808,
+        "alpha": 0.0125
+      },
+      "bootstrap": {
+        "point_median": 0.16296648763673685,
+        "lo95": 0.09399872184245886,
+        "hi95": 0.2506186369878991,
+        "p_le_zero": 0.002,
+        "n_valid": 2000
+      },
+      "included": true,
+      "precondition_count_ok": true,
+      "precondition_base_ok": true,
+      "effective_states": 11,
+      "grid_states": 30,
+      "state_ids": [
+        "state_66975859a1227f97838d796aab84d541",
+        "state_34315f3ed4f40291fcfecfd8a699d041",
+        "state_0453b6347c59bb94eb3e69b60132f848",
+        "state_a7809109b42375c9e62757d179e513b1",
+        "state_8425f1b552c02d7b74f26f8b3df41c08",
+        "state_5f853f68c3f972623c5359157e22b18a",
+        "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+        "state_1d145190d9bc05d922eb3cabf742fca2",
+        "state_0574e83678f65144002ba242798287c9",
+        "state_658d110db7d46447d1b7d7f8e794a285",
+        "state_76ca43a20daf62ee8ace06978d0723dd",
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        "state_b41915550aba554600245cc1eb83f21a",
+        "state_6d094a997d912aac3fffe9451a4abe72",
+        "state_ca0da09ea5510b186c7f3a85dfcfb569",
+        "state_a6e254f10349e72d7353cc206c6c3b01",
+        "state_030c8e9a5f05ca0e9b30ff8498051a89",
+        "state_6c4621301597a7881524e82980b730a7",
+        "state_73c45ca35a112515eaefb9c86728c20d",
+        "state_0045d32c467256da93ce62dd33409940",
+        "state_8a2a4e5b0b2e4faefb4152611006b451",
+        "state_0ca0332034c97347f1b12016ac4208e3",
+        "state_357e1c5220d2de0a0c6efce154407ac8",
+        "state_e55b2cf13a54271641de613a3eec4147",
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        "state_52ef05572231cd1b2f135157824cf972",
+        "state_52d659fa85f3dbb51280f71be3be4634",
+        "state_bac255caa1589cf96bb012033950bf96",
+        "state_aa920ca307ade4ffb79787079d306f69",
+        "state_84e4aeed49ec51b46acef293a8f9fb77"
+      ],
+      "holm_stepdown": "pass",
+      "reason": {
+        "primary": null,
+        "primary_index": null,
+        "notes": [],
+        "rung4_disabled": "偏移没有 r=0 成败类。逐 slot 率与必要条件计数见 results.json:M.per_slot；即使必要条件未被违反，也不能据此证明原生三成一败的构造前提。"
+      },
+      "necessity_holds": false,
+      "states_expected": 30,
+      "tested": true
+    },
+    "E_lift": {
+      "states_total": 30,
+      "states_used": 30,
+      "excluded": 0,
+      "base_rate": 0.8976190476190476,
+      "rho": 0.2697278911564626,
+      "rho_success_paired": 0.34805550127027546,
+      "delta_rho": 0.07832761011381284,
+      "delta_rho_within": -0.004234373430802,
+      "within_states": 18,
+      "holm": {
+        "lo": 0.007252955269161888,
+        "hi": 0.1526981038905252,
+        "alpha": 0.016666666666666666
+      },
+      "bootstrap": {
+        "point_median": 0.0745267368190031,
+        "lo95": 0.02380246337592436,
+        "hi95": 0.13724922013746885,
+        "p_le_zero": 0.0065,
+        "n_valid": 2000
+      },
+      "included": true,
+      "precondition_count_ok": true,
+      "precondition_base_ok": true,
+      "effective_states": 18,
+      "grid_states": 30,
+      "state_ids": [
+        "state_66975859a1227f97838d796aab84d541",
+        "state_34315f3ed4f40291fcfecfd8a699d041",
+        "state_0453b6347c59bb94eb3e69b60132f848",
+        "state_a7809109b42375c9e62757d179e513b1",
+        "state_8425f1b552c02d7b74f26f8b3df41c08",
+        "state_5f853f68c3f972623c5359157e22b18a",
+        "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+        "state_1d145190d9bc05d922eb3cabf742fca2",
+        "state_0574e83678f65144002ba242798287c9",
+        "state_658d110db7d46447d1b7d7f8e794a285",
+        "state_76ca43a20daf62ee8ace06978d0723dd",
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        "state_b41915550aba554600245cc1eb83f21a",
+        "state_6d094a997d912aac3fffe9451a4abe72",
+        "state_ca0da09ea5510b186c7f3a85dfcfb569",
+        "state_a6e254f10349e72d7353cc206c6c3b01",
+        "state_030c8e9a5f05ca0e9b30ff8498051a89",
+        "state_6c4621301597a7881524e82980b730a7",
+        "state_73c45ca35a112515eaefb9c86728c20d",
+        "state_0045d32c467256da93ce62dd33409940",
+        "state_8a2a4e5b0b2e4faefb4152611006b451",
+        "state_0ca0332034c97347f1b12016ac4208e3",
+        "state_357e1c5220d2de0a0c6efce154407ac8",
+        "state_e55b2cf13a54271641de613a3eec4147",
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        "state_52ef05572231cd1b2f135157824cf972",
+        "state_52d659fa85f3dbb51280f71be3be4634",
+        "state_bac255caa1589cf96bb012033950bf96",
+        "state_aa920ca307ade4ffb79787079d306f69",
+        "state_84e4aeed49ec51b46acef293a8f9fb77"
+      ],
+      "holm_stepdown": "fail",
+      "reason": {
+        "primary": "事件更稳，但幅度低于预设的 0.10",
+        "primary_index": 5,
+        "notes": [],
+        "rung4_disabled": "偏移没有 r=0 成败类。逐 slot 率与必要条件计数见 results.json:M.per_slot；即使必要条件未被违反，也不能据此证明原生三成一败的构造前提。"
+      },
+      "necessity_holds": true,
+      "states_expected": 30,
+      "tested": true
+    },
+    "E_hold": {
+      "states_total": 30,
+      "states_used": 30,
+      "excluded": 0,
+      "base_rate": 0.9422619047619047,
+      "rho": 0.33266289907766333,
+      "rho_success_paired": 0.34805550127027546,
+      "delta_rho": 0.015392602192612126,
+      "delta_rho_within": 0.019914104418390515,
+      "within_states": 25,
+      "holm": {
+        "lo": -0.06205924689360657,
+        "hi": 0.08299709349462807,
+        "alpha": 0.05
+      },
+      "bootstrap": {
+        "point_median": 0.015247938637986014,
+        "lo95": -0.06205924689360657,
+        "hi95": 0.08299709349462807,
+        "p_le_zero": 0.345,
+        "n_valid": 2000
+      },
+      "included": true,
+      "precondition_count_ok": true,
+      "precondition_base_ok": true,
+      "effective_states": 30,
+      "grid_states": 30,
+      "state_ids": [
+        "state_66975859a1227f97838d796aab84d541",
+        "state_34315f3ed4f40291fcfecfd8a699d041",
+        "state_0453b6347c59bb94eb3e69b60132f848",
+        "state_a7809109b42375c9e62757d179e513b1",
+        "state_8425f1b552c02d7b74f26f8b3df41c08",
+        "state_5f853f68c3f972623c5359157e22b18a",
+        "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+        "state_1d145190d9bc05d922eb3cabf742fca2",
+        "state_0574e83678f65144002ba242798287c9",
+        "state_658d110db7d46447d1b7d7f8e794a285",
+        "state_76ca43a20daf62ee8ace06978d0723dd",
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        "state_b41915550aba554600245cc1eb83f21a",
+        "state_6d094a997d912aac3fffe9451a4abe72",
+        "state_ca0da09ea5510b186c7f3a85dfcfb569",
+        "state_a6e254f10349e72d7353cc206c6c3b01",
+        "state_030c8e9a5f05ca0e9b30ff8498051a89",
+        "state_6c4621301597a7881524e82980b730a7",
+        "state_73c45ca35a112515eaefb9c86728c20d",
+        "state_0045d32c467256da93ce62dd33409940",
+        "state_8a2a4e5b0b2e4faefb4152611006b451",
+        "state_0ca0332034c97347f1b12016ac4208e3",
+        "state_357e1c5220d2de0a0c6efce154407ac8",
+        "state_e55b2cf13a54271641de613a3eec4147",
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        "state_52ef05572231cd1b2f135157824cf972",
+        "state_52d659fa85f3dbb51280f71be3be4634",
+        "state_bac255caa1589cf96bb012033950bf96",
+        "state_aa920ca307ade4ffb79787079d306f69",
+        "state_84e4aeed49ec51b46acef293a8f9fb77"
+      ],
+      "holm_stepdown": "not_tested_blocked_earlier",
+      "reason": {
+        "primary": "事件的候选差异与成败一样会被续跑重抽（差异小于 0.10）",
+        "primary_index": 8,
+        "notes": []
+      },
+      "necessity_holds": null,
+      "states_expected": 30,
+      "tested": true
+    },
+    "E_drop": {
+      "states_total": 30,
+      "states_used": 30,
+      "excluded": 0,
+      "base_rate": 0.047619047619047616,
+      "base_rate_joint_lift": 0.047619047619047616,
+      "rho": 0.21428571428571425,
+      "rho_success_paired": 0.34805550127027546,
+      "delta_rho": 0.1337697869845612,
+      "delta_rho_within": 0.11655566127497621,
+      "within_states": 11,
+      "holm": {
+        "lo": -0.19526040836399003,
+        "hi": 0.2939010926994617,
+        "alpha": 0.025
+      },
+      "bootstrap": {
+        "point_median": 0.13265454782855896,
+        "lo95": -0.10910750453450997,
+        "hi95": 0.2752765874469612,
+        "p_le_zero": 0.0795,
+        "n_valid": 2000
+      },
+      "included": true,
+      "precondition_count_ok": true,
+      "precondition_base_ok": true,
+      "effective_states": 12,
+      "grid_states": 30,
+      "state_ids": [
+        "state_66975859a1227f97838d796aab84d541",
+        "state_34315f3ed4f40291fcfecfd8a699d041",
+        "state_0453b6347c59bb94eb3e69b60132f848",
+        "state_a7809109b42375c9e62757d179e513b1",
+        "state_8425f1b552c02d7b74f26f8b3df41c08",
+        "state_5f853f68c3f972623c5359157e22b18a",
+        "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+        "state_1d145190d9bc05d922eb3cabf742fca2",
+        "state_0574e83678f65144002ba242798287c9",
+        "state_658d110db7d46447d1b7d7f8e794a285",
+        "state_76ca43a20daf62ee8ace06978d0723dd",
+        "state_0ff3b0737833da32b2d4c6c227b3c57a",
+        "state_b41915550aba554600245cc1eb83f21a",
+        "state_6d094a997d912aac3fffe9451a4abe72",
+        "state_ca0da09ea5510b186c7f3a85dfcfb569",
+        "state_a6e254f10349e72d7353cc206c6c3b01",
+        "state_030c8e9a5f05ca0e9b30ff8498051a89",
+        "state_6c4621301597a7881524e82980b730a7",
+        "state_73c45ca35a112515eaefb9c86728c20d",
+        "state_0045d32c467256da93ce62dd33409940",
+        "state_8a2a4e5b0b2e4faefb4152611006b451",
+        "state_0ca0332034c97347f1b12016ac4208e3",
+        "state_357e1c5220d2de0a0c6efce154407ac8",
+        "state_e55b2cf13a54271641de613a3eec4147",
+        "state_f12b07a5c2e04f8eb8b903e3621b5bf9",
+        "state_52ef05572231cd1b2f135157824cf972",
+        "state_52d659fa85f3dbb51280f71be3be4634",
+        "state_bac255caa1589cf96bb012033950bf96",
+        "state_aa920ca307ade4ffb79787079d306f69",
+        "state_84e4aeed49ec51b46acef293a8f9fb77"
+      ],
+      "holm_stepdown": "not_tested_blocked_earlier",
+      "reason": {
+        "primary": "不确定：功效不足以区分无差异与 0.10 的差异",
+        "primary_index": 6,
+        "notes": [],
+        "rung4_disabled": "偏移没有 r=0 成败类。逐 slot 率与必要条件计数见 results.json:M.per_slot；即使必要条件未被违反，也不能据此证明原生三成一败的构造前提。"
+      },
+      "necessity_holds": null,
+      "states_expected": 30,
+      "tested": true
+    }
+  },
+  "rho_success_M": 0.34805550127027546,
+  "exclusion_counts": {
+    "E_contact": 0,
+    "E_lift": 0,
+    "E_hold": 0,
+    "E_drop": 0
+  },
+  "design": {
+    "final": true,
+    "partial": false,
+    "coverage": "M 30/30",
+    "layers": {
+      "M": {
+        "grid_states": 30,
+        "states_expected": 30
+      }
+    },
+    "offsets_expected": 1440,
+    "offsets_found": 1440,
+    "native_reused": 240,
+    "protocol_sha256": "cdeec089288c5c151379b51e2043d50a34bff3b98add4550e5765c9ae0a28e02",
+    "exploratory_extension": true,
+    "candidate_count": 7,
+    "column_count": 8,
+    "bootstrap": {
+      "n": 2000,
+      "seed": 195
+    }
+  },
+  "holm_order": [
+    "E_contact",
+    "E_lift",
+    "E_drop",
+    "E_hold"
+  ],
+  "holm_stepdown": [
+    {
+      "label": "E_contact",
+      "own_interval_would_pass": true,
+      "status": "pass",
+      "alpha": 0.0125
+    },
+    {
+      "label": "E_lift",
+      "own_interval_would_pass": false,
+      "status": "fail",
+      "alpha": 0.016666666666666666
+    },
+    {
+      "label": "E_drop",
+      "own_interval_would_pass": false,
+      "status": "not_tested_blocked_earlier",
+      "alpha": 0.025
+    },
+    {
+      "label": "E_hold",
+      "own_interval_would_pass": false,
+      "status": "not_tested_blocked_earlier",
+      "alpha": 0.05
+    }
+  ],
+  "third_branch": {
+    "applies": true,
+    "rho_success": 0.34805550127027546,
+    "rho_values": [
+      0.34805550127027546,
+      0.1853425385023898,
+      0.2697278911564626,
+      0.33266289907766333,
+      0.21428571428571425
+    ],
+    "events_without_variation": [],
+    "note": "the formal decision requires numeric M-layer rho_success and numeric rho for every event, all < 0.5",
+    "statement": "M 层偏移候选由候选差异主导；不外推至总体或原生候选",
+    "scope": "（结论限定于 M 层：M 层是按 r=0 有失败筛出的，不能推广到全体状态）"
+  },
+  "necessity_premise": {
+    "E_contact": {
+      "candidates": 210,
+      "violations": 7,
+      "worst_gap": 1.0,
+      "holds": false
+    },
+    "E_lift": {
+      "candidates": 210,
+      "violations": 0,
+      "worst_gap": 0.0,
+      "holds": true
+    }
+  },
+  "G1_prime": {
+    "point": 0.17575396825396827,
+    "lo": 0.11602507525998915,
+    "hi": 0.23218136160714278,
+    "pass": true,
+    "tested": true
+  },
+  "G2_prime": {
+    "pass": true,
+    "passed_events": [
+      "E_contact"
+    ],
+    "main_event": "E_contact",
+    "tested": true
+  }
+}

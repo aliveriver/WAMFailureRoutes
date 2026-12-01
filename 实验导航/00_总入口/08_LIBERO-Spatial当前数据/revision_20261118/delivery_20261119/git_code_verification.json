@@ -1,0 +1,23 @@
+{
+  "server_repository": "/srv/wam/code/WAMFailureRoutes",
+  "server_git_head_before_local_commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+  "local_git_commit": "f7dae75",
+  "server_runtime_code": {
+    "spatial_finalize.py": {
+      "path": "/srv/wam/code/WAMFailureRoutes/spatial_finalize.py",
+      "sha256": "20e26c0ef76266e00137bb3525ea798db2ea03e3e0a070f81906a8650b9bd15f",
+      "bytes": 31140
+    },
+    "spatial_directory.py": {
+      "path": "/srv/wam/code/WAMFailureRoutes/spatial_directory.py",
+      "sha256": "f873d7a0585540507c4ca709d31dd5bf9053bdc20e09c3a9da8e931137c5d47a",
+      "bytes": 11122
+    },
+    "spatial_delivery.py": {
+      "path": "/srv/wam/code/WAMFailureRoutes/spatial_delivery.py",
+      "sha256": "86dc84a5ba7dfa48c924ca448ded694d68aac39fc6b624049923031ebfe17581",
+      "bytes": 9584
+    }
+  },
+  "note": "服务器运行代码由 execution 绑定 d9c1b1f...。本地提交包含审计和目录工具，服务器交付按字节哈希核验。"
+}

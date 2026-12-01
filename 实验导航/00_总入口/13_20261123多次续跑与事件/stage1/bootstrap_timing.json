@@ -1,0 +1,30 @@
+{
+ "states": 30,
+ "K": 8,
+ "per_call_ms": {
+  "resample": 0.11,
+  "components": 1.62,
+  "rho_delta": 3.1,
+  "rank": 66.88,
+  "delta_rho_within": 2.19
+ },
+ "per_resample_full_gate_ms": 343.7,
+ "projection": [
+  {
+   "n_boot": 200,
+   "seconds": 68.7,
+   "minutes": 1.15
+  },
+  {
+   "n_boot": 400,
+   "seconds": 137.5,
+   "minutes": 2.29
+  },
+  {
+   "n_boot": 2000,
+   "seconds": 687.4,
+   "minutes": 11.46
+  }
+ ],
+ "note": "measured on synthetic data of the frozen shape; the real run also reads 1640 hdf5 files once, which is a separate fixed cost"
+}

@@ -1,0 +1,4 @@
+CONTROLLED_AUDIT_SERVER_COMMIT=d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056 /srv/wam/user/.local/bin/uv run --offline --no-project python controlled_cpu_audit.py --repo /srv/wam/code/WAMFailureRoutes --data-root /srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115 --output-dir /srv/wam/data/WAMFailureRoutes/audits/controlled_action_consequence_20261115_cpu
+
+Second identical run command
+CONTROLLED_AUDIT_SERVER_COMMIT=d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056 /srv/wam/user/.local/bin/uv run --offline --no-project python controlled_cpu_audit.py --repo /srv/wam/code/WAMFailureRoutes --data-root /srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115 --output-dir /srv/wam/data/WAMFailureRoutes/audits/controlled_action_consequence_20261115_cpu

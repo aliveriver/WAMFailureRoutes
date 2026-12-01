@@ -1,0 +1,45 @@
+{
+ "K": 7,
+ "rows": [
+  {
+   "label": "success",
+   "states": 8,
+   "sigma2_r_observed": 0.04910714285714286,
+   "sigma2_r_independence": 0.04591836809693876,
+   "ratio": 1.0694444269768526,
+   "implied_within_column_corr": -0.0694444269768526
+  },
+  {
+   "label": "E_contact",
+   "states": 8,
+   "sigma2_r_observed": 0.0,
+   "sigma2_r_independence": 9.999999707180686e-10,
+   "ratio": 0.0,
+   "implied_within_column_corr": 1.0
+  },
+  {
+   "label": "E_lift",
+   "states": 8,
+   "sigma2_r_observed": 0.03571428571428571,
+   "sigma2_r_independence": 0.03443877632270406,
+   "ratio": 1.0370370125706458,
+   "implied_within_column_corr": -0.037037012570645844
+  },
+  {
+   "label": "E_hold",
+   "states": 8,
+   "sigma2_r_observed": 122.05505952380952,
+   "sigma2_r_independence": 9.999999707180686e-10,
+   "ratio": 122055063097.8175,
+   "implied_within_column_corr": -122055063096.8175
+  },
+  {
+   "label": "E_drop",
+   "states": 8,
+   "sigma2_r_observed": 0.010416666666666668,
+   "sigma2_r_independence": 0.011479592742984693,
+   "ratio": 0.9074073357726395,
+   "implied_within_column_corr": 0.09259266422736045
+  }
+ ]
+}

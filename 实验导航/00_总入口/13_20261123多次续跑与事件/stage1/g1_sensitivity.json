@@ -1,0 +1,24 @@
+{
+ "usable": 8,
+ "total": 30,
+ "OL_full": 0.09999999999999999,
+ "O1_full": 0.11875000000000001,
+ "top": [
+  {
+   "state": "state_8425f1b552c02d7b74f26f8b3df41c08",
+   "OL": 0.35
+  },
+  {
+   "state": "state_1d145190d9bc05d922eb3cabf742fca2",
+   "OL": 0.25
+  },
+  {
+   "state": "state_5f853f68c3f972623c5359157e22b18a",
+   "OL": 0.1
+  },
+  {
+   "state": "state_f9fbf7ec2a73683e5c661ba4e5f8e62d",
+   "OL": 0.1
+  }
+ ]
+}

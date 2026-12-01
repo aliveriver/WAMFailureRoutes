@@ -1,0 +1,41 @@
+{
+  "step_success": {
+    "writer": "controlled_runtime.py branch(): env.check_success() after every env.step()",
+    "hdf5": "truth/success",
+    "status": "present",
+    "recomputed_records": 168
+  },
+  "controller_state": {
+    "writer": "controller_state() -> capture() -> branch()",
+    "hdf5": "truth/controller_json",
+    "status": "present and parseable",
+    "scope": "Recorded controller fields, not a standalone proof of complete restorable simulator state.",
+    "all_frame_keys": [
+      "control_dim",
+      "environment_time",
+      "environment_timestep",
+      "goal_ori",
+      "goal_pos",
+      "gripper_current_action",
+      "initial_joint",
+      "interpolator_ori",
+      "interpolator_pos",
+      "kd",
+      "kp",
+      "new_update",
+      "numpy_random",
+      "ori_ref",
+      "python_random",
+      "relative_ori"
+    ]
+  },
+  "contact_time": {
+    "hdf5": "truth/finger_contacts",
+    "definition": "First stored control-step index with any recorded target/finger contact; index 0 means already touching at the branch start.",
+    "scope": "Observed contact at stored control steps, not exact substep contact onset.",
+    "status": "derivable"
+  },
+  "grasp_drop_placement_events": {
+    "status": "require separate operational definitions"
+  }
+}

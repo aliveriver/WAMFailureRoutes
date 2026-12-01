@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "fresh_generation_performed": false,
+  "scope": "Independent verification of stored interface traces, input arithmetic and RGB artifacts",
+  "checks": [
+    {
+      "candidate_id": "8edefc19a978ef466371c55384ae2af73185850181cb6888b8f41adbe90d614d",
+      "raw_actions_exact": true,
+      "normalized_actions_exact": true,
+      "actual_DiT_bfloat16_exact": true,
+      "decoded_RGB_matches_shared_cache": true
+    },
+    {
+      "candidate_id": "e4347b257786eb4bacfdb523c3df85a032c32859cb994df7a3e6add846411414",
+      "raw_actions_exact": true,
+      "normalized_actions_exact": true,
+      "actual_DiT_bfloat16_exact": true,
+      "decoded_RGB_matches_shared_cache": true
+    },
+    {
+      "candidate_id": "1cf29f267583e1d41061b43cb3bbc7e6d10e7ccf3c4e64ffcbbda40648eb6589",
+      "raw_actions_exact": true,
+      "normalized_actions_exact": true,
+      "actual_DiT_bfloat16_exact": true,
+      "decoded_RGB_matches_shared_cache": true
+    },
+    {
+      "candidate_id": "9fc0172c58fec2c57c2743621307e6b020926673354fd507b7aa73bb0f7a4a2d",
+      "raw_actions_exact": true,
+      "normalized_actions_exact": true,
+      "actual_DiT_bfloat16_exact": true,
+      "decoded_RGB_matches_shared_cache": true
+    }
+  ],
+  "test_opened": false
+}

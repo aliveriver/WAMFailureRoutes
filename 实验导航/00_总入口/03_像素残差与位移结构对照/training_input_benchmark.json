@@ -1,0 +1,13 @@
+{
+  "original": {
+    "windows": 256,
+    "seconds": 1.202652346000832,
+    "windows_per_second": 212.8628450701271
+  },
+  "cached": {
+    "windows": 256,
+    "seconds": 0.4273483050001232,
+    "windows_per_second": 599.0429750269542
+  },
+  "scope": "CPU data loading only; identical source-balanced 256-window index stream, batch4, workers2; no GPU task or training update"
+}

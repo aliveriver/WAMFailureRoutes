@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "status": "retained_pending_recreatability_audit",
+  "root": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/tmp",
+  "files": 15230,
+  "bytes": 2698386136,
+  "gib": 2.5130679234862328,
+  "classes": [
+    "attempts",
+    "model_queries"
+  ],
+  "cleanup_policy": "No deletion. Retain until explicit usage, reproducibility and re-creatability audit passes.",
+  "reason": "Model query intermediates remain part of the pilot execution trace and are not included in the local delivery bundle.",
+  "time": "2026-11-16T12:54:26.064734+00:00"
+}

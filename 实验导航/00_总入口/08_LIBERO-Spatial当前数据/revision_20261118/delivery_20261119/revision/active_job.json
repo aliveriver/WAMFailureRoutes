@@ -1,0 +1,71 @@
+{
+  "stage": "collect",
+  "started_at": "2026-11-19T07:56:27.711599+00:00",
+  "gpu": {
+    "index": "3",
+    "uuid": "GPU-b07593c7-6544-2868-0f2a-1d1da62d655a",
+    "memory_used_mib": 2.0
+  },
+  "egl_mapping": [
+    {
+      "egl_index": 0,
+      "cuda_physical_index": 0
+    },
+    {
+      "egl_index": 1,
+      "cuda_physical_index": 1
+    },
+    {
+      "egl_index": 2,
+      "cuda_physical_index": 2
+    },
+    {
+      "egl_index": 3,
+      "cuda_physical_index": 3
+    }
+  ],
+  "CUDA_VISIBLE_DEVICES": "3",
+  "MUJOCO_EGL_DEVICE_ID": "3",
+  "command": [
+    "/srv/wam/user/.local/bin/uv",
+    "run",
+    "--offline",
+    "--no-project",
+    "--python",
+    "/srv/wam/user/LIBERO-plus/.venv/bin/python",
+    "python",
+    "-B",
+    "/srv/wam/code/WAMFailureRoutes/spatial_revision.py",
+    "worker",
+    "--stage",
+    "collect"
+  ],
+  "job_id": "quantum_collect_1795074986",
+  "log": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/quantum_collect_1795074986.log",
+  "code": {
+    "commit": "d9c1b1f88387fbec39f1cb93fe12d22cb7bd5056",
+    "tracked_patch_sha256": "24064d6928f5ec217c2799bb7d999fa95014932cea4ac75cf13b361cc55697a3",
+    "files": {
+      "controlled_audit.py": "8fe022e467c3bf9b1867f6486d4a9aa29429012a139e2d885d4c257624d32d6f",
+      "controlled_common.py": "b2ee63adfc19668c76cd9af37c0a36dfba2f17390f85f9efe143087391ca52fa",
+      "controlled_consequence.py": "d2b6d26b2e7e92f40df9b552ed14cb271536038cd57255160a6985f5883e2eb4",
+      "controlled_contracts.py": "8dd2bbaca3ac4570ed649f3d441177fef39d4eb7e4c2867aa1a374ba06073afe",
+      "controlled_cpu_audit.py": "da56436eed4c05ea19ac3f5348b3b5f67c5acd52433531b6a0636cdf0cf8f5cc",
+      "controlled_features.py": "bcde606491a15ec2fa77727dafa52ffb9b75caccd12d99d97fe21804e21034fc",
+      "controlled_image_diagnostic.py": "d0603e4c9f2be07be5920789f01a1911393559817bfe4c120ac6ac98fefcf4ed",
+      "controlled_independent.py": "347118aeb7deb69670abf6abe3c4fd5650e2b7ff180bfaff3e57663c8277a6f1",
+      "controlled_inventory.py": "db3bb49adcc595eace8d1de72d461354828f956be126a6fb9bc36f5c58ad563b",
+      "controlled_metadata_audit.py": "140c59b09ffffbd716c9554364b41a3449b68f35dc844e30bf84995dffc6b083",
+      "controlled_model.py": "c137dd68baead99af8623737c5c34dcd569f535ff117ed29472fd5fa0dddc8d1",
+      "controlled_preview.py": "39d16a1022d19c6163c30886066c74e84de2d2ff6b201590c60a44a737f80453",
+      "controlled_restore.py": "63a4c60e8b1b844c7187e63943e444ad6ba813424a17e800ca7498cee430b192",
+      "controlled_runtime.py": "a375bc34692310b66ff856d8e3472a72319df822cf2bb549b9189ed9f0823772",
+      "controlled_schema_audit.py": "0349571e7abbd582befdff60f93a783b2ceae587935b3ef4f45d72ad6decba5b",
+      "spatial_revision.py": "29132d9d5545dea6d0e25c3d7a07d30129a9fc34e5ea8967aac90a3c194bf794"
+    },
+    "collection_sha256": "d6e77e4c07348f200bc5f78811feaa4c8f4225b4b18e648130bd15b6b5d70179"
+  },
+  "pid": 2991253,
+  "ended_at": "2026-11-19T08:42:30.076241+00:00",
+  "exit_code": 0
+}

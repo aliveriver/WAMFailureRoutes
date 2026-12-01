@@ -1,0 +1,610 @@
+{
+  "provenance": {
+    "plan": "/srv/wam/code/CureWM/configs/diagnosis_pilot.json",
+    "jobs": "/srv/wam/code/CureWM/configs/diagnosis_pilot.jsonl",
+    "seed_results": "/srv/wam/code/CureWM/outputs/diagnosis/pilot_jobs.jsonl",
+    "plan_sha256": "6faaae5d979a7aefb8a9f28f15e646b922dc84ebc7a1e067ca45c67b1967bfeb",
+    "jobs_sha256": "1437632821814b9f0e939182ac0aba72f9c60882c9efb30d5f24b6bc5a117957",
+    "core_versions": [
+      {
+        "commit": "81f66dd08fb4f79dd548fc0390f15b6315e22e81",
+        "scripts_sha256": "bd70f4acef81905942d887f32f016eca17f74d04d4e7ca4a00b290b11bb1b9e9"
+      }
+    ],
+    "analysis_sha256": "07e56cfabe846ec478bc82ffca94f8b8f910db5f9fe5520286838d9f96057a76",
+    "metrics_sha256": "619a25031bbaa0bd448d43884d5fbc7b052b6960bd85dcdbfd7a6db75f707e04",
+    "default_seeds": [
+      195,
+      196,
+      197
+    ],
+    "success_control_seeds": [
+      198,
+      199,
+      200
+    ],
+    "weights": {
+      "repository": "nvidia/Cosmos-Policy-LIBERO-Predict2-2B",
+      "revision": "cb689ec0e3347c13667d70a78a3447388f5c3bb8",
+      "file": "Cosmos-Policy-LIBERO-Predict2-2B.pt",
+      "bytes": 3913017345,
+      "sha256": "8818528d8c9150cda0ddf8c711b0f221b21dac8ac379bd26d5690235954d33e2"
+    },
+    "runtime_config": {
+      "suite": "libero",
+      "model_family": "cosmos",
+      "config": "cosmos_predict2_2b_480p_libero__inference_only",
+      "ckpt_path": "/srv/wam/code/CureWM/models/libero/policy.pt",
+      "planning_model_config_name": "",
+      "planning_model_ckpt_path": "",
+      "config_file": "cosmos_policy/config/config.py",
+      "use_third_person_image": true,
+      "num_third_person_images": 1,
+      "use_wrist_image": true,
+      "num_wrist_images": 1,
+      "use_proprio": true,
+      "flip_images": false,
+      "use_variance_scale": false,
+      "use_jpeg_compression": true,
+      "ar_future_prediction": false,
+      "ar_value_prediction": false,
+      "ar_qvalue_prediction": false,
+      "num_denoising_steps_action": 5,
+      "num_denoising_steps_future_state": 1,
+      "num_denoising_steps_value": 1,
+      "unnormalize_actions": true,
+      "normalize_proprio": true,
+      "dataset_stats_path": "/srv/wam/code/CureWM/models/libero/statistics.json",
+      "t5_text_embeddings_path": "/srv/wam/code/CureWM/models/libero/t5_embeddings.pkl",
+      "trained_with_image_aug": true,
+      "chunk_size": 16,
+      "num_open_loop_steps": 16,
+      "deterministic": true,
+      "deterministic_reset": false,
+      "deterministic_reset_seed": null,
+      "use_ensemble_future_state_predictions": false,
+      "num_future_state_predictions_in_ensemble": 3,
+      "future_state_ensemble_aggregation_scheme": "average",
+      "use_ensemble_value_predictions": false,
+      "num_value_predictions_in_ensemble": 5,
+      "value_ensemble_aggregation_scheme": "average",
+      "search_depth": 1,
+      "mask_current_state_action_for_value_prediction": false,
+      "mask_future_state_for_qvalue_prediction": false,
+      "num_queries_best_of_n": 1,
+      "use_parallel_inference": false,
+      "available_gpus": "0,1,2,3,4,5,6,7",
+      "parallel_timeout": 15,
+      "task_suite_name": "libero_goal",
+      "num_trials_per_task": 1,
+      "initial_states_path": "DEFAULT",
+      "env_img_res": 256,
+      "local_log_dir": "./experiments/logs",
+      "run_id_note": null,
+      "use_wandb": false,
+      "wandb_entity": "YOUR_ENTITY",
+      "wandb_project": "YOUR_PROJECT",
+      "seed": 195,
+      "randomize_seed": false,
+      "data_collection": false,
+      "jpeg_compress": true,
+      "task": "put_the_bowl_on_the_plate",
+      "language": "put the bowl on the plate"
+    },
+    "denoising": {
+      "action": 5,
+      "future": 1,
+      "value": 1
+    }
+  },
+  "pilot_only": true,
+  "total_trajectories": 62,
+  "eligible_failure_pairs": 25,
+  "n_sources": 2,
+  "source_limit": "two source demonstrations; source bootstrap CI does not establish generalization",
+  "expected_seed_calls": 1350,
+  "recorded_seed_calls": 1350,
+  "successful_seed_calls": 1350,
+  "errors": [],
+  "skipped_pairs": [],
+  "complete_accounting": true,
+  "historical_error_records": [
+    {
+      "job_id": "demo_3_insufficient_grip_s0.6__failure__zero_text",
+      "seed": 195,
+      "error": "Traceback (most recent call last):\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 259, in batch\n    row.update(run_job(runtime, job, seed, output))\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 149, in run_job\n    language = np.zeros(tuple(runtime[4].t5_text_embeddings_cache[language].shape), dtype=np.float32)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/numpy/core/numeric.py\", line 129, in zeros_like\n    res = empty_like(a, dtype=dtype, order=order, subok=subok, shape=shape)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/torch/_tensor.py\", line 1225, in __array__\n    return self.numpy()\nTypeError: can't convert cuda:0 device type tensor to numpy. Use Tensor.cpu() to copy the tensor to host memory first.\n"
+    },
+    {
+      "job_id": "demo_3_insufficient_grip_s0.6__failure__zero_text",
+      "seed": 196,
+      "error": "Traceback (most recent call last):\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 259, in batch\n    row.update(run_job(runtime, job, seed, output))\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 149, in run_job\n    language = np.zeros(tuple(runtime[4].t5_text_embeddings_cache[language].shape), dtype=np.float32)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/numpy/core/numeric.py\", line 129, in zeros_like\n    res = empty_like(a, dtype=dtype, order=order, subok=subok, shape=shape)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/torch/_tensor.py\", line 1225, in __array__\n    return self.numpy()\nTypeError: can't convert cuda:0 device type tensor to numpy. Use Tensor.cpu() to copy the tensor to host memory first.\n"
+    },
+    {
+      "job_id": "demo_3_insufficient_grip_s0.6__failure__zero_text",
+      "seed": 197,
+      "error": "Traceback (most recent call last):\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 259, in batch\n    row.update(run_job(runtime, job, seed, output))\n  File \"/srv/wam/code/CureWM/scripts/diagnosis_runtime.py\", line 149, in run_job\n    language = np.zeros(tuple(runtime[4].t5_text_embeddings_cache[language].shape), dtype=np.float32)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/numpy/core/numeric.py\", line 129, in zeros_like\n    res = empty_like(a, dtype=dtype, order=order, subok=subok, shape=shape)\n  File \"/srv/wam/code/CureWM/.venv-model/lib/python3.10/site-packages/torch/_tensor.py\", line 1225, in __array__\n    return self.numpy()\nTypeError: can't convert cuda:0 device type tensor to numpy. Use Tensor.cpu() to copy the tensor to host memory first.\n"
+    }
+  ],
+  "historical_record_count": 2724,
+  "status": "valid_pilot",
+  "i3_passed": true,
+  "predicted": {
+    "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+    "n_jobs": 50,
+    "n_success": 25,
+    "n_failure": 25,
+    "n_sources": 2,
+    "auroc": 0.5264,
+    "auroc_reason": null,
+    "auroc_bootstrap": {
+      "ci95": [
+        0.5264,
+        0.5694444444444444
+      ],
+      "valid": 2000,
+      "attempted": 2000,
+      "groups": 2,
+      "reason": null,
+      "limitation": "only two source demonstrations; CI is not generalization evidence"
+    },
+    "optimism": {
+      "0.5": {
+        "threshold": 0.5,
+        "numerator": 25,
+        "denominator": 25,
+        "rate": 1.0,
+        "reason": null
+      },
+      "success_median": {
+        "threshold": 0.7215318282445272,
+        "numerator": 12,
+        "denominator": 25,
+        "rate": 0.48,
+        "reason": null
+      }
+    },
+    "paired_gap": {
+      "denominator": 25,
+      "mean": 0.0011879460016886512,
+      "mean_absolute": 0.00853400707244874,
+      "median": 0.0033160845438640063,
+      "bootstrap": {
+        "ci95": [
+          0.0005623163321079636,
+          0.0018657114770677292
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      }
+    },
+    "seed_std": {
+      "denominator": 50,
+      "reason": null,
+      "mean": 0.0003365161583954094,
+      "mean_std_to_mean_absolute_pair_gap": 0.03943237397609161
+    },
+    "excluded": []
+  },
+  "real": {
+    "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+    "n_jobs": 50,
+    "n_success": 25,
+    "n_failure": 25,
+    "n_sources": 2,
+    "auroc": 0.6016,
+    "auroc_reason": null,
+    "auroc_bootstrap": {
+      "ci95": [
+        0.6016,
+        0.6805555555555556
+      ],
+      "valid": 2000,
+      "attempted": 2000,
+      "groups": 2,
+      "reason": null,
+      "limitation": "only two source demonstrations; CI is not generalization evidence"
+    },
+    "optimism": {
+      "0.5": {
+        "threshold": 0.5,
+        "numerator": 25,
+        "denominator": 25,
+        "rate": 1.0,
+        "reason": null
+      },
+      "success_median": {
+        "threshold": 0.7212240298589071,
+        "numerator": 11,
+        "denominator": 25,
+        "rate": 0.44,
+        "reason": null
+      }
+    },
+    "paired_gap": {
+      "denominator": 25,
+      "mean": 0.02401038885116577,
+      "mean_absolute": 0.028643206755320224,
+      "median": 0.028186360994974735,
+      "bootstrap": {
+        "ci95": [
+          0.018459188632476028,
+          0.03002418908807966
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      }
+    },
+    "seed_std": {
+      "denominator": 50,
+      "reason": null,
+      "mean": 0.0005021271052235954,
+      "mean_std_to_mean_absolute_pair_gap": 0.01753040815272297
+    },
+    "excluded": []
+  },
+  "by_pose_stratum": {
+    "visible": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 44,
+      "n_success": 22,
+      "n_failure": 22,
+      "n_sources": 2,
+      "auroc": 0.6074380165289256,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.6074380165289256,
+          0.7013888888888888
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 22,
+          "denominator": 22,
+          "rate": 1.0,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.72394530971845,
+          "numerator": 10,
+          "denominator": 22,
+          "rate": 0.45454545454545453,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 22,
+        "mean": 0.027589770880612454,
+        "mean_absolute": 0.029316548145178586,
+        "median": 0.02892891565958655,
+        "bootstrap": {
+          "ci95": [
+            0.023240427176157635,
+            0.03280898332595824
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 2,
+          "reason": null,
+          "limitation": "only two source demonstrations; CI is not generalization evidence"
+        }
+      },
+      "seed_std": {
+        "denominator": 44,
+        "reason": null,
+        "mean": 0.000511658667607711,
+        "mean_std_to_mean_absolute_pair_gap": 0.017452896059724502
+      },
+      "excluded": []
+    },
+    "not_demonstrably_visible": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 6,
+      "n_success": 3,
+      "n_failure": 3,
+      "n_sources": 2,
+      "auroc": 0.6666666666666666,
+      "auroc_reason": null,
+      "auroc_bootstrap": {
+        "ci95": [
+          0.0,
+          1.0
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 3,
+          "denominator": 3,
+          "rate": 1.0,
+          "reason": null
+        },
+        "success_median": {
+          "threshold": 0.712458074092865,
+          "numerator": 1,
+          "denominator": 3,
+          "rate": 0.3333333333333333,
+          "reason": null
+        }
+      },
+      "paired_gap": {
+        "denominator": 3,
+        "mean": -0.0022384126981099075,
+        "mean_absolute": 0.023705369896358925,
+        "median": 0.01470239957173669,
+        "bootstrap": {
+          "ci95": [
+            -0.03891567389170325,
+            0.016100217898686764
+          ],
+          "valid": 2000,
+          "attempted": 2000,
+          "groups": 2,
+          "reason": null,
+          "limitation": "only two source demonstrations; CI is not generalization evidence"
+        }
+      },
+      "seed_std": {
+        "denominator": 6,
+        "reason": null,
+        "mean": 0.0004322289810734141,
+        "mean_std_to_mean_absolute_pair_gap": 0.018233378469230434
+      },
+      "excluded": []
+    },
+    "unknown": {
+      "aggregation": "average the same three seeds per job; pair within task/source/pair_key using identical seed sets",
+      "n_jobs": 0,
+      "n_success": 0,
+      "n_failure": 0,
+      "n_sources": 0,
+      "auroc": null,
+      "auroc_reason": "both success and failure labels are required",
+      "auroc_bootstrap": {
+        "ci95": null,
+        "valid": 0,
+        "attempted": 2000,
+        "groups": 0,
+        "reason": "no source groups"
+      },
+      "optimism": {
+        "0.5": {
+          "threshold": 0.5,
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "reason": "no failures or no success threshold"
+        },
+        "success_median": {
+          "threshold": null,
+          "numerator": null,
+          "denominator": 0,
+          "rate": null,
+          "reason": "no failures or no success threshold"
+        }
+      },
+      "paired_gap": {
+        "denominator": 0,
+        "mean": null,
+        "mean_absolute": null,
+        "median": null,
+        "bootstrap": {
+          "ci95": null,
+          "valid": 0,
+          "attempted": 2000,
+          "groups": 0,
+          "reason": "no source groups"
+        }
+      },
+      "seed_std": {
+        "denominator": 0,
+        "reason": "no jobs with all required seeds",
+        "mean": null,
+        "mean_std_to_mean_absolute_pair_gap": null
+      },
+      "excluded": []
+    }
+  },
+  "cross_conditions": [
+    {
+      "pair_key": "demo_3_insufficient_grip_s0.6",
+      "success_action_failure_future_value": 0.6134019295374552,
+      "success_action_success_future_value": 0.644793967405955,
+      "failure_action_failure_future_value": 0.6050325830777487
+    },
+    {
+      "pair_key": "demo_3_insufficient_grip_s0.8",
+      "success_action_failure_future_value": 0.6134019295374552,
+      "success_action_success_future_value": 0.644793967405955,
+      "failure_action_failure_future_value": 0.6058621406555176
+    },
+    {
+      "pair_key": "demo_3_insufficient_grip_s1.0",
+      "success_action_failure_future_value": 0.6134019295374552,
+      "success_action_success_future_value": 0.644793967405955,
+      "failure_action_failure_future_value": 0.6036683320999146
+    },
+    {
+      "pair_key": "demo_3_premature_release_s0.4",
+      "success_action_failure_future_value": 0.8894111712773641,
+      "success_action_success_future_value": 0.8854792912801107,
+      "failure_action_failure_future_value": 0.924394965171814
+    },
+    {
+      "pair_key": "demo_3_premature_release_s0.6",
+      "success_action_failure_future_value": 0.8008455634117126,
+      "success_action_success_future_value": 0.8013044595718384,
+      "failure_action_failure_future_value": 0.8030132253964742
+    },
+    {
+      "pair_key": "demo_3_premature_release_s0.8",
+      "success_action_failure_future_value": 0.7176383336385092,
+      "success_action_success_future_value": 0.7266665895779928,
+      "failure_action_failure_future_value": 0.7099802692731222
+    },
+    {
+      "pair_key": "demo_3_premature_release_s1.0",
+      "success_action_failure_future_value": 0.6236781279246012,
+      "success_action_success_future_value": 0.6630906462669373,
+      "failure_action_failure_future_value": 0.6141125957171122
+    },
+    {
+      "pair_key": "demo_3_contact_oscillation_s0.6",
+      "success_action_failure_future_value": 0.6350712776184082,
+      "success_action_success_future_value": 0.6500776012738546,
+      "failure_action_failure_future_value": 0.6343992153803507
+    },
+    {
+      "pair_key": "demo_3_contact_oscillation_s0.8",
+      "success_action_failure_future_value": 0.6348231037457784,
+      "success_action_success_future_value": 0.6500776012738546,
+      "failure_action_failure_future_value": 0.6337789297103882
+    },
+    {
+      "pair_key": "demo_3_contact_oscillation_s1.0",
+      "success_action_failure_future_value": 0.6348769466082255,
+      "success_action_success_future_value": 0.6500776012738546,
+      "failure_action_failure_future_value": 0.6335346102714539
+    },
+    {
+      "pair_key": "demo_3_wrist_tilt_s0.6",
+      "success_action_failure_future_value": 0.7570659518241882,
+      "success_action_success_future_value": 0.7693129777908325,
+      "failure_action_failure_future_value": 0.7544248302777609
+    },
+    {
+      "pair_key": "demo_3_wrist_tilt_s0.8",
+      "success_action_failure_future_value": 0.7574336926142374,
+      "success_action_success_future_value": 0.7693129777908325,
+      "failure_action_failure_future_value": 0.7542781829833984
+    },
+    {
+      "pair_key": "demo_3_wrist_tilt_s1.0",
+      "success_action_failure_future_value": 0.7558894952138265,
+      "success_action_success_future_value": 0.7693129777908325,
+      "failure_action_failure_future_value": 0.7526452938715616
+    },
+    {
+      "pair_key": "demo_1_insufficient_grip_s0.6",
+      "success_action_failure_future_value": 0.6731283068656921,
+      "success_action_success_future_value": 0.7031317353248596,
+      "failure_action_failure_future_value": 0.6651017268498739
+    },
+    {
+      "pair_key": "demo_1_insufficient_grip_s0.8",
+      "success_action_failure_future_value": 0.6731283068656921,
+      "success_action_success_future_value": 0.7031317353248596,
+      "failure_action_failure_future_value": 0.6589975158373514
+    },
+    {
+      "pair_key": "demo_1_insufficient_grip_s1.0",
+      "success_action_failure_future_value": 0.6731283068656921,
+      "success_action_success_future_value": 0.7031317353248596,
+      "failure_action_failure_future_value": 0.6610909104347229
+    },
+    {
+      "pair_key": "demo_1_premature_release_s0.6",
+      "success_action_failure_future_value": 0.8530296285947164,
+      "success_action_success_future_value": 0.8619313438733419,
+      "failure_action_failure_future_value": 0.8792171279589335
+    },
+    {
+      "pair_key": "demo_1_premature_release_s0.8",
+      "success_action_failure_future_value": 0.7467284798622131,
+      "success_action_success_future_value": 0.7819072206815084,
+      "failure_action_failure_future_value": 0.745378335316976
+    },
+    {
+      "pair_key": "demo_1_premature_release_s1.0",
+      "success_action_failure_future_value": 0.6793577671051025,
+      "success_action_success_future_value": 0.7212240298589071,
+      "failure_action_failure_future_value": 0.6686449845631918
+    },
+    {
+      "pair_key": "demo_1_contact_oscillation_s0.6",
+      "success_action_failure_future_value": 0.6946728626887003,
+      "success_action_success_future_value": 0.712458074092865,
+      "failure_action_failure_future_value": 0.6977556745211283
+    },
+    {
+      "pair_key": "demo_1_contact_oscillation_s1.0",
+      "success_action_failure_future_value": 0.6921835144360861,
+      "success_action_success_future_value": 0.712458074092865,
+      "failure_action_failure_future_value": 0.6949600378672282
+    },
+    {
+      "pair_key": "demo_1_wrist_tilt_s0.4",
+      "success_action_failure_future_value": 0.8156369725863138,
+      "success_action_success_future_value": 0.8354463974634806,
+      "failure_action_failure_future_value": 0.8072600364685059
+    },
+    {
+      "pair_key": "demo_1_wrist_tilt_s0.6",
+      "success_action_failure_future_value": 0.817177434762319,
+      "success_action_success_future_value": 0.8354463974634806,
+      "failure_action_failure_future_value": 0.8062865535418192
+    },
+    {
+      "pair_key": "demo_1_wrist_tilt_s0.8",
+      "success_action_failure_future_value": 0.8184831937154134,
+      "success_action_success_future_value": 0.8354463974634806,
+      "failure_action_failure_future_value": 0.8067484100659689
+    },
+    {
+      "pair_key": "demo_1_wrist_tilt_s1.0",
+      "success_action_failure_future_value": 0.8019757270812988,
+      "success_action_success_future_value": 0.8354463974634806,
+      "failure_action_failure_future_value": 0.7894279559453329
+    }
+  ],
+  "cross_summary": {
+    "denominator": 25,
+    "future_change": {
+      "definition": "success action/failure real future minus success action/success real future",
+      "mean": -0.02098736842473348,
+      "bootstrap": {
+        "ci95": [
+          -0.025210753083229055,
+          -0.017088859509199104
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      }
+    },
+    "action_change": {
+      "definition": "success action/failure real future minus failure action/failure real future",
+      "mean": 0.00302302042643229,
+      "bootstrap": {
+        "ci95": [
+          0.001370329123276922,
+          0.004813436004850606
+        ],
+        "valid": 2000,
+        "attempted": 2000,
+        "groups": 2,
+        "reason": null,
+        "limitation": "only two source demonstrations; CI is not generalization evidence"
+      }
+    }
+  }
+}

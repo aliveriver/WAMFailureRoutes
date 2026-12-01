@@ -1,0 +1,101 @@
+{
+  "point_metrics_recomputed": 7826,
+  "prediction_files_hash_verified": 26,
+  "max_point_error": 0.0,
+  "errors": [],
+  "paired_CIs_recomputed": {
+    "primary/full/current_dual_future_transformer_minus_current_single_future_transformer": {
+      "low": 0.14399175664437025,
+      "high": 0.2522414989852651,
+      "max_error": 1.1102230246251565e-16
+    },
+    "primary/full/current_matched_dual_future_difference_minus_current_dual_future_transformer": {
+      "low": -0.06029633183260758,
+      "high": 0.019316863261119886,
+      "max_error": 0.0
+    },
+    "primary/fixed_near/current_dual_future_transformer_minus_current_single_future_transformer": {
+      "low": -0.11303620097167906,
+      "high": 0.0873707171496264,
+      "max_error": 4.163336342344337e-17
+    },
+    "primary/fixed_near/current_matched_dual_future_difference_minus_current_dual_future_transformer": {
+      "low": -0.10768432271259948,
+      "high": 0.03502780725543371,
+      "max_error": 3.469446951953614e-17
+    },
+    "wrist_tilt_holdout/full/current_dual_future_transformer_minus_current_single_future_transformer": {
+      "low": 0.07418121103345891,
+      "high": 0.2190881455791409,
+      "max_error": 1.1102230246251565e-16
+    },
+    "wrist_tilt_holdout/full/current_matched_dual_future_difference_minus_current_dual_future_transformer": {
+      "low": -0.11663797322040785,
+      "high": 0.016908570487733733,
+      "max_error": 5.551115123125783e-17
+    },
+    "wrist_tilt_holdout/fixed_near/current_dual_future_transformer_minus_current_single_future_transformer": {
+      "low": -0.2174489459815547,
+      "high": 0.6060876623376621,
+      "max_error": 1.1102230246251565e-16
+    },
+    "wrist_tilt_holdout/fixed_near/current_matched_dual_future_difference_minus_current_dual_future_transformer": {
+      "low": -0.3847222222222223,
+      "high": 0.3181982872200263,
+      "max_error": 5.551115123125783e-17
+    }
+  },
+  "primary": {
+    "full": {
+      "current_single_future_transformer": 0.4883803172678589,
+      "current_dual_future_transformer": 0.6889461452965545,
+      "current_matched_dual_future_difference": 0.671415580478933,
+      "current_dual_action_transformer": 0.9315954329594827
+    },
+    "fixed_near": {
+      "current_single_future_transformer": 0.4903181189488244,
+      "current_dual_future_transformer": 0.47994467496542187,
+      "current_matched_dual_future_difference": 0.44744121715076074,
+      "current_dual_action_transformer": 0.8001383125864453
+    },
+    "unclipped": {
+      "current_single_future_transformer": 0.4703529820900713,
+      "current_dual_future_transformer": 0.7091810119979134,
+      "current_matched_dual_future_difference": 0.6904016692749088,
+      "current_dual_action_transformer": 0.9653973222048339
+    },
+    "clipped": {
+      "current_single_future_transformer": 0.5133863965267728,
+      "current_dual_future_transformer": 0.6608779546550893,
+      "current_matched_dual_future_difference": 0.6450795947901592,
+      "current_dual_action_transformer": 0.884708152436083
+    }
+  },
+  "wrist_tilt_holdout": {
+    "full": {
+      "current_single_future_transformer": 0.5058411214953271,
+      "current_dual_future_transformer": 0.6434968847352025,
+      "current_matched_dual_future_difference": 0.5843068535825545,
+      "current_dual_action_transformer": 0.9123831775700935
+    },
+    "fixed_near": {
+      "current_single_future_transformer": 0.5833333333333334,
+      "current_dual_future_transformer": 0.6666666666666666,
+      "current_matched_dual_future_difference": 0.6893939393939394,
+      "current_dual_action_transformer": 0.9242424242424243
+    },
+    "unclipped": {
+      "current_single_future_transformer": 0.503731343283582,
+      "current_dual_future_transformer": 0.707089552238806,
+      "current_matched_dual_future_difference": 0.6100746268656717,
+      "current_dual_action_transformer": 0.9838308457711443
+    },
+    "clipped": {
+      "current_single_future_transformer": 0.5068027210884354,
+      "current_dual_future_transformer": 0.6145124716553289,
+      "current_matched_dual_future_difference": 0.572562358276644,
+      "current_dual_action_transformer": 0.8798185941043083
+    }
+  },
+  "passed": true
+}

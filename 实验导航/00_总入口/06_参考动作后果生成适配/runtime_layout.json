@@ -1,0 +1,45 @@
+{
+  "net_class": "MinimalV1LVGDiT",
+  "latent_shape": [
+    1,
+    16,
+    9,
+    28,
+    28
+  ],
+  "batch_video_dtype": "torch.bfloat16",
+  "batch_video_range": [
+    -1.0,
+    0.9296875
+  ],
+  "patch_spatial": 2,
+  "patch_temporal": 1,
+  "dit_width": 2048,
+  "blocks": 28,
+  "inference_sigma_max": 80,
+  "inference_sigma_min": 4,
+  "sde": {
+    "gaussian_dist": "NormalDist(mu=-1.2, sigma=1.2)",
+    "sigma_max": 80,
+    "sigma_min": 4,
+    "hybrid_sigma_distribution": false,
+    "uniform_lower": 1.0,
+    "uniform_upper": 85.0
+  },
+  "video_noise_multiplier": 3.0,
+  "scaling": "rectified_flow",
+  "training_sde": {
+    "gaussian_dist": "NormalDist(mu=1.3862943611198906, sigma=1.2)",
+    "sigma_max": 200,
+    "sigma_min": 0.01,
+    "hybrid_sigma_distribution": true,
+    "uniform_lower": 1.0,
+    "uniform_upper": 85.0
+  },
+  "backend": {
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "cudnn_allow_tf32": true,
+    "matmul_allow_tf32": true
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "offsets_expected": 1440,
+  "offsets_found": 1440,
+  "native_reused": 240,
+  "per_state": {
+    "state_66975859a1227f97838d796aab84d541": {
+      "complete": true,
+      "missing": []
+    },
+    "state_34315f3ed4f40291fcfecfd8a699d041": {
+      "complete": true,
+      "missing": []
+    },
+    "state_0453b6347c59bb94eb3e69b60132f848": {
+      "complete": true,
+      "missing": []
+    },
+    "state_a7809109b42375c9e62757d179e513b1": {
+      "complete": true,
+      "missing": []
+    },
+    "state_8425f1b552c02d7b74f26f8b3df41c08": {
+      "complete": true,
+      "missing": []
+    },
+    "state_5f853f68c3f972623c5359157e22b18a": {
+      "complete": true,
+      "missing": []
+    },
+    "state_f9fbf7ec2a73683e5c661ba4e5f8e62d": {
+      "complete": true,
+      "missing": []
+    },
+    "state_1d145190d9bc05d922eb3cabf742fca2": {
+      "complete": true,
+      "missing": []
+    },
+    "state_0574e83678f65144002ba242798287c9": {
+      "complete": true,
+      "missing": []
+    },
+    "state_658d110db7d46447d1b7d7f8e794a285": {
+      "complete": true,
+      "missing": []
+    },
+    "state_76ca43a20daf62ee8ace06978d0723dd": {
+      "complete": true,
+      "missing": []
+    },
+    "state_0ff3b0737833da32b2d4c6c227b3c57a": {
+      "complete": true,
+      "missing": []
+    },
+    "state_b41915550aba554600245cc1eb83f21a": {
+      "complete": true,
+      "missing": []
+    },
+    "state_6d094a997d912aac3fffe9451a4abe72": {
+      "complete": true,
+      "missing": []
+    },
+    "state_ca0da09ea5510b186c7f3a85dfcfb569": {
+      "complete": true,
+      "missing": []
+    },
+    "state_a6e254f10349e72d7353cc206c6c3b01": {
+      "complete": true,
+      "missing": []
+    },
+    "state_030c8e9a5f05ca0e9b30ff8498051a89": {
+      "complete": true,
+      "missing": []
+    },
+    "state_6c4621301597a7881524e82980b730a7": {
+      "complete": true,
+      "missing": []
+    },
+    "state_73c45ca35a112515eaefb9c86728c20d": {
+      "complete": true,
+      "missing": []
+    },
+    "state_0045d32c467256da93ce62dd33409940": {
+      "complete": true,
+      "missing": []
+    },
+    "state_8a2a4e5b0b2e4faefb4152611006b451": {
+      "complete": true,
+      "missing": []
+    },
+    "state_0ca0332034c97347f1b12016ac4208e3": {
+      "complete": true,
+      "missing": []
+    },
+    "state_357e1c5220d2de0a0c6efce154407ac8": {
+      "complete": true,
+      "missing": []
+    },
+    "state_e55b2cf13a54271641de613a3eec4147": {
+      "complete": true,
+      "missing": []
+    },
+    "state_f12b07a5c2e04f8eb8b903e3621b5bf9": {
+      "complete": true,
+      "missing": []
+    },
+    "state_52ef05572231cd1b2f135157824cf972": {
+      "complete": true,
+      "missing": []
+    },
+    "state_52d659fa85f3dbb51280f71be3be4634": {
+      "complete": true,
+      "missing": []
+    },
+    "state_bac255caa1589cf96bb012033950bf96": {
+      "complete": true,
+      "missing": []
+    },
+    "state_aa920ca307ade4ffb79787079d306f69": {
+      "complete": true,
+      "missing": []
+    },
+    "state_84e4aeed49ec51b46acef293a8f9fb77": {
+      "complete": true,
+      "missing": []
+    }
+  },
+  "layers": {
+    "M": {
+      "grid_states": 30,
+      "states_expected": 30
+    }
+  },
+  "partial_files": 0,
+  "duplicate_keys": 0,
+  "parse_errors": 0,
+  "partial": false,
+  "final": true,
+  "coverage": "M 30/30",
+  "protocol_sha256": "cdeec089288c5c151379b51e2043d50a34bff3b98add4550e5765c9ae0a28e02"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "train_only": true,
+  "checks": [
+    {
+      "candidate_id": "8edefc19a978ef466371c55384ae2af73185850181cb6888b8f41adbe90d614d",
+      "max_RGB_error": 0,
+      "base_unchanged": true
+    },
+    {
+      "candidate_id": "e4347b257786eb4bacfdb523c3df85a032c32859cb994df7a3e6add846411414",
+      "max_RGB_error": 0,
+      "base_unchanged": true
+    },
+    {
+      "candidate_id": "1cf29f267583e1d41061b43cb3bbc7e6d10e7ccf3c4e64ffcbbda40648eb6589",
+      "max_RGB_error": 0,
+      "base_unchanged": true
+    },
+    {
+      "candidate_id": "9fc0172c58fec2c57c2743621307e6b020926673354fd507b7aa73bb0f7a4a2d",
+      "max_RGB_error": 0,
+      "base_unchanged": true
+    }
+  ],
+  "protocol_sha256": "1b669c3c5f67ac87f732bfe612fa8b578a70402a577ec693921543a67791c722",
+  "code_sha256": "5f880d8a613f09e1ba283e4657477ecf0e12a03868a496f32b1887c8b2283976"
+}

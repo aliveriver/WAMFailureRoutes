@@ -1,0 +1,395 @@
+{
+  "status": "CPU_source_and_asset_audit_complete",
+  "mask_checks": {
+    "P_no_future": true,
+    "A_no_clean_target_or_future": true,
+    "G_no_A_leak": true,
+    "SV_cannot_read_future_image_directly": true,
+    "SV_cannot_read_future_image_indirectly": true,
+    "future_image_reads_SV": true,
+    "future_image_reads_clean_specified_action": true
+  },
+  "code_commit": "5b299a2059f00c043fedc5c9dd17bf43fa14cbec",
+  "source_archive_sha256": "555fc24a904553693a49846184fabb36cd10d2c1914311576744dde595c49d52",
+  "source_sha256": {
+    "world_action_model/models/transformer_wa_casual.py": "369f9c4a232039af1548257a3d0991ee836f62ac36b6fc2e41c530bc3498d309",
+    "world_action_model/pipeline/wa_pipeline.py": "9c01e2f99376afa2b65f7ccce25665cf7d5f69f3e19463e8219e80838bb2b5de",
+    "world_action_model/configs/robotwin.py": "d1b07a0a186f9396dd7134dc32ecf78ca1d95c866c522cffe5ff40f41176a5c3",
+    "requirements.txt": "48d3628b14e013ca923e549e01bcfed38f5c8fc50fa0425c049cc5ed58aa3433",
+    "LICENSE": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  "model_revision": "f038b5aeb88c97b78c942785fc704a12e831e136",
+  "model_files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1519,
+      "lfs": null
+    },
+    {
+      "path": "README.md",
+      "bytes": 2146,
+      "lfs": null
+    },
+    {
+      "path": "norm_stats_delta.json",
+      "bytes": 5146,
+      "lfs": null
+    },
+    {
+      "path": "success_only/transformer/config.json",
+      "bytes": 592,
+      "lfs": null
+    },
+    {
+      "path": "success_only/transformer/diffusion_pytorch_model.bin",
+      "bytes": 10387499812,
+      "lfs": {
+        "sha256": "49d5a1ce02bac2aac98572c94f37b88bf4e28e53db4d6d529ad2af56d7849f87",
+        "size": 10387499812,
+        "pointerSize": 136
+      }
+    },
+    {
+      "path": "transformer/config.json",
+      "bytes": 592,
+      "lfs": null
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model.bin",
+      "bytes": 10387499812,
+      "lfs": {
+        "sha256": "3c27a3a707cf81acafbd8ce658b509bb8ef0ebbbdef279e544bec3ffdd88437b",
+        "size": 10387499812,
+        "pointerSize": 136
+      }
+    }
+  ],
+  "base_revision": "b8fff7315c768468a5333511427288870b2e9635",
+  "base_files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1860,
+      "lfs": null
+    },
+    {
+      "path": "README.md",
+      "bytes": 17633,
+      "lfs": null
+    },
+    {
+      "path": "assets/comp_effic.png",
+      "bytes": 202156,
+      "lfs": {
+        "sha256": "75ee012dcfb08365bec67a3ec7afc126fc2817f79b9f80e38711792d4770e32b",
+        "size": 202156,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "assets/logo.png",
+      "bytes": 56322,
+      "lfs": null
+    },
+    {
+      "path": "assets/moe_2.png",
+      "bytes": 527914,
+      "lfs": {
+        "sha256": "4ea471ccb64349bd08bc9a78f336ae000e9ca3b40da9a652b8028b214a8c6093",
+        "size": 527914,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "assets/moe_arch.png",
+      "bytes": 74900,
+      "lfs": null
+    },
+    {
+      "path": "assets/performance.png",
+      "bytes": 306535,
+      "lfs": {
+        "sha256": "97ef99c13c8ae717a8a11c8d8ec927b69077c647cc6689755d08fc38e7fbb830",
+        "size": 306535,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "assets/vae.png",
+      "bytes": 165486,
+      "lfs": {
+        "sha256": "4aaea5e187f1c5908e15ade5bef24c9fb59882986bc3d2ad75f7fe820f3d772f",
+        "size": 165486,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "examples/i2v_input.JPG",
+      "bytes": 250628,
+      "lfs": {
+        "sha256": "077e3d965090c9028c69c00931675f42e1acc815c6eb450ab291b3b72d211a8e",
+        "size": 250628,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "model_index.json",
+      "bytes": 499,
+      "lfs": null
+    },
+    {
+      "path": "scheduler/scheduler_config.json",
+      "bytes": 820,
+      "lfs": null
+    },
+    {
+      "path": "text_encoder/config.json",
+      "bytes": 855,
+      "lfs": null
+    },
+    {
+      "path": "text_encoder/model-00001-of-00003.safetensors",
+      "bytes": 4935812536,
+      "lfs": {
+        "sha256": "a8e861969c7433e707cc5a74065d795d36cca07ec96eb6763eb4083df7248f58",
+        "size": 4935812536,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "text_encoder/model-00002-of-00003.safetensors",
+      "bytes": 4983103192,
+      "lfs": {
+        "sha256": "d57d948ece4837d850b7a859a4415121d57cacf8b9ee1d4db200c67f592902d7",
+        "size": 4983103192,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "text_encoder/model-00003-of-00003.safetensors",
+      "bytes": 1442935480,
+      "lfs": {
+        "sha256": "0da9ee284e21d1406df708788db1d502d95d75f69faa25cd26151bf8829b7c5f",
+        "size": 1442935480,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "text_encoder/model.safetensors.index.json",
+      "bytes": 22476,
+      "lfs": null
+    },
+    {
+      "path": "tokenizer/special_tokens_map.json",
+      "bytes": 7079,
+      "lfs": null
+    },
+    {
+      "path": "tokenizer/spiece.model",
+      "bytes": 4548313,
+      "lfs": {
+        "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458",
+        "size": 4548313,
+        "pointerSize": 132
+      }
+    },
+    {
+      "path": "tokenizer/tokenizer.json",
+      "bytes": 16837459,
+      "lfs": {
+        "sha256": "20a46ac256746594ed7e1e3ef733b83fbc5a6f0922aa7480eda961743de080ef",
+        "size": 16837459,
+        "pointerSize": 133
+      }
+    },
+    {
+      "path": "tokenizer/tokenizer_config.json",
+      "bytes": 61758,
+      "lfs": null
+    },
+    {
+      "path": "transformer/config.json",
+      "bytes": 495,
+      "lfs": null
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00001-of-00005.safetensors",
+      "bytes": 4978254344,
+      "lfs": {
+        "sha256": "511bec832a201caa410d09c5ce7dbbf8ad2708c345d82038f684fc74cce982be",
+        "size": 4978254344,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00002-of-00005.safetensors",
+      "bytes": 4846784976,
+      "lfs": {
+        "sha256": "7c42724912b1911429125dc50c0e9a49ccbada5a601b657d4ed2e15e7597c193",
+        "size": 4846784976,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00003-of-00005.safetensors",
+      "bytes": 4972658392,
+      "lfs": {
+        "sha256": "e9c3d0c76de786566382f8258101fea973ae37681c6e9fe0e5fe1fb93b806424",
+        "size": 4972658392,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00004-of-00005.safetensors",
+      "bytes": 4846785080,
+      "lfs": {
+        "sha256": "a331121771790939678db6f585553fd5184609f7d02593c699a4d241b0d834c5",
+        "size": 4846785080,
+        "pointerSize": 135
+      }
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00005-of-00005.safetensors",
+      "bytes": 354751840,
+      "lfs": {
+        "sha256": "78b655685c47efdb2349f36826bb101264e9f212a16325d584aeb5f53c88e719",
+        "size": 354751840,
+        "pointerSize": 134
+      }
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model.safetensors.index.json",
+      "bytes": 73297,
+      "lfs": null
+    },
+    {
+      "path": "vae/config.json",
+      "bytes": 1701,
+      "lfs": null
+    },
+    {
+      "path": "vae/diffusion_pytorch_model.safetensors",
+      "bytes": 2818777808,
+      "lfs": {
+        "sha256": "62cd18f19438e35b32ac63020e2852f566e9b02f46b6cdbd87972a356e3c6f4b",
+        "size": 2818777808,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "example_revision": "554a8c6e342d209630fc2847096ddda2e48b569e",
+  "official_examples": [
+    {
+      "path": "examples/beat_block_hammer/cam_high.png",
+      "bytes": 111225,
+      "lfs": {
+        "sha256": "35b8e7c5ab7223e96d6ea0eaf9f47475e6552f2f5da5068d643f7890e27b498c",
+        "size": 111225,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "examples/beat_block_hammer/cam_left_wrist.png",
+      "bytes": 21891,
+      "lfs": null
+    },
+    {
+      "path": "examples/beat_block_hammer/cam_right_wrist.png",
+      "bytes": 80191,
+      "lfs": null
+    },
+    {
+      "path": "examples/handover_block/cam_high.png",
+      "bytes": 120883,
+      "lfs": {
+        "sha256": "7e35fc3a32b56c35ec09784e9b2414849b8a67b854099b92baa6e310614c4359",
+        "size": 120883,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "examples/handover_block/cam_left_wrist.png",
+      "bytes": 39145,
+      "lfs": null
+    },
+    {
+      "path": "examples/handover_block/cam_right_wrist.png",
+      "bytes": 41753,
+      "lfs": null
+    },
+    {
+      "path": "examples/place_bread_basket/cam_high.png",
+      "bytes": 109016,
+      "lfs": {
+        "sha256": "01c03ee5d4aedb645dd467fa13017c108e4a9e9cee6b77a757d8cc871f3d4096",
+        "size": 109016,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "examples/place_bread_basket/cam_left_wrist.png",
+      "bytes": 61583,
+      "lfs": null
+    },
+    {
+      "path": "examples/place_bread_basket/cam_right_wrist.png",
+      "bytes": 19647,
+      "lfs": null
+    },
+    {
+      "path": "examples/place_dual_shoes/cam_high.png",
+      "bytes": 137169,
+      "lfs": {
+        "sha256": "b612f790ceb5d6111bafe82e79e3688b0c016144f974f81dfe734db29e856710",
+        "size": 137169,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "examples/place_dual_shoes/cam_left_wrist.png",
+      "bytes": 79531,
+      "lfs": null
+    },
+    {
+      "path": "examples/place_dual_shoes/cam_right_wrist.png",
+      "bytes": 56798,
+      "lfs": null
+    },
+    {
+      "path": "examples/scenarios.json",
+      "bytes": 2507,
+      "lfs": null
+    },
+    {
+      "path": "examples/stack_blocks_three/cam_high.png",
+      "bytes": 118640,
+      "lfs": {
+        "sha256": "fb1cd7814571ba25bc9b23a9127d00bfe4d208d5c79ad0e67c1b07c3e00a04da",
+        "size": 118640,
+        "pointerSize": 131
+      }
+    },
+    {
+      "path": "examples/stack_blocks_three/cam_left_wrist.png",
+      "bytes": 54590,
+      "lfs": null
+    },
+    {
+      "path": "examples/stack_blocks_three/cam_right_wrist.png",
+      "bytes": 20465,
+      "lfs": null
+    }
+  ],
+  "specified_action_interface": "WanActionPipeline.__call__(..., gt_action_condition=normalized_[B,48,14])",
+  "native_action_dim": 14,
+  "native_action_chunk": 48,
+  "native_frames": 5,
+  "native_layout": "three RoboTwin cameras in 384x192 reference canvas",
+  "license": "Apache-2.0",
+  "one_weight_plus_base_bytes": 24589608469,
+  "full_standard_assets_over_20GiB": true,
+  "inference_status": "native_interface_verified",
+  "matching_examples_available": true,
+  "failure_AUROC": null,
+  "failure_AUROC_reason": "published example images/joint states have no matching executed outcome labels",
+  "native_inference_record": "fact/inference.json"
+}

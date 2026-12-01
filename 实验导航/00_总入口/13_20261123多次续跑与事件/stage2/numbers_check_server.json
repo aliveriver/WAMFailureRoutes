@@ -1,0 +1,65 @@
+{
+  "final": true,
+  "pass": true,
+  "protocol_sha256": "cdeec089288c5c151379b51e2043d50a34bff3b98add4550e5765c9ae0a28e02",
+  "manifest_sha256": "a11f2ec3bc9eb4266cf8e1980e59307759a8b8f2df0de75148bd58c491c3f2b6",
+  "manifest_unique_keys": 3920,
+  "phase_expected": {
+    "B": 24,
+    "C": 168,
+    "D": 1248,
+    "E": 1920
+  },
+  "phase_verified": {
+    "B": 24,
+    "C": 168,
+    "D": 1248,
+    "E": 1920
+  },
+  "coverage": "M 30/30, F 8/8, S 32/32",
+  "offsets_found": 3360,
+  "native_reused": 560,
+  "screening": {
+    "n_succ_diff": 20,
+    "n_event_diff": {
+      "E_contact": 8,
+      "E_lift": 11,
+      "E_hold": 30,
+      "E_drop": 9
+    },
+    "S1": false,
+    "S2": false
+  },
+  "G1_prime": {
+    "point": 0.17575396825396827,
+    "lo": 0.11602507525998915,
+    "hi": 0.23218136160714278,
+    "pass": true,
+    "tested": true
+  },
+  "G2_prime": {
+    "pass": true,
+    "passed_events": [
+      "E_contact"
+    ],
+    "main_event": "E_contact",
+    "tested": true
+  },
+  "weighted_measured": true,
+  "server_sidecars_checked": 3360,
+  "M_unchanged_by_FS": true,
+  "total_accounted_gpu_seconds": 66846.81229011249,
+  "checks": [
+    "hashes",
+    "stage1",
+    "independent_K7",
+    "full_tuples",
+    "HDF5_grid_report",
+    "B_physical",
+    "C_stop_rules",
+    "M_gate_and_pairing",
+    "permutation_z",
+    "GPU_time_and_device",
+    "reports"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+ "files": [
+  {
+   "path": "/srv/wam/data/WAMFailureRoutes/实验导航/00_总入口/07_受控原生候选与历史失败/logs/model_queries.jsonl",
+   "records": 4233,
+   "reply_keys": {
+    "output": 4233,
+    "seconds": 4233,
+    "peak_allocated_bytes": 4233,
+    "peak_reserved_bytes": 4233,
+    "frozen_parameters_unchanged": 4233,
+    "optimizer_updates": 4233
+   },
+   "target_key_hits": {}
+  },
+  {
+   "path": "/srv/wam/data/WAMFailureRoutes/实验导航/00_总入口/08_LIBERO-Spatial当前数据/logs/model_queries.jsonl",
+   "records": 40139,
+   "reply_keys": {
+    "output": 40139,
+    "seconds": 40139,
+    "peak_allocated_bytes": 40139,
+    "peak_reserved_bytes": 40139,
+    "frozen_parameters_unchanged": 40139,
+    "optimizer_updates": 40139
+   },
+   "target_key_hits": {}
+  },
+  {
+   "path": "/srv/wam/data/WAMFailureRoutes/实验导航/00_总入口/08_LIBERO-Spatial当前数据/qa/automation_gpu_watch/run_20261118T042816Z/engineering_data/logs/model_queries.jsonl",
+   "records": 391,
+   "reply_keys": {
+    "output": 391,
+    "seconds": 391,
+    "peak_allocated_bytes": 391,
+    "peak_reserved_bytes": 391,
+    "frozen_parameters_unchanged": 391,
+    "optimizer_updates": 391
+   },
+   "target_key_hits": {}
+  },
+  {
+   "path": "/srv/wam/data/WAMFailureRoutes/实验导航/00_总入口/08_LIBERO-Spatial当前数据/qa/restoration_in_progress_20261118T1600Z/data_root/logs/model_queries.jsonl",
+   "records": 589,
+   "reply_keys": {
+    "output": 589,
+    "seconds": 589,
+    "peak_allocated_bytes": 589,
+    "peak_reserved_bytes": 589,
+    "frozen_parameters_unchanged": 589,
+    "optimizer_updates": 589
+   },
+   "target_key_hits": {}
+  },
+  {
+   "path": "/srv/wam/data/WAMFailureRoutes/实验导航/00_总入口/08_LIBERO-Spatial当前数据/revision_20261118/work/logs/model_queries.jsonl",
+   "records": 3213,
+   "reply_keys": {
+    "output": 3213,
+    "seconds": 3213,
+    "peak_allocated_bytes": 3213,
+    "peak_reserved_bytes": 3213,
+    "frozen_parameters_unchanged": 3213,
+    "optimizer_updates": 3213
+   },
+   "target_key_hits": {}
+  }
+ ],
+ "totals": {
+  "records": 48565,
+  "with_latent": 0,
+  "with_image": 0,
+  "with_value": 0
+ },
+ "conclusion": "no stored reply carries imagined latents, future images or a native value; the model process returns only action arrays plus timing and memory stats, so stage 3 must regenerate and cache the imagination for the needed candidates"
+}

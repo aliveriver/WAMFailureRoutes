@@ -1,0 +1,37 @@
+{
+ "runs_checked": 935,
+ "first_ok": 935,
+ "first_bad": 0,
+ "chain_ok": 9039,
+ "chain_bad": 0,
+ "first_offset_counts": {
+  "16": 935
+ },
+ "per_rep": {
+  "1": {
+   "ok": 80,
+   "bad": 0
+  },
+  "2": {
+   "ok": 80,
+   "bad": 0
+  },
+  "3": {
+   "ok": 80,
+   "bad": 0
+  },
+  "4": {
+   "ok": 280,
+   "bad": 0
+  },
+  "5": {
+   "ok": 280,
+   "bad": 0
+  },
+  "6": {
+   "ok": 135,
+   "bad": 0
+  }
+ },
+ "pass": true
+}

@@ -1,0 +1,6 @@
+all_failure_states,all_success_states,candidate_slot,candidates,complete_states,demos,failures,groups,mixed_pairs,mixed_states,successes
+0,0,0,42,0,0,3,0,0,0,39
+0,0,1,42,0,0,3,0,0,0,39
+0,0,2,42,0,0,3,0,0,0,39
+0,0,3,42,0,0,1,0,0,0,41
+1,39,,0,42,16,0,16,6,2,0

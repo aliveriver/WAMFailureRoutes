@@ -1,0 +1,142 @@
+{
+  "status": "passed",
+  "completed_runs": 12,
+  "pending_runs": [],
+  "runs": {
+    "ordinary_action_base/195": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "83235d558e3bb1e9f6e25ca2717580b2f7a41cc02aaee21f3438f767e71b80fb",
+      "final_sha256": "3bb30de4b271661be8361864abc0959d36118fb1c52c8a58eb088c28975ed60c",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "ordinary_action_base/196": {
+      "step": 2000,
+      "best_step": 1000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "4f241269570218b66c04003698da9637edec8599d4ea417751904f53a6d1296a",
+      "final_sha256": "0256ed6d00bd89569b71ae252aeb103829366dd37eef1e911831ab4d385cdf60",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "ordinary_action_base/197": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "0cbb19abc264c8b986dfcb0a48c8cbc6e7a94b4a5ea097e8988ade1f36eca5ae",
+      "final_sha256": "bff358d306c3ed579458c9aa7df86ce5939c600bca046801025990a43cf53305",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "ordinary_action_base_effect/195": {
+      "step": 2000,
+      "best_step": 1000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "4025ac2865d6ba13cb88a4fe8532940b8c29d13c0532b170c30092a9f3d379fc",
+      "final_sha256": "8f285fe4486a8a57dad7092225bf94eab2d24b822f986f17052e3fd2a74a17e1",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "ordinary_action_base_effect/196": {
+      "step": 2000,
+      "best_step": 1500,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "d57a1bccce072b703e5bfc8b7e78852e6559f7623a277542b383ace132788016",
+      "final_sha256": "e3485117afc0cc80c55f56231d696d75913eaeb83d14fe0bcec4710ef39b547c",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "ordinary_action_base_effect/197": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "4fc6b9ebeebb55c6bf88f84dc44e612be3df0cac6fe4413e36a7e11b62f0dea1",
+      "final_sha256": "4c911b63c634a4cad36dba0ef648bfcc710231a8133d9e671a7c84c2f953426e",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "reference_consequence_base/195": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "e2353bbaf204de8ba043db3dcd1871d8a3637c7e403700ae1a5fd82d7a0338e6",
+      "final_sha256": "27a1c432a9732c9adbe1b9afd74c4b76fe445116ca36cb0e5d743ba477abd2c1",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "reference_consequence_base/196": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "9146ce9707eb1a0fce29555da10f227094a338bb28517c12e4a4cdffad0a45f0",
+      "final_sha256": "663b308acbdd63ffb9329bd54ff78b71ff1ed684dd9295d8d2a32c12431b320c",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "reference_consequence_base/197": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "a54f5451c8cd051be01db2112640cf49e5da95efa3f0bda41b0653923720d496",
+      "final_sha256": "8417bc9760fe4214a9f29a91c8d2e40c459932537bf2d2ed20a3ad6ab5ad95e3",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "reference_consequence_base_effect/195": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "7a11099aacb2aa5e1c2bae43b9f2bb2fc8e64a5ee23df329db679d7af2323fca",
+      "final_sha256": "4efbe2cb24a57e7df2d920b0a5f49b5e21a816635a3cf4d83c3ee2d0cc59d9ad",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "reference_consequence_base_effect/196": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "fcdbb7d4562278810301a9e9ef877a4707afd72ec2f2fc7a07a6b3dcf40ea1de",
+      "final_sha256": "2e55827122c3f1252b061fa1c462d18bd3d78d1061c289ca6b9cfbcdb9997d82",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    },
+    "reference_consequence_base_effect/197": {
+      "step": 2000,
+      "best_step": 2000,
+      "updated_tensors": 78,
+      "tensors": 78,
+      "validation_candidates": 616,
+      "optimizer_parameter_states": 78,
+      "best_sha256": "dd9e1b29d5c071cad0fe2c3bf31fc7716099b4ebc2a72400b12904cb113a3444",
+      "final_sha256": "12b89691bb2f29f78d2891e4e7cb569debfd48ec91062459d1f05ca2f8bff2cd",
+      "freeze_evidence": "runtime_parameter_versions_and_gradients_from_training_log_not_full_backbone_retraining"
+    }
+  },
+  "original_manifests_unchanged": true,
+  "formal_test_opened": false,
+  "training_rerun": false
+}

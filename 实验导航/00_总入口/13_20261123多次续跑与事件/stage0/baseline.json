@@ -1,0 +1,261 @@
+{
+  "source_file": "LOCAL_WORKSPACE\\outputs\\libero_spatial_action_consequence_20261116\\revision_20261118\\delivery_20261119\\final_audit\\candidates.json",
+  "n_candidates": 2248,
+  "n_states": 562,
+  "n_success": 2085,
+  "n_failure": 163,
+  "candidates_per_state": {
+    "4": 562
+  },
+  "k_distribution_all": {
+    "0": 31,
+    "1": 3,
+    "2": 3,
+    "3": 24,
+    "4": 501
+  },
+  "n_development_states": 141,
+  "k_distribution_development": {
+    "0": 9,
+    "2": 1,
+    "3": 6,
+    "4": 125
+  },
+  "development_sources": 20,
+  "state_equal_random_success": 0.927491103202847,
+  "state_equal_oracle_success": 0.9448398576512456,
+  "single_column_gain": 0.017348754448398562,
+  "development_random_success": 0.9219858156028369,
+  "development_oracle_success": 0.9361702127659575,
+  "development_single_column_gain": 0.014184397163120588,
+  "n_mixed_states": 30,
+  "mixed_single_column_o1_mean": 0.325,
+  "mixed_o1_weighted_into_all_states": 0.017348754448398576,
+  "n_mixed_development": 7,
+  "k_distribution_mixed_development": {
+    "2": 1,
+    "3": 6
+  },
+  "development_mixed_sources": 5,
+  "n_mixed_nondevelopment": 23,
+  "mixed_nondevelopment_sources": 15,
+  "k_distribution_mixed_nondevelopment": {
+    "1": 3,
+    "2": 2,
+    "3": 18
+  },
+  "mixed_decision_step_counts": {
+    "0": 12,
+    "16": 8,
+    "32": 7,
+    "48": 2,
+    "64": 1
+  },
+  "all_decision_step_counts": {
+    "0": 80,
+    "16": 80,
+    "32": 80,
+    "48": 80,
+    "64": 80,
+    "80": 68,
+    "96": 49,
+    "112": 23,
+    "128": 8,
+    "144": 5,
+    "160": 3,
+    "176": 3,
+    "192": 3
+  },
+  "decision_step_by_layer": {
+    "S": {
+      "0": 67,
+      "16": 70,
+      "32": 73,
+      "48": 77,
+      "64": 76,
+      "80": 65,
+      "96": 46,
+      "112": 20,
+      "128": 5,
+      "144": 2
+    },
+    "F": {
+      "0": 1,
+      "16": 2,
+      "48": 1,
+      "64": 3,
+      "80": 3,
+      "96": 3,
+      "112": 3,
+      "128": 3,
+      "144": 3,
+      "160": 3,
+      "176": 3,
+      "192": 3
+    },
+    "M": {
+      "0": 12,
+      "16": 8,
+      "32": 7,
+      "48": 2,
+      "64": 1
+    }
+  },
+  "partition_state_counts": {
+    "calibration": 75,
+    "development": 141,
+    "fit": 277,
+    "validation": 69
+  },
+  "task_count": 10,
+  "prediction_grid": [
+    {
+      "p_b": 0.1,
+      "q": 0.0,
+      "rho_success_pred": 0.12264150943396226,
+      "rho_event_pred": 0.12264150943396226,
+      "delta_rho_upper_pred": 0.0
+    },
+    {
+      "p_b": 0.1,
+      "q": 0.05,
+      "rho_success_pred": 0.24726936649302647,
+      "rho_event_pred": 0.12264150943396226,
+      "delta_rho_upper_pred": 0.1246278570590642
+    },
+    {
+      "p_b": 0.1,
+      "q": 0.1,
+      "rho_success_pred": 0.3524804177545692,
+      "rho_event_pred": 0.12264150943396226,
+      "delta_rho_upper_pred": 0.2298389083206069
+    },
+    {
+      "p_b": 0.2,
+      "q": 0.0,
+      "rho_success_pred": 0.23926380368098166,
+      "rho_event_pred": 0.23926380368098166,
+      "delta_rho_upper_pred": 0.0
+    },
+    {
+      "p_b": 0.2,
+      "q": 0.05,
+      "rho_success_pred": 0.3664850136239783,
+      "rho_event_pred": 0.23926380368098166,
+      "delta_rho_upper_pred": 0.12722120994299663
+    },
+    {
+      "p_b": 0.2,
+      "q": 0.1,
+      "rho_success_pred": 0.47110027855153197,
+      "rho_event_pred": 0.23926380368098166,
+      "delta_rho_upper_pred": 0.2318364748705503
+    },
+    {
+      "p_b": 0.3,
+      "q": 0.0,
+      "rho_success_pred": 0.35029940119760483,
+      "rho_event_pred": 0.35029940119760483,
+      "delta_rho_upper_pred": 0.0
+    },
+    {
+      "p_b": 0.3,
+      "q": 0.05,
+      "rho_success_pred": 0.47891386512830725,
+      "rho_event_pred": 0.35029940119760483,
+      "delta_rho_upper_pred": 0.12861446393070242
+    },
+    {
+      "p_b": 0.3,
+      "q": 0.1,
+      "rho_success_pred": 0.581081081081081,
+      "rho_event_pred": 0.35029940119760483,
+      "delta_rho_upper_pred": 0.2307816798834762
+    },
+    {
+      "p_b": 0.4,
+      "q": 0.0,
+      "rho_success_pred": 0.45614035087719307,
+      "rho_event_pred": 0.45614035087719307,
+      "delta_rho_upper_pred": 0.0
+    },
+    {
+      "p_b": 0.4,
+      "q": 0.05,
+      "rho_success_pred": 0.584790790347576,
+      "rho_event_pred": 0.45614035087719307,
+      "delta_rho_upper_pred": 0.1286504394703829
+    },
+    {
+      "p_b": 0.4,
+      "q": 0.1,
+      "rho_success_pred": 0.6823770491803278,
+      "rho_event_pred": 0.45614035087719307,
+      "delta_rho_upper_pred": 0.22623669830313475
+    },
+    {
+      "p_b": 0.5,
+      "q": 0.0,
+      "rho_success_pred": 0.5571428571428572,
+      "rho_event_pred": 0.5571428571428572,
+      "delta_rho_upper_pred": 0.0
+    },
+    {
+      "p_b": 0.5,
+      "q": 0.05,
+      "rho_success_pred": 0.6841509433962265,
+      "rho_event_pred": 0.5571428571428572,
+      "delta_rho_upper_pred": 0.12700808625336935
+    },
+    {
+      "p_b": 0.5,
+      "q": 0.1,
+      "rho_success_pred": 0.7745454545454545,
+      "rho_event_pred": 0.5571428571428572,
+      "delta_rho_upper_pred": 0.21740259740259738
+    },
+    {
+      "p_b": 0.6,
+      "q": 0.0,
+      "rho_success_pred": 0.653631284916201,
+      "rho_event_pred": 0.653631284916201,
+      "delta_rho_upper_pred": 0.0
+    },
+    {
+      "p_b": 0.6,
+      "q": 0.05,
+      "rho_success_pred": 0.776683328432814,
+      "rho_event_pred": 0.653631284916201,
+      "delta_rho_upper_pred": 0.12305204351661292
+    },
+    {
+      "p_b": 0.6,
+      "q": 0.1,
+      "rho_success_pred": 0.8564814814814815,
+      "rho_event_pred": 0.653631284916201,
+      "delta_rho_upper_pred": 0.20285019656528047
+    },
+    {
+      "p_b": 0.7,
+      "q": 0.0,
+      "rho_success_pred": 0.7459016393442622,
+      "rho_event_pred": 0.7459016393442622,
+      "delta_rho_upper_pred": 0.0
+    },
+    {
+      "p_b": 0.7,
+      "q": 0.05,
+      "rho_success_pred": 0.8613595706618963,
+      "rho_event_pred": 0.7459016393442622,
+      "delta_rho_upper_pred": 0.11545793131763404
+    },
+    {
+      "p_b": 0.7,
+      "q": 0.1,
+      "rho_success_pred": 0.9258373205741626,
+      "rho_event_pred": 0.7459016393442622,
+      "delta_rho_upper_pred": 0.17993568122990033
+    }
+  ],
+  "prediction_grid_note": "Equal-weight M layer with 24 k=3 / 3 k=2 / 3 k=1 states, K_c=4. sigma_c^2 is the sample variance of the four candidate rates (divide by K_c-1); sigma_r^2 is mean_c p_c(1-p_c). Components are pooled across states before taking the ratio. Same-column positive correlation shrinks sigma_r^2, so the tabulated rho_success is an upper bound for p_b, not a point prediction (section 1, point 2)."
+}

@@ -1,0 +1,13 @@
+{
+  "current_disk_bytes": 143565702017,
+  "experiment_root_disk_bytes": 44727164411,
+  "filesystem": "/home/Data3",
+  "filesystem_available_bytes": 10167594332160,
+  "filesystem_bytes": 15873633447936,
+  "filesystem_used_bytes": 5546013335552,
+  "label": "before_cpu_outputs",
+  "project_file_count": 153527,
+  "revision_disk_bytes": 6294334091,
+  "temporary_bytes": 22290850401,
+  "time": "2026-11-19T16:59:47.171884+00:00"
+}

@@ -1,0 +1,203 @@
+{
+ "info": {
+  "runs": 240,
+  "skipped": [],
+  "repeats": [
+   1,
+   2,
+   3
+  ],
+  "states": 20
+ },
+ "pilot_states": 20,
+ "states_by_layer": {
+  "M": 8,
+  "F": 4,
+  "S": 8
+ },
+ "columns": 3,
+ "timing": {
+  "n": 240,
+  "median_seconds": 23.830477833747864,
+  "p90_seconds": 33.66889023780823,
+  "median_bytes": 5659473.0
+ },
+ "components": {
+  "M": {
+   "states": 8,
+   "headroom": {
+    "O1": 0.11458333333333334,
+    "Oin": 0.11458333333333334,
+    "OL": 0.0625,
+    "RL": 0.5454545454545454,
+    "states_used": 8
+   },
+   "components": {
+    "success": {
+     "sigma2_c": 0.03819444444444444,
+     "sigma2_r": 0.048611111111111126,
+     "rho": 0.56,
+     "icc": 0.702127659574468,
+     "states_used": 8,
+     "no_variation": false
+    },
+    "E_contact": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 8,
+     "no_variation": true
+    },
+    "E_lift": {
+     "sigma2_c": 0.006944444444444442,
+     "sigma2_r": 0.027777777777777783,
+     "rho": 0.8000000000000002,
+     "icc": 0.42857142857142844,
+     "states_used": 8,
+     "no_variation": false
+    },
+    "E_hold": {
+     "sigma2_c": 45.09027777777777,
+     "sigma2_r": 125.20833333333334,
+     "rho": 0.7352281531623375,
+     "icc": 0.519315364312565,
+     "states_used": 8,
+     "no_variation": false
+    },
+    "E_drop": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.010416666666666666,
+     "rho": 1.0,
+     "icc": 0.0,
+     "states_used": 8,
+     "no_variation": false
+    }
+   }
+  },
+  "F": {
+   "states": 4,
+   "headroom": {
+    "O1": 0.0,
+    "Oin": 0.0,
+    "OL": 0.0,
+    "RL": null,
+    "states_used": 4
+   },
+   "components": {
+    "success": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 4,
+     "no_variation": true
+    },
+    "E_contact": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 4,
+     "no_variation": true
+    },
+    "E_lift": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 4,
+     "no_variation": true
+    },
+    "E_hold": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 4,
+     "no_variation": true
+    },
+    "E_drop": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 4,
+     "no_variation": true
+    }
+   }
+  },
+  "S": {
+   "states": 8,
+   "headroom": {
+    "O1": 0.0,
+    "Oin": 0.0,
+    "OL": 0.0,
+    "RL": null,
+    "states_used": 8
+   },
+   "components": {
+    "success": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 8,
+     "no_variation": true
+    },
+    "E_contact": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 8,
+     "no_variation": true
+    },
+    "E_lift": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 8,
+     "no_variation": true
+    },
+    "E_hold": {
+     "sigma2_c": 0.8680555555555562,
+     "sigma2_r": 4.052083333333334,
+     "rho": 0.8235709244883556,
+     "icc": 0.3912363067292646,
+     "states_used": 8,
+     "no_variation": false
+    },
+    "E_drop": {
+     "sigma2_c": 0.0,
+     "sigma2_r": 0.0,
+     "rho": null,
+     "icc": null,
+     "states_used": 8,
+     "no_variation": true
+    }
+   }
+  }
+ },
+ "half_widths": {
+  "E_lift": {
+   "lo": -0.7269230769230769,
+   "hi": 0.13186813186813195,
+   "half_width": 0.4293956043956044,
+   "n": 377
+  },
+  "E_hold": {
+   "lo": -0.480954223923551,
+   "hi": 0.33151468946422274,
+   "half_width": 0.4062344566938869,
+   "n": 399
+  },
+  "E_drop": {
+   "lo": -0.8181818181818181,
+   "hi": 0.0,
+   "half_width": 0.40909090909090906,
+   "n": 266
+  }
+ }
+}

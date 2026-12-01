@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "proposal_no_specified_action_leak": true,
+    "public_proposal_matches_joint": true,
+    "public_future_matches_joint": true,
+    "specified_action_affects_RGB": true,
+    "nonzero_specified_action_gradient": true,
+    "valid_rgb_shape_range": true,
+    "failure_not_imitation": true,
+    "full_backward_finite": true,
+    "optimizer_updates": true,
+    "checkpoint_output_exact": true,
+    "optimizer_resume_exact": true,
+    "exact_terminal_endpoint": true,
+    "short_horizon_rejected": true,
+    "V_no_action_path": true,
+    "R_no_action_path": true
+  },
+  "passed": true,
+  "device": "CPU",
+  "purpose": "engineering validation, no research performance claim"
+}

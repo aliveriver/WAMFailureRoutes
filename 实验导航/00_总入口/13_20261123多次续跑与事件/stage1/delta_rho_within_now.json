@@ -1,0 +1,55 @@
+{
+ "K": 5,
+ "states": 30,
+ "rho_success": 0.31249999999999994,
+ "rows": {
+  "E_contact": {
+   "rho_L": null,
+   "delta_rho": null,
+   "delta_rho_within": null,
+   "gap": null,
+   "states_used": 0,
+   "skipped": {
+    "no_variation": 3,
+    "zero_weight": 2,
+    "incomplete_grid": 25
+   }
+  },
+  "E_lift": {
+   "rho_L": 0.7499999999999998,
+   "delta_rho": -0.43749999999999983,
+   "delta_rho_within": 0.0,
+   "gap": -0.43749999999999983,
+   "states_used": 1,
+   "skipped": {
+    "no_variation": 2,
+    "zero_weight": 2,
+    "incomplete_grid": 25
+   }
+  },
+  "E_hold": {
+   "rho_L": 0.6763985382113168,
+   "delta_rho": -0.36389853821131685,
+   "delta_rho_within": -0.27831848941900733,
+   "gap": -0.08558004879230952,
+   "states_used": 3,
+   "skipped": {
+    "no_variation": 0,
+    "zero_weight": 2,
+    "incomplete_grid": 25
+   }
+  },
+  "E_drop": {
+   "rho_L": 1.0,
+   "delta_rho": -0.6875,
+   "delta_rho_within": -0.2500000000000001,
+   "gap": -0.4374999999999999,
+   "states_used": 1,
+   "skipped": {
+    "no_variation": 2,
+    "zero_weight": 2,
+    "incomplete_grid": 25
+   }
+  }
+ }
+}

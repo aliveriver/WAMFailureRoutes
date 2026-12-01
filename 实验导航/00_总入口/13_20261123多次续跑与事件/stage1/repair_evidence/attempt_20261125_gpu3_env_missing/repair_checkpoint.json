@@ -1,0 +1,25 @@
+{
+  "status": "blocked",
+  "gpu_uuid": "GPU-b07593c7-6544-2868-0f2a-1d1da62d655a",
+  "gpu_preflight": {
+    "snapshot": "Wed Nov 25 15:17:05 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 595.99.02              Driver Version: 595.99.02      CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4090        Off |   00000000:17:00.0 Off |                    0 |\n|  0%   32C    P8             23W /  450W |       1MiB /  23028MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA GeForce RTX 4090        Off |   00000000:31:00.0 Off |                    0 |\n| 32%   54C    P2            188W /  450W |    3878MiB /  23028MiB |     90%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   2  NVIDIA GeForce RTX 4090        Off |   00000000:98:00.0 Off |                    0 |\n|  0%   30C    P8             22W /  450W |   21978MiB /  23028MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   3  NVIDIA GeForce RTX 4090        Off |   00000000:B1:00.0 Off |                    0 |\n|  0%   33C    P8             13W /  450W |       1MiB /  23028MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    1   N/A  N/A         1618529      C   ...eption/envs/onejev/bin/python       3866MiB |\n|    2   N/A  N/A         1660999      C   VLLM::EngineCore                      21968MiB |\n+-----------------------------------------------------------------------------------------+\n",
+    "name": "NVIDIA GeForce RTX 4090",
+    "uuid": "GPU-b07593c7-6544-2868-0f2a-1d1da62d655a",
+    "memory_free": "22556 MiB",
+    "memory_used": "1 MiB",
+    "shared": false,
+    "occupants": [],
+    "min_free_mib": 10000
+  },
+  "device_evidence_sha256": "6b57042848124dcc663b33783064166996a1db3bc076fb22239c633e99fde662",
+  "code_sha256": {
+    "repeated_continuation.py": "79e44a215a6b51c19c2a97b7b7b2623e1f66caec3c8db1596b6ff3b8ec344277",
+    "controlled_runtime.py": "a375bc34692310b66ff856d8e3472a72319df822cf2bb549b9189ed9f0823772",
+    "controlled_common.py": "b2ee63adfc19668c76cd9af37c0a36dfba2f17390f85f9efe143087391ca52fa"
+  },
+  "started_at": 1795591025.5285897,
+  "completed": [],
+  "error": "ImportError('MagickWand shared library not found.\\nYou probably had not installed ImageMagick library.\\nTry to install:\\n  https://docs.wand-py.org/en/latest/guide/install.html')",
+  "seconds": 46.49724577204324,
+  "ended_at": 1795591072.0638573
+}

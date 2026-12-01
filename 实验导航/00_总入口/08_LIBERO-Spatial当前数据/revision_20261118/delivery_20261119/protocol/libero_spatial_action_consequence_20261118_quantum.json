@@ -1,0 +1,934 @@
+{
+  "schema_version": 1,
+  "protocol_id": "libero_spatial_action_consequence_20261116",
+  "status": "INSTALL_BLOCKED",
+  "execution_authorized": false,
+  "created_at": "2026-11-16",
+  "question": "在同一机器人状态和历史下，不同动作为什么产生不同未来结果，并用冻结世界模型预测结果排序动作。",
+  "research_scope": {
+    "benchmark": "official LIBERO-Spatial",
+    "core_task_count": 10,
+    "core_tasks": [
+      "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate"
+    ],
+    "source_policy": "official demonstrations only, source inventory before partition",
+    "public_branch_rollouts": "field and collector reference only, never mixed into primary data",
+    "historical_repository": "read_only",
+    "formal_test": "sealed",
+    "training": false,
+    "optimizer_update": false,
+    "full_world_model_finetuning": false,
+    "frozen_cosmos_interface": "reuse current audited interface after environment verification"
+  },
+  "paths": {
+    "local_repository": "LOCAL_WORKSPACE",
+    "server_repository": "/srv/wam/code/WAMFailureRoutes",
+    "simulation_root": "/srv/wam/user/LIBERO-plus",
+    "server_data_root": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/revision_20261118/work",
+    "local_delivery": "LOCAL_WORKSPACE\\outputs\\libero_spatial_action_consequence_20261116",
+    "historical_repository": "F:/实验/CureWM",
+    "historical_data_root": "/srv/wam/data/WAMFailureRoutes",
+    "legacy_controlled_root": "/srv/wam/data/WAMFailureRoutes/controlled_action_consequence_20261115",
+    "uv": "/srv/wam/user/.local/bin/uv",
+    "model_python": "/srv/wam/code/CureWM/.venv-model/bin/python",
+    "simulation_python": "/srv/wam/user/LIBERO-plus/.venv/bin/python",
+    "existing_cpu_python": "/srv/wam/code/WAMFailureRoutes/.venv/bin/python",
+    "source_manifest": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/sources.json",
+    "source_structure_manifest": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/source_hdf5_structure.json",
+    "asset_manifest": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/protocol/asset_manifest.json"
+  },
+  "parent_protocol": {
+    "path": "plans/controlled_action_consequence_20261115.json",
+    "sha256": "a7d56268684dfc0e414d9f6cb8fdc964671fc3ef8496f634bb19cddb7e5b5ea8",
+    "usage": "provenance only, no inherited task/source records"
+  },
+  "source_inventory": {
+    "expected_source_unit": "official LIBERO-Spatial demonstration episode linked to task, BDDL, XML and initial state",
+    "required_before_partition": true,
+    "groups_per_task": 8,
+    "groups_total": 80,
+    "partition_counts_per_task": {
+      "fit": 4,
+      "validation": 1,
+      "calibration": 1,
+      "development": 2
+    },
+    "partition_counts_total": {
+      "fit": 40,
+      "validation": 10,
+      "calibration": 10,
+      "development": 20
+    },
+    "partition_rule": "sort by SHA256(protocol_seed, task, source_identity) after complete inventory, then assign fixed counts",
+    "outcome_dependent_selection": false,
+    "source_inventory_status": "SOURCE_INVENTORY_COMPLETE",
+    "group_count": 500,
+    "source_count": 500,
+    "source_structure_manifest": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/source_hdf5_structure.json",
+    "partition_manifest": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/partition_manifest.json",
+    "unassigned_source_count": 420,
+    "assigned_group_count": 80,
+    "source_structure_manifest_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "source_manifest": "/srv/wam/data/WAMFailureRoutes/libero_spatial_action_consequence_20261116/manifests/sources.json",
+    "source_manifest_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d"
+  },
+  "collection": {
+    "proposal": "frozen Cosmos native action proposer",
+    "proposal_denoising_steps": 5,
+    "candidates_per_state": 4,
+    "candidate_seed_rule": "SHA256(protocol_seed, source_group, decision_step, candidate_slot)",
+    "candidate_slots": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "action_shape": [
+      16,
+      7
+    ],
+    "decision_steps_rule": "0,16,32,...,192, only when t+16 is available and prefix is unfinished",
+    "decision_steps": [
+      0,
+      16,
+      32,
+      48,
+      64,
+      80,
+      96,
+      112,
+      128,
+      144,
+      160,
+      176,
+      192
+    ],
+    "episode_limit": 220,
+    "episode_limit_status": "verified_from_pinned_Cosmos_LIBERO_Spatial_run_libero_eval.py",
+    "episode_limit_evidence": "/srv/wam/code/CureWM/third_party/cosmos-policy/cosmos_policy/experiments/robot/libero/run_libero_eval.py:173",
+    "continuation": "same frozen default policy, same source/branch/absolute decision-step seed without candidate slot",
+    "short_term_label": "exact observation at t+16",
+    "primary_label": "any check_success true from branch start through shared episode limit",
+    "terminal_padding": false,
+    "save_before_successful_state": true,
+    "formal_test": "sealed",
+    "protocol_seed": 20261116,
+    "source_manifest_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_manifest_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "continuation_seed_rule": "SHA256(protocol_seed, source_group, decision_step, absolute_step) without candidate_slot",
+    "engineering_image_retention": "all truth image steps from 0 through N, required for restoration comparison"
+  },
+  "required_fields": {
+    "identity": [
+      "protocol_sha256",
+      "execution_sha256",
+      "code_sha256",
+      "task",
+      "bddl_sha256",
+      "xml_sha256",
+      "attempt_id",
+      "file_sha256"
+    ],
+    "source": [
+      "source_demo",
+      "source_group",
+      "partition",
+      "initial_state",
+      "initial_state_sha256",
+      "actual_branch_state_sha256"
+    ],
+    "state": [
+      "decision_step",
+      "controller_json_by_step",
+      "python_random_state",
+      "numpy_random_state",
+      "model_random_state"
+    ],
+    "observation": [
+      "primary_view",
+      "wrist_view",
+      "proprio",
+      "t_plus_16_observation"
+    ],
+    "action": [
+      "raw_action",
+      "executed_action",
+      "model_action",
+      "clipping_statistics",
+      "candidate_seed"
+    ],
+    "trajectory": [
+      "16_step_trace",
+      "continuation_trace",
+      "object_pose",
+      "contact_bools",
+      "check_success",
+      "done",
+      "returned_done"
+    ]
+  },
+  "pilot": {
+    "groups_per_task": 2,
+    "groups_total": 20,
+    "source_partition": "fit",
+    "all_eligible_decision_steps": true,
+    "maximum_states": 260,
+    "maximum_candidate_branches": 1040,
+    "timing_probe_complete_branches": 8,
+    "gate": {
+      "mixed_pairs_minimum": 50,
+      "mixed_source_groups_minimum": 8
+    },
+    "status_if_complete_but_gate_fails": "PILOT_BLOCKED",
+    "status_if_complete_and_gate_passes": "PILOT_PASS",
+    "status_if_source_or_runtime_missing": "PILOT_INCOMPLETE"
+  },
+  "development_gate": {
+    "development_group_denominator": 20,
+    "mixed_states_minimum": 40,
+    "mixed_source_groups_minimum": 16,
+    "tasks_with_mixed_source_group_minimum": 8,
+    "source_group_denominator_fixed": true,
+    "valid_state_definition": "declared source_group and decision_step with eligibility, one branch start, four complete candidates, actions, labels, views and hashes",
+    "mixed_state_definition": "four primary labels contain both success and failure",
+    "mixed_pairs_definition": "k*(4-k) unordered candidate pairs for k successes",
+    "mixed_source_group_definition": "one predeclared source_group with at least one mixed valid state"
+  },
+  "resources": {
+    "preferred_gpu": "RTX 4090",
+    "single_gpu_task": true,
+    "cuda_visible_devices_required": true,
+    "nvidia_smi_before_every_gpu_child": true,
+    "gpu_hour_caps": {
+      "restore_and_pilot": null,
+      "full_collection": null,
+      "encoding": null
+    },
+    "gpu_hour_caps_policy": "unbounded_by_user_instruction, retain per-job timestamps and storage guards",
+    "storage_cap_gib": 256,
+    "training": false
+  },
+  "groups": [
+    {
+      "task_index": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "00_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "00_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "00_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "00_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "00_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "00_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "00_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 0,
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "00_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 1,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "01_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 1,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "01_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 1,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "01_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 1,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "01_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 1,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "01_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 1,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "01_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 1,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "01_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 1,
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "01_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 2,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "02_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 2,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "02_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 2,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "02_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 2,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "02_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 2,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "02_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 2,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "02_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 2,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "02_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 2,
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "02_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 3,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "03_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 3,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "03_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 3,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "03_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 3,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "03_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 3,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "03_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 3,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "03_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 3,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "03_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 3,
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "03_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 4,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "04_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 4,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "04_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 4,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "04_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 4,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "04_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 4,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "04_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 4,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "04_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 4,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "04_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 4,
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "04_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 5,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "05_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 5,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "05_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 5,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "05_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 5,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "05_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 5,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "05_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 5,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "05_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 5,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "05_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 5,
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "05_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 6,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "06_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 6,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "06_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 6,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "06_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 6,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "06_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 6,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "06_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 6,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "06_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 6,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "06_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 6,
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "06_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 7,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "07_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 7,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "07_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 7,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "07_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 7,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "07_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 7,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "07_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 7,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "07_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 7,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "07_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 7,
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "07_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 8,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "08_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 8,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "08_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 8,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "08_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 8,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "08_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 8,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "08_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 8,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "08_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 8,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "08_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 8,
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "08_07",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 0,
+      "partition": "fit",
+      "group_id": "09_00",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 1,
+      "partition": "fit",
+      "group_id": "09_01",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 2,
+      "partition": "fit",
+      "group_id": "09_02",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 3,
+      "partition": "fit",
+      "group_id": "09_03",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 4,
+      "partition": "validation",
+      "group_id": "09_04",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 5,
+      "partition": "calibration",
+      "group_id": "09_05",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 6,
+      "partition": "development",
+      "group_id": "09_06",
+      "status": "pending_source_inventory"
+    },
+    {
+      "task_index": 9,
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_group_slot": 7,
+      "partition": "development",
+      "group_id": "09_07",
+      "status": "pending_source_inventory"
+    }
+  ],
+  "collection_authorization": "separate execution file, currently false",
+  "final_status_vocabulary": [
+    "INSTALL_BLOCKED",
+    "PILOT_INCOMPLETE",
+    "PILOT_BLOCKED",
+    "PILOT_PASS",
+    "FULL_COLLECTION_IN_PROGRESS",
+    "FULL_COLLECTION_BLOCKED",
+    "FULL_COLLECTION_COMPLETE"
+  ],
+  "schema_binding": {
+    "schema_path": "plans/libero_spatial_action_consequence_20261116.schema.json",
+    "schema_sha256": "b9c715e482152507aec294621eb206812c7fd08ecac2b5a0b5ca803a24d5f8c9",
+    "source_manifest_sha256": "e5a1d3cc9391cdac7959e03868f62919ec47d5c07e188d496153d6237c438e8d",
+    "source_structure_manifest_sha256": "eb3b5a3b5ebe5dc6fe372c62160dce5064f081a9a8f29eaf3bfca82c38394b6f",
+    "parent_protocol_sha256": "a7d56268684dfc0e414d9f6cb8fdc964671fc3ef8496f634bb19cddb7e5b5ea8"
+  },
+  "revision": {
+    "parent_protocol": {
+      "path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_action_consequence_20261116.json",
+      "sha256": "1b190fcaf5893deab44fb35f46d7c8ac17da2373a8a0cdf0af06594ea9be2071",
+      "bytes": 31750
+    },
+    "sampling_and_physics_unchanged": true,
+    "time": "2026-11-18T12:06:01.428839+00:00"
+  },
+  "restoration_gate": {
+    "comparison_mode": "physical_exact_uint8_quantum_input_audit",
+    "continuous_fields": {
+      "sim_state": {
+        "mode": "exact",
+        "atol": 0.0,
+        "rtol": 0.0
+      },
+      "proprio": {
+        "mode": "exact",
+        "atol": 0.0,
+        "rtol": 0.0
+      },
+      "object_pose": {
+        "mode": "exact",
+        "atol": 0.0,
+        "rtol": 0.0
+      }
+    },
+    "strict_discrete_fields": [
+      "finger_contacts",
+      "controller_random_clock",
+      "success",
+      "done",
+      "returned_done"
+    ],
+    "images": {
+      "shape_required": true,
+      "dtype_required": true,
+      "channel_order": "RGB",
+      "primary_image": {
+        "mode": "uint8_one_quantum",
+        "max_abs_diff": 1
+      },
+      "wrist_image": {
+        "mode": "uint8_one_quantum",
+        "max_abs_diff": 1
+      }
+    },
+    "retry_policy": "diagnostic_only_never_replaces_first_attempt",
+    "revision_document": {
+      "path": "/srv/wam/code/WAMFailureRoutes/plans/libero_spatial_restore_revision_20261118.md",
+      "sha256": "ebf36ceea2c69a8e05338126b514fdd81287ae24d798a5562af2578c856e49c0",
+      "bytes": 5843
+    }
+  }
+}

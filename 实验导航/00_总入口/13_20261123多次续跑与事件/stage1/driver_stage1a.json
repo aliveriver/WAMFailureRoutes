@@ -1,0 +1,10 @@
+[
+ {
+  "step": "stage1a",
+  "r": 0,
+  "returncode": 1,
+  "seconds": 0.2906625270843506,
+  "tail": "",
+  "stderr_tail": "Traceback (most recent call last):\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/rerun_r0.py\", line 137, in <module>\n    main()\n  File \"/srv/wam/data/WAMFailureRoutes/headroom_event_chain_20261123/stage1/rerun_r0.py\", line 62, in main\n    context = load_context(SimpleNamespace(protocol=args.plan, execution=args.execution,\n  File \"/srv/wam/code/WAMFailureRoutes/controlled_common.py\", line 145, in load_context\n    raise ValueError(\"New data root must resolve to its explicit path\")\nValueError: New data root must resolve to its explicit path\n"
+ }
+]

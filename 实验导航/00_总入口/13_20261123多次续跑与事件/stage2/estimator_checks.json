@@ -1,0 +1,335 @@
+{
+  "pass": true,
+  "candidate_count": 7,
+  "repetitions": 8,
+  "states": 30,
+  "independent_synthetic_outcomes": true,
+  "checks": {
+    "flow": {
+      "pass": true,
+      "checks": {
+        "exact_grid": true,
+        "no_synthetic_offset_r0": true,
+        "O1_agrees": true,
+        "OL_agrees": true,
+        "budget_full": true,
+        "split_half_full": true,
+        "rank_bootstrap_full": true,
+        "selection_bootstrap_full": true,
+        "all_decision_buckets": true,
+        "valid_gate": true,
+        "inblock_validity": true,
+        "native_pairing": true,
+        "screen_descriptive": true
+      },
+      "analytic_O1": 0.5267857142857143,
+      "explicit_tie_average_OL": 0.41428571428571437,
+      "bootstrap": {
+        "n": 2000,
+        "seed": 195
+      }
+    },
+    "known_answer": {
+      "pass": true,
+      "family_size": 14,
+      "family_alpha": 0.01,
+      "z_critical": 3.384036251864579,
+      "truth_columns_per_state": 1000000,
+      "groups": {
+        "latent_low_rho": {
+          "truth_c_r": [
+            0.19525159398807618,
+            0.04845628145233224
+          ],
+          "truth_rho": 0.19882936226318543,
+          "attempts": [
+            {
+              "replicates": 2000,
+              "estimate_c_r": [
+                0.1951496740362811,
+                0.048546258503401454
+              ],
+              "se_c_r": [
+                8.035624618417034e-05,
+                6.724134110820664e-05
+              ],
+              "z_c_r": [
+                -1.268351330915491,
+                1.3381210069029223
+              ],
+              "rho_mean": 0.19921508655365028,
+              "rho_bias": 0.00038572429046485057,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        "latent_middle_rho": {
+          "truth_c_r": [
+            0.11981049795371271,
+            0.11997582678401883
+          ],
+          "truth_rho": 0.5003447419916189,
+          "attempts": [
+            {
+              "replicates": 2000,
+              "estimate_c_r": [
+                0.11966113945578222,
+                0.11998757086167819
+              ],
+              "se_c_r": [
+                0.00012388801716915458,
+                0.0001062283516545
+              ],
+              "z_c_r": [
+                -1.2055927711439531,
+                0.1105550211073208
+              ],
+              "rho_mean": 0.5007518629734162,
+              "rho_bias": 0.00040712098179729317,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        "latent_high_rho": {
+          "truth_c_r": [
+            0.022142076048255552,
+            0.2064157176690494
+          ],
+          "truth_rho": 0.9031226383133436,
+          "attempts": [
+            {
+              "replicates": 2000,
+              "estimate_c_r": [
+                0.022235530045351486,
+                0.20640077947845836
+              ],
+              "se_c_r": [
+                0.00010068160296555824,
+                0.00013251642195895934
+              ],
+              "z_c_r": [
+                0.9282132419753307,
+                -0.11272708974636718
+              ],
+              "rho_mean": 0.9027745265587782,
+              "rho_bias": -0.00034811175456539445,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        "latent_continuous": {
+          "truth_c_r": [
+            1.0001126008221999,
+            0.9999508513645703
+          ],
+          "truth_rho": 0.4999595639184715,
+          "attempts": [
+            {
+              "replicates": 2000,
+              "estimate_c_r": [
+                0.9990092364135628,
+                0.9996341795188292
+              ],
+              "se_c_r": [
+                0.0012350574534731953,
+                0.0008856001647268143
+              ],
+              "z_c_r": [
+                -0.8933709160932295,
+                -0.3575788017596178
+              ],
+              "rho_mean": 0.5003421375456601,
+              "rho_bias": 0.0003825736271886315,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        "structural_p_b_0.1": {
+          "truth_c_r": [
+            0.21602083979103806,
+            0.055267702778251986
+          ],
+          "truth_rho": 0.20372295215576977,
+          "attempts": [
+            {
+              "replicates": 2000,
+              "estimate_c_r": [
+                0.21571197562358288,
+                0.05553822278911568
+              ],
+              "se_c_r": [
+                0.00010351070345324087,
+                0.00010239354529105915
+              ],
+              "z_c_r": [
+                -2.983886276018833,
+                2.641963515324403
+              ],
+              "rho_mean": 0.2047439095141534,
+              "rho_bias": 0.0010209573583836173,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        "structural_p_b_0.3": {
+          "truth_c_r": [
+            0.13064414015538411,
+            0.12901263806360316
+          ],
+          "truth_rho": 0.496858348734488,
+          "attempts": [
+            {
+              "replicates": 2000,
+              "estimate_c_r": [
+                0.13093411281179124,
+                0.1288084467120183
+              ],
+              "se_c_r": [
+                0.00013347499466111716,
+                0.00010117931246660687
+              ],
+              "z_c_r": [
+                2.1724867428790016,
+                -2.0181136499840906
+              ],
+              "rho_mean": 0.4960200337553381,
+              "rho_bias": -0.000838314979149879,
+              "pass": true
+            }
+          ],
+          "pass": true
+        },
+        "structural_p_b_0.5": {
+          "truth_c_r": [
+            0.06663991937704922,
+            0.15357236117943895
+          ],
+          "truth_rho": 0.6973832739543563,
+          "attempts": [
+            {
+              "replicates": 2000,
+              "estimate_c_r": [
+                0.06647369614512467,
+                0.1536529903628114
+              ],
+              "se_c_r": [
+                0.00011300509571884787,
+                7.642695739156136e-05
+              ],
+              "z_c_r": [
+                -1.4709357207935017,
+                1.0549835571677155
+              ],
+              "rho_mean": 0.6982599766837942,
+              "rho_bias": 0.0008767027294379615,
+              "pass": true
+            }
+          ],
+          "pass": true
+        }
+      },
+      "native_M_k_composition_for_synthetic_probabilities_only": [
+        3,
+        3,
+        2,
+        3,
+        1,
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "truth_definition": "sample variance of candidate means; trace covariance of column-centered outcomes divided by K_c - 1",
+      "heterogeneous": {
+        "pass": true,
+        "replicates": 2000,
+        "mean_pooled_delta": 0.11634062232892207,
+        "share_within_nonpositive": 1.0,
+        "definitely_rejected_without_needing_an_interval": 2000,
+        "qualifying_replicates": 1721,
+        "actual_composition_reasons": 1721,
+        "success_without_necessary_event": 0,
+        "joint_generation": "boolean logical_and and logical_or"
+      }
+    },
+    "permutation": {
+      "states": 10,
+      "state_ids": [
+        "synthetic_00",
+        "synthetic_01",
+        "synthetic_02",
+        "synthetic_03",
+        "synthetic_04",
+        "synthetic_05",
+        "synthetic_06",
+        "synthetic_07",
+        "synthetic_08",
+        "synthetic_09"
+      ],
+      "repeats": 2000,
+      "sigma2_c_mean": -0.00013078231292516963,
+      "sigma2_c_sd": 0.0059302945489310525,
+      "observed_sigma2_c": 0.11173469387755103,
+      "z_vs_zero": -0.9862516593144307,
+      "z_observed_vs_null": 18.863392917075288,
+      "z_formulas": {
+        "z_vs_zero": "mean(null)/(sd(null)/sqrt(B))",
+        "z_observed_vs_null": "(observed-mean(null))/sd(null)"
+      },
+      "pass": true,
+      "rho_null_median": 1.0,
+      "rho_null_lo": 0.949844344517468,
+      "rho_null_hi": 1.0,
+      "rho_null_n": 2000,
+      "note": "null scale for rho; the observed rho is read against this, not gated by it"
+    },
+    "pairing_boundary": {
+      "pass": true,
+      "checks": {
+        "paired_success_changed": true,
+        "true_grid_and_effective": true,
+        "hold_is_positive_fraction": true,
+        "first_action_onset": true,
+        "start_already_true": true,
+        "onsets_at_16_and_17": true,
+        "pool_truncation": true,
+        "flat_no_variation": true,
+        "holm_zero_p_floor": true,
+        "joint_lift_drop_boolean": true,
+        "missing_cell_refused": true
+      },
+      "rho_success_full": 0.19047619047619044,
+      "rho_success_paired": 0.0,
+      "grid_states": 10,
+      "effective_states": 10,
+      "holm_zero_p": 0.0004997501249375312
+    }
+  },
+  "wall_seconds": 186.25459561799653
+}

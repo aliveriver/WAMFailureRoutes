@@ -1,0 +1,294 @@
+{
+  "status": "pilot_interface_acceptance_only",
+  "test_consumed": false,
+  "regularization_candidates_C": [
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "aggregation": "average features across 195/196/197 per job before fitting",
+  "feature_layout": "proprio,wrist,primary; each 16 channels; global spatial mean or 4x4 mean",
+  "input_results": "/srv/wam/code/CureWM/outputs/diagnosis/pilot_jobs.jsonl",
+  "input_jobs": "/srv/wam/code/CureWM/configs/diagnosis_pilot.jsonl",
+  "readout_sha256": "477e1469f556fdce622fc14a32b7211b960a680333c0a09181241031f226f388",
+  "jobs_sha256": "1437632821814b9f0e939182ac0aba72f9c60882c9efb30d5f24b6bc5a117957",
+  "results": [
+    {
+      "feature": "predicted",
+      "grid": 1,
+      "dimensions": 48,
+      "n_train": 24,
+      "n_eval": 26,
+      "n_sources": 2,
+      "selected_C": 100,
+      "eval_auroc": 0.6153846153846154,
+      "test_auroc": null,
+      "n_test": 0,
+      "test_reason": "pilot has only two sources; formal test deliberately unused",
+      "candidate_eval_auroc": [
+        {
+          "C": 0.001,
+          "auroc": 0.5739644970414202
+        },
+        {
+          "C": 0.01,
+          "auroc": 0.5029585798816568
+        },
+        {
+          "C": 0.1,
+          "auroc": 0.5562130177514792
+        },
+        {
+          "C": 1,
+          "auroc": 0.6035502958579881
+        },
+        {
+          "C": 10,
+          "auroc": 0.6094674556213018
+        },
+        {
+          "C": 100,
+          "auroc": 0.6153846153846154
+        }
+      ]
+    },
+    {
+      "feature": "predicted",
+      "grid": 4,
+      "dimensions": 768,
+      "n_train": 24,
+      "n_eval": 26,
+      "n_sources": 2,
+      "selected_C": 0.1,
+      "eval_auroc": 0.7514792899408284,
+      "test_auroc": null,
+      "n_test": 0,
+      "test_reason": "pilot has only two sources; formal test deliberately unused",
+      "candidate_eval_auroc": [
+        {
+          "C": 0.001,
+          "auroc": 0.6331360946745562
+        },
+        {
+          "C": 0.01,
+          "auroc": 0.7218934911242604
+        },
+        {
+          "C": 0.1,
+          "auroc": 0.7514792899408284
+        },
+        {
+          "C": 1,
+          "auroc": 0.6863905325443787
+        },
+        {
+          "C": 10,
+          "auroc": 0.591715976331361
+        },
+        {
+          "C": 100,
+          "auroc": 0.5384615384615384
+        }
+      ]
+    },
+    {
+      "feature": "real",
+      "grid": 1,
+      "dimensions": 48,
+      "n_train": 24,
+      "n_eval": 26,
+      "n_sources": 2,
+      "selected_C": 0.1,
+      "eval_auroc": 0.893491124260355,
+      "test_auroc": null,
+      "n_test": 0,
+      "test_reason": "pilot has only two sources; formal test deliberately unused",
+      "candidate_eval_auroc": [
+        {
+          "C": 0.001,
+          "auroc": 0.8698224852071006
+        },
+        {
+          "C": 0.01,
+          "auroc": 0.8757396449704142
+        },
+        {
+          "C": 0.1,
+          "auroc": 0.893491124260355
+        },
+        {
+          "C": 1,
+          "auroc": 0.7396449704142012
+        },
+        {
+          "C": 10,
+          "auroc": 0.7159763313609467
+        },
+        {
+          "C": 100,
+          "auroc": 0.7159763313609467
+        }
+      ]
+    },
+    {
+      "feature": "real",
+      "grid": 4,
+      "dimensions": 768,
+      "n_train": 24,
+      "n_eval": 26,
+      "n_sources": 2,
+      "selected_C": 0.001,
+      "eval_auroc": 0.9585798816568047,
+      "test_auroc": null,
+      "n_test": 0,
+      "test_reason": "pilot has only two sources; formal test deliberately unused",
+      "candidate_eval_auroc": [
+        {
+          "C": 0.001,
+          "auroc": 0.9585798816568047
+        },
+        {
+          "C": 0.01,
+          "auroc": 0.9467455621301775
+        },
+        {
+          "C": 0.1,
+          "auroc": 0.8402366863905325
+        },
+        {
+          "C": 1,
+          "auroc": 0.8284023668639053
+        },
+        {
+          "C": 10,
+          "auroc": 0.8284023668639053
+        },
+        {
+          "C": 100,
+          "auroc": 0.8224852071005917
+        }
+      ]
+    },
+    {
+      "feature": "current",
+      "grid": 1,
+      "dimensions": 48,
+      "n_train": 24,
+      "n_eval": 26,
+      "n_sources": 2,
+      "selected_C": 0.001,
+      "eval_auroc": 0.5,
+      "test_auroc": null,
+      "n_test": 0,
+      "test_reason": "pilot has only two sources; formal test deliberately unused",
+      "candidate_eval_auroc": [
+        {
+          "C": 0.001,
+          "auroc": 0.5
+        },
+        {
+          "C": 0.01,
+          "auroc": 0.5
+        },
+        {
+          "C": 0.1,
+          "auroc": 0.5
+        },
+        {
+          "C": 1,
+          "auroc": 0.5
+        },
+        {
+          "C": 10,
+          "auroc": 0.5
+        },
+        {
+          "C": 100,
+          "auroc": 0.5
+        }
+      ]
+    },
+    {
+      "feature": "current",
+      "grid": 4,
+      "dimensions": 768,
+      "n_train": 24,
+      "n_eval": 26,
+      "n_sources": 2,
+      "selected_C": 0.001,
+      "eval_auroc": 0.5,
+      "test_auroc": null,
+      "n_test": 0,
+      "test_reason": "pilot has only two sources; formal test deliberately unused",
+      "candidate_eval_auroc": [
+        {
+          "C": 0.001,
+          "auroc": 0.5
+        },
+        {
+          "C": 0.01,
+          "auroc": 0.5
+        },
+        {
+          "C": 0.1,
+          "auroc": 0.5
+        },
+        {
+          "C": 1,
+          "auroc": 0.5
+        },
+        {
+          "C": 10,
+          "auroc": 0.5
+        },
+        {
+          "C": 100,
+          "auroc": 0.5
+        }
+      ]
+    },
+    {
+      "feature": "actions",
+      "grid": 1,
+      "dimensions": 112,
+      "n_train": 24,
+      "n_eval": 26,
+      "n_sources": 2,
+      "selected_C": 0.01,
+      "eval_auroc": 0.9704142011834319,
+      "test_auroc": null,
+      "n_test": 0,
+      "test_reason": "pilot has only two sources; formal test deliberately unused",
+      "candidate_eval_auroc": [
+        {
+          "C": 0.001,
+          "auroc": 0.8757396449704142
+        },
+        {
+          "C": 0.01,
+          "auroc": 0.9704142011834319
+        },
+        {
+          "C": 0.1,
+          "auroc": 0.9585798816568047
+        },
+        {
+          "C": 1,
+          "auroc": 0.7810650887573964
+        },
+        {
+          "C": 10,
+          "auroc": 0.7751479289940828
+        },
+        {
+          "C": 100,
+          "auroc": 0.7751479289940828
+        }
+      ]
+    }
+  ],
+  "native_value_eval_auroc": 0.5443786982248521
+}

@@ -1,0 +1,13 @@
+{
+ "K": 6,
+ "combinations": 20,
+ "containing_zero": 10,
+ "requested": 10.0,
+ "reported_partitions_per_state": 20,
+ "states_used": 4,
+ "split": [
+  3,
+  3
+ ],
+ "balanced": true
+}

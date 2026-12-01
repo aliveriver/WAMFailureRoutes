@@ -1,0 +1,51 @@
+{
+ "sampled_states": 70,
+ "complete_repeats": [
+  4,
+  5,
+  6,
+  7
+ ],
+ "per_repeat": {
+  "r1": {
+   "states": 20,
+   "full": 20,
+   "runs": 80
+  },
+  "r2": {
+   "states": 20,
+   "full": 20,
+   "runs": 80
+  },
+  "r3": {
+   "states": 20,
+   "full": 20,
+   "runs": 80
+  },
+  "r4": {
+   "states": 70,
+   "full": 70,
+   "runs": 280
+  },
+  "r5": {
+   "states": 70,
+   "full": 70,
+   "runs": 280
+  },
+  "r6": {
+   "states": 70,
+   "full": 70,
+   "runs": 280
+  },
+  "r7": {
+   "states": 70,
+   "full": 70,
+   "runs": 280
+  },
+  "r8": {
+   "states": 13,
+   "full": 12,
+   "runs": 51
+  }
+ }
+}

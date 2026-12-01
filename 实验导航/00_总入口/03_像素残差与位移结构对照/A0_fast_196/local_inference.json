@@ -1,0 +1,32 @@
+{
+  "generator_seed": 196,
+  "future_mode": "A0_fast",
+  "step": 8000,
+  "model_sha256": "c61bc4c5ede6d0ac2bbf037742342f27cd447930d5dc9ec79e9366d5d24c57ef",
+  "source_checkpoint_sha256": "57c1ed12ab7d7f41db564035eebeba95e797b17c71f3b9bf4571a91f14b0fa95",
+  "train_statistics_equal_historical": true,
+  "input_selection": "unchanged historical fixed portable input; no future target is consumed",
+  "inference": {
+    "device": "CPU",
+    "checkpoint_step": 8000,
+    "specified_action_unchanged": true,
+    "future_shape": [
+      1,
+      2,
+      3,
+      224,
+      224
+    ],
+    "proposal_shape": [
+      1,
+      16,
+      7
+    ],
+    "normalized_action_sign_change_rgb_mean_abs": 0.042864762246608734,
+    "three_interface_calls_seconds": 0.18799999999828287,
+    "input_convention": "current uint8 RGB; train-normalized proprio/actions; fixed cached task language"
+  },
+  "torch": "2.15.0+cpu",
+  "python": "3.11.17",
+  "inference_code_commit": "7ee6a08f23694c40dffea0ae8ccc3d9f0632347e"
+}

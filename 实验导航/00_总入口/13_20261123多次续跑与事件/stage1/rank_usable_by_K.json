@@ -1,0 +1,32 @@
+{
+ "rows": [
+  {
+   "K": 3,
+   "states": 8,
+   "usable": 2,
+   "const_rating_or_score": 6
+  },
+  {
+   "K": 4,
+   "states": 8,
+   "usable": 3,
+   "const_rating_or_score": 5
+  },
+  {
+   "K": 5,
+   "states": 6,
+   "usable": 3,
+   "const_rating_or_score": 3
+  },
+  {
+   "K": 6,
+   "states": 0,
+   "usable": 0
+  },
+  {
+   "K": 8,
+   "states": 0,
+   "usable": 0
+  }
+ ]
+}

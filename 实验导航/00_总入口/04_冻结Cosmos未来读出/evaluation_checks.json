@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "synthetic_known_answer_only": true,
+  "AUROC_matches_sklearn_sample_weight_max_abs": 0.0,
+  "tie_and_repeated_group_cases": 5,
+  "code_sha256": "b81bfff74c111fe40516314e0a57cd6d81ff5411472c968c8b7a93228beba578",
+  "test_opened": false
+}

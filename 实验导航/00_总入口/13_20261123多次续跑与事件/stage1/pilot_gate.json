@@ -1,0 +1,161 @@
+{
+ "G1": {
+  "point": 0.018750000000000003,
+  "lo": 0.0,
+  "hi": 0.04375,
+  "pass": false
+ },
+ "G2": {
+  "pass": false,
+  "passed_events": [],
+  "main_event": null
+ },
+ "events": {
+  "E_contact": {
+   "states_total": 20,
+   "states_used": 20,
+   "excluded": 0,
+   "base_rate": 1.0,
+   "rho": null,
+   "rho_success_paired": 0.33333333333333337,
+   "delta_rho": null,
+   "delta_rho_within": null,
+   "within_states": 3,
+   "holm": null,
+   "bootstrap": null,
+   "included": false,
+   "not_included_reason": "(b) base rate outside [0.02, 0.98]",
+   "reason": {
+    "primary": "变异不足，未检验",
+    "primary_index": 1,
+    "notes": []
+   }
+  },
+  "E_lift": {
+   "states_total": 20,
+   "states_used": 20,
+   "excluded": 0,
+   "base_rate": 0.8902439024390244,
+   "rho": 0.6666666666666666,
+   "rho_success_paired": 0.33333333333333337,
+   "delta_rho": -0.33333333333333326,
+   "delta_rho_within": 0.0,
+   "within_states": 3,
+   "holm": {
+    "lo": -0.5714285714285714,
+    "hi": 0.20000000000000007,
+    "alpha": 0.025
+   },
+   "bootstrap": {
+    "point_median": -0.2592592592592592,
+    "lo95": -0.5333333333333333,
+    "hi95": 0.16666666666666674,
+    "p_le_zero": 0.7524980784012298,
+    "n_valid": 1301
+   },
+   "included": true,
+   "reason": {
+    "primary": "不确定：功效不足以区分无差异与 0.10 的差异",
+    "primary_index": 6,
+    "notes": []
+   }
+  },
+  "E_hold": {
+   "states_total": 20,
+   "states_used": 20,
+   "excluded": 0,
+   "base_rate": 40.6890243902439,
+   "rho": 0.748378595752691,
+   "rho_success_paired": 0.33333333333333337,
+   "delta_rho": -0.4150452624193576,
+   "delta_rho_within": -0.2996445758871405,
+   "within_states": 3,
+   "holm": {
+    "lo": -0.8270185894706967,
+    "hi": 0.1822889989186729,
+    "alpha": 0.016666666666666666
+   },
+   "bootstrap": {
+    "point_median": -0.36748693267091037,
+    "lo95": -0.7563754747693977,
+    "hi95": 0.17482620641330604,
+    "p_le_zero": 0.6972049689440993,
+    "n_valid": 1932
+   },
+   "included": true,
+   "reason": {
+    "primary": "不确定：功效不足以区分无差异与 0.10 的差异",
+    "primary_index": 6,
+    "notes": []
+   }
+  },
+  "E_drop": {
+   "states_total": 20,
+   "states_used": 20,
+   "excluded": 0,
+   "base_rate": 0.03048780487804878,
+   "rho": 1.0,
+   "rho_success_paired": 0.33333333333333337,
+   "delta_rho": -0.6666666666666666,
+   "delta_rho_within": -0.33333333333333337,
+   "within_states": 3,
+   "holm": {
+    "lo": -1.0,
+    "hi": 0.0,
+    "alpha": 0.05
+   },
+   "bootstrap": {
+    "point_median": -0.6666666666666666,
+    "lo95": -1.0,
+    "hi95": 0.0,
+    "p_le_zero": 1.0,
+    "n_valid": 1720
+   },
+   "included": true,
+   "reason": {
+    "primary": "事件的候选差异与成败一样会被续跑重抽（差异小于 0.10）",
+    "primary_index": 8,
+    "notes": []
+   }
+  }
+ },
+ "rho_success_M": 0.33333333333333337,
+ "exclusion_counts": {
+  "E_contact": 0,
+  "E_lift": 0,
+  "E_hold": 0,
+  "E_drop": 0
+ },
+ "design": {
+  "runs": 380,
+  "skipped": [],
+  "repeats": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "states": 42
+ },
+ "holm_order": [
+  "E_hold",
+  "E_lift",
+  "E_drop"
+ ],
+ "third_branch": {
+  "applies": false,
+  "rho_success": 0.33333333333333337,
+  "rho_values": [
+   0.33333333333333337,
+   0.6666666666666666,
+   0.748378595752691,
+   1.0
+  ],
+  "events_without_variation": [
+   "E_contact"
+  ],
+  "note": "requires M-layer rho_success and every tested event rho to be < 0.5; events with no variation are excluded, not counted as below 0.5",
+  "statement": null
+ },
+ "stage2_trigger": true
+}

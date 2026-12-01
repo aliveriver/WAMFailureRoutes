@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "denominators": {
+    "train": {
+      "queries_unique": 551,
+      "query_failure": 378,
+      "pair_mappings": 378,
+      "windows": 3347,
+      "episodes": 713,
+      "sources": 23,
+      "tasks": {
+        "put_the_bowl_on_the_plate": 93,
+        "put_the_bowl_on_the_stove": 85,
+        "put_the_bowl_on_top_of_the_cabinet": 83,
+        "put_the_cream_cheese_in_the_bowl": 87,
+        "put_the_wine_bottle_on_the_rack": 106,
+        "put_the_wine_bottle_on_top_of_the_cabinet": 97
+      }
+    },
+    "eval": {
+      "queries_unique": 406,
+      "query_failure": 280,
+      "pair_mappings": 280,
+      "windows": 2751,
+      "episodes": 527,
+      "sources": 17,
+      "tasks": {
+        "put_the_bowl_on_the_plate": 54,
+        "put_the_bowl_on_the_stove": 61,
+        "put_the_bowl_on_top_of_the_cabinet": 68,
+        "put_the_cream_cheese_in_the_bowl": 66,
+        "put_the_wine_bottle_on_the_rack": 89,
+        "put_the_wine_bottle_on_top_of_the_cabinet": 68
+      }
+    }
+  },
+  "manifest_sha256": "3710046fff99c3b0dc09ef256119c562b3844d3ba7453f7eea328efd576c4c35",
+  "excluded": [],
+  "legacy_budget_sha256": "aee1b09b1e62015258567d4cd0f6f2791b75fd3a9ad124e055da9175142576a5",
+  "budget_baseline_preserved": true,
+  "test_locks": {
+    "/srv/wam/code/CureWM/outputs/diagnosis_full/E2/results.test_claim.json": "95da0013e3342a6523eb4a08de81a8261ffb875ffce0cefea2e44386bbc2fbe0"
+  },
+  "free_bytes": {
+    "/srv/wam/code/CureWM": 284993425408,
+    "/srv/wam/legacy-data/CureWM": 305133334528,
+    "/srv/wam/code/WAMFailureRoutes": 284993425408,
+    "/srv/wam/legacy-data/WAMFailureRoutes": 305133334528
+  },
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "legacy_commit": "62995f8ee388b1f6f3a62053ef5946bb4fe4dc7e",
+  "uv_environment": "/srv/wam/code/WAMFailureRoutes/.venv",
+  "environment_strategy": "uv-created isolated venv; read-only .pth reuse of existing uv model dependencies; no existing environment modified",
+  "data_horizon": "t+16 exact; independently stored terminal RGB supported",
+  "latent_layout": "B,16,3,28,28; slots=proprio,wrist,primary",
+  "test_data_opened": false
+}

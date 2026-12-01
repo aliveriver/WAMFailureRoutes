@@ -1,0 +1,3 @@
+all_failure_states,all_success_states,candidates,complete_states,demos,failures,groups,mixed_pairs,mixed_states,successes,task
+1,17,80,20,8,10,8,6,2,70,put_the_bowl_on_the_plate
+0,22,88,22,8,0,8,0,0,88,put_the_cream_cheese_in_the_bowl

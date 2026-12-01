@@ -1,0 +1,10 @@
+{
+ "rows": 2248,
+ "lift_rows": 1924,
+ "drop_rows": 9,
+ "confirmed": 3,
+ "contradicted": 6,
+ "missing": 0,
+ "near_miss_checked": 80,
+ "near_miss_rejected_by_2cm": 0
+}
